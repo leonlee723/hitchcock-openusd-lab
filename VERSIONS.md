@@ -1,22 +1,24 @@
 # VERSIONS.md — 版本与兼容性台账
 
-> Hitchcock · 产品架构评审稿 · 2026-12-19
+> Hitchcock v0.3 · 2026-12-20
 
 当前运行证据以本文件末尾 Phase 00 实测增量及对应报告为准。初始候选表保留选型历史。产品功能状态见 [README](README.md)。
 
-## 产品集成台账
+## v0.3 · 2026-12-20
 
-| 组件 | 待锁定信息和最小验证 | 产品状态 |
+架构计划采用受管 Python 与 uv、三个 Registry、独立 OpenHands Worker、Strands 进程内 Agent 和 CLI。当前包和根锁仍为 0.2.0 / CPython 3.12.12，未引入新 SDK。研发仓库已建立[基线](reports/v0.3/baseline.md)。旧 Stage 和实验状态按原报告保留。
+
+| 范围 | 目标与待锁定项 | 状态 |
 |---|---|---|
-| Strands Python | 上游 SHA、strands-agents 与 strands-harness 实际版本，工具委派、事件、预算、取消 | NOT_RUN |
-| OpenHands Software Agent SDK | SDK、工具包、工作区及隔离运行时 SHA，实际代码执行与权限拒绝 | NOT_RUN |
-| NVIDIA USD Content Agents | P00 锁定材质 Skill、决策校验模块、依赖与补丁哈希，关联真实调用及前后图。与原 Joint Agent 探针分开 | P00 与完整集成均 NOT_RUN |
-| Studio | PySide6、Qt 模块、OpenGL、USD ABI，窗口、常驻预览、取消与关闭 | NOT_RUN |
-| SQLite | Python 绑定与实际引擎版本、编译选项、WAL、FTS5、迁移及恢复 | NOT_RUN |
-| Git / Git LFS | 开发与随包客户端分别登记版本、来源、平台、哈希、许可及离线探针 | NOT_RUN |
-| 可选扩展 | sqlite-vec、DuckDB、Gitea 分项核验，记录索引格式、客户端兼容性与备份恢复 | NOT_RUN |
+| 前置调查 | 差异与设计已记录。目标 SDK 提交、许可、传递依赖和解释器组合待查 | PARTIAL |
+| Phase 1 | 受管 uv 与至少两套 Runtime 配置，记录平台、架构、路径、校验和、环境锁 | NOT_RUN |
+| Phase 2 | 协议版本、消息 Schema、Worker 环境和生命周期 | NOT_RUN |
+| Phase 3 | Strands 核心包与 OpenHands 最小 SDK 的版本、SHA、Subtree 范围和本地导入来源 | NOT_RUN |
+| Phase 4 | Registry、Adapter、真实模型及工具事件 | NOT_RUN |
+| Phase 5 | Prop 同进程、OpenHands 跨环境、USD ABI、参数化书桌与报告 | NOT_RUN |
+| Phase 6 | 新组件和传输替换、接入文档与回归矩阵 | NOT_RUN |
 
-选定源码时登记上游与自有修改的 commit、依赖锁和适配器回归证据。当前 Python 3.12.12 仅作为起点。尚未验证联合解析与运行，禁止改写旧冻结清单来适配新环境。
+完整编号见[路线图](ROADMAP.md)。原产品规划的用户 Git、SQLite、NVIDIA 集成与专用安全沙箱均不在本期台账中验收。下方的历史调研和局部实测仅说明当时状态。
 
 ## Phase 00 初始候选表（历史）
 

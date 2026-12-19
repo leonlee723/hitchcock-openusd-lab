@@ -1,0 +1,24 @@
+# 调用与通信协议 · v0.3 设计
+
+应用服务和 Agent Adapter 面向 Invocation 接口。进程内由 Python 调用，跨进程验证采用 stdio + JSON-RPC 2.0。正式跨进程目标为 gRPC + Protocol Buffers。只有 Transport 负责封包、读取、分帧和协议映射。
+
+## 统一消息
+
+| 对象 | 最小内容 | 行为 |
+|---|---|---|
+| Request | protocol_version、request_id、service_id、method、input_schema、input、timeout_ms、task_id | 调用前校验契约、可用能力与剩余预算 |
+| Response | request_id、output_schema、output、artifacts | 每个请求至多一个终态，拒绝错配或迟到结果 |
+| Event | request_id、sequence、type、payload | 表示启动、进度、工具活动和产物就绪。按请求排序，可检测缺失或重复 |
+| Error | request_id、code、message、retryable、details | 分开标注无效输入、版本不兼容、服务不可用、超时、取消、进程退出和执行失败。诊断脱敏 |
+| ArtifactRef | task_id、artifact_id、相对路径、媒体类型、大小、SHA-256 | 接收方检查任务归属、路径和内容哈希。大型代码包、USD 和渲染图不内联 |
+
+## 实验约定
+
+- 建议以 UTF-8 单行 JSON 加 LF 分帧，字符串中的换行转义。stdout 只传协议，子命令输出由 Worker 捕获，普通日志转 stderr。限制单帧大小，检测无效 UTF-8、坏帧、截断与 EOF。
+- JSON-RPC 的 id 对应 request_id。调用方法可统一映射为 invoke，params 承载业务请求。成功写 result，失败写 error，领域错误放在 error.data。事件与取消使用带目标 request_id 的通知。协议解析错误可没有关联 ID。
+- 调用方持有截止时间。超时或取消后停止接收新产物，回收失联进程，已写候选标记为未完成。任务终态只提交一次。记录是否真正停止和哪些副作用已发生。
+- 测试进程内与跨进程的相同输入、错误和产物。覆盖日志与协议并行、多个事件、非法帧、错误 ID、迟到响应、Worker 崩溃和取消后复用。
+
+## 迁移验证
+
+先固定业务 Schema 和契约样例，再为请求、终态、事件和错误分配 Protobuf 字段。普通查询映射为单次调用，长任务可使用服务端事件流，关联 deadline 与 cancellation。保留领域错误和产物引用。Phase 6 用替代 Transport 跑同一组样例，核对业务代码无需更改。真实 gRPC 部署与兼容性测试另行验收。

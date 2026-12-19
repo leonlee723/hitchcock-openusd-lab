@@ -1,26 +1,24 @@
 # THIRD_PARTY.md — 组件调研与许可
 
-> Hitchcock · 产品架构评审稿 · 2026-12-19
+> Hitchcock v0.3 · 2026-12-20
 
 本文件区分上游候选、已做的局部试验和产品分发审查。未单独登记的分发审查均为 NOT_REVIEWED。以锁定提交的 LICENSE、NOTICE、文件头和传递依赖为准。源码使用、二进制分发、模型、服务及资产分别审核。
 
-## 产品源码集成计划
+## v0.3 源码集成
 
-优先采用可维护的 Fork、固定提交的 Git Submodule 与 uv 本地源码依赖，保留上游历史。上游放在研发仓库 third_party/，Hitchcock 的接口适配和影视业务规则由主项目维护。此处仅规划，未因此创建 Fork、子模块或下载源码。
-
-| 来源 | 计划范围 | 许可与核查重点 |
+| Phase 0 要调查的上游 | Phase 3 需要的最小范围 | 许可调查起点 |
 |---|---|---|
-| [Strands Harness SDK](https://github.com/strands-agents/harness-sdk) | Python SDK 和 Harness，验证 Agents as Tools、Hooks、会话和取消 | 上游标示 Apache-2.0，分别核对 Python 包及可选依赖 |
-| [OpenHands Software Agent SDK](https://github.com/OpenHands/software-agent-sdk) | 编程会话、工具和隔离工作区，按需引入 Agent Server | SDK 上游标示 MIT，另查运行镜像、工具及服务 |
-| [NVIDIA USD Content Agents](https://github.com/NVIDIA-Omniverse/usd-content-agents) | 保留可追溯源码，选择性启用已审查的模块和 Skills | Apache-2.0 与 NOTICE。排查示例资产、权重、子 Runner 和网络行为 |
+| [Strands Agents SDK](https://github.com/strands-agents/harness-sdk) | Python Agent、模型和工具接口，在 Core 环境验证。预配置 Harness 按需评估 | 旧调研标示 Apache-2.0，复核目标提交与选用包 |
+| [OpenHands Software Agent SDK](https://github.com/OpenHands/software-agent-sdk) | 最小 Agent Loop、会话、工作区、文件和命令工具。独立环境和 Worker，不默认引入 Web 应用或服务端 | 旧调研标示 MIT，逐项复核依赖和分发条件 |
 
-上游含外部资产时先排除未获授权内容，必要时只取已审查文件并登记原始路径和哈希。每次升级独立记录上游基线、补丁、兼容性、许可变化、回归结果和回退点。用户作品仓库不承载产品第三方源码。
+1. 记录仓库 URL、Tag、SHA、Python 范围、必要目录、构建后端、原生依赖、License 和 NOTICE。检查是否包含未获授权的资产或权重。没有证据的字段标待查。
+2. 研发仓库优先 Git Subtree，分别使用 third_party/strands-agents 和 third_party/openhands。只取选定范围。若需拆分上游子树，保留原 SHA、拆分路径、生成方法与派生 SHA。源码由各环境按本地路径引用，确认运行时导入的实际位置。
+3. 在 integrations/ 中编写自有 Adapter。只有接口无法满足需求时才维护上游补丁，记录理由、文件、补丁提交和回归。避免发布虚拟环境、Runtime 缓存与密钥。
+4. 更新时使用相同来源和拆分策略，在干净分支取回并验证指定提交。首次用 git subtree add，后续用 git subtree merge 合并已核对的提交。保持前缀和历史策略一致，记录实际命令及 SHA。分别重建环境并运行上游示例、协议和真实 Agent 回归，失败保留旧版。
 
-## 桌面与协作依赖
+## 后续与历史候选
 
-- 本地 [Git](https://git-scm.com/) 与 [Git LFS](https://git-lfs.com/) 客户端纳入发布设计。按目标平台审核随包二进制、依赖、许可文本和对应源码提供义务。开发机已有工具不代表可直接分发。
-- [SQLite](https://www.sqlite.org/fts5.html) 用于本地事务和全文检索。[sqlite-vec](https://github.com/asg017/sqlite-vec) 和 [DuckDB](https://duckdb.org/) 是可选实验，扩展加载需验证来源与兼容性。
-- [Gitea](https://docs.gitea.com/administration/git-lfs-setup/) 作为可选自建远端，另核查服务版本、LFS 配置、权限、备份和部署许可。
+NVIDIA USD Content Agents 在六阶段跑通后再评估。用户 Git 与存储候选见[后续方案](DATA_AND_VERSIONING.md)。下表 P0/P1/P2 仅表示原研究优先级，不表示 v0.3 阶段任务。
 
 ## DCC 与研究组件
 
@@ -30,7 +28,7 @@
 | Cycles Hydra | 独立渲染后端 | P0；核查独立构建及 GPL/其他组件许可 | https://github.com/blender/cycles |
 | ovrtx / ovstage | RTX 运行时与渲染 | P0；专有 SDK，使用/分发条款单独核查 | https://github.com/NVIDIA-Omniverse/ovrtx |
 | Omniverse Kit | RTX fallback/架构参考 | 可选，不作为主应用依赖 | https://docs.omniverse.nvidia.com/kit/ |
-| USD Content Agents | AI 创作流程、验证、typed tools | P0 选择性源码集成，复用工具与 Skills | https://github.com/NVIDIA-Omniverse/usd-content-agents |
+| USD Content Agents | AI 创作流程、验证、typed tools | 六阶段后再评估 | https://github.com/NVIDIA-Omniverse/usd-content-agents |
 | NVIDIA Skills | Codex 技能参考 | P0 调研；先审查脚本及外部调用 | https://github.com/NVIDIA/skills |
 | OpenUSD Exchange SDK | 资产 authoring 辅助 | P1；保留学习原生 pxr 的路径 | https://docs.omniverse.nvidia.com/usd/code-docs/usd-exchange-sdk/ |
 | usd-validate / usd-optimize | 验证、优化 | P0/P2；先使用官方 usdchecker，确认实际仓库/API | https://github.com/NVIDIA-Omniverse |

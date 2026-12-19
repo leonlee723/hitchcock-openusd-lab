@@ -1,8 +1,10 @@
 # CODING_LAB.md — Domain Coding Benchmark
 
-> Hitchcock · 产品架构评审稿 · 2026-12-19
+> Hitchcock v0.3 · 2026-12-20
 
 ## 1. 目标与边界
+
+v0.3 Phase 5 采用独立任务 ID P5，要求带抽屉书桌和真实跨环境调用。原 T01 仅作历史对照，不能复用其生成答案或将其成绩计入 P5。旧 DC-03 中的 NVIDIA Skills 研究与 NVIDIA USD Content Agents 产品集成分别记录。
 DC 系列检验 OpenUSD API 知识、规划、执行和修复能力。B 系列比较 DCC 底座。产品内 Strands 与 OpenHands 的协作另按[产品实验](EXPERIMENTS.md)评估。Codex 继续用于仓库研发与指定对照。NIM/MCP 可选，不预设模型排名。
 
 [DC-00/T01](reports/phase00/t01/README.md) 已采样 3/3，视觉盲评待完成。复现实验沿用冻结输入与白名单，隔离产品会话、长期记忆、检索索引、Skills、工具、作品仓库和评测答案。新增 OpenHands 对照须有独立编号、预算和运行记录，不能替换原始样本。

@@ -1,51 +1,54 @@
-# Hitchcock 系统架构
+# Hitchcock v0.3 系统架构
 
-> 2026-12-19 · 目标架构，实际运行状态见 [版本台账](VERSIONS.md)
+## 1. 从原方案到本期实现
 
-## 1. 运行边界
-
-一个产品仓库维护共享实现。每部作品拥有独立目录和版本历史。Qt、CLI 和实验入口调用同一组应用服务。初期采用本机进程、结构化消息与文件引用，按 ABI、权限与故障隔离需求划分进程。
+| 原有基础或评审提案 | v0.3 决策 | 验证位置 |
+|---|---|---|
+| 本机固定 Python 3.12.12、uv 锁与源码 USD | 保留旧环境，新增受管解释器和独立依赖锁。先实测 ABI 再决定 USD 的位置 | Phase 1–3 |
+| Qt Studio 为首个入口 | CLI 先调用 Application API。保留替换前端的能力 | Phase 5–6 |
+| 各脚本直接启动进程 | 以 Provider 管理运行条件，以 Invocation 统一调用并处理错误 | Phase 1–2 |
+| Strands 和 OpenHands 的概念委派 | 自有 Agent Interface，进程内 Prop 与独立 OpenHands Worker，优先 Git Subtree | Phase 3–5 |
+| 电影级椅子与 NVIDIA 材质配对 | 本期先验收带抽屉的参数化书桌。六阶段后再评估 NVIDIA 能力 | Phase 5 |
+| 本地作品 Git、数据库及 OpenHands 沙箱 | 先用独立工作目录、文件清单和事件记录跑通流程。上述产品设施后移 | 后续 |
 
 ```mermaid
 flowchart TD
-    UI["Qt Studio"] --> APP["项目服务与任务调度"]
-    CLI["CLI / 隔离实验"] --> APP
-    APP --> H["Hitchcock Harness · Strands Python"]
-    H --> AD["副导演"]
-    AD --> PA["道具师"]
-    PA --> NV["NVIDIA 材质 Skill 与决策校验 · P00"]
-    NV -->|通过校验的材质提案| D
-    PA --> OH["OpenHands 受限编码任务"]
-    OH --> C["候选程序与参数"]
-    C --> D["DCC Core · 生成与组合 OpenUSD"]
-    D --> V["独立结构和几何校验"]
-    V --> R["渲染适配器 · Storm / RTX / Cycles"]
-    R --> H
-    V --> H
-    H --> APP
-    APP --> D
-    APP --> DB["SQLite 与检索索引"]
-    APP --> G["作品仓库 · 本地 Git 与 LFS"]
-    G -. 授权后同步 .-> REMOTE["可选 Gitea"]
+    CLI["CLI"] --> API["Hitchcock Application API"]
+    UI["未来可替换 UI"] -.-> API
+    API --> APP["Core · 项目、工作区与任务服务"]
+    APP --> H["Harness · Strands Adapter / 测试副导演"]
+    H --> AR["Agent Registry"]
+    AR --> PROP["进程内 Prop Agent"]
+    PROP --> AR
+    AR --> OA["OpenHands Adapter"]
+    OA --> INV["Invocation Layer"]
+    APP --> INV
+    INV --> SR["Service Registry"]
+    INV --> RM["Runtime Manager / Runtime Registry"]
+    RM --> W["OpenHands Worker"]
+    INV --> T["Transport"]
+    T --> W
+    T --> USD["OpenUSD 执行与独立校验"]
 ```
 
-| 组件 | 职责和约束 |
-|---|---|
-| Studio | PySide6 提供项目、对话、资产树、视口、进度、取消、比较、撤销和确认。交互相机直接更新预览，写入镜头相机走项目命令。耗时工作不得阻塞 UI |
-| 项目服务 | 接收自然语言和直接编辑，校验权限与基线，协调本地事务、工作区、撤销和版本发布。每个作品只有一个正式写入入口 |
-| [Harness](HARNESS.md) | 维护会话和任务状态，调用专业 Agent、Skills 和工具。根据校验与真实图像决定修复或展示 |
-| DCC Core | 检查来源，生成或修改候选层，加载组合场景，计算语义差异与依赖影响。工具须声明读写范围 |
-| [数据和版本服务](DATA_AND_VERSIONING.md) | 管理项目索引、检索、决定、快照和远端同步。模型记忆不得替代当前场景或提升权限 |
-| 研究入口 | 共用产品命令，运行在隔离副本。保留独立判分逻辑及版本，禁止写制作库 |
+### 调用如何落到进程
 
-请求携带项目、任务、资产、基础版本、候选版本与允许操作。预览额外携带相机、后端和请求序号。用户连续修改时，只有匹配当前候选及最新请求的结果能更新视口。取消后拒绝迟到的写入。渲染器崩溃可从候选重试，已确认版本保持可用。
+1. Application API 负责准备环境、查询能力、发起任务、观察事件、取消和取回产物。CLI 只做参数、输出和退出码转换。Core 仅接收业务对象。
+2. Agent Registry 查询定义、权限、输入输出和工厂。Internal Agent 延迟实例化并采用 Python 调用。External Agent 通过 Adapter 将业务任务转换为服务请求，不直接管理进程。
+3. Service Registry 将服务 ID、方法、能力、契约版本关联到实现或 Worker ID。普通服务无需 Agent Loop。Invocation 检查调用参数、预算和取消状态。
+4. Runtime Registry 记录 Provider、解释器、环境、Worker 定义及运行状态。Manager 根据绑定启动或复用进程，Transport 传递调用。能力查询不会启动全部进程。
+5. OpenHands 返回程序与测试证据。Prop 通过应用提供的 USD 能力执行生成器和独立校验。可兼容时允许进程内执行，出现 ABI 或依赖冲突时切换 Worker。产物以任务相对路径和哈希关联。
 
-## 2. 权威场景与生成器
+见[运行时](RUNTIME_MANAGEMENT.md)、[通信契约](COMMUNICATION_PROTOCOL.md)、[Agent 设计](AGENT_HARNESS.md)与[接入指南](INTEGRATION_GUIDE.md)。
+
+## 2. USD 与长期制作约定
+
+Phase 5 使用独立任务目录。以下为后续 The Study 的场景布局参考，完整镜头、人物和渲染系统不进入六阶段验收。
+
 ```text
-TheStudy/                       # 用户作品仓库示例，独立于产品源码
+TheStudy/                       # 作品目录示例，独立于产品源码
   project.json
   decisions/
-  .hitchcock/                    # 本地状态，忽略版本跟踪
   storyboard.md
   shot.json
   scene.usda
@@ -76,13 +79,13 @@ OpenExec 独立原生插件环境：读取 authored inputs → 注册/执行 com
 建议最小 Python contract（不是已实现代码）：RenderRequest 包含 stage_path、camera_path、frames、resolution、output_dir、renderer_options；RenderResult 包含 status、frames_written、versions、logs、timings、error。各 adapter 使用各自进程和环境，返回实际结果。Storm 使用 usdview/适用的离屏工具；RTX 优先 ovrtx/ovstage，必要时评估 Kit fallback；Cycles 用独立 Hydra delegate，不启动 Blender。RTX 独立 SDK 不必等同 Hydra delegate。验证相同场景、摄像机、帧和色彩配置；允许后端专用配置，明确材质差异。禁用静默 fallback。
 
 ## 7. 进程与 ABI 隔离
-core: uv + 经验证的 pxr；storm: 对应源码构建的 Imaging；cycles: 与同一 USD ABI 匹配的 delegate；rtx: SDK 要求的 Python/运行时；openexec: 对应 USD 的 native plugin。可共用已验证 build，但不盲目混合 wheel 和源码动态库。通过 USD 文件和 JSON 请求/响应边界通信；本地基础流程无需 HTTP 服务。缓存不提交，大型资产按作品策略使用 Git LFS 或独立存储；源码 commit、参数、测试与小 USDA 进入 Git。
+core: uv + 经验证的 pxr；storm: 对应源码构建的 Imaging；cycles: 与同一 USD ABI 匹配的 delegate；rtx: SDK 要求的 Python/运行时；openexec: 对应 USD 的 native plugin。可共用已验证 build，但不盲目混合 wheel 和源码动态库。旧实验保留原有文件与脚本入口。新 Worker 遵循统一通信契约，使用产物引用传递 USD。
 
 ## 8. 质量与反馈
 结构测试 → composed Stage 校验 → 关键帧渲染 → 实际观看 → 动画/音画检查 → 导演确认。审核者无法查看实际图像或视频时记录 PARTIAL 和缺失证据。Procedural SDK 仅沉淀通过测试且重复使用的函数。
 
 ## 9. 研发与产品的共享边界
 
-计划由 `apps/` 承载 Studio 和 CLI，`src/hitchcock/` 承载应用服务、Harness、Agent、工具、DCC、渲染、检索和版本管理。上游源码位于 `third_party/`，由自有适配层调用。以上为目标路径，实际目录随功能建立。
+计划由 `src/hitchcock/cli/` 承载首个入口，`src/hitchcock/` 承载应用服务、Harness、Agent、工具、DCC和调用协议。上游源码位于 `third_party/`，由自有适配层调用。以上为目标路径，实际目录随功能建立。
 
 新能力先做可运行探针，再接入共用实现，从实验入口和产品入口验证同一行为。版本化知识包保存来源、适用运行时、探针与失败案例。历史 DC-00 保持隔离。USDCraft 属可选几何研究，NIM 调用单独审批。人物宏观形变、微观法线和皮肤着色分开验证。资产修复写回生成器，保留导演覆盖和可追溯参数，详见[制作规范](ASSET_AUTHORING.md)。

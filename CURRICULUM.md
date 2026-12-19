@@ -1,21 +1,24 @@
-# CURRICULUM.md — 渐进式学习与研发
+# Hitchcock 学习与研发 · v0.3
 
-> Hitchcock · 产品架构评审稿 · 2026-12-19
+本期优先学习运行时集成和 Agent Harness。验收编号以[路线图](ROADMAP.md)为准。每个专题先做小型探针，保留失败记录、代码、环境指纹与复现命令。
 
-本文件保留 Phase 00–10 的学习目标和研究验收。产品交付顺序见[路线图](ROADMAP.md)。产品可按需引用专题，无需先完成全部课程。引用一项技术不代表通过整个 Phase。每项研究保留最小示例、笔记、测试、视觉证据与报告，阶段验收由用户确认。
+| 阶段 | 学习问题 | 练习和证据 |
+|---|---|---|
+| 前置调查 | 旧环境的 Python、原生 ABI 和上游依赖有哪些约束？ | 检查冻结清单，画出环境和进程边界，核对 SDK 依赖与许可 |
+| 1 | 如何管理 Python Runtime、uv 与依赖隔离？ | 无全局工具启动，两套解释器、独立锁、幂等同步与错误诊断 |
+| 2 | 如何管理进程、服务发现和 JSON-RPC？ | 同一请求走两种传输，测试超时、取消、崩溃与复用 |
+| 3 | 如何接入 Strands Agents SDK 和 OpenHands 源码？ | 通过本地源码运行各自最小示例，核对导入来源与升级步骤 |
+| 4 | Agent Registry 如何连接不同框架？ | 配置和 API 注册、延迟实例化、Agents as Tools、真实编码任务 |
+| 5 | 如何验证 Agent 驱动的程序化创作？ | 复用下方 OpenUSD 01–04 的知识，生成带抽屉书桌并独立检查 |
+| 6 | 如何使 UI、Provider 和通信层可替换？ | 增加样例组件、替代调用入口、传输契约测试，说明 gRPC 架构与迁移 |
 
-| 产品范围 | 相关专题 |
-|---|---|
-| M0 项目与环境 | Phase 00–01，另加本地版本和数据恢复实验 |
-| M1 椅子、M2 通用道具 | Phase 01–04，按需研究 Phase 05 的求值 |
-| M3 演员、M4 场景、M5 表演 | Phase 02、04、06–09 |
-| M6 样片 | Phase 10 与独立渲染对照 |
+## 旧 OpenUSD 学习专题
 
-[Phase 00](reports/phase00/bootstrap.md) 为 PARTIAL，另见[提示词增量](reports/phase00/prompts/README.md)。后续 Phase 尚未验收。
+下方 Phase 00–10 保留旧编号，独立于 v0.3 实施顺序。旧 [Phase 00](reports/phase00/bootstrap.md) 为 PARTIAL，另见[局部提示实验](reports/phase00/prompts/README.md)。旧计划中的 NVIDIA USD Content Agents 工作等本轮六阶段通过后重新评估。
 
 ## Phase 00 — Environment & Renderer Bootstrap
 - 学习：源码结构、Python binding、Hydra 插件发现、usdview/usdcat/usdchecker/usdrecord；CMake、动态库 ABI。
-- 实作：审计 Ubuntu、RTX 3080 Laptop 16GB（以实测为准）、驱动、Python/uv、编译器、FFmpeg；锁定版本。源码构建 USD Imaging/Storm，最小 pxr 脚本生成包含网格、材质、灯光、相机的 fixture；Storm 查看与输出图像。独立 ovrtx/ovstage 环境输出同一场景；无法运行时调研最小 Kit fallback。启动 R-CYC 与 R-EXEC，Warp CPU/CUDA smoke test。阅读 USD Content Agents、NVIDIA Skills、USDCraft 源码与 AGENTS.md，选择可借鉴内容，本专题限源码与局部探针，产品集成另按 M0/M1 验证。冻结 DC-00 基线，执行最小参数化资产任务，再建立版本化 API Knowledge Pack；审计 types-usd、NIM 可用性及费用（调用须批准）。
+- 实作：审计 Ubuntu、RTX 3080 Laptop 16GB（以实测为准）、驱动、Python/uv、编译器、FFmpeg；锁定版本。源码构建 USD Imaging/Storm，最小 pxr 脚本生成包含网格、材质、灯光、相机的 fixture；Storm 查看与输出图像。独立 ovrtx/ovstage 环境输出同一场景；无法运行时调研最小 Kit fallback。启动 R-CYC 与 R-EXEC，Warp CPU/CUDA smoke test。阅读 USD Content Agents、NVIDIA Skills、USDCraft 源码与 AGENTS.md，选择可借鉴内容，本专题限源码与局部探针，产品集成另行评估。冻结 DC-00 基线，执行最小参数化资产任务，再建立版本化 API Knowledge Pack；审计 types-usd、NIM 可用性及费用（调用须批准）。
 - 验收：环境清单、真实命令/日志、最小场景和 Storm 视觉证据；RTX 实测结果或明确 blocker 与替代路线。Cycles/OpenExec 独立报告，不因其失败把主线永久阻塞，也不记为 PASS。
 
 ## Phase 01 — OpenUSD Fundamentals

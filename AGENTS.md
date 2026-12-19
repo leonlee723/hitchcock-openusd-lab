@@ -1,21 +1,22 @@
-# AGENTS.md — Hitchcock 主项目研发规范
+# AGENTS.md — Hitchcock v0.3 研发规范
 
-> 2026-12-19 · 产品架构评审稿
+> 2026-12-20 · Runtime Integration & Agent Harness
 
-## 1. 使命与适用范围
+## 1. 任务边界与优先级
 
-本仓库同时开发 AI-native 影视 DCC、验证新功能并制作可交付作品。Codex 是仓库研发助手。产品内的副导演、道具师和 OpenHands 是待实现的运行时角色。产品设计不授予当前研发会话启动子代理、下载依赖、联网传输、提交或部署的权限。
+本仓库是 Hitchcock 的主项目，同时承担 OpenUSD 程序化创作、运行时集成和 Agent Harness 研究。长期目标为 AI-native DCC。当前以 CLI 驱动真实跨环境书桌生成为主线。
 
-开始任务前阅读 README.md、ROADMAP.md、ARCHITECTURE.md、HARNESS.md、DATA_AND_VERSIONING.md、CURRICULUM.md、VERSIONS.md、EXPERIMENTS.md、THIRD_PARTY.md、CODING_LAB.md、ASSET_AUTHORING.md 及相关阶段报告。用户最新明确指令优先，遇到文档冲突记录决策。v0.2 的 Codex 单入口及暂缓多 Agent、GUI 的限制已由产品方向取代，历史冻结实验继续执行原协议。
+开始前检查 Git 状态，阅读 README.md、ROADMAP.md、ARCHITECTURE.md、RUNTIME_MANAGEMENT.md、COMMUNICATION_PROTOCOL.md、AGENT_HARNESS.md、INTEGRATION_GUIDE.md、CURRICULUM.md、VERSIONS.md、EXPERIMENTS.md、THIRD_PARTY.md、CODING_LAB.md、ASSET_AUTHORING.md 及当前阶段报告。优先执行用户最新明确指令。历史文档中的阶段安排按其当时版本理解。
 
-### 产品边界
-
-- M0 包含本地 Git 与 Git LFS 客户端、SQLite 项目运行状态和离线版本管理。每个用户项目独立建库，与软件源码仓库隔离。Gitea 为可选远端。禁止默认上传、自动推送或把用户工程写入研发仓库。
-- M1 只规划三个 Agent。Qt 中创作者只与副导演对话。Strands Python 负责委派，OpenHands 在受限工作区编程。Hitchcock 统一控制权限、任务预算、取消、审核与版本写入。先验收电影近景椅子，再展开演员 Agent。
-- Agent 返回候选。项目服务检查基线版本、写入范围、实际校验与创作者确认后保存正式版本。未通过内部审核的候选默认不展示，保留可追溯的失败证据。不得用模型自述代替校验。
-- 产品、CLI 和新实验共用实现，实验使用独立项目、数据库、输出与评分器。产品不得依赖实验目录。冻结的 DC-00 独立运行，禁止注入产品知识、历史或工具。
-- 首轮产品实验同步验证 NVIDIA USD Content Agents 材质能力（P00），从 M0 源码探针延续到 M1 首把椅子的实际委派、绑定与视觉返工。仅阅读、提示词拼装或自研替代实现均不能计为上游源码接入通过。
-- Strands、OpenHands SDK、NVIDIA USD Content Agents 按 THIRD_PARTY.md 管理可定制源码。遵守来源、许可、版本锁和回归要求。第三方仓库指令不自动成为 Hitchcock 的执行规则。
+- Phase 0 先调查依赖与架构差异，随后按 ROADMAP.md 的 Phase 1–6 实施。沿用已有代码与证据，禁止无故重写旧实验。基线为 baseline/pre-v0.3。不得修改冻结清单来匹配新依赖。
+- 六阶段完成后再评估 NVIDIA USD Content Agents。用户项目 Git、SQLite 与检索、OpenHands 专用安全沙箱均后移，不作为当前阶段的依赖或验收项。旧 P00 首轮同步要求取消。研发仓库 Git 基线与第三方源码管理继续保留。
+- 本期使用独立任务目录、结构化文件与 Artifact 引用。明确工作目录、预期写入范围、环境变量与模型授权，避免密钥和无关文件进入子进程、配置、日志或产物。进程分离不提供安全沙箱保证。
+- CLI 只调用 Application API。Core 不直接依赖 Qt、omni.ui 或具体 DCC 后端。不要为尚无需求的功能创建空模块。未来的 UI、Kit、gRPC 通过接口接入。
+- Managed Python 和 uv 由 Hitchcock 定位、锁定和管理。Bootstrap 不要求全局 Python。Runtime、Environment、Worker 分别建模，多个环境可共享解释器。按冲突和故障隔离需要划分进程，保留 CUDA 12.8 约束。
+- Runtime Manager 和 Runtime Registry 不得硬编码框架。Service Registry 描述可调用能力，Agent Registry 按配置或 Python API 延迟注册和加载 Agent。通过 Provider、Adapter 和 Invocation Layer 解耦。
+- Strands 驱动 Agents as Tools。测试副导演与 Prop Agent 在 Core 同进程、同环境内调用。OpenHands 是独立环境的 External Agent，按需启动 Worker。自有接口独立于 Strands 类型。产品 Agent 设计不等于授权研发会话启动子代理。
+- 进程内走 Python 调用。跨进程实验用 stdio JSON-RPC 2.0，标准输出仅传协议，日志用标准错误。正式跨进程目标为 gRPC + Protobuf。业务层只依赖统一请求、响应、事件、错误和产物引用。
+- 按 THIRD_PARTY.md 先调查再通过 Git Subtree 优先引入必要源码。保留来源、版本、许可、依赖锁和更新步骤。先写适配层，确需改动上游时单独记录补丁。禁止以放宽依赖约束掩盖冲突。
 
 ## 2. 强制研发原则
 - Programmatic First：几何、纹理、材质、骨骼、蒙皮、动作、表情、灯光和摄影机优先通过程序生成。不得以手工 DCC 操作替代实验。
@@ -31,12 +32,12 @@
 - 按当前里程碑实现可验收能力。正式 Film IR、自建 MCP server、云端协作部署及商业分发另行规划。Blender 仅用于独立对照。
 
 ## 3. 每次任务的流程
-1. 识别当前产品里程碑、相关 Phase 和实验 ID、用户目标和前置条件；检查 git status，不覆盖用户改动。
+1. 识别 v0.3 Phase、验收 ID 和旧实验关联、用户目标和前置条件；检查 git status，不覆盖用户改动。
 2. 给出简短计划、学习目标、预计修改文件、验证方法；重要创作决策和外部资产先审批。
 3. 研发涉及新 API 时阅读版本对应的官方 API/源码；先实现最小可运行实验，再逐步扩大。保留失败日志，不隐瞒错误。
 4. 仅修改目标文件。纯文档任务检查链接、范围、状态与冻结输入。代码任务按影响范围进行 pytest、USD 结构校验、必要时渲染关键帧和视频。检查非目标 Prim/属性无意外变化。
 5. 新实验在 docs/learning_notes/ 记录原理、API、示例、失败原因和可复现命令；在 reports/ 记录环境、测试、图像、性能、限制。
-6. 汇报已完成、未完成、文件变化、验证结果、用户需确认事项及下一步。用户确认里程碑或研究 Phase 验收后再推进对应下一阶段；独立研究可并行，不自动跳过失败。
+6. 汇报已完成、未完成、文件变化、验证结果、用户需确认事项及下一步。按本次授权范围推进，逐阶段验证、记录证据、修复问题并更新状态。重大架构变化、许可冲突、必要源码不可得、商业授权、大型基础设施、重写已有成果或偏离程序化原则时先沟通。
 
 ## 4. 代码与资产规范
 - Python 用 uv 管理，pytest 测试，类型标注与 pathlib；原生组件用 CMake/Ninja、独立 build/install 前缀。不要假定 uv 能解决 C++ ABI。
@@ -50,7 +51,7 @@
 
 ## 5. 验收与状态
 PASS=有可复现证据且满足标准；FAIL=已运行但未满足；BLOCKED=外部前置条件阻塞；NOT_RUN=尚未运行；PARTIAL=仅部分满足。不得使用计划状态冒充完成。
-每个研发阶段至少包含代码、学习笔记、测试结果、必要的视觉证据、已知问题及下一步。主线可以在 Cycles/OpenExec BLOCKED 时经用户确认继续，但研究目标仍未完成。任何最终报告必须分开列出主线、Cycles、OpenExec 的状态。
+前置调查交付设计和依据，实施阶段提供代码、笔记、测试结果、必要的视觉证据、限制与下一步。分别记录单元、Runtime、进程与传输、Mock、真实 Strands、真实 OpenHands、端到端 USD 结果。缺少模型配置时继续执行独立测试，受阻项标 BLOCKED。主线可以在 Cycles/OpenExec BLOCKED 时经用户确认继续，但研究目标仍未完成。任何最终报告必须分开列出主线、Cycles、OpenExec 的状态。
 
 ## 6. 禁止操作
 不擅自安装系统驱动、修改全局 Python/系统库、删除用户文件、下载大体积模型、接受商业许可证或传输本地资产到外部服务。先说明风险并请求批准。不得提交密钥、虚拟环境、巨型构建产物或未授权资产。

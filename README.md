@@ -1,35 +1,44 @@
-# Hitchcock
+# Hitchcock OpenUSD Lab · v0.3
 
-> AI-native 影视制作 DCC · 产品架构评审稿 · 2026-12-19
+Hitchcock 的长期目标是 AI-native DCC 和影视创作平台。一个主仓库承担 OpenUSD 与程序化创作、运行时集成、Agent Harness 三项研究。v0.3 先在本机证明不同 Python 环境中的组件可以协作，首个前端是 CLI。
 
-本仓库是 Hitchcock 主项目，沿用目录名 `hitchcock-openusd-lab`。这里同时维护桌面产品、影视制作能力、实验和交付样片。创作者在 Qt Studio 中与副导演交流，通过三维视口查看、比较和修改作品。OpenUSD 描述场景，Python 程序和参数保留可编辑的资产来源。
+**本轮交付目标**　从自然语言生成一张有桌面、四条腿和抽屉的参数化木质书桌。测试副导演调用进程内 Prop Agent，道具师通过 Registry 委派独立 OpenHands Worker 编写程序。在兼容的 OpenUSD 环境执行，再用 pxr 独立验证组合后的资产。保留规格、代码、参数、USD、调用轨迹和验证报告。
 
-## 第一项交付
+## 从哪里开始
 
-创作者提出“为书房做一把适合近景的胡桃木椅子”。副导演委派道具师，道具师调用 OpenHands 编写生成程序。首轮同步验证 [NVIDIA USD Content Agents 材质工作流](EXPERIMENTS.md)，检查木框与皮革坐垫的选材、绑定和视觉返工。系统检查几何并渲染，两个专业审核环节可以退回候选稿。创作者看到通过内部审核的版本后，可以继续说“椅背降低 5 厘米，坐垫换成暗绿色，其他地方不动”。
-
-验收时还要关闭并重新打开项目，检查已确认的决定、局部修改、版本比较与恢复。交付物包括可编辑项目、资产程序、USD 和实际渲染。椅子通过验收后再展开演员能力，长期用 [The Study](ROADMAP.md) 验证完整镜头。
-
-## 当前进度
-
-| 工作线 | 已有证据和缺口 |
+| 关注点 | 文档 |
 |---|---|
-| 产品主线 | M0、M1 均为 NOT_RUN。本文描述目标，当前没有可启动的 Hitchcock Studio |
-| 原 Phase 00 | PARTIAL。[OpenUSD 构建和 Storm 校准](reports/phase00/bootstrap.md)通过。[书桌基线](reports/phase00/t01/README.md)已采样 3/3，用户盲评 NOT_RUN |
-| NVIDIA 工作流 | [局部提示模块](reports/phase00/prompts/README.md)离线验证通过，完整集成 NOT_RUN |
-| RTX、R-CYC、R-EXEC | RTX 成图、Cycles Hydra 独立渲染、OpenExec 独立计算均为 NOT_RUN |
+| 当前范围、顺序与逐项验收 | [路线图](ROADMAP.md) · [研发规则](AGENTS.md) |
+| 运行边界和三类注册表 | [总体架构](ARCHITECTURE.md) · [运行时管理](RUNTIME_MANAGEMENT.md) |
+| Agent 委派、调用和扩展 | [Agent Harness](AGENT_HARNESS.md) · [通信协议](COMMUNICATION_PROTOCOL.md) · [集成指南](INTEGRATION_GUIDE.md) |
+| 书桌标准与实验方法 | [资产制作](ASSET_AUTHORING.md) · [实验协议](EXPERIMENTS.md) · [领域编程基准](CODING_LAB.md) |
+| 工程基线和研究记录 | [基线核验](reports/v0.3/baseline.md) · [版本台账](VERSIONS.md) · [第三方登记](THIRD_PARTY.md) · [课程](CURRICULUM.md) |
 
-## 文档导航
+## 状态与使用
 
-| 审核问题 | 入口 |
-|---|---|
-| 这次方向变化如何影响研发规则？ | [AGENTS.md](AGENTS.md) |
-| 先交付什么，如何验收？ | [产品路线图](ROADMAP.md) · [资产制作标准](ASSET_AUTHORING.md) |
-| Qt、Agent 与 OpenUSD 如何协作？ | [总体架构](ARCHITECTURE.md) · [Harness 与审核流程](HARNESS.md) |
-| 用户如何离线保存、搜索、恢复和协作？ | [数据与版本管理](DATA_AND_VERSIONING.md) |
-| 如何复用上游源码、核对环境？ | [第三方登记](THIRD_PARTY.md) · [版本台账](VERSIONS.md) |
-| 如何评估新功能、复现实验？ | [产品实验与基准](EXPERIMENTS.md) · [领域编程对照](CODING_LAB.md) · [学习与研究专题](CURRICULUM.md) |
+v0.3 是架构与研发计划版本。前置调查 PARTIAL，实施 Phase 1–6 均 NOT_RUN。当前包版本仍为 0.2.0。现有开发机可用下列命令复核旧环境，依赖已准备的 .venv 和 .lab 本机构建。
 
-## 迁移说明
+```bash
+bash environments/core.sh python -m pytest -q
+```
 
-本稿将 v0.2 的实验室范围扩展到正式产品。保留[单项目评审](docs/decisions/single-project-review.md)中共享实现、独立评测的原则。[早期 Agent 提案](docs/decisions/phase00-agent-options.md)提出的单一控制权由 Hitchcock 统一管理，OpenHands 可以在委派范围内运行编码循环。历史报告描述当时环境和限制，原实验结果、冻结输入及旧编号保持不变。评审稿不代表已批准依赖安装、外部调用、发布或部署。
+以下是**拟议 CLI**，尚未提供可执行入口。完成 Phase 1 后应能由原生启动器准备受管 Python 和 uv，无需用户预装二者。运行时、服务、Agent 分别按版本化配置注册。调用示例按阶段开通。
+
+```bash
+hitchcock bootstrap
+hitchcock runtime list
+hitchcock runtime sync
+hitchcock runtime status
+hitchcock runtime doctor
+hitchcock service list
+hitchcock agent list
+hitchcock agent info openhands
+hitchcock agent invoke openhands --task "在任务目录编写并测试一个求长方体体积的函数"
+hitchcock agent info prop
+hitchcock agent invoke prop --task "制作一张带四条桌腿和抽屉的参数化木质书桌"
+hitchcock chat
+```
+
+[旧 Phase 00](reports/phase00/bootstrap.md) 为 PARTIAL。OpenUSD 源码构建和 Storm 校准已有证据，[T01 书桌](reports/phase00/t01/README.md)已采样 3/3，用户盲评未完成。它与 v0.3 的真实 Agent 实验分别计分。RTX 成图、Cycles Hydra、OpenExec 均 NOT_RUN。
+
+六阶段跑通后再讨论 NVIDIA USD Content Agents 的位置。[用户项目版本与数据方案](DATA_AND_VERSIONING.md)、OpenHands 安全沙箱、图形界面和电影级资产作为后续工作保留。

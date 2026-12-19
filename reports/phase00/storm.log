@@ -1,0 +1,108 @@
+++ dirname scripts/check-storm.sh
++ cd scripts/..
++ : /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312
++ stage=experiments/phase00/storm/smoke.usda
++ cameras=benchmarks/domain_coding/T01/evaluation/cameras.usda
+++ mktemp -d .lab/storm.XXXXXX
++ out=.lab/storm.nVmbKt
++ for tool in usdcat usdchecker usdview usdrecord
+++ command -v usdcat
++ [[ /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/bin/usdcat == \/\h\o\m\e\/\l\i\l\e\-\3\0\8\0\/\P\r\o\j\e\c\t\/\H\i\t\c\h\c\o\c\k\/\h\i\t\c\h\c\o\c\k\-\o\p\e\n\u\s\d\-\l\a\b\/\.\l\a\b\/\i\n\s\t\a\l\l\/\u\s\d\-\9\6\c\1\9\8\9\-\g\c\c\1\2\-\p\y\3\1\2\/\b\i\n\/\u\s\d\c\a\t ]]
++ for tool in usdcat usdchecker usdview usdrecord
+++ command -v usdchecker
++ [[ /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/bin/usdchecker == \/\h\o\m\e\/\l\i\l\e\-\3\0\8\0\/\P\r\o\j\e\c\t\/\H\i\t\c\h\c\o\c\k\/\h\i\t\c\h\c\o\c\k\-\o\p\e\n\u\s\d\-\l\a\b\/\.\l\a\b\/\i\n\s\t\a\l\l\/\u\s\d\-\9\6\c\1\9\8\9\-\g\c\c\1\2\-\p\y\3\1\2\/\b\i\n\/\u\s\d\c\h\e\c\k\e\r ]]
++ for tool in usdcat usdchecker usdview usdrecord
+++ command -v usdview
++ [[ /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/bin/usdview == \/\h\o\m\e\/\l\i\l\e\-\3\0\8\0\/\P\r\o\j\e\c\t\/\H\i\t\c\h\c\o\c\k\/\h\i\t\c\h\c\o\c\k\-\o\p\e\n\u\s\d\-\l\a\b\/\.\l\a\b\/\i\n\s\t\a\l\l\/\u\s\d\-\9\6\c\1\9\8\9\-\g\c\c\1\2\-\p\y\3\1\2\/\b\i\n\/\u\s\d\v\i\e\w ]]
++ for tool in usdcat usdchecker usdview usdrecord
+++ command -v usdrecord
++ [[ /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/bin/usdrecord == \/\h\o\m\e\/\l\i\l\e\-\3\0\8\0\/\P\r\o\j\e\c\t\/\H\i\t\c\h\c\o\c\k\/\h\i\t\c\h\c\o\c\k\-\o\p\e\n\u\s\d\-\l\a\b\/\.\l\a\b\/\i\n\s\t\a\l\l\/\u\s\d\-\9\6\c\1\9\8\9\-\g\c\c\1\2\-\p\y\3\1\2\/\b\i\n\/\u\s\d\r\e\c\o\r\d ]]
++ glxinfo -B
+name of display: :0
+display: :0  screen: 0
+direct rendering: Yes
+Memory info (GL_NVX_gpu_memory_info):
+    Dedicated video memory: 16384 MB
+    Total available memory: 16384 MB
+    Currently available dedicated video memory: 15875 MB
+OpenGL vendor string: NVIDIA Corporation
+OpenGL renderer string: NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2
+OpenGL core profile version string: 4.6.0 NVIDIA 580.196.07
+OpenGL core profile shading language version string: 4.60 NVIDIA
+OpenGL core profile context flags: (none)
+OpenGL core profile profile mask: core profile
+
+OpenGL version string: 4.6.0 NVIDIA 580.196.07
+OpenGL shading language version string: 4.60 NVIDIA
+OpenGL context flags: (none)
+OpenGL profile mask: (none)
+
+OpenGL ES profile version string: OpenGL ES 3.2 NVIDIA 580.196.07
+OpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20
+
++ python experiments/phase00/storm/probe.py
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/python3.12/site-packages/pxr/Usd/__init__.py (0, 26, 11)
+center (0, 0.35, 0)
+plugins ['HdStormRendererPlugin']
++ python experiments/phase00/storm/mesh_probe.py
+/Sample Mesh []
+faceVertexCounts int[]
+faceVertexIndices int[]
+points point3f[]
+subdivisionScheme token
+vertex count 8 face count 6
++ ldd /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/python3.12/site-packages/pxr/Usd/_usd.so
++ grep -E 'lib(usd_usd|tbb)|not found'
+	libusd_usd.so => /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libusd_usd.so (0x00007eb74f600000)
+	libtbb.so.12 => /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libtbb.so.12 (0x00007eb74fba3000)
++ usdcat experiments/phase00/storm/smoke.usda -o .lab/storm.nVmbKt/check.usdc
++ usdchecker .lab/storm.nVmbKt/check.usdc
+
+Validation Result with no explicit variants set
+Success!
++ usdcat benchmarks/domain_coding/T01/evaluation/cameras.usda -o .lab/storm.nVmbKt/cameras.usdc
++ usdchecker benchmarks/domain_coding/T01/evaluation/cameras.usda
+
+Validation Result with no explicit variants set
+Success!
++ timeout 90 usdview --defaultsettings --quitAfterStartup --renderer Storm experiments/phase00/storm/smoke.usda
+Unable to import OpenGL.arrays.numpymodule.NumpyHandler: No numpy module present: No module named 'numpy'
+Warning: in _ComputeRendererSettingType at line 2017 of /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usdImaging/usdImagingGL/engine.cpp -- Setting 'Default transparency mode for displayOpacity' with type 'TfToken' doesn't have a UI implementation...
++ for camera in front side perspective
++ timeout 90 env LD_DEBUG=libs LD_DEBUG_OUTPUT=.lab/storm.nVmbKt/loader-front usdrecord --abortOnError --renderer Storm --sessionLayer benchmarks/domain_coding/T01/evaluation/cameras.usda --camera /Review/front --imageWidth 640 --colorCorrectionMode sRGB experiments/phase00/storm/smoke.usda .lab/storm.nVmbKt/front.png
+Recording time code: 0.000000
++ test -s .lab/storm.nVmbKt/front.png
++ grep -hE 'calling init: .*(hdStorm|libGLX_nvidia|libnvidia-glcore)' .lab/storm.nVmbKt/loader-front.2524023
+   2524023:	calling init: /lib/x86_64-linux-gnu/libnvidia-glcore.so.580.196.07
+   2524023:	calling init: /lib/x86_64-linux-gnu/libGLX_nvidia.so.0
+   2524023:	calling init: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/plugin/usd/hdStorm.so
++ grep -q 'calling init: .*libGLX_nvidia' .lab/storm.nVmbKt/loader-front.2524023
++ grep -q 'calling init: .*hdStorm' .lab/storm.nVmbKt/loader-front.2524023
+++ ffprobe -v error -show_entries stream=width,height -of csv=p=0 .lab/storm.nVmbKt/front.png
++ [[ 640,480 == 640,480 ]]
++ for camera in front side perspective
++ timeout 90 env LD_DEBUG=libs LD_DEBUG_OUTPUT=.lab/storm.nVmbKt/loader-side usdrecord --abortOnError --renderer Storm --sessionLayer benchmarks/domain_coding/T01/evaluation/cameras.usda --camera /Review/side --imageWidth 640 --colorCorrectionMode sRGB experiments/phase00/storm/smoke.usda .lab/storm.nVmbKt/side.png
+Recording time code: 0.000000
++ test -s .lab/storm.nVmbKt/side.png
++ grep -hE 'calling init: .*(hdStorm|libGLX_nvidia|libnvidia-glcore)' .lab/storm.nVmbKt/loader-side.2524089
+   2524089:	calling init: /lib/x86_64-linux-gnu/libnvidia-glcore.so.580.196.07
+   2524089:	calling init: /lib/x86_64-linux-gnu/libGLX_nvidia.so.0
+   2524089:	calling init: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/plugin/usd/hdStorm.so
++ grep -q 'calling init: .*libGLX_nvidia' .lab/storm.nVmbKt/loader-side.2524089
++ grep -q 'calling init: .*hdStorm' .lab/storm.nVmbKt/loader-side.2524089
+++ ffprobe -v error -show_entries stream=width,height -of csv=p=0 .lab/storm.nVmbKt/side.png
++ [[ 640,480 == 640,480 ]]
++ for camera in front side perspective
++ timeout 90 env LD_DEBUG=libs LD_DEBUG_OUTPUT=.lab/storm.nVmbKt/loader-perspective usdrecord --abortOnError --renderer Storm --sessionLayer benchmarks/domain_coding/T01/evaluation/cameras.usda --camera /Review/perspective --imageWidth 640 --colorCorrectionMode sRGB experiments/phase00/storm/smoke.usda .lab/storm.nVmbKt/perspective.png
+Recording time code: 0.000000
++ test -s .lab/storm.nVmbKt/perspective.png
++ grep -hE 'calling init: .*(hdStorm|libGLX_nvidia|libnvidia-glcore)' .lab/storm.nVmbKt/loader-perspective.2524136
+   2524136:	calling init: /lib/x86_64-linux-gnu/libnvidia-glcore.so.580.196.07
+   2524136:	calling init: /lib/x86_64-linux-gnu/libGLX_nvidia.so.0
+   2524136:	calling init: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/plugin/usd/hdStorm.so
++ grep -q 'calling init: .*libGLX_nvidia' .lab/storm.nVmbKt/loader-perspective.2524136
++ grep -q 'calling init: .*hdStorm' .lab/storm.nVmbKt/loader-perspective.2524136
+++ ffprobe -v error -show_entries stream=width,height -of csv=p=0 .lab/storm.nVmbKt/perspective.png
++ [[ 640,480 == 640,480 ]]
++ echo .lab/storm.nVmbKt
+.lab/storm.nVmbKt

@@ -1,0 +1,11 @@
+f37c25e088a354d8d003d106859223a1b574dcd4f4896ee230b3f56ece505d6e  benchmarks/domain_coding/T01/DC-00/1/attempt1/asset.usda
+b4eac4e1d755eb7be044ed186e611fba30925f79aec1ec27f5aa8112fd4ddcdd  benchmarks/domain_coding/T01/DC-00/1/attempt1/command.txt
+4a187d398487318728cc003b25e09faa09ce70e4cf0231ba39fe35915c28186d  benchmarks/domain_coding/T01/DC-00/1/attempt1/end.txt
+9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  benchmarks/domain_coding/T01/DC-00/1/attempt1/exit_code.txt
+e6f3ed991659de293e7cfe5a472b2d475cf7a1ad9690a372c44b353450756abb  benchmarks/domain_coding/T01/DC-00/1/attempt1/generator.py
+fdeef6be1d02c4afbd601a377f2ea9cf43f226f5c452896b8e4514d44370bf75  benchmarks/domain_coding/T01/DC-00/1/attempt1/parameters.json
+4a187d398487318728cc003b25e09faa09ce70e4cf0231ba39fe35915c28186d  benchmarks/domain_coding/T01/DC-00/1/attempt1/start.txt
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  benchmarks/domain_coding/T01/DC-00/1/attempt1/stderr.txt
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  benchmarks/domain_coding/T01/DC-00/1/attempt1/stdout.txt
+0a485f2b6458aa942515c1bcf78f1de0d057a7c380f33561cc20612bc9f8e6f3  benchmarks/domain_coding/T01/DC-00/1/end
+7c050928da2344b9fd4ba6927b268241f44890bd22d6c5728bb07970d88ea435  benchmarks/domain_coding/T01/DC-00/1/start

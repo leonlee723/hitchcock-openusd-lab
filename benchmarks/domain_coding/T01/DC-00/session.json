@@ -1,0 +1,11 @@
+{
+ "date":"2026-12-17", "client":"Codex collaboration.spawn_agent",
+ "user_authorization":"Sequential empty-context DC-00 only, 3 sessions",
+ "fork_turns":"none", "model_policy":"inherit same client default, no override",
+ "actual_model_id":null, "reasoning_setting":null, "tokens":null,
+ "time_budget_seconds":1200, "max_repairs":3,
+ "tool_allowlist":["read task files", "edit own files", "execute fixed subprocess via bash", "archive own outputs"],
+ "limitations":"Unobservable configuration and unrestricted outer tool availability. Rely on instructions and recorded tool actions. Descriptive evidence only.",
+ "excluded":["parent history","domain references","assessment","network","other tasks"],
+ "input_commit":"a6dd6c0666be8d275a9c4e73e81841c2a6722bcb"
+}

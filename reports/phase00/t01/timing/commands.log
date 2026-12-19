@@ -1,0 +1,152 @@
+++ dirname scripts/time-t01.sh
++ cd scripts/..
++ base=reports/phase00/t01
++ out=reports/phase00/t01/timing
++ mkdir -p reports/phase00/t01/timing
++ for round in 1 2 3
++ for run in 3 2 1
++ for size in default combined
++ dir=reports/phase00/t01/timing/3-default-1
++ mkdir -p reports/phase00/t01/timing/3-default-1
++ stage=reports/phase00/t01/3/default/asset.usda
++ python experiments/phase00/storm/timing.py reports/phase00/t01/3/default/asset.usda reports/phase00/t01/timing/3-default-1
++ [[ default == default ]]
++ /usr/bin/time -o reports/phase00/t01/timing/3-default-1/seconds -f %e usdrecord --renderer Storm --abortOnError --sessionLayer benchmarks/domain_coding/T01/evaluation/cameras.usda --camera /Review/perspective --imageWidth 640 --colorCorrectionMode sRGB reports/phase00/t01/3/default/asset.usda reports/phase00/t01/timing/3-default-1/export.png
+Recording time code: 0.000000
++ cmp reports/phase00/t01/timing/3-default-1/export.png reports/phase00/t01/3/default/perspective.png
++ for size in default combined
++ dir=reports/phase00/t01/timing/3-combined-1
++ mkdir -p reports/phase00/t01/timing/3-combined-1
++ stage=reports/phase00/t01/3/combined/asset.usda
++ python experiments/phase00/storm/timing.py reports/phase00/t01/3/combined/asset.usda reports/phase00/t01/timing/3-combined-1
++ [[ combined == default ]]
++ for run in 3 2 1
++ for size in default combined
++ dir=reports/phase00/t01/timing/2-default-1
++ mkdir -p reports/phase00/t01/timing/2-default-1
++ stage=reports/phase00/t01/2/default/asset.usda
++ python experiments/phase00/storm/timing.py reports/phase00/t01/2/default/asset.usda reports/phase00/t01/timing/2-default-1
++ [[ default == default ]]
++ /usr/bin/time -o reports/phase00/t01/timing/2-default-1/seconds -f %e usdrecord --renderer Storm --abortOnError --sessionLayer benchmarks/domain_coding/T01/evaluation/cameras.usda --camera /Review/perspective --imageWidth 640 --colorCorrectionMode sRGB reports/phase00/t01/2/default/asset.usda reports/phase00/t01/timing/2-default-1/export.png
+Recording time code: 0.000000
++ cmp reports/phase00/t01/timing/2-default-1/export.png reports/phase00/t01/2/default/perspective.png
++ for size in default combined
++ dir=reports/phase00/t01/timing/2-combined-1
++ mkdir -p reports/phase00/t01/timing/2-combined-1
++ stage=reports/phase00/t01/2/combined/asset.usda
++ python experiments/phase00/storm/timing.py reports/phase00/t01/2/combined/asset.usda reports/phase00/t01/timing/2-combined-1
++ [[ combined == default ]]
++ for run in 3 2 1
++ for size in default combined
++ dir=reports/phase00/t01/timing/1-default-1
++ mkdir -p reports/phase00/t01/timing/1-default-1
++ stage=reports/phase00/t01/1/default/asset.usda
++ python experiments/phase00/storm/timing.py reports/phase00/t01/1/default/asset.usda reports/phase00/t01/timing/1-default-1
++ [[ default == default ]]
++ /usr/bin/time -o reports/phase00/t01/timing/1-default-1/seconds -f %e usdrecord --renderer Storm --abortOnError --sessionLayer benchmarks/domain_coding/T01/evaluation/cameras.usda --camera /Review/perspective --imageWidth 640 --colorCorrectionMode sRGB reports/phase00/t01/1/default/asset.usda reports/phase00/t01/timing/1-default-1/export.png
+Recording time code: 0.000000
++ cmp reports/phase00/t01/timing/1-default-1/export.png reports/phase00/t01/1/default/perspective.png
++ for size in default combined
++ dir=reports/phase00/t01/timing/1-combined-1
++ mkdir -p reports/phase00/t01/timing/1-combined-1
++ stage=reports/phase00/t01/1/combined/asset.usda
++ python experiments/phase00/storm/timing.py reports/phase00/t01/1/combined/asset.usda reports/phase00/t01/timing/1-combined-1
++ [[ combined == default ]]
++ for round in 1 2 3
++ for run in 3 2 1
++ for size in default combined
++ dir=reports/phase00/t01/timing/3-default-2
++ mkdir -p reports/phase00/t01/timing/3-default-2
++ stage=reports/phase00/t01/3/default/asset.usda
++ python experiments/phase00/storm/timing.py reports/phase00/t01/3/default/asset.usda reports/phase00/t01/timing/3-default-2
++ [[ default == default ]]
++ /usr/bin/time -o reports/phase00/t01/timing/3-default-2/seconds -f %e usdrecord --renderer Storm --abortOnError --sessionLayer benchmarks/domain_coding/T01/evaluation/cameras.usda --camera /Review/perspective --imageWidth 640 --colorCorrectionMode sRGB reports/phase00/t01/3/default/asset.usda reports/phase00/t01/timing/3-default-2/export.png
+Recording time code: 0.000000
++ cmp reports/phase00/t01/timing/3-default-2/export.png reports/phase00/t01/3/default/perspective.png
++ for size in default combined
++ dir=reports/phase00/t01/timing/3-combined-2
++ mkdir -p reports/phase00/t01/timing/3-combined-2
++ stage=reports/phase00/t01/3/combined/asset.usda
++ python experiments/phase00/storm/timing.py reports/phase00/t01/3/combined/asset.usda reports/phase00/t01/timing/3-combined-2
++ [[ combined == default ]]
++ for run in 3 2 1
++ for size in default combined
++ dir=reports/phase00/t01/timing/2-default-2
++ mkdir -p reports/phase00/t01/timing/2-default-2
++ stage=reports/phase00/t01/2/default/asset.usda
++ python experiments/phase00/storm/timing.py reports/phase00/t01/2/default/asset.usda reports/phase00/t01/timing/2-default-2
++ [[ default == default ]]
++ /usr/bin/time -o reports/phase00/t01/timing/2-default-2/seconds -f %e usdrecord --renderer Storm --abortOnError --sessionLayer benchmarks/domain_coding/T01/evaluation/cameras.usda --camera /Review/perspective --imageWidth 640 --colorCorrectionMode sRGB reports/phase00/t01/2/default/asset.usda reports/phase00/t01/timing/2-default-2/export.png
+Recording time code: 0.000000
++ cmp reports/phase00/t01/timing/2-default-2/export.png reports/phase00/t01/2/default/perspective.png
++ for size in default combined
++ dir=reports/phase00/t01/timing/2-combined-2
++ mkdir -p reports/phase00/t01/timing/2-combined-2
++ stage=reports/phase00/t01/2/combined/asset.usda
++ python experiments/phase00/storm/timing.py reports/phase00/t01/2/combined/asset.usda reports/phase00/t01/timing/2-combined-2
++ [[ combined == default ]]
++ for run in 3 2 1
++ for size in default combined
++ dir=reports/phase00/t01/timing/1-default-2
++ mkdir -p reports/phase00/t01/timing/1-default-2
++ stage=reports/phase00/t01/1/default/asset.usda
++ python experiments/phase00/storm/timing.py reports/phase00/t01/1/default/asset.usda reports/phase00/t01/timing/1-default-2
++ [[ default == default ]]
++ /usr/bin/time -o reports/phase00/t01/timing/1-default-2/seconds -f %e usdrecord --renderer Storm --abortOnError --sessionLayer benchmarks/domain_coding/T01/evaluation/cameras.usda --camera /Review/perspective --imageWidth 640 --colorCorrectionMode sRGB reports/phase00/t01/1/default/asset.usda reports/phase00/t01/timing/1-default-2/export.png
+Recording time code: 0.000000
++ cmp reports/phase00/t01/timing/1-default-2/export.png reports/phase00/t01/1/default/perspective.png
++ for size in default combined
++ dir=reports/phase00/t01/timing/1-combined-2
++ mkdir -p reports/phase00/t01/timing/1-combined-2
++ stage=reports/phase00/t01/1/combined/asset.usda
++ python experiments/phase00/storm/timing.py reports/phase00/t01/1/combined/asset.usda reports/phase00/t01/timing/1-combined-2
++ [[ combined == default ]]
++ for round in 1 2 3
++ for run in 3 2 1
++ for size in default combined
++ dir=reports/phase00/t01/timing/3-default-3
++ mkdir -p reports/phase00/t01/timing/3-default-3
++ stage=reports/phase00/t01/3/default/asset.usda
++ python experiments/phase00/storm/timing.py reports/phase00/t01/3/default/asset.usda reports/phase00/t01/timing/3-default-3
++ [[ default == default ]]
++ /usr/bin/time -o reports/phase00/t01/timing/3-default-3/seconds -f %e usdrecord --renderer Storm --abortOnError --sessionLayer benchmarks/domain_coding/T01/evaluation/cameras.usda --camera /Review/perspective --imageWidth 640 --colorCorrectionMode sRGB reports/phase00/t01/3/default/asset.usda reports/phase00/t01/timing/3-default-3/export.png
+Recording time code: 0.000000
++ cmp reports/phase00/t01/timing/3-default-3/export.png reports/phase00/t01/3/default/perspective.png
++ for size in default combined
++ dir=reports/phase00/t01/timing/3-combined-3
++ mkdir -p reports/phase00/t01/timing/3-combined-3
++ stage=reports/phase00/t01/3/combined/asset.usda
++ python experiments/phase00/storm/timing.py reports/phase00/t01/3/combined/asset.usda reports/phase00/t01/timing/3-combined-3
++ [[ combined == default ]]
++ for run in 3 2 1
++ for size in default combined
++ dir=reports/phase00/t01/timing/2-default-3
++ mkdir -p reports/phase00/t01/timing/2-default-3
++ stage=reports/phase00/t01/2/default/asset.usda
++ python experiments/phase00/storm/timing.py reports/phase00/t01/2/default/asset.usda reports/phase00/t01/timing/2-default-3
++ [[ default == default ]]
++ /usr/bin/time -o reports/phase00/t01/timing/2-default-3/seconds -f %e usdrecord --renderer Storm --abortOnError --sessionLayer benchmarks/domain_coding/T01/evaluation/cameras.usda --camera /Review/perspective --imageWidth 640 --colorCorrectionMode sRGB reports/phase00/t01/2/default/asset.usda reports/phase00/t01/timing/2-default-3/export.png
+Recording time code: 0.000000
++ cmp reports/phase00/t01/timing/2-default-3/export.png reports/phase00/t01/2/default/perspective.png
++ for size in default combined
++ dir=reports/phase00/t01/timing/2-combined-3
++ mkdir -p reports/phase00/t01/timing/2-combined-3
++ stage=reports/phase00/t01/2/combined/asset.usda
++ python experiments/phase00/storm/timing.py reports/phase00/t01/2/combined/asset.usda reports/phase00/t01/timing/2-combined-3
++ [[ combined == default ]]
++ for run in 3 2 1
++ for size in default combined
++ dir=reports/phase00/t01/timing/1-default-3
++ mkdir -p reports/phase00/t01/timing/1-default-3
++ stage=reports/phase00/t01/1/default/asset.usda
++ python experiments/phase00/storm/timing.py reports/phase00/t01/1/default/asset.usda reports/phase00/t01/timing/1-default-3
++ [[ default == default ]]
++ /usr/bin/time -o reports/phase00/t01/timing/1-default-3/seconds -f %e usdrecord --renderer Storm --abortOnError --sessionLayer benchmarks/domain_coding/T01/evaluation/cameras.usda --camera /Review/perspective --imageWidth 640 --colorCorrectionMode sRGB reports/phase00/t01/1/default/asset.usda reports/phase00/t01/timing/1-default-3/export.png
+Recording time code: 0.000000
++ cmp reports/phase00/t01/timing/1-default-3/export.png reports/phase00/t01/1/default/perspective.png
++ for size in default combined
++ dir=reports/phase00/t01/timing/1-combined-3
++ mkdir -p reports/phase00/t01/timing/1-combined-3
++ stage=reports/phase00/t01/1/combined/asset.usda
++ python experiments/phase00/storm/timing.py reports/phase00/t01/1/combined/asset.usda reports/phase00/t01/timing/1-combined-3
++ [[ combined == default ]]

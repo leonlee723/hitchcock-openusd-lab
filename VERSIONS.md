@@ -1,0 +1,97 @@
+# VERSIONS.md — 版本与兼容性台账
+
+> Hitchcock · 产品架构评审稿 · 2026-12-19
+
+当前运行证据以本文件末尾 Phase 00 实测增量及对应报告为准。初始候选表保留选型历史。产品功能状态见 [README](README.md)。
+
+## 产品集成台账
+
+| 组件 | 待锁定信息和最小验证 | 产品状态 |
+|---|---|---|
+| Strands Python | 上游 SHA、strands-agents 与 strands-harness 实际版本，工具委派、事件、预算、取消 | NOT_RUN |
+| OpenHands Software Agent SDK | SDK、工具包、工作区及隔离运行时 SHA，实际代码执行与权限拒绝 | NOT_RUN |
+| NVIDIA USD Content Agents | P00 锁定材质 Skill、决策校验模块、依赖与补丁哈希，关联真实调用及前后图。与原 Joint Agent 探针分开 | P00 与完整集成均 NOT_RUN |
+| Studio | PySide6、Qt 模块、OpenGL、USD ABI，窗口、常驻预览、取消与关闭 | NOT_RUN |
+| SQLite | Python 绑定与实际引擎版本、编译选项、WAL、FTS5、迁移及恢复 | NOT_RUN |
+| Git / Git LFS | 开发与随包客户端分别登记版本、来源、平台、哈希、许可及离线探针 | NOT_RUN |
+| 可选扩展 | sqlite-vec、DuckDB、Gitea 分项核验，记录索引格式、客户端兼容性与备份恢复 | NOT_RUN |
+
+选定源码时登记上游与自有修改的 commit、依赖锁和适配器回归证据。当前 Python 3.12.12 仅作为起点。尚未验证联合解析与运行，禁止改写旧冻结清单来适配新环境。
+
+## Phase 00 初始候选表（历史）
+
+| 组件 | 候选策略 | 实际版本/commit | 状态 |
+|---|---|---|---|
+| Ubuntu / kernel / glibc | 本机审计 | TBD | NOT_RUN |
+| GPU / NVIDIA driver | RTX 3080 Laptop 16GB（历史配置） | TBD | NOT_RUN |
+| Python | 3.12 优先评估；按 SDK/wheel/源码兼容选择 | TBD | NOT_RUN |
+| uv / pytest | 锁定实际版本 | TBD | NOT_RUN |
+| OpenUSD core + Imaging | 26.11 候选；源码 tag/commit | TBD | NOT_RUN |
+| Storm / usdview / Qt | 与 USD 构建匹配 | TBD | NOT_RUN |
+| Cycles Hydra | 官方源码 commit，核对 BUILDING.md | TBD | NOT_RUN |
+| RTX / ovrtx / ovstage | 兼容的 SDK 版本组合 | TBD | NOT_RUN |
+| Kit fallback | 仅必要时研究 | TBD | NOT_RUN |
+| OpenExec | 与 USD 同源码版本 | TBD | NOT_RUN |
+| CMake / Ninja / GCC / GDB | 本机及上游要求 | TBD | NOT_RUN |
+| CUDA / OptiX | 驱动与后端支持匹配 | TBD | NOT_RUN |
+| NumPy / SciPy / trimesh / Warp | 按需锁定 | TBD | NOT_RUN |
+| MaterialX / OpenSubdiv | 与相关 native build 匹配 | TBD | NOT_RUN |
+| FFmpeg | 记录版本与编码器 | TBD | NOT_RUN |
+| Codex / model | 每次实验记录实际可见版本 | TBD | NOT_RUN |
+
+## 环境策略
+core、rtx、cycles、openexec 可隔离 Python 与 native runtime；Storm 与 Cycles 仅在 ABI 已验证时共用 USD 安装前缀。uv.lock 管理 Python 依赖；源码 commit、submodule commit、CMake cache、编译器、编译选项、Python ABI、USD/MaterialX/TBB 等依赖另记录。避免 pxr wheel 与源码 build 在同进程混用。每个后端独立记录 PATH、PYTHONPATH、PXR_PLUGINPATH_NAME、动态库搜索路径（不得含秘密）。
+
+## Phase 00 核查步骤
+1. 审计本机，读取对应版本官方构建说明，确定兼容交集；不要先盲目安装最新版。
+2. 记录每套环境创建命令、依赖来源、下载许可、构建路径和 commit；使用独立前缀。锁定版本后才生成可复现脚本。
+3. 分别测试 import pxr、usdview、最小 USD、插件发现、实际渲染和 GPU 设备。核对 Python 路径及动态库来源；Linux 可用 ldd/readelf 辅助。
+4. 版本升级单独提交，先运行 smoke + 回归 fixture，再更新台账。不能运行时写 blocker，不覆盖原通过版本。
+
+## 兼容矩阵（初始全待测）
+| 特性 | Storm | RTX | Cycles Hydra |
+|---|---|---|---|
+| 加载 stage/relative references | NOT_RUN | NOT_RUN | NOT_RUN |
+| Mesh/instancing/transforms | NOT_RUN | NOT_RUN | NOT_RUN |
+| Camera/time samples | NOT_RUN | NOT_RUN | NOT_RUN |
+| Preview Surface baseColor/metallic/roughness | NOT_RUN | NOT_RUN | NOT_RUN |
+| UV/纹理/透明/MaterialX/OpenPBR | NOT_RUN | NOT_RUN | NOT_RUN |
+| Rect/Dome lights、阴影 | NOT_RUN | NOT_RUN | NOT_RUN |
+| Skeleton skinning | NOT_RUN | NOT_RUN | NOT_RUN |
+| BlendShape weights | NOT_RUN | NOT_RUN | NOT_RUN |
+| Motion blur / depth of field | NOT_RUN | NOT_RUN | NOT_RUN |
+| Offscreen frame sequence | NOT_RUN | NOT_RUN | NOT_RUN |
+| GPU/OptiX/资源释放 | NOT_RUN | NOT_RUN | NOT_RUN |
+
+每格链接独立报告，包含版本、fixture、命令、图像、误差、status；不支持与尚未测试分开记录。
+
+## v0.2 领域编程依赖台账
+| 对象 | 锁定内容 | 状态 |
+|---|---|---|
+| Codex / 主模型 | CLI 版本、实际模型 ID、可见 reasoning 配置及预算 | NOT_RUN |
+| API Knowledge Pack | USD commit、Python ABI、文档版本、探针 hash、知识包 commit | NOT_RUN |
+| types-usd | 实际版本、覆盖范围、与运行时差异 | NOT_RUN |
+| NVIDIA Skills / USD Content Agents | commit、具体启用 skill、外部调用权限 | NOT_RUN |
+| USDCraft SDK / dataset | 分开记录 commit/revision、样本来源与许可 | NOT_RUN |
+| USD Code NIM | 候选 nvidia/usdcode-llama-3.1-70b-instruct；核查实际可用 ID、端点、价格及数据政策 | NOT_RUN |
+| openusd-mcp / OpenUSD-AI / vchar | 候选名称，先确认仓库、版本、工具 schema、权限 | NOT_RUN |
+| Benchmark fixtures | prompt、输入、评分脚本及环境 hash | NOT_RUN |
+
+历史对话的型号、版本、推理时长和外部榜单不视为已验证。模型服务无法锁定权重时记录服务日期和返回标识；不推断隐藏推理时间。类型存根与运行时冲突时禁用相应提示并登记差异。
+
+## 2026-12-17 · Phase 00.1 实测增量（优先于初始 TBD）
+
+| 项目 | 当前选择 | 证据及状态 |
+|---|---|---|
+| 主机 | Ubuntu 22.04.5，6.8.0-149-generic，glibc 2.35，GCC/G++ 12.3，GDB 12.1，FFmpeg 4.4.2 | [审计](reports/phase00/audit.log)，编码 NOT_RUN |
+| GPU | RTX 3080 Laptop 16 GiB，580.196.07，SM 86 | [GLX 和隔离测试](reports/phase00/tools.log)，仅设备选择 PASS |
+| CUDA | 用户指定 12.8，nvcc 12.8.93，libcudart 12.8.90 | [编译和实机执行](reports/phase00/cuda.log) PASS。所有研究线均禁止自动选用 13，依赖强制要求其他版本时另报 |
+| 解释器 | CPython 3.12.12，uv 0.13.15，pytest 9.2.0 | [环境安装](reports/phase00/uv.log) 与 uv.lock，环境测试 PASS |
+| 工具 | CMake 3.31.10、Ninja 1.13.2、PySide6-Essentials/shiboken6 6.8.3、PyOpenGL 3.1.9 | [可执行与导入检查](reports/phase00/tools.log) PASS，usdview 另验 |
+| 源码 | OpenUSD v26.11.1 (96c1989167d2aaab5bd34627f32a321a6b79866b)，oneTBB 2021.12.0，OpenSubdiv 3.6.1 | [下载记录](reports/phase00/sources.log)，实际构建分项见阶段报告 |
+
+环境入口为 bash environments/core.sh，所有路径限子进程。后续引入预编译 wheel 仍需单独检查随包 CUDA、RPATH 和已加载库，不能从本次探针外推。初始兼容矩阵未验收的格子继续记 NOT_RUN。
+
+2026-12-17 实测补充：oneTBB、OpenSubdiv、OpenUSD 源码安装 PASS。pxr 实际版本 (0,26,11)，Storm/NVIDIA GL 三视角校准与 usdview 启动 PASS，详见 [构建与评测报告](reports/phase00/bootstrap.md)。主环境 Exec 显式关闭，独立 E0 NOT_RUN。DC-00 输入提交 a6dd6c0666be8d275a9c4e73e81841c2a6722bcb，评分器与环境见 [v1 清单](benchmarks/domain_coding/T01/freeze/manifest.sha256)，正式采样 3/3，用户盲评 NOT_RUN，模型 ID 与推理设置不可测。
+
+2026-12-17 · [提示词原型](reports/phase00/prompts/README.md) v0.1.1。NVIDIA usd-content-agents 0709377ed35fb066361a0d6735d21984b885fe36 仅 Joint Agent 提示模块离线验证 PASS，完整运行 NOT_RUN。

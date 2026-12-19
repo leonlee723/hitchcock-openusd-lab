@@ -1,0 +1,45 @@
+++ dirname scripts/sources.sh
++ cd scripts/..
++ mkdir -p .lab/src
++ fetch tbb oneapi-src/oneTBB v2021.12.0
++ local file=.lab/tbb.tar.gz
++ [[ ! -f .lab/tbb.tar.gz ]]
++ curl --retry 3 -fLsS https://codeload.github.com/oneapi-src/oneTBB/tar.gz/v2021.12.0 -o .lab/tbb.tar.gz.part
++ mv .lab/tbb.tar.gz.part .lab/tbb.tar.gz
++ sha256sum .lab/tbb.tar.gz
+c7bb7aa69c254d91b8f0041a71c5bcc3936acb64408a1719aec0b2b7639dd84f  .lab/tbb.tar.gz
++ [[ -f environments/sources.sha256 ]]
++ [[ ! -d .lab/src/tbb ]]
++ local tmp
+++ mktemp -d .lab/src/tmp.XXXXXX
++ tmp=.lab/src/tmp.TmwVi7
++ tar -xzf .lab/tbb.tar.gz --strip-components=1 -C .lab/src/tmp.TmwVi7
++ mv .lab/src/tmp.TmwVi7 .lab/src/tbb
++ fetch osd PixarAnimationStudios/OpenSubdiv v3_6_1
++ local file=.lab/osd.tar.gz
++ [[ ! -f .lab/osd.tar.gz ]]
++ curl --retry 3 -fLsS https://codeload.github.com/PixarAnimationStudios/OpenSubdiv/tar.gz/v3_6_1 -o .lab/osd.tar.gz.part
++ mv .lab/osd.tar.gz.part .lab/osd.tar.gz
++ sha256sum .lab/osd.tar.gz
+e9d99a480d80e999667643747c76eb0138d36c418fc154fd71b4bd65be103d52  .lab/osd.tar.gz
++ [[ -f environments/sources.sha256 ]]
++ [[ ! -d .lab/src/osd ]]
++ local tmp
+++ mktemp -d .lab/src/tmp.XXXXXX
++ tmp=.lab/src/tmp.tZfXQZ
++ tar -xzf .lab/osd.tar.gz --strip-components=1 -C .lab/src/tmp.tZfXQZ
++ mv .lab/src/tmp.tZfXQZ .lab/src/osd
++ fetch usd PixarAnimationStudios/OpenUSD 96c1989167d2aaab5bd34627f32a321a6b79866b
++ local file=.lab/usd.tar.gz
++ [[ ! -f .lab/usd.tar.gz ]]
++ curl --retry 3 -fLsS https://codeload.github.com/PixarAnimationStudios/OpenUSD/tar.gz/96c1989167d2aaab5bd34627f32a321a6b79866b -o .lab/usd.tar.gz.part
++ mv .lab/usd.tar.gz.part .lab/usd.tar.gz
++ sha256sum .lab/usd.tar.gz
+6fce26e0d4a985d5e58847fc7fbeb65be89535a5ab97288f2dec5e4850cfcfa6  .lab/usd.tar.gz
++ [[ -f environments/sources.sha256 ]]
++ [[ ! -d .lab/src/usd ]]
++ local tmp
+++ mktemp -d .lab/src/tmp.XXXXXX
++ tmp=.lab/src/tmp.oF28ye
++ tar -xzf .lab/usd.tar.gz --strip-components=1 -C .lab/src/tmp.oF28ye
++ mv .lab/src/tmp.oF28ye .lab/src/usd

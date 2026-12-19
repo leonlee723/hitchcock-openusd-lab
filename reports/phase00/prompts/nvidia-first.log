@@ -1,0 +1,57 @@
+++ dirname experiments/phase00/prompts/check-nvidia.sh
++ cd experiments/phase00/prompts/../../..
++ root=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab
++ code=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/phase00/prompts
++ dir=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/ca-review
++ mkdir -p /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/ca-review/joint_agent/prompts/data
++ cd /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/ca-review
++ src=https://raw.githubusercontent.com/NVIDIA-Omniverse/usd-content-agents/0709377ed35fb066361a0d6735d21984b885fe36
++ for path in LICENSE NOTICE apps/joint_agent/joint_agent/prompts/{schema.py,library.py,matching.py,rendering.py,data/ur10e.yaml}
++ [[ -f LICENSE ]]
++ for path in LICENSE NOTICE apps/joint_agent/joint_agent/prompts/{schema.py,library.py,matching.py,rendering.py,data/ur10e.yaml}
++ [[ -f NOTICE ]]
++ for path in LICENSE NOTICE apps/joint_agent/joint_agent/prompts/{schema.py,library.py,matching.py,rendering.py,data/ur10e.yaml}
++ [[ -f schema.py ]]
++ for path in LICENSE NOTICE apps/joint_agent/joint_agent/prompts/{schema.py,library.py,matching.py,rendering.py,data/ur10e.yaml}
++ [[ -f library.py ]]
++ for path in LICENSE NOTICE apps/joint_agent/joint_agent/prompts/{schema.py,library.py,matching.py,rendering.py,data/ur10e.yaml}
++ [[ -f matching.py ]]
++ for path in LICENSE NOTICE apps/joint_agent/joint_agent/prompts/{schema.py,library.py,matching.py,rendering.py,data/ur10e.yaml}
++ [[ -f rendering.py ]]
++ for path in LICENSE NOTICE apps/joint_agent/joint_agent/prompts/{schema.py,library.py,matching.py,rendering.py,data/ur10e.yaml}
++ [[ -f ur10e.yaml ]]
++ sha256sum -c /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/phase00/prompts/nvidia.sha256
+schema.py: 成功
+matching.py: 成功
+library.py: 成功
+rendering.py: 成功
+ur10e.yaml: 成功
+LICENSE: 成功
+NOTICE: 成功
++ cp schema.py library.py matching.py rendering.py joint_agent/prompts/
++ cp ur10e.yaml joint_agent/prompts/data/
++ [[ -d env ]]
++ uv venv --python 3.12.12 env
+Using CPython 3.12.12 interpreter at: /home/lile-3080/.pyenv/versions/3.12.12/bin/python3.12
+Creating virtual environment at: env
+Activate with: source env/bin/activate
++ uv pip sync --require-hashes --python env/bin/python /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/phase00/prompts/nvidia-requirements.txt
+Using Python 3.12.12 environment at: env
+Resolved 6 packages in 6ms
+Prepared 1 package in 3.99s
+Installed 6 packages in 5ms
+ + annotated-types==0.8.0
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pyyaml==6.0.5
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
++ bwrap --unshare-net --die-with-parent --ro-bind / / --dev /dev --proc /proc --tmpfs /tmp --clearenv --setenv PYTHONPATH /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/ca-review /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/ca-review/env/bin/python -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/phase00/prompts/check_nvidia.py
+'UR-10e' => ur10e
+'书桌' => None
+'帮我分析 UR10e 的关节' => ur10e
+Traceback (most recent call last):
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/phase00/prompts/check_nvidia.py", line 13, in <module>
+    assert found == expected
+           ^^^^^^^^^^^^^^^^^
+AssertionError

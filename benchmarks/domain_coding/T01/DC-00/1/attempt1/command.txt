@@ -1,0 +1,1 @@
+bash ../../environments/dc00-python.sh generator.py --params parameters.json --output asset.usda --seed 0

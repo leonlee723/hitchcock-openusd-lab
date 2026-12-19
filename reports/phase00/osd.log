@@ -1,0 +1,228 @@
+++ dirname scripts/build.sh
++ cd scripts/..
++ : /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312
++ for component in "$@"
++ case "$component" in
++ flags=(-DNO_{EXAMPLES,TUTORIALS,REGRESSION,DOC,OMP,CUDA,OPENCL,DX,TESTS,GLEW,GLFW,PTEX,TBB}=ON -DOSD_PATCH_SHADER_SOURCE_GLSL=ON)
+++ basename /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312
++ build=.lab/build/usd-96c1989-gcc12-py312/osd
++ cmake -S .lab/src/osd -B .lab/build/usd-96c1989-gcc12-py312/osd -G Ninja -DCMAKE_INSTALL_PREFIX=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312 -DCMAKE_BUILD_TYPE=Release -DNO_EXAMPLES=ON -DNO_TUTORIALS=ON -DNO_REGRESSION=ON -DNO_DOC=ON -DNO_OMP=ON -DNO_CUDA=ON -DNO_OPENCL=ON -DNO_DX=ON -DNO_TESTS=ON -DNO_GLEW=ON -DNO_GLFW=ON -DNO_PTEX=ON -DNO_TBB=ON -DOSD_PATCH_SHADER_SOURCE_GLSL=ON
+-- The C compiler identification is GNU 12.3.0
+-- The CXX compiler identification is GNU 12.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Compiling OpenSubdiv version v3_6_1
+-- Using cmake version 3.31.10
+-- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so
+-- Found Python: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/bin/python3.12 (found version "3.12.12") found components: Interpreter
+-- Configuring done (1.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/build/usd-96c1989-gcc12-py312/osd
++ /usr/bin/time -v cmake --build .lab/build/usd-96c1989-gcc12-py312/osd --target install --parallel 4
+[1/81] Building CXX object opensubdiv/CMakeFiles/osd_dynamic_cpu.dir/version.cpp.o
+[2/81] Building CXX object opensubdiv/sdc/CMakeFiles/sdc_obj.dir/crease.cpp.o
+[3/81] Building CXX object opensubdiv/sdc/CMakeFiles/sdc_obj.dir/typeTraits.cpp.o
+[4/81] Building CXX object opensubdiv/vtr/CMakeFiles/vtr_obj.dir/fvarRefinement.cpp.o
+[5/81] Building CXX object opensubdiv/vtr/CMakeFiles/vtr_obj.dir/quadRefinement.cpp.o
+[6/81] Building CXX object opensubdiv/vtr/CMakeFiles/vtr_obj.dir/fvarLevel.cpp.o
+[7/81] Building CXX object opensubdiv/vtr/CMakeFiles/vtr_obj.dir/sparseSelector.cpp.o
+[8/81] Building CXX object opensubdiv/far/CMakeFiles/far_obj.dir/bilinearPatchBuilder.cpp.o
+[9/81] Building CXX object opensubdiv/vtr/CMakeFiles/vtr_obj.dir/triRefinement.cpp.o
+[10/81] Building CXX object opensubdiv/far/CMakeFiles/far_obj.dir/error.cpp.o
+[11/81] Building CXX object opensubdiv/vtr/CMakeFiles/vtr_obj.dir/level.cpp.o
+[12/81] Building CXX object opensubdiv/vtr/CMakeFiles/vtr_obj.dir/refinement.cpp.o
+[13/81] Building CXX object opensubdiv/far/CMakeFiles/far_obj.dir/patchBuilder.cpp.o
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/osd/opensubdiv/far/patchBuilder.cpp: In member function ‘int OpenSubdiv::v3_6_1::Far::PatchBuilder::gatherIrregularSourcePoints(int, OpenSubdiv::v3_6_1::Far::Index, const OpenSubdiv::v3_6_1::Vtr::internal::Level::VSpan*, OpenSubdiv::v3_6_1::Far::SourcePatch&, OpenSubdiv::v3_6_1::Far::Index*, int) const’:
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/osd/opensubdiv/far/patchBuilder.cpp:1192:13: warning: variable ‘sourceRingSize’ set but not used [-Wunused-but-set-variable]
+ 1192 |         int sourceRingSize = 0;
+      |             ^~~~~~~~~~~~~~
+[14/81] Building CXX object opensubdiv/far/CMakeFiles/far_obj.dir/patchBasis.cpp.o
+[15/81] Building CXX object opensubdiv/far/CMakeFiles/far_obj.dir/patchDescriptor.cpp.o
+[16/81] Building CXX object opensubdiv/far/CMakeFiles/far_obj.dir/catmarkPatchBuilder.cpp.o
+[17/81] Building CXX object opensubdiv/far/CMakeFiles/far_obj.dir/patchMap.cpp.o
+[18/81] Building CXX object opensubdiv/far/CMakeFiles/far_obj.dir/loopPatchBuilder.cpp.o
+[19/81] Building CXX object opensubdiv/far/CMakeFiles/far_obj.dir/ptexIndices.cpp.o
+[20/81] Building CXX object opensubdiv/far/CMakeFiles/far_obj.dir/patchTable.cpp.o
+[21/81] Building CXX object opensubdiv/far/CMakeFiles/far_obj.dir/stencilTable.cpp.o
+[22/81] Building CXX object opensubdiv/far/CMakeFiles/far_obj.dir/topologyDescriptor.cpp.o
+[23/81] Building CXX object opensubdiv/far/CMakeFiles/far_obj.dir/patchTableFactory.cpp.o
+[24/81] Building CXX object opensubdiv/far/CMakeFiles/far_obj.dir/stencilBuilder.cpp.o
+[25/81] Building CXX object opensubdiv/far/CMakeFiles/far_obj.dir/topologyRefinerFactory.cpp.o
+[26/81] Building CXX object opensubdiv/bfr/CMakeFiles/bfr_obj.dir/faceSurface.cpp.o
+[27/81] Building CXX object opensubdiv/far/CMakeFiles/far_obj.dir/topologyRefiner.cpp.o
+[28/81] Building CXX object opensubdiv/bfr/CMakeFiles/bfr_obj.dir/faceTopology.cpp.o
+[29/81] Building CXX object opensubdiv/bfr/CMakeFiles/bfr_obj.dir/hash.cpp.o
+[30/81] Building CXX object opensubdiv/bfr/CMakeFiles/bfr_obj.dir/parameterization.cpp.o
+[31/81] Building CXX object opensubdiv/bfr/CMakeFiles/bfr_obj.dir/faceVertex.cpp.o
+[32/81] Building CXX object opensubdiv/bfr/CMakeFiles/bfr_obj.dir/irregularPatchBuilder.cpp.o
+[33/81] Building CXX object opensubdiv/bfr/CMakeFiles/bfr_obj.dir/patchTree.cpp.o
+[34/81] Building CXX object opensubdiv/far/CMakeFiles/far_obj.dir/stencilTableFactory.cpp.o
+[35/81] Building CXX object opensubdiv/bfr/CMakeFiles/bfr_obj.dir/regularPatchBuilder.cpp.o
+[36/81] Building CXX object opensubdiv/bfr/CMakeFiles/bfr_obj.dir/refinerSurfaceFactory.cpp.o
+[37/81] Building CXX object opensubdiv/bfr/CMakeFiles/bfr_obj.dir/surfaceData.cpp.o
+[38/81] Building CXX object opensubdiv/bfr/CMakeFiles/bfr_obj.dir/surfaceFactoryCache.cpp.o
+[39/81] Building CXX object opensubdiv/bfr/CMakeFiles/bfr_obj.dir/surfaceFactory.cpp.o
+[40/81] Building CXX object opensubdiv/bfr/CMakeFiles/bfr_obj.dir/vertexDescriptor.cpp.o
+[41/81] Building CXX object opensubdiv/bfr/CMakeFiles/bfr_obj.dir/tessellation.cpp.o
+[42/81] Building CXX object opensubdiv/bfr/CMakeFiles/bfr_obj.dir/surface.cpp.o
+[43/81] Building CXX object opensubdiv/osd/CMakeFiles/osd_cpu_obj.dir/cpuKernel.cpp.o
+[44/81] Building CXX object opensubdiv/osd/CMakeFiles/osd_cpu_obj.dir/cpuVertexBuffer.cpp.o
+[45/81] Generating patchBasisTypes.gen.h
+[46/81] Generating patchBasis.gen.h
+[47/81] Generating glslPatchCommon.gen.h
+[48/81] Generating glslPatchCommonTess.gen.h
+[49/81] Generating glslPatchBoxSplineTriangle.gen.h
+[50/81] Generating glslPatchBSpline.gen.h
+[51/81] Generating glslPatchGregory.gen.h
+[52/81] Generating glslPatchGregoryBasis.gen.h
+[53/81] Generating glslPatchGregoryTriangle.gen.h
+[54/81] Generating glslPatchLegacy.gen.h
+[55/81] Generating glslXFBKernel.gen.h
+[56/81] Generating glslComputeKernel.gen.h
+[57/81] Building CXX object opensubdiv/osd/CMakeFiles/osd_cpu_obj.dir/cpuEvaluator.cpp.o
+[58/81] Building CXX object opensubdiv/bfr/CMakeFiles/bfr_obj.dir/patchTreeBuilder.cpp.o
+[59/81] Building CXX object opensubdiv/CMakeFiles/osd_dynamic_gpu.dir/version.cpp.o
+[60/81] Building CXX object glLoader/CMakeFiles/glLoader_obj.dir/glLoader.cpp.o
+[61/81] Building CXX object opensubdiv/osd/CMakeFiles/osd_gpu_obj.dir/cpuGLVertexBuffer.cpp.o
+[62/81] Building CXX object opensubdiv/osd/CMakeFiles/osd_cpu_obj.dir/cpuPatchTable.cpp.o
+[63/81] Linking CXX shared library lib/libosdCPU.so.3.6.1
+[64/81] Creating library symlink lib/libosdCPU.so
+[65/81] Building CXX object opensubdiv/osd/CMakeFiles/osd_gpu_obj.dir/glslPatchShaderSource.cpp.o
+[66/81] Building CXX object opensubdiv/osd/CMakeFiles/osd_gpu_obj.dir/glLegacyGregoryPatchTable.cpp.o
+[67/81] Building CXX object opensubdiv/osd/CMakeFiles/osd_gpu_obj.dir/glVertexBuffer.cpp.o
+[68/81] Building CXX object opensubdiv/osd/CMakeFiles/osd_gpu_obj.dir/glPatchTable.cpp.o
+[69/81] Building CXX object opensubdiv/CMakeFiles/osd_static_cpu.dir/version.cpp.o
+[70/81] Building CXX object opensubdiv/CMakeFiles/osd_static_gpu.dir/version.cpp.o
+[71/81] Linking CXX static library lib/libosdCPU.a
+[72/81] Building CXX object opensubdiv/osd/CMakeFiles/osd_gpu_obj.dir/glComputeEvaluator.cpp.o
+[73/81] Building CXX object opensubdiv/osd/CMakeFiles/osd_gpu_obj.dir/glXFBEvaluator.cpp.o
+[74/81] Building CXX object regression/common/CMakeFiles/regression_common_obj.dir/arg_utils.cpp.o
+[75/81] Building CXX object regression/common/CMakeFiles/regression_common_obj.dir/shape_utils.cpp.o
+[76/81] Building CXX object regression/common/CMakeFiles/regression_far_utils_obj.dir/far_utils.cpp.o
+[77/81] Building CXX object glLoader/CMakeFiles/glLoader_obj.dir/glApi.cpp.o
+[78/81] Linking CXX static library lib/libosdGPU.a
+[79/81] Linking CXX shared library lib/libosdGPU.so.3.6.1
+[80/81] Creating library symlink lib/libosdGPU.so
+[80/81] Install the project...
+-- Install configuration: "Release"
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/hbr/allocator.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/hbr/bilinear.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/hbr/catmark.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/hbr/cornerEdit.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/hbr/creaseEdit.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/hbr/faceEdit.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/hbr/face.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/hbr/fvarData.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/hbr/fvarEdit.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/hbr/halfedge.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/hbr/hierarchicalEdit.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/hbr/holeEdit.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/hbr/loop.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/hbr/mesh.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/hbr/subdivision.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/hbr/vertexEdit.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/hbr/vertex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/sdc/bilinearScheme.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/sdc/catmarkScheme.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/sdc/crease.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/sdc/loopScheme.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/sdc/options.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/sdc/scheme.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/sdc/types.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/vtr/array.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/vtr/componentInterfaces.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/vtr/fvarLevel.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/vtr/fvarRefinement.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/vtr/level.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/vtr/refinement.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/vtr/sparseSelector.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/vtr/stackBuffer.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/vtr/types.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/far/error.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/far/patchDescriptor.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/far/patchParam.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/far/patchMap.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/far/patchTable.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/far/patchTableFactory.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/far/primvarRefiner.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/far/ptexIndices.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/far/stencilTable.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/far/stencilTableFactory.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/far/topologyDescriptor.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/far/topologyLevel.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/far/topologyRefiner.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/far/topologyRefinerFactory.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/far/types.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/bfr/irregularPatchType.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/bfr/limits.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/bfr/parameterization.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/bfr/refinerSurfaceFactory.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/bfr/surface.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/bfr/surfaceData.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/bfr/surfaceFactory.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/bfr/surfaceFactoryMeshAdapter.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/bfr/surfaceFactoryCache.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/bfr/tessellation.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/bfr/vertexDescriptor.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/osd/bufferDescriptor.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/osd/cpuEvaluator.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/osd/cpuPatchTable.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/osd/cpuVertexBuffer.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/osd/mesh.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/osd/nonCopyable.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/osd/opengl.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/osd/types.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/osd/patchBasisTypes.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/osd/patchBasis.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/osd/glslPatchShaderSource.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/osd/cpuGLVertexBuffer.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/osd/glLegacyGregoryPatchTable.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/osd/glPatchTable.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/osd/glVertexBuffer.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/osd/glMesh.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/osd/glXFBEvaluator.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/osd/glComputeEvaluator.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/opensubdiv/version.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libosdCPU.a
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libosdGPU.a
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libosdCPU.so.3.6.1
+-- Set non-toolchain portion of runtime path of "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libosdCPU.so.3.6.1" to "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib"
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libosdCPU.so
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libosdGPU.so.3.6.1
+-- Set non-toolchain portion of runtime path of "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libosdGPU.so.3.6.1" to "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib"
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libosdGPU.so
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/cmake/OpenSubdiv/OpenSubdivTargets.cmake
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/cmake/OpenSubdiv/OpenSubdivTargets-release.cmake
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/cmake/OpenSubdiv/OpenSubdivConfig.cmake
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/cmake/OpenSubdiv/OpenSubdivConfigVersion.cmake
+	Command being timed: "cmake --build .lab/build/usd-96c1989-gcc12-py312/osd --target install --parallel 4"
+	User time (seconds): 63.97
+	System time (seconds): 3.62
+	Percent of CPU this job got: 366%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 235156
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1045366
+	Voluntary context switches: 873
+	Involuntary context switches: 1590
+	Swaps: 0
+	File system inputs: 232
+	File system outputs: 62616
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,2 @@
+["usdrecord", "--renderer", "Storm", "--abortOnError", "--sessionLayer", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/benchmarks/domain_coding/T01/evaluation/cameras.usda", "--camera", "/Review/side", "--imageWidth", "640", "--colorCorrectionMode", "sRGB", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/reports/phase00/t01/3/combined/asset.usda", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/reports/phase00/t01/3/combined/side.png"]
+Recording time code: 0.000000

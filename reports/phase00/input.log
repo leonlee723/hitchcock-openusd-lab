@@ -1,0 +1,20 @@
++ cd .lab/t01-input
++ git init -b dc00
+已初始化空的 Git 仓库于 /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/t01-input/.git/
++ git add prompt.txt parameters.json rules.txt
++ git -c 'user.name=Hitchcock Lab Fixture' -c user.email=fixture@localhost -c commit.gpgSign=false commit -m 'Freeze DC-00 T01 public inputs v1'
+[dc00 （根提交） a6dd6c0] Freeze DC-00 T01 public inputs v1
+ 3 files changed, 4 insertions(+)
+ create mode 100644 parameters.json
+ create mode 100644 prompt.txt
+ create mode 100644 rules.txt
++ git status --short --branch
+## dc00
++ git rev-parse HEAD
+a6dd6c0666be8d275a9c4e73e81841c2a6722bcb
++ git bundle create ../t01.bundle HEAD
++ git bundle verify ../t01.bundle
+../t01.bundle 可以
+这个包中含有这个引用：
+a6dd6c0666be8d275a9c4e73e81841c2a6722bcb HEAD
+这个归档包记录一个完整历史。

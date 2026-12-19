@@ -1,0 +1,36 @@
++ uv lock --python 3.12.12
+Using CPython 3.12.12 interpreter at: /home/lile-3080/.pyenv/versions/3.12.12/bin/python3.12
+Resolved 12 packages in 1.64s
++ uv sync --locked --python 3.12.12
+Using CPython 3.12.12 interpreter at: /home/lile-3080/.pyenv/versions/3.12.12/bin/python3.12
+Creating virtual environment at: .venv
+Resolved 12 packages in 1ms
+Downloading cmake (26.5MiB)
+Downloading pyside6-essentials (90.7MiB)
+Downloading pyopengl (3.0MiB)
+ Downloaded pyopengl
+ Downloaded cmake
+ Downloaded pyside6-essentials
+Prepared 5 packages in 56.93s
+Installed 10 packages in 57ms
+ + cmake==3.31.10
+ + iniconfig==2.3.1
+ + ninja==1.13.2
+ + packaging==26.4
+ + pluggy==1.7.0
+ + pygments==2.21.0
+ + pyopengl==3.1.9
+ + pyside6-essentials==6.8.3
+ + pytest==9.2.0
+ + shiboken6==6.8.3
++ uv add 'jinja2>=3.1.6,<4'
+Resolved 14 packages in 945ms
+Prepared 1 package in 855ms
+Installed 2 packages in 3ms
+ + jinja2==3.1.6
+ + markupsafe==3.0.4
++ uv sync --locked --check
+Would use project environment at: .venv
+Resolved 14 packages in 1ms
+Checked 12 packages in 0.17ms
+Would make no changes

@@ -1,0 +1,38 @@
+{
+  "default": {
+    "structural": "PASS",
+    "render": "PASS",
+    "visual": "NOT_RUN",
+    "sha256": "f37c25e088a354d8d003d106859223a1b574dcd4f4896ee230b3f56ece505d6e"
+  },
+  "repeat": {
+    "structural": "PASS",
+    "render": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "sha256": "f37c25e088a354d8d003d106859223a1b574dcd4f4896ee230b3f56ece505d6e"
+  },
+  "wide": {
+    "structural": "PASS",
+    "render": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "sha256": "84c307918804e7c8ff4b5e8f2cd77c8f732f710bae7666cab8d966f3e9f5b00a"
+  },
+  "deep": {
+    "structural": "PASS",
+    "render": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "sha256": "806155488ef8b000e511ff8e34a4a091a120b3c600119797f046b786aa2ea4ac"
+  },
+  "high": {
+    "structural": "PASS",
+    "render": "NOT_RUN",
+    "visual": "NOT_RUN",
+    "sha256": "c0d987175d46a6e6b8e634119051b0cd8ba7aedcb15c11dce161cd908a593fcc"
+  },
+  "combined": {
+    "structural": "PASS",
+    "render": "PASS",
+    "visual": "NOT_RUN",
+    "sha256": "d1fc812d185a4d793e232c6daa2727cd4eb155e30d26a0070a9341eac28775ca"
+  }
+}

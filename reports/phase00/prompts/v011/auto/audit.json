@@ -1,0 +1,50 @@
+{
+  "version": "0.1.1",
+  "catalog_sha256": "c0a8f02dff32aec6c35207491716ef7325575acb559d5c10fa2507e9732f1726",
+  "compiler_sha256": "82c1a5c309ea4fb3d0f7dbb25e14e9508b5c1d25cebb1c487d2e6ca83691df7d",
+  "user_sha256": "bf7de2d0c705c7073af116d90167cde751449a722ded1423e75fccacd1fef4c1",
+  "system_sha256": "e66b3f210d5da735b10fd43043664d4f0b9dae9be628ba208fba42eb4b1e9515",
+  "mode": "auto",
+  "exclude": [],
+  "trace": [
+    {
+      "id": "lab",
+      "source": "AGENTS.md §2, ASSET_AUTHORING.md §1",
+      "reason": "base",
+      "terms": []
+    },
+    {
+      "id": "stage",
+      "source": "ARCHITECTURE.md §2–3",
+      "reason": "match",
+      "terms": [
+        "书桌"
+      ]
+    },
+    {
+      "id": "desk",
+      "source": "ASSET_AUTHORING.md §3–5；T01 复盘",
+      "reason": "match",
+      "terms": [
+        "书桌"
+      ]
+    },
+    {
+      "id": "material",
+      "source": "CURRICULUM.md Phase 04, ARCHITECTURE.md §6",
+      "reason": "match",
+      "terms": [
+        "木质"
+      ]
+    },
+    {
+      "id": "parametric",
+      "source": "ASSET_AUTHORING.md §4",
+      "reason": "match",
+      "terms": [
+        "尺寸可调"
+      ]
+    }
+  ],
+  "model_call": "NOT_RUN"
+}

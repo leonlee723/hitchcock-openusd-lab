@@ -1,0 +1,12 @@
+25b0ff1a04dbdb3fbb92eb7ee377c68c723ed8e5a453cbd57d8ed224381311bc  .lab/install/usd-96c1989-gcc12-py312/lib/libusd_usd.so
+04382adaf7130301c54ea83ec0b9f35b29d7cd97e40e57e146cd88aac82914eb  .lab/install/usd-96c1989-gcc12-py312/lib/libusd_usdGeom.so
+a607a16edf177bbb18bd6c15d64486e65bf6df31ae686af184bd8dc53be9f8b9  .lab/install/usd-96c1989-gcc12-py312/lib/libusd_hdSt.so
+aae29bb856307543b0ba4cc7057b268a18f2b4e256e6647b3db4da40cc7a9a7f  .lab/install/usd-96c1989-gcc12-py312/lib/libtbb.so.12
+79e42a120155c9dcb3fcedf3791e022ee565f93ced56e007c4161d3e98dd131c  .lab/install/usd-96c1989-gcc12-py312/lib/libosdCPU.so
+e49f552cc9bf18cf4b280932134d83d3afbb06f21691946c215170ffebe536a3  .lab/install/usd-96c1989-gcc12-py312/plugin/usd/hdStorm.so
+ccd22af899cbbf49cac855ee7181001d0940c2bcce85af13011457ef2ef65265  .lab/install/usd-96c1989-gcc12-py312/bin/usdrecord
+235b70adae2525f1aad712f351a9f4bf0b1b684004e2b3d403d4eb54f77a06b0  .lab/install/usd-96c1989-gcc12-py312/bin/usdchecker
+9acc409f7f0bdcb77ceccfa47312dbe29762a64ddf7e7259d2ba2677076991a0  .lab/install/usd-96c1989-gcc12-py312/lib/python3.12/site-packages/pxr/Usd/_usd.so
+48e9ac7114118281db2f80db7a2399217a184073e7d3e6a1a5c2326e89d167b6  .lab/install/usd-96c1989-gcc12-py312/lib/python3.12/site-packages/pxr/UsdGeom/_usdGeom.so
+08fe4a62c8a7feb0e3069891a96fbbad5557e05a8e313d2932d360c621a2f62f  .venv/bin/python
+bf6cf3d4456665f5d80c14eb79a76e0ce87b39a0883e614a161658b4ec33492c  /usr/bin/bwrap

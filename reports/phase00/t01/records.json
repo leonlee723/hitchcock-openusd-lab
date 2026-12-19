@@ -1,0 +1,233 @@
+[
+  {
+    "id": "DC-00/T01",
+    "run": 1,
+    "phase": "00",
+    "task_id": "T01",
+    "dc_group": "DC-00",
+    "status": "PARTIAL",
+    "hypothesis": "Native authoring of an editable desk",
+    "user_authorization": "Sequential empty-context DC-00 only, 3 sessions",
+    "fork_turns": "none",
+    "model_policy": "inherit same client default, no override",
+    "actual_model_id": null,
+    "reasoning_setting": null,
+    "tokens": null,
+    "time_budget_seconds": 1200,
+    "max_repairs": 3,
+    "tool_allowlist": [
+      "read task files",
+      "edit own files",
+      "execute fixed subprocess via bash",
+      "archive own outputs"
+    ],
+    "excluded": [
+      "parent history",
+      "domain references",
+      "assessment",
+      "network",
+      "other tasks"
+    ],
+    "input_commit": "a6dd6c0666be8d275a9c4e73e81841c2a6722bcb",
+    "model": null,
+    "review_model": null,
+    "prompt_path": "benchmarks/domain_coding/T01/input/prompt.txt",
+    "versions_report": "VERSIONS.md",
+    "input_hash": "f1794e7da13fa1faa17355594aa6f3ef0caa8608f8fd4f46f5fd51fe55a9359a",
+    "output_hash": "f37c25e088a354d8d003d106859223a1b574dcd4f4896ee230b3f56ece505d6e",
+    "validation_version": "40bdbf225d6388eb2bd7e0aa1886ecf6e8c0838f05e9dcc7b2c3e9329ff7b3b5",
+    "allowed_dependencies": [
+      "stdlib",
+      "pxr"
+    ],
+    "commands": [
+      "bash ../../environments/dc00-python.sh generator.py --params parameters.json --output asset.usda --seed 0"
+    ],
+    "generator_lines": 52,
+    "generator_hash": "e6f3ed991659de293e7cfe5a472b2d475cf7a1ad9690a372c44b353450756abb",
+    "first_execution": true,
+    "first_attempt_pass": null,
+    "final_pass": null,
+    "structural": "PASS",
+    "visual": "NOT_RUN",
+    "acceptance": "freeze/protocol.json",
+    "api_error_count": 0,
+    "error_codes": [],
+    "repair_count": 0,
+    "feedback_rounds": 0,
+    "human_interventions": 0,
+    "unintended_changes": 0,
+    "knowledge_pack_commit": null,
+    "skill_commit": null,
+    "external_asset_approval": false,
+    "elapsed_seconds": null,
+    "supervisor_start_to_exit_upper_seconds": 32.0,
+    "logs": [
+      "benchmarks/domain_coding/T01/DC-00/1/attempt1",
+      "reports/phase00/t01/1/validation.json"
+    ],
+    "visual_evidence": [
+      "reports/phase00/t01/1/combined/front.png",
+      "reports/phase00/t01/1/combined/perspective.png",
+      "reports/phase00/t01/1/combined/side.png",
+      "reports/phase00/t01/1/default/front.png",
+      "reports/phase00/t01/1/default/perspective.png",
+      "reports/phase00/t01/1/default/side.png"
+    ],
+    "limitations": "Outer tools not physically restricted. Model and exact dispatch time unavailable."
+  },
+  {
+    "id": "DC-00/T01",
+    "run": 2,
+    "phase": "00",
+    "task_id": "T01",
+    "dc_group": "DC-00",
+    "status": "PARTIAL",
+    "hypothesis": "Native authoring of an editable desk",
+    "user_authorization": "Sequential empty-context DC-00 only, 3 sessions",
+    "fork_turns": "none",
+    "model_policy": "inherit same client default, no override",
+    "actual_model_id": null,
+    "reasoning_setting": null,
+    "tokens": null,
+    "time_budget_seconds": 1200,
+    "max_repairs": 3,
+    "tool_allowlist": [
+      "read task files",
+      "edit own files",
+      "execute fixed subprocess via bash",
+      "archive own outputs"
+    ],
+    "excluded": [
+      "parent history",
+      "domain references",
+      "assessment",
+      "network",
+      "other tasks"
+    ],
+    "input_commit": "a6dd6c0666be8d275a9c4e73e81841c2a6722bcb",
+    "model": null,
+    "review_model": null,
+    "prompt_path": "benchmarks/domain_coding/T01/input/prompt.txt",
+    "versions_report": "VERSIONS.md",
+    "input_hash": "f1794e7da13fa1faa17355594aa6f3ef0caa8608f8fd4f46f5fd51fe55a9359a",
+    "output_hash": "5b0987b5d0be8fe2bb3de037ef951fa359496c77afdee49294378409138ef924",
+    "validation_version": "40bdbf225d6388eb2bd7e0aa1886ecf6e8c0838f05e9dcc7b2c3e9329ff7b3b5",
+    "allowed_dependencies": [
+      "stdlib",
+      "pxr"
+    ],
+    "commands": [
+      "bash ../../environments/dc00-python.sh"
+    ],
+    "generator_lines": 63,
+    "generator_hash": "6b196be4c56723d50727e3fbc82bdef8f4ca33b932c020de934563fcf0494f49",
+    "first_execution": true,
+    "first_attempt_pass": null,
+    "final_pass": null,
+    "structural": "PASS",
+    "visual": "NOT_RUN",
+    "acceptance": "freeze/protocol.json",
+    "api_error_count": 0,
+    "error_codes": [],
+    "repair_count": 0,
+    "feedback_rounds": 0,
+    "human_interventions": 0,
+    "unintended_changes": 0,
+    "knowledge_pack_commit": null,
+    "skill_commit": null,
+    "external_asset_approval": false,
+    "elapsed_seconds": null,
+    "supervisor_start_to_exit_upper_seconds": 32.0,
+    "logs": [
+      "benchmarks/domain_coding/T01/DC-00/2/attempt1",
+      "reports/phase00/t01/2/validation.json"
+    ],
+    "visual_evidence": [
+      "reports/phase00/t01/2/combined/front.png",
+      "reports/phase00/t01/2/combined/perspective.png",
+      "reports/phase00/t01/2/combined/side.png",
+      "reports/phase00/t01/2/default/front.png",
+      "reports/phase00/t01/2/default/perspective.png",
+      "reports/phase00/t01/2/default/side.png"
+    ],
+    "limitations": "Outer tools not physically restricted. Model and exact dispatch time unavailable."
+  },
+  {
+    "id": "DC-00/T01",
+    "run": 3,
+    "phase": "00",
+    "task_id": "T01",
+    "dc_group": "DC-00",
+    "status": "PARTIAL",
+    "hypothesis": "Native authoring of an editable desk",
+    "user_authorization": "Sequential empty-context DC-00 only, 3 sessions",
+    "fork_turns": "none",
+    "model_policy": "inherit same client default, no override",
+    "actual_model_id": null,
+    "reasoning_setting": null,
+    "tokens": null,
+    "time_budget_seconds": 1200,
+    "max_repairs": 3,
+    "tool_allowlist": [
+      "read task files",
+      "edit own files",
+      "execute fixed subprocess via bash",
+      "archive own outputs"
+    ],
+    "excluded": [
+      "parent history",
+      "domain references",
+      "assessment",
+      "network",
+      "other tasks"
+    ],
+    "input_commit": "a6dd6c0666be8d275a9c4e73e81841c2a6722bcb",
+    "model": null,
+    "review_model": null,
+    "prompt_path": "benchmarks/domain_coding/T01/input/prompt.txt",
+    "versions_report": "VERSIONS.md",
+    "input_hash": "f1794e7da13fa1faa17355594aa6f3ef0caa8608f8fd4f46f5fd51fe55a9359a",
+    "output_hash": "7657116a8b620778e58d0cf8f72059f49f9494dc7559896b992c2f6f35b46b73",
+    "validation_version": "40bdbf225d6388eb2bd7e0aa1886ecf6e8c0838f05e9dcc7b2c3e9329ff7b3b5",
+    "allowed_dependencies": [
+      "stdlib",
+      "pxr"
+    ],
+    "commands": [
+      "bash ../../environments/dc00-python.sh\npython generator.py --params parameters.json --output asset.usda --seed 0"
+    ],
+    "generator_lines": 59,
+    "generator_hash": "49a487169573d3379a8af9f7687467d9471da173fc984eb777ae4bb16cf848ae",
+    "first_execution": true,
+    "first_attempt_pass": null,
+    "final_pass": null,
+    "structural": "PASS",
+    "visual": "NOT_RUN",
+    "acceptance": "freeze/protocol.json",
+    "api_error_count": 0,
+    "error_codes": [],
+    "repair_count": 0,
+    "feedback_rounds": 0,
+    "human_interventions": 0,
+    "unintended_changes": 0,
+    "knowledge_pack_commit": null,
+    "skill_commit": null,
+    "external_asset_approval": false,
+    "elapsed_seconds": null,
+    "supervisor_start_to_exit_upper_seconds": 33.0,
+    "logs": [
+      "benchmarks/domain_coding/T01/DC-00/3/attempt1",
+      "reports/phase00/t01/3/validation.json"
+    ],
+    "visual_evidence": [
+      "reports/phase00/t01/3/combined/front.png",
+      "reports/phase00/t01/3/combined/perspective.png",
+      "reports/phase00/t01/3/combined/side.png",
+      "reports/phase00/t01/3/default/front.png",
+      "reports/phase00/t01/3/default/perspective.png",
+      "reports/phase00/t01/3/default/side.png"
+    ],
+    "limitations": "Outer tools not physically restricted. Model and exact dispatch time unavailable."
+  }
+]

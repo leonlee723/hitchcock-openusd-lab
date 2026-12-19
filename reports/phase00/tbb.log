@@ -1,0 +1,389 @@
+++ dirname scripts/build.sh
++ cd scripts/..
++ : /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312
++ for component in "$@"
++ case "$component" in
++ flags=(-DTBB_TEST=OFF -DTBB_STRICT=OFF -DCMAKE_INSTALL_LIBDIR=lib)
+++ basename /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312
++ build=.lab/build/usd-96c1989-gcc12-py312/tbb
++ cmake -S .lab/src/tbb -B .lab/build/usd-96c1989-gcc12-py312/tbb -G Ninja -DCMAKE_INSTALL_PREFIX=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312 -DCMAKE_BUILD_TYPE=Release -DTBB_TEST=OFF -DTBB_STRICT=OFF -DCMAKE_INSTALL_LIBDIR=lib
+CMake Deprecation Warning at CMakeLists.txt:15 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- The CXX compiler identification is GNU 12.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Checking for one of the modules 'hwloc'
+-- Looking for getcontext
+-- Looking for getcontext - found
+-- IPO enabled
+-- The C compiler identification is GNU 12.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- HWLOC target HWLOC::hwloc_1_11 doesn't exist. The tbbbind target cannot be created
+-- HWLOC target HWLOC::hwloc_2 doesn't exist. The tbbbind_2_0 target cannot be created
+-- HWLOC target HWLOC::hwloc_2_5 doesn't exist. The tbbbind_2_5 target cannot be created
+-- Configuring done (0.9s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/build/usd-96c1989-gcc12-py312/tbb
++ /usr/bin/time -v cmake --build .lab/build/usd-96c1989-gcc12-py312/tbb --target install --parallel 4
+[1/47] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/backref.cpp.o
+[2/47] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/backend.cpp.o
+[3/47] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/large_objects.cpp.o
+[4/47] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/frontend.cpp.o
+[5/47] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/__/tbb/itt_notify.cpp.o
+[6/47] Building CXX object src/tbbmalloc/CMakeFiles/tbbmalloc.dir/tbbmalloc.cpp.o
+[7/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/allocator.cpp.o
+[8/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/address_waiter.cpp.o
+[9/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/arena.cpp.o
+[10/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/concurrent_bounded_queue.cpp.o
+[11/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/arena_slot.cpp.o
+[12/47] Linking C shared library gnu_12.3_cxx11_64_release/libtbbmalloc.so.2.12
+[13/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/dynamic_link.cpp.o
+[14/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/itt_notify.cpp.o
+[15/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/exception.cpp.o
+[16/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/governor.cpp.o
+[17/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/global_control.cpp.o
+[18/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/main.cpp.o
+[19/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/market.cpp.o
+[20/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/tcm_adaptor.cpp.o
+[21/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/misc.cpp.o
+[22/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/misc_ex.cpp.o
+[23/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/observer_proxy.cpp.o
+[24/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/rml_tbb.cpp.o
+[25/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/parallel_pipeline.cpp.o
+[26/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/private_server.cpp.o
+[27/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/profiling.cpp.o
+[28/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/rtm_mutex.cpp.o
+[29/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/rtm_rw_mutex.cpp.o
+[30/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/semaphore.cpp.o
+[31/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/small_object_pool.cpp.o
+[32/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/task.cpp.o
+[33/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/task_group_context.cpp.o
+[34/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/task_dispatcher.cpp.o
+[35/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/version.cpp.o
+[36/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/thread_dispatcher.cpp.o
+[37/47] Creating library symlink gnu_12.3_cxx11_64_release/libtbbmalloc.so.2 gnu_12.3_cxx11_64_release/libtbbmalloc.so
+[38/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/thread_request_serializer.cpp.o
+[39/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/queuing_rw_mutex.cpp.o
+[40/47] Building CXX object src/tbb/CMakeFiles/tbb.dir/threading_control.cpp.o
+[41/47] Building CXX object src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/function_replacement.cpp.o
+[42/47] Building CXX object src/tbbmalloc_proxy/CMakeFiles/tbbmalloc_proxy.dir/proxy.cpp.o
+[43/47] Linking CXX shared library gnu_12.3_cxx11_64_release/libtbbmalloc_proxy.so.2.12
+[44/47] Creating library symlink gnu_12.3_cxx11_64_release/libtbbmalloc_proxy.so.2 gnu_12.3_cxx11_64_release/libtbbmalloc_proxy.so
+[45/47] Linking CXX shared library gnu_12.3_cxx11_64_release/libtbb.so.12.12
+In member function ‘store’,
+    inlined from ‘store’ at /usr/include/c++/12/atomic:104:20,
+    inlined from ‘abort_all_relaxed’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:440:53:
+/usr/include/c++/12/bits/atomic_base.h:464:25: warning: ‘__atomic_store_1’ writing 1 byte into a region of size 0 overflows the destination [-Wstringop-overflow=]
+  464 |         __atomic_store_n(&_M_i, __i, int(__m));
+      |                         ^
+In member function ‘store’,
+    inlined from ‘store’ at /usr/include/c++/12/atomic:104:20,
+    inlined from ‘abort_all_relaxed’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:440:53:
+/usr/include/c++/12/bits/atomic_base.h:464:25: warning: ‘__atomic_store_1’ writing 1 byte into a region of size 0 overflows the destination [-Wstringop-overflow=]
+  464 |         __atomic_store_n(&_M_i, __i, int(__m));
+      |                         ^
+In member function ‘store’,
+    inlined from ‘store’ at /usr/include/c++/12/atomic:104:20,
+    inlined from ‘abort_all_relaxed’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:440:53,
+    inlined from ‘abort_all’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:423:26,
+    inlined from ‘destroy’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:456:24,
+    inlined from ‘__dt_base ’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:487:16,
+    inlined from ‘deallocate_bounded_queue_rep’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_bounded_queue.cpp:45:40:
+/usr/include/c++/12/bits/atomic_base.h:464:25: warning: ‘__atomic_store_1’ writing 1 byte into a region of size 0 overflows the destination [-Wstringop-overflow=]
+  464 |         __atomic_store_n(&_M_i, __i, int(__m));
+      |                         ^
+In member function ‘store’,
+    inlined from ‘store’ at /usr/include/c++/12/atomic:104:20,
+    inlined from ‘abort_all_relaxed’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:440:53,
+    inlined from ‘abort_all’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:423:26,
+    inlined from ‘destroy’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:456:24,
+    inlined from ‘__dt_base ’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/thread_control_monitor.h:102:16,
+    inlined from ‘operator()’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/scheduler_common.h:75:16,
+    inlined from ‘__dt_base ’ at /usr/include/c++/12/bits/unique_ptr.h:396:17,
+    inlined from ‘__dt_base ’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/threading_control.h:42:7,
+    inlined from ‘operator()’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/scheduler_common.h:75:16,
+    inlined from ‘__dt_base ’ at /usr/include/c++/12/bits/unique_ptr.h:396:17,
+    inlined from ‘__dt_base ’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/threading_control.h:92:7,
+    inlined from ‘operator()’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/scheduler_common.h:75:16,
+    inlined from ‘destroy’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/threading_control.cpp:244:12,
+    inlined from ‘acknowledge_close_connection’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/thread_dispatcher.cpp:203:33,
+    inlined from ‘remove_server_ref’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/private_server.cpp:172:51,
+    inlined from ‘remove_server_ref’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/private_server.cpp:170:10,
+    inlined from ‘start_shutdown’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/private_server.cpp:245:36,
+    inlined from ‘request_close_connection’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/private_server.cpp:188:46:
+/usr/include/c++/12/bits/atomic_base.h:464:25: warning: ‘__atomic_store_1’ writing 1 byte into a region of size 0 overflows the destination [-Wstringop-overflow=]
+  464 |         __atomic_store_n(&_M_i, __i, int(__m));
+      |                         ^
+In member function ‘store’,
+    inlined from ‘store’ at /usr/include/c++/12/atomic:104:20,
+    inlined from ‘abort_all_relaxed’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:440:53,
+    inlined from ‘abort_all’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:423:26,
+    inlined from ‘destroy’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:456:24,
+    inlined from ‘__dt_base ’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/thread_control_monitor.h:102:16,
+    inlined from ‘operator()’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/scheduler_common.h:75:16,
+    inlined from ‘reset’ at /usr/include/c++/12/bits/unique_ptr.h:203:16,
+    inlined from ‘operator=’ at /usr/include/c++/12/bits/unique_ptr.h:183:7,
+    inlined from ‘operator=’ at /usr/include/c++/12/bits/unique_ptr.h:235:24,
+    inlined from ‘operator=’ at /usr/include/c++/12/bits/unique_ptr.h:406:19,
+    inlined from ‘__ct ’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/threading_control.cpp:102:84,
+    inlined from ‘make_cache_aligned_unique’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/scheduler_common.h:85:40,
+    inlined from ‘operator()’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/threading_control.cpp:220:86,
+    inlined from ‘on_exception’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/../../include/oneapi/tbb/detail/_template_helpers.h:223:13,
+    inlined from ‘create_threading_control’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/threading_control.cpp:231:20,
+    inlined from ‘register_public_reference’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/threading_control.cpp:295:43:
+/usr/include/c++/12/bits/atomic_base.h:464:25: warning: ‘__atomic_store_1’ writing 1 byte into a region of size 0 overflows the destination [-Wstringop-overflow=]
+  464 |         __atomic_store_n(&_M_i, __i, int(__m));
+      |                         ^
+In member function ‘store’,
+    inlined from ‘store’ at /usr/include/c++/12/atomic:104:20,
+    inlined from ‘abort_all_relaxed’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:440:53,
+    inlined from ‘abort_all’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:423:26,
+    inlined from ‘destroy’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:456:24,
+    inlined from ‘__dt_base ’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/thread_control_monitor.h:102:16,
+    inlined from ‘operator()’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/scheduler_common.h:75:16,
+    inlined from ‘__dt_base ’ at /usr/include/c++/12/bits/unique_ptr.h:396:17,
+    inlined from ‘__dt_base ’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/threading_control.h:42:7,
+    inlined from ‘operator()’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/scheduler_common.h:75:16,
+    inlined from ‘__dt_base ’ at /usr/include/c++/12/bits/unique_ptr.h:396:17,
+    inlined from ‘__dt_base ’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/threading_control.h:92:7,
+    inlined from ‘operator()’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/scheduler_common.h:75:16,
+    inlined from ‘destroy’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/threading_control.cpp:244:12,
+    inlined from ‘acknowledge_close_connection’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/thread_dispatcher.cpp:203:33:
+/usr/include/c++/12/bits/atomic_base.h:464:25: warning: ‘__atomic_store_1’ writing 1 byte into a region of size 0 overflows the destination [-Wstringop-overflow=]
+  464 |         __atomic_store_n(&_M_i, __i, int(__m));
+      |                         ^
+In member function ‘store’,
+    inlined from ‘store’ at /usr/include/c++/12/atomic:104:20,
+    inlined from ‘notify_one_relaxed’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:300:53,
+    inlined from ‘notify_one_relaxed’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:280:10,
+    inlined from ‘notify_one’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:276:27,
+    inlined from ‘__dt_base ’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/arena.cpp:675:53:
+/usr/include/c++/12/bits/atomic_base.h:464:25: warning: ‘__atomic_store_1’ writing 1 byte into a region of size 0 overflows the destination [-Wstringop-overflow=]
+  464 |         __atomic_store_n(&_M_i, __i, int(__m));
+      |                         ^
+In member function ‘store’,
+    inlined from ‘store’ at /usr/include/c++/12/atomic:104:20,
+    inlined from ‘abort_all_relaxed’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:440:53,
+    inlined from ‘abort_all’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:423:26,
+    inlined from ‘destroy’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:456:24,
+    inlined from ‘clear_address_waiter_table’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/address_waiter.cpp:60:40,
+    inlined from ‘release_resources’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/governor.cpp:84:31,
+    inlined from ‘_ZN3tbb6detail2r114__TBB_InitOnce10remove_refEv.part.0’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/main.cpp:105:36:
+/usr/include/c++/12/bits/atomic_base.h:464:25: warning: ‘__atomic_store_1’ writing 1 byte into a region of size 0 overflows the destination [-Wstringop-overflow=]
+  464 |         __atomic_store_n(&_M_i, __i, int(__m));
+      |                         ^
+In member function ‘store’,
+    inlined from ‘store’ at /usr/include/c++/12/atomic:104:20,
+    inlined from ‘notify_one_relaxed’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:300:53,
+    inlined from ‘notify_one_relaxed’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:280:10,
+    inlined from ‘notify_one’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/concurrent_monitor.h:276:27,
+    inlined from ‘execute’ at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/tbb/src/tbb/arena.cpp:777:47:
+/usr/include/c++/12/bits/atomic_base.h:464:25: warning: ‘__atomic_store_1’ writing 1 byte into a region of size 0 overflows the destination [-Wstringop-overflow=]
+  464 |         __atomic_store_n(&_M_i, __i, int(__m));
+      |                         ^
+[46/47] Creating library symlink gnu_12.3_cxx11_64_release/libtbb.so.12 gnu_12.3_cxx11_64_release/libtbb.so
+[46/47] Install the project...
+-- Install configuration: "Release"
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/version.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/task_arena.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_pipeline_filters_deduction.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_concurrent_unordered_base.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_flow_graph_trace_impl.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_mutex_common.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_utils.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_config.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_export.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_containers_helpers.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_flow_graph_indexer_impl.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_flow_graph_cache_impl.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_flow_graph_node_set_impl.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_attach.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_machine.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_node_handle.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_string_resource.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_concurrent_queue_base.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_aggregator.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_flow_graph_impl.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_aligned_space.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_intrusive_list_node.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_flow_graph_join_impl.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_namespace_injection.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_flow_graph_body_impl.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_task.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_pipeline_filters.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_hash_compare.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_task_handle.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_concurrent_skip_list.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_allocator_traits.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_scoped_lock.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_flow_graph_item_buffer_impl.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_rtm_mutex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_flow_graph_tagged_buffer_impl.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_flow_graph_node_impl.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_waitable_atomic.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_flow_graph_nodes_deduction.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_rtm_rw_mutex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_exception.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_small_object_pool.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_range_common.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_flow_graph_types_impl.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_segment_table.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_assert.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/detail/_template_helpers.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/flow_graph.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/parallel_for_each.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/parallel_scan.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/parallel_reduce.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/tick_count.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/concurrent_unordered_map.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/task_group.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/task.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/collaborative_call_once.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/null_rw_mutex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/blocked_range2d.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/task_scheduler_observer.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/parallel_pipeline.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/rw_mutex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/info.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/tbb_allocator.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/concurrent_priority_queue.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/spin_mutex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/null_mutex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/concurrent_unordered_set.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/parallel_sort.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/parallel_for.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/blocked_range.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/concurrent_lru_cache.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/queuing_mutex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/queuing_rw_mutex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/global_control.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/profiling.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/parallel_invoke.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/concurrent_map.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/enumerable_thread_specific.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/scalable_allocator.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/tbbmalloc_proxy.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/flow_graph_abstractions.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/cache_aligned_allocator.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/partitioner.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/combinable.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/memory_pool.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/concurrent_vector.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/blocked_rangeNd.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/spin_rw_mutex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/mutex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/concurrent_hash_map.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/concurrent_set.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/blocked_range3d.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb/concurrent_queue.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/oneapi/tbb.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/version.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/task_arena.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/flow_graph.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/parallel_for_each.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/parallel_scan.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/parallel_reduce.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/tick_count.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/concurrent_unordered_map.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/task_group.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/task.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/collaborative_call_once.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/null_rw_mutex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/blocked_range2d.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/task_scheduler_observer.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/parallel_pipeline.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/rw_mutex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/info.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/tbb_allocator.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/concurrent_priority_queue.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/spin_mutex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/null_mutex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/concurrent_unordered_set.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/parallel_sort.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/parallel_for.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/blocked_range.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/concurrent_lru_cache.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/queuing_mutex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/tbb.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/queuing_rw_mutex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/global_control.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/profiling.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/parallel_invoke.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/concurrent_map.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/enumerable_thread_specific.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/scalable_allocator.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/tbbmalloc_proxy.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/flow_graph_abstractions.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/cache_aligned_allocator.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/partitioner.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/combinable.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/memory_pool.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/concurrent_vector.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/blocked_rangeNd.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/spin_rw_mutex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/mutex.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/concurrent_hash_map.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/concurrent_set.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/blocked_range3d.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/include/tbb/concurrent_queue.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/cmake/TBB/TBBTargets.cmake
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/cmake/TBB/TBBTargets-release.cmake
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/cmake/TBB/TBBConfig.cmake
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/cmake/TBB/TBBConfigVersion.cmake
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/share/doc/TBB/README.md
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libtbb.so.12.12
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libtbb.so.12
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libtbb.so
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/pkgconfig/tbb.pc
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libtbbmalloc.so.2.12
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libtbbmalloc.so.2
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libtbbmalloc.so
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libtbbmalloc_proxy.so.2.12
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libtbbmalloc_proxy.so.2
+-- Set non-toolchain portion of runtime path of "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libtbbmalloc_proxy.so.2.12" to ""
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libtbbmalloc_proxy.so
+	Command being timed: "cmake --build .lab/build/usd-96c1989-gcc12-py312/tbb --target install --parallel 4"
+	User time (seconds): 61.78
+	System time (seconds): 5.24
+	Percent of CPU this job got: 392%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.09
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 225760
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1753730
+	Voluntary context switches: 878
+	Involuntary context switches: 2301
+	Swaps: 0
+	File system inputs: 1320
+	File system outputs: 51728
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

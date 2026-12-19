@@ -1,0 +1,17 @@
++ bash environments/core.sh ctest --test-dir .lab/build/usd-96c1989-gcc12-py312/usd --output-on-failure -R '^testUsdGeom(Metrics|Mesh|Camera|Imageable)$|^testUsdStage$'
+Internal ctest changing into directory: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/build/usd-96c1989-gcc12-py312/usd
+Test project /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/build/usd-96c1989-gcc12-py312/usd
+    Start 595: testUsdStage
+1/5 Test #595: testUsdStage .....................   Passed    0.24 sec
+    Start 657: testUsdGeomCamera
+2/5 Test #657: testUsdGeomCamera ................   Passed    0.23 sec
+    Start 662: testUsdGeomMesh
+3/5 Test #662: testUsdGeomMesh ..................   Passed    0.23 sec
+    Start 664: testUsdGeomMetrics
+4/5 Test #664: testUsdGeomMetrics ...............   Passed    0.22 sec
+    Start 679: testUsdGeomImageable
+5/5 Test #679: testUsdGeomImageable .............   Passed    0.22 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Total Test time (real) =   1.19 sec

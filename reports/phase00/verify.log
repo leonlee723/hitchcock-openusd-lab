@@ -1,0 +1,36 @@
+benchmarks/domain_coding/T01/input/parameters.json: 成功
+benchmarks/domain_coding/T01/input/prompt.txt: 成功
+benchmarks/domain_coding/T01/input/rules.txt: 成功
+benchmarks/domain_coding/T01/evaluation/geometry.py: 成功
+benchmarks/domain_coding/T01/evaluation/validate.py: 成功
+benchmarks/domain_coding/T01/evaluation/cameras.usda: 成功
+benchmarks/domain_coding/T01/freeze/protocol.json: 成功
+benchmarks/domain_coding/T01/freeze/runtime.sha256: 成功
+benchmarks/domain_coding/T01/freeze/input.bundle: 成功
+benchmarks/domain_coding/T01/freeze/README.md: 成功
+environments/core.sh: 成功
+environments/dc00-python.sh: 成功
+environments/sources.sha256: 成功
+uv.lock: 成功
+pyproject.toml: 成功
+scripts/build.sh: 成功
+scripts/check-storm.sh: 成功
+tests/test_assessment.py: 成功
+tests/test_dc00_environment.py: 成功
+tests/test_environment.py: 成功
+tests/test_geometry.py: 成功
+.lab/install/usd-96c1989-gcc12-py312/lib/libusd_usd.so: 成功
+.lab/install/usd-96c1989-gcc12-py312/lib/libusd_usdGeom.so: 成功
+.lab/install/usd-96c1989-gcc12-py312/lib/libusd_hdSt.so: 成功
+.lab/install/usd-96c1989-gcc12-py312/lib/libtbb.so.12: 成功
+.lab/install/usd-96c1989-gcc12-py312/lib/libosdCPU.so: 成功
+.lab/install/usd-96c1989-gcc12-py312/plugin/usd/hdStorm.so: 成功
+.lab/install/usd-96c1989-gcc12-py312/bin/usdrecord: 成功
+.lab/install/usd-96c1989-gcc12-py312/bin/usdchecker: 成功
+.lab/install/usd-96c1989-gcc12-py312/lib/python3.12/site-packages/pxr/Usd/_usd.so: 成功
+.lab/install/usd-96c1989-gcc12-py312/lib/python3.12/site-packages/pxr/UsdGeom/_usdGeom.so: 成功
+.venv/bin/python: 成功
+/usr/bin/bwrap: 成功
+a6dd6c0666be8d275a9c4e73e81841c2a6722bcb
+a6dd6c0666be8d275a9c4e73e81841c2a6722bcb
+a6dd6c0666be8d275a9c4e73e81841c2a6722bcb

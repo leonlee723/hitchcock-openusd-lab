@@ -1,0 +1,129 @@
++ export LC_ALL=C
++ LC_ALL=C
++ date -Is
+2026-12-17T01:58:14+08:00
++ for p in PixarAnimationStudios/OpenUSD/commits/v26.11.1 blender/cycles/commits/main NVIDIA-Omniverse/ovrtx/releases/latest NVIDIA-Omniverse/ovstage/releases/latest
++ curl --max-time 10 -fsSL https://api.github.com/repos/PixarAnimationStudios/OpenUSD/commits/v26.11.1
++ python3 -Bc 'import json,sys;x=json.load(sys.stdin);print(x.get("sha"),x.get("tag_name"),x.get("published_at") or x["commit"]["committer"]["date"])'
+96c1989167d2aaab5bd34627f32a321a6b79866b None 2026-10-21T23:33:12Z
++ for p in PixarAnimationStudios/OpenUSD/commits/v26.11.1 blender/cycles/commits/main NVIDIA-Omniverse/ovrtx/releases/latest NVIDIA-Omniverse/ovstage/releases/latest
++ curl --max-time 10 -fsSL https://api.github.com/repos/blender/cycles/commits/main
++ python3 -Bc 'import json,sys;x=json.load(sys.stdin);print(x.get("sha"),x.get("tag_name"),x.get("published_at") or x["commit"]["committer"]["date"])'
+21981b16bd43ffe5012c689155d9c470d7ab811c None 2026-12-08T16:40:44Z
++ for p in PixarAnimationStudios/OpenUSD/commits/v26.11.1 blender/cycles/commits/main NVIDIA-Omniverse/ovrtx/releases/latest NVIDIA-Omniverse/ovstage/releases/latest
++ curl --max-time 10 -fsSL https://api.github.com/repos/NVIDIA-Omniverse/ovrtx/releases/latest
++ python3 -Bc 'import json,sys;x=json.load(sys.stdin);print(x.get("sha"),x.get("tag_name"),x.get("published_at") or x["commit"]["committer"]["date"])'
+curl: (22) The requested URL returned error: 404
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/home/lile-3080/.pyenv/versions/3.12.12/lib/python3.12/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/home/lile-3080/.pyenv/versions/3.12.12/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lile-3080/.pyenv/versions/3.12.12/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lile-3080/.pyenv/versions/3.12.12/lib/python3.12/json/decoder.py", line 356, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
++ for p in PixarAnimationStudios/OpenUSD/commits/v26.11.1 blender/cycles/commits/main NVIDIA-Omniverse/ovrtx/releases/latest NVIDIA-Omniverse/ovstage/releases/latest
++ curl --max-time 10 -fsSL https://api.github.com/repos/NVIDIA-Omniverse/ovstage/releases/latest
++ python3 -Bc 'import json,sys;x=json.load(sys.stdin);print(x.get("sha"),x.get("tag_name"),x.get("published_at") or x["commit"]["committer"]["date"])'
+curl: (22) The requested URL returned error: 404
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/home/lile-3080/.pyenv/versions/3.12.12/lib/python3.12/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/home/lile-3080/.pyenv/versions/3.12.12/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lile-3080/.pyenv/versions/3.12.12/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lile-3080/.pyenv/versions/3.12.12/lib/python3.12/json/decoder.py", line 356, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
++ for p in ovrtx ovstage
++ curl --max-time 10 -fsSL https://pypi.org/pypi/ovrtx/json
++ python3 -Bc 'import json,sys;x=json.load(sys.stdin);print(x["info"]["version"],x["info"]["requires_python"],x["info"]["requires_dist"],[(u["filename"],u["upload_time"]) for u in x["urls"] if "x86_64" in u["filename"] or u["filename"].endswith("tar.gz")][:4])'
+0.7.0.1794596436 >=3.10 None [('ovrtx-0.7.0.1794596436.tar.gz', '2026-11-14T02:40:41')]
++ for p in ovrtx ovstage
++ curl --max-time 10 -fsSL https://pypi.org/pypi/ovstage/json
++ python3 -Bc 'import json,sys;x=json.load(sys.stdin);print(x["info"]["version"],x["info"]["requires_python"],x["info"]["requires_dist"],[(u["filename"],u["upload_time"]) for u in x["urls"] if "x86_64" in u["filename"] or u["filename"].endswith("tar.gz")][:4])'
+0.4.0.1794520352 >=3.10 None [('ovstage-0.4.0.1794520352-py3-none-manylinux_2_35_x86_64.whl', '2026-11-13T07:22:03')]
++ date -Is
+2026-12-17T01:58:18+08:00
++ export LC_ALL=C
++ LC_ALL=C
++ date -Is
+2026-12-17T01:58:30+08:00
++ for p in ovrtx ovstage
++ curl -fsSL --max-time 12 'https://api.github.com/repos/NVIDIA-Omniverse/ovrtx/releases?per_page=2'
++ python3 -Bc 'import sys,json;print([(v["tag_name"],v["prerelease"],v["published_at"]) for v in json.load(sys.stdin)])'
+[('v0.7.0', True, '2026-11-14T03:02:52Z'), ('v0.6.0', True, '2026-10-15T06:23:22Z')]
++ for p in ovrtx ovstage
++ curl -fsSL --max-time 12 'https://api.github.com/repos/NVIDIA-Omniverse/ovstage/releases?per_page=2'
++ python3 -Bc 'import sys,json;print([(v["tag_name"],v["prerelease"],v["published_at"]) for v in json.load(sys.stdin)])'
+[('v0.4.0', True, '2026-11-13T07:54:34Z'), ('v0.3.0', True, '2026-10-15T05:23:49Z')]
++ for p in PixarAnimationStudios/OpenUSD/96c1989167d2aaab5bd34627f32a321a6b79866b/{CMakeLists.txt,cmake/defaults/Options.cmake} blender/cycles/21981b16bd43ffe5012c689155d9c470d7ab811c/{BUILDING.md,CMakeLists.txt} NVIDIA-Omniverse/ovrtx/main/README.md
++ curl -fsSL --max-time 12 https://raw.githubusercontent.com/PixarAnimationStudios/OpenUSD/96c1989167d2aaab5bd34627f32a321a6b79866b/CMakeLists.txt
++ grep -Ei 'cmake_minimum_required|PXR_BUILD_(EXEC|USD_IMAGING|IMAGING|USDVIEW)|PXR_ENABLE_PYTHON_SUPPORT|USD version|WITH_CYCLES_HYDRA|driver version|linux.*[0-9]{3}\.|glibc|ovstage.*0\.4|Ubuntu|WITH_HYDRA'
+cmake_minimum_required(VERSION 3.27)
++ for p in PixarAnimationStudios/OpenUSD/96c1989167d2aaab5bd34627f32a321a6b79866b/{CMakeLists.txt,cmake/defaults/Options.cmake} blender/cycles/21981b16bd43ffe5012c689155d9c470d7ab811c/{BUILDING.md,CMakeLists.txt} NVIDIA-Omniverse/ovrtx/main/README.md
++ curl -fsSL --max-time 12 https://raw.githubusercontent.com/PixarAnimationStudios/OpenUSD/96c1989167d2aaab5bd34627f32a321a6b79866b/cmake/defaults/Options.cmake
++ grep -Ei 'cmake_minimum_required|PXR_BUILD_(EXEC|USD_IMAGING|IMAGING|USDVIEW)|PXR_ENABLE_PYTHON_SUPPORT|USD version|WITH_CYCLES_HYDRA|driver version|linux.*[0-9]{3}\.|glibc|ovstage.*0\.4|Ubuntu|WITH_HYDRA'
+option(PXR_BUILD_IMAGING "Build imaging components" ON)
+option(PXR_BUILD_USD_IMAGING "Build USD imaging components" ON)
+option(PXR_BUILD_EXEC "Build the Exec libraries" ON)
+option(PXR_BUILD_USDVIEW "Build usdview" ON)
+option(PXR_ENABLE_PYTHON_SUPPORT "Enable Python based components for USD" ON)
+if (${PXR_BUILD_USD_IMAGING} AND NOT ${PXR_BUILD_IMAGING})
+        "Setting PXR_BUILD_USD_IMAGING=OFF because PXR_BUILD_IMAGING=OFF")
+    set(PXR_BUILD_USD_IMAGING "OFF" CACHE BOOL "" FORCE)
+if (${PXR_BUILD_USDVIEW})
+    if (NOT ${PXR_BUILD_USD_IMAGING})
+            "Setting PXR_BUILD_USDVIEW=OFF because "
+            "PXR_BUILD_USD_IMAGING=OFF")
+        set(PXR_BUILD_USDVIEW "OFF" CACHE BOOL "" FORCE)
+    elseif (NOT ${PXR_ENABLE_PYTHON_SUPPORT})
+            "Setting PXR_BUILD_USDVIEW=OFF because "
+            "PXR_ENABLE_PYTHON_SUPPORT=OFF")
+        set(PXR_BUILD_USDVIEW "OFF" CACHE BOOL "" FORCE)
+            "Setting PXR_BUILD_USDVIEW=OFF because "
+        set(PXR_BUILD_USDVIEW "OFF" CACHE BOOL "" FORCE)
+    if (NOT ${PXR_BUILD_IMAGING})
+            "Setting PXR_BUILD_EMBREE_PLUGIN=OFF because PXR_BUILD_IMAGING=OFF")
+    if (NOT ${PXR_BUILD_IMAGING})
+            "Setting PXR_BUILD_PRMAN_PLUGIN=OFF because PXR_BUILD_IMAGING=OFF")
+# Make sure PXR_BUILD_DOCUMENTATION and PXR_ENABLE_PYTHON_SUPPORT are enabled 
+    elseif (NOT ${PXR_ENABLE_PYTHON_SUPPORT})
+            "PXR_ENABLE_PYTHON_SUPPORT=OFF")
+    if (${PXR_BUILD_EXEC})
+        MESSAGE(STATUS "Setting PXR_BUILD_EXEC=OFF because it is not supported "
+        set(PXR_BUILD_EXEC "OFF")
+    if(PXR_ENABLE_PYTHON_SUPPORT)
+        MESSAGE(STATUS "Setting PXR_ENABLE_PYTHON_SUPPORT=OFF because PXR_BUILD_APPLE_FRAMEWORK is enabled.")
+    set(PXR_ENABLE_PYTHON_SUPPORT OFF)
++ for p in PixarAnimationStudios/OpenUSD/96c1989167d2aaab5bd34627f32a321a6b79866b/{CMakeLists.txt,cmake/defaults/Options.cmake} blender/cycles/21981b16bd43ffe5012c689155d9c470d7ab811c/{BUILDING.md,CMakeLists.txt} NVIDIA-Omniverse/ovrtx/main/README.md
++ curl -fsSL --max-time 12 https://raw.githubusercontent.com/blender/cycles/21981b16bd43ffe5012c689155d9c470d7ab811c/BUILDING.md
++ grep -Ei 'cmake_minimum_required|PXR_BUILD_(EXEC|USD_IMAGING|IMAGING|USDVIEW)|PXR_ENABLE_PYTHON_SUPPORT|USD version|WITH_CYCLES_HYDRA|driver version|linux.*[0-9]{3}\.|glibc|ovstage.*0\.4|Ubuntu|WITH_HYDRA'
+This will make the render delegate work with usdview and other applications built using the USD repository. USD version 25.11 or newer is required.
++ for p in PixarAnimationStudios/OpenUSD/96c1989167d2aaab5bd34627f32a321a6b79866b/{CMakeLists.txt,cmake/defaults/Options.cmake} blender/cycles/21981b16bd43ffe5012c689155d9c470d7ab811c/{BUILDING.md,CMakeLists.txt} NVIDIA-Omniverse/ovrtx/main/README.md
++ curl -fsSL --max-time 12 https://raw.githubusercontent.com/blender/cycles/21981b16bd43ffe5012c689155d9c470d7ab811c/CMakeLists.txt
++ grep -Ei 'cmake_minimum_required|PXR_BUILD_(EXEC|USD_IMAGING|IMAGING|USDVIEW)|PXR_ENABLE_PYTHON_SUPPORT|USD version|WITH_CYCLES_HYDRA|driver version|linux.*[0-9]{3}\.|glibc|ovstage.*0\.4|Ubuntu|WITH_HYDRA'
+cmake_minimum_required(VERSION 3.10)
+option(WITH_CYCLES_HYDRA_RENDER_DELEGATE "Build Cycles Hydra render delegate" ON)
++ for p in PixarAnimationStudios/OpenUSD/96c1989167d2aaab5bd34627f32a321a6b79866b/{CMakeLists.txt,cmake/defaults/Options.cmake} blender/cycles/21981b16bd43ffe5012c689155d9c470d7ab811c/{BUILDING.md,CMakeLists.txt} NVIDIA-Omniverse/ovrtx/main/README.md
++ curl -fsSL --max-time 12 https://raw.githubusercontent.com/NVIDIA-Omniverse/ovrtx/main/README.md
++ grep -Ei 'cmake_minimum_required|PXR_BUILD_(EXEC|USD_IMAGING|IMAGING|USDVIEW)|PXR_ENABLE_PYTHON_SUPPORT|USD version|WITH_CYCLES_HYDRA|driver version|linux.*[0-9]{3}\.|glibc|ovstage.*0\.4|Ubuntu|WITH_HYDRA'
+1. ovrtx uses the NVIDIA [ovstage](https://github.com/NVIDIA-Omniverse/ovstage) library, introduced in ovrtx 0.4, to own the runtime scene.
+    * ovstage is optional only for standalone compatibility mode. The renderer-owned scene APIs that mode uses have been deprecated since ovrtx 0.4, and scene ownership will transition entirely to ovstage in a future release.
+    * To ease the migration to ovstage, you can take advantage of the agent-friendly migration skills for ovrtx 0.3 to 0.4 [for C](skills/update-0_3-0_4-c/SKILL.md) and [for Python](skills/update-0_3-0_4-python/SKILL.md), and for [ovrtx 0.4 to 0.5](skills/update-0-4-to-0-5/SKILL.md).
+On Linux (Ubuntu):
+Supported hardware and driver versions are listed in [Hardware & Driver Requirements](https://nvidia-omniverse.github.io/ovrtx/driver_requirements.html).
+Agents should use the [Python minimal example](examples/python/minimal/README.md) as the first runtime validation unless C is specifically requested. Follow that example's README for validation steps, and use [Driver requirements](docs/driver_requirements.rst) to check supported NVIDIA driver versions.
++ date -Is
+2026-12-17T01:58:37+08:00

@@ -1,0 +1,15 @@
+#usda 1.0
+(
+    defaultPrim = "Sample"
+    metersPerUnit = 1
+    upAxis = "Y"
+    framesPerSecond = 24
+    timeCodesPerSecond = 24
+)
+def Mesh "Sample"
+{
+    point3f[] points = [(0,0,0), (1,0,0), (1,1,0), (0,1,0), (0,0,1), (1,0,1), (1,1,1), (0,1,1)]
+    int[] faceVertexCounts = [4,4,4,4,4,4]
+    int[] faceVertexIndices = [0,3,2,1, 4,5,6,7, 0,1,5,4, 3,7,6,2, 0,4,7,3, 1,2,6,5]
+    uniform token subdivisionScheme = "none"
+}

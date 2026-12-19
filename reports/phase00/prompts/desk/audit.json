@@ -1,0 +1,34 @@
+{
+  "version": "0.1.0",
+  "catalog_sha256": "4dd5205f318a6a43feb5b4e388e1e7f74fd52d0e509aad9749615b13582aa6d7",
+  "compiler_sha256": "82c1a5c309ea4fb3d0f7dbb25e14e9508b5c1d25cebb1c487d2e6ca83691df7d",
+  "user_sha256": "bf7de2d0c705c7073af116d90167cde751449a722ded1423e75fccacd1fef4c1",
+  "system_sha256": "9b06cc9c97f7ba5346a1bb3b965a33d9bf84ed1fa00014af43f3c805cbb0ad0a",
+  "mode": "auto",
+  "exclude": [],
+  "trace": [
+    {
+      "id": "lab",
+      "source": "AGENTS.md §2, ASSET_AUTHORING.md §1",
+      "reason": "base",
+      "terms": []
+    },
+    {
+      "id": "stage",
+      "source": "ARCHITECTURE.md §2–3",
+      "reason": "match",
+      "terms": [
+        "书桌"
+      ]
+    },
+    {
+      "id": "desk",
+      "source": "ASSET_AUTHORING.md §3–5；T01 复盘",
+      "reason": "match",
+      "terms": [
+        "书桌"
+      ]
+    }
+  ],
+  "model_call": "NOT_RUN"
+}

@@ -1,0 +1,508 @@
++ export LC_ALL=C
++ LC_ALL=C
++ date -Is
+2026-12-17T01:57:31+08:00
++ git status --short --branch --untracked-files=all
+## No commits yet on master
+?? AGENTS.md
+?? ARCHITECTURE.md
+?? ASSET_AUTHORING.md
+?? CODING_LAB.md
+?? CURRICULUM.md
+?? EXPERIMENTS.md
+?? README.md
+?? THIRD_PARTY.md
+?? VERSIONS.md
+?? reports/phase00/audit.log
++ git diff --stat
++ git rev-parse --verify HEAD
+fatal: Needed a single revision
++ sha256sum AGENTS.md ARCHITECTURE.md ASSET_AUTHORING.md CODING_LAB.md CURRICULUM.md EXPERIMENTS.md README.md THIRD_PARTY.md VERSIONS.md
+9e455066cb8d467f52b9e18a4c18d31356c16834ac910b191e600b4b79d0a225  AGENTS.md
+23f4d987c1ed91debaacadf831a1d86b1e0c981feb5b972598ce0b7c9c272c36  ARCHITECTURE.md
+2028768fc7f9fed4abe9fa47ae4f113ed69269ec12e3865e97a3645ef4e2970d  ASSET_AUTHORING.md
+b1dba9ef1d01b277658c3ddb3d9a4f823ec5328c12c378f6030f938c7f5791be  CODING_LAB.md
+10b139509667645a83c95125a54dd3b3dfceb5fb4c22e3dc665ed9ec1b43349f  CURRICULUM.md
+1399f03ed0d93a0fe269e668bd648739e28a66d65384fa6ea4feda2ea295e327  EXPERIMENTS.md
+fa596da2336c18d48e7d7389cb70d2cf57d3df0e77dc22a78fb1c185da278177  README.md
+1886e9754216fc13678ea33bb0a3626a13762ff0e865a389f49e68d383f7ccd7  THIRD_PARTY.md
+14375ba4d7f7f7e1ac607dc223bdabba9590172bb2d5d3b74ba0b2d27668870e  VERSIONS.md
++ cat /etc/os-release
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.5 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
++ uname -srm
+Linux 6.8.0-149-generic x86_64
++ getconf GNU_LIBC_VERSION
+glibc 2.35
++ lscpu
++ grep -E 'Architecture|CPU\(s\)|Model name|Thread|Core|Socket'
+Architecture:                            x86_64
+CPU(s):                                  16
+On-line CPU(s) list:                     0-15
+Model name:                              11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      8
+Socket(s):                               1
+NUMA node0 CPU(s):                       0-15
++ nproc
+16
++ free -h
+               total        used        free      shared  buff/cache   available
+Mem:            62Gi        19Gi       3.4Gi       5.2Gi        39Gi        37Gi
+Swap:          127Gi          0B       127Gi
++ cat /sys/fs/cgroup/cpu.max /sys/fs/cgroup/memory.max
+cat: /sys/fs/cgroup/cpu.max: No such file or directory
+cat: /sys/fs/cgroup/memory.max: No such file or directory
++ df -h . /tmp
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2       916G  585G  285G  68% /
+/dev/sda2       916G  585G  285G  68% /
++ for t in python3 python3.12 uv pytest cmake ninja gcc g++ clang gdb git ffmpeg ffprobe nvcc codex code pkg-config
++ command -v python3
+/home/lile-3080/.pyenv/shims/python3
++ python3 --version
++ head -n 2
+Python 3.12.12
++ for t in python3 python3.12 uv pytest cmake ninja gcc g++ clang gdb git ffmpeg ffprobe nvcc codex code pkg-config
++ command -v python3.12
+/home/lile-3080/.pyenv/shims/python3.12
++ python3.12 --version
++ head -n 2
+Python 3.12.12
++ for t in python3 python3.12 uv pytest cmake ninja gcc g++ clang gdb git ffmpeg ffprobe nvcc codex code pkg-config
++ command -v uv
+/home/lile-3080/.local/bin/uv
++ uv --version
++ head -n 2
+uv 0.13.15 (x86_64-unknown-linux-gnu)
++ for t in python3 python3.12 uv pytest cmake ninja gcc g++ clang gdb git ffmpeg ffprobe nvcc codex code pkg-config
++ command -v pytest
++ echo 'absent on PATH: pytest'
+absent on PATH: pytest
++ for t in python3 python3.12 uv pytest cmake ninja gcc g++ clang gdb git ffmpeg ffprobe nvcc codex code pkg-config
++ command -v cmake
+/usr/bin/cmake
++ cmake --version
++ head -n 2
+cmake version 3.22.1
+
++ for t in python3 python3.12 uv pytest cmake ninja gcc g++ clang gdb git ffmpeg ffprobe nvcc codex code pkg-config
++ command -v ninja
++ echo 'absent on PATH: ninja'
+absent on PATH: ninja
++ for t in python3 python3.12 uv pytest cmake ninja gcc g++ clang gdb git ffmpeg ffprobe nvcc codex code pkg-config
++ command -v gcc
+/usr/bin/gcc
++ gcc --version
++ head -n 2
+gcc (Ubuntu 12.3.0-1ubuntu1~22.04.5) 12.3.0
+Copyright (C) 2022 Free Software Foundation, Inc.
++ for t in python3 python3.12 uv pytest cmake ninja gcc g++ clang gdb git ffmpeg ffprobe nvcc codex code pkg-config
++ command -v g++
+/usr/bin/g++
++ g++ --version
++ head -n 2
+g++ (Ubuntu 12.3.0-1ubuntu1~22.04.5) 12.3.0
+Copyright (C) 2022 Free Software Foundation, Inc.
++ for t in python3 python3.12 uv pytest cmake ninja gcc g++ clang gdb git ffmpeg ffprobe nvcc codex code pkg-config
++ command -v clang
++ echo 'absent on PATH: clang'
+absent on PATH: clang
++ for t in python3 python3.12 uv pytest cmake ninja gcc g++ clang gdb git ffmpeg ffprobe nvcc codex code pkg-config
++ command -v gdb
+/usr/bin/gdb
++ gdb --version
++ head -n 2
+GNU gdb (Ubuntu 12.1-0ubuntu1~22.04.2) 12.1
+Copyright (C) 2022 Free Software Foundation, Inc.
++ for t in python3 python3.12 uv pytest cmake ninja gcc g++ clang gdb git ffmpeg ffprobe nvcc codex code pkg-config
++ command -v git
+/usr/bin/git
++ git --version
++ head -n 2
+git version 2.34.1
++ for t in python3 python3.12 uv pytest cmake ninja gcc g++ clang gdb git ffmpeg ffprobe nvcc codex code pkg-config
++ command -v ffmpeg
+/usr/bin/ffmpeg
++ ffmpeg --version
++ head -n 2
+ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers
+  built with gcc 11 (Ubuntu 11.2.0-19ubuntu1)
++ for t in python3 python3.12 uv pytest cmake ninja gcc g++ clang gdb git ffmpeg ffprobe nvcc codex code pkg-config
++ command -v ffprobe
+/usr/bin/ffprobe
++ ffprobe --version
++ head -n 2
+ffprobe version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2007-2021 the FFmpeg developers
+  built with gcc 11 (Ubuntu 11.2.0-19ubuntu1)
++ for t in python3 python3.12 uv pytest cmake ninja gcc g++ clang gdb git ffmpeg ffprobe nvcc codex code pkg-config
++ command -v nvcc
+/usr/local/cuda/bin/nvcc
++ nvcc --version
++ head -n 2
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
++ for t in python3 python3.12 uv pytest cmake ninja gcc g++ clang gdb git ffmpeg ffprobe nvcc codex code pkg-config
++ command -v codex
+/home/lile-3080/.nvm/versions/node/v22.19.0/bin/codex
++ codex --version
++ head -n 2
+codex-cli 0.40.0
++ for t in python3 python3.12 uv pytest cmake ninja gcc g++ clang gdb git ffmpeg ffprobe nvcc codex code pkg-config
++ command -v code
+/usr/bin/code
++ code --version
++ head -n 2
+1.136.1
+a44adf7f53e00964ab890f9f8758a334f1fc15bc
++ for t in python3 python3.12 uv pytest cmake ninja gcc g++ clang gdb git ffmpeg ffprobe nvcc codex code pkg-config
++ command -v pkg-config
+/usr/bin/pkg-config
++ pkg-config --version
++ head -n 2
+0.29.2
++ ffmpeg -version
++ head -n 2
+ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers
+built with gcc 11 (Ubuntu 11.2.0-19ubuntu1)
++ ffmpeg -hide_banner -encoders
++ grep -Ei '264|265|nvenc|aac|av1|prores'
+ V..... libaom-av1           libaom AV1 (codec av1)
+ V..... libx264              libx264 H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10 (codec h264)
+ V..... libx264rgb           libx264 H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10 RGB (codec h264)
+ V....D h264_nvenc           NVIDIA NVENC H.264 encoder (codec h264)
+ V..... h264_omx             OpenMAX IL H.264 video encoder (codec h264)
+ V..... h264_qsv             H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10 (Intel Quick Sync Video acceleration) (codec h264)
+ V..... h264_v4l2m2m         V4L2 mem2mem H.264 encoder wrapper (codec h264)
+ V....D h264_vaapi           H.264/AVC (VAAPI) (codec h264)
+ V..... nvenc                NVIDIA NVENC H.264 encoder (codec h264)
+ V..... nvenc_h264           NVIDIA NVENC H.264 encoder (codec h264)
+ V..... libx265              libx265 H.265 / HEVC (codec hevc)
+ V..... nvenc_hevc           NVIDIA NVENC hevc encoder (codec hevc)
+ V....D hevc_nvenc           NVIDIA NVENC hevc encoder (codec hevc)
+ V....D hevc_vaapi           H.265/HEVC (VAAPI) (codec hevc)
+ VF.... prores               Apple ProRes
+ VF.... prores_aw            Apple ProRes (codec prores)
+ VFS... prores_ks            Apple ProRes (iCodec Pro) (codec prores)
+ A..... aac                  AAC (Advanced Audio Coding)
+ A..... wmav1                Windows Media Audio 1
++ nvidia-smi
+Thu Dec 17 01:57:33 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.196.07             Driver Version: 580.196.07     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080 ...    Off |   00000000:01:00.0  On |                  N/A |
+| N/A   45C    P8             20W /  115W |     222MiB /  16384MiB |     55%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A            3450      G   /usr/lib/xorg/Xorg                      179MiB |
++-----------------------------------------------------------------------------------------+
++ nvidia-smi --query-gpu=name,driver_version,memory.total,memory.free,compute_cap --format=csv
+name, driver_version, memory.total [MiB], memory.free [MiB], compute_cap
+NVIDIA GeForce RTX 3080 Laptop GPU, 580.196.07, 16384 MiB, 15761 MiB, 8.6
++ lspci
++ grep -Ei 'VGA|3D controller|Display controller'
+00:02.0 VGA compatible controller: Intel Corporation TigerLake-H GT1 [UHD Graphics] (rev 01)
+01:00.0 VGA compatible controller: NVIDIA Corporation GA104M [GeForce RTX 3080 Mobile / Max-Q 8GB/16GB] (rev a1)
++ echo 'session=x11 DISPLAY=:0 WAYLAND=unset'
+session=x11 DISPLAY=:0 WAYLAND=unset
++ for t in glxinfo vulkaninfo usdcat usdview usdchecker usdrecord ovrtx ovstage cycles
++ command -v glxinfo
+/usr/bin/glxinfo
++ for t in glxinfo vulkaninfo usdcat usdview usdchecker usdrecord ovrtx ovstage cycles
++ command -v vulkaninfo
++ echo 'absent on PATH: vulkaninfo'
+absent on PATH: vulkaninfo
++ for t in glxinfo vulkaninfo usdcat usdview usdchecker usdrecord ovrtx ovstage cycles
++ command -v usdcat
++ echo 'absent on PATH: usdcat'
+absent on PATH: usdcat
++ for t in glxinfo vulkaninfo usdcat usdview usdchecker usdrecord ovrtx ovstage cycles
++ command -v usdview
++ echo 'absent on PATH: usdview'
+absent on PATH: usdview
++ for t in glxinfo vulkaninfo usdcat usdview usdchecker usdrecord ovrtx ovstage cycles
++ command -v usdchecker
++ echo 'absent on PATH: usdchecker'
+absent on PATH: usdchecker
++ for t in glxinfo vulkaninfo usdcat usdview usdchecker usdrecord ovrtx ovstage cycles
++ command -v usdrecord
++ echo 'absent on PATH: usdrecord'
+absent on PATH: usdrecord
++ for t in glxinfo vulkaninfo usdcat usdview usdchecker usdrecord ovrtx ovstage cycles
++ command -v ovrtx
++ echo 'absent on PATH: ovrtx'
+absent on PATH: ovrtx
++ for t in glxinfo vulkaninfo usdcat usdview usdchecker usdrecord ovrtx ovstage cycles
++ command -v ovstage
++ echo 'absent on PATH: ovstage'
+absent on PATH: ovstage
++ for t in glxinfo vulkaninfo usdcat usdview usdchecker usdrecord ovrtx ovstage cycles
++ command -v cycles
++ echo 'absent on PATH: cycles'
+absent on PATH: cycles
++ command -v glxinfo
+/usr/bin/glxinfo
++ glxinfo -B
+name of display: :0
+display: :0  screen: 0
+direct rendering: Yes
+Extended renderer info (GLX_MESA_query_renderer):
+    Vendor: Intel (0x8086)
+    Device: Mesa Intel(R) UHD Graphics (TGL GT1) (0x9a60)
+    Version: 23.2.1
+    Accelerated: yes
+    Video memory: 64086MB
+    Unified memory: yes
+    Preferred profile: core (0x1)
+    Max core profile version: 4.6
+    Max compat profile version: 4.6
+    Max GLES1 profile version: 1.1
+    Max GLES[23] profile version: 3.2
+OpenGL vendor string: Intel
+OpenGL renderer string: Mesa Intel(R) UHD Graphics (TGL GT1)
+OpenGL core profile version string: 4.6 (Core Profile) Mesa 23.2.1-1ubuntu3.1~22.04.4
+OpenGL core profile shading language version string: 4.60
+OpenGL core profile context flags: (none)
+OpenGL core profile profile mask: core profile
+
+OpenGL version string: 4.6 (Compatibility Profile) Mesa 23.2.1-1ubuntu3.1~22.04.4
+OpenGL shading language version string: 4.60
+OpenGL context flags: (none)
+OpenGL profile mask: compatibility profile
+
+OpenGL ES profile version string: OpenGL ES 3.2 Mesa 23.2.1-1ubuntu3.1~22.04.4
+OpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20
+
++ __NV_PRIME_RENDER_OFFLOAD=1
++ __GLX_VENDOR_LIBRARY_NAME=nvidia
++ glxinfo -B
+name of display: :0
+display: :0  screen: 0
+direct rendering: Yes
+Memory info (GL_NVX_gpu_memory_info):
+    Dedicated video memory: 16384 MB
+    Total available memory: 16384 MB
+    Currently available dedicated video memory: 15748 MB
+OpenGL vendor string: NVIDIA Corporation
+OpenGL renderer string: NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2
+OpenGL core profile version string: 4.6.0 NVIDIA 580.196.07
+OpenGL core profile shading language version string: 4.60 NVIDIA
+OpenGL core profile context flags: (none)
+OpenGL core profile profile mask: core profile
+
+OpenGL version string: 4.6.0 NVIDIA 580.196.07
+OpenGL shading language version string: 4.60 NVIDIA
+OpenGL context flags: (none)
+OpenGL profile mask: (none)
+
+OpenGL ES profile version string: OpenGL ES 3.2 NVIDIA 580.196.07
+OpenGL ES profile shading language version string: OpenGL ES GLSL ES 3.20
+
++ command -v vulkaninfo
++ for v in PATH PYTHONPATH PXR_PLUGINPATH_NAME LD_LIBRARY_PATH CUDA_HOME VIRTUAL_ENV CONDA_PREFIX
++ printf '%s=%s\n' PATH /home/lile-3080/.local/bin:/home/lile-3080/.codex/tmp/arg0-linux/codex-arg0YPCm6J:/home/lile-3080/.local/bin:/home/lile-3080/.bun/bin:/home/lile-3080/.pyenv/shims:/home/lile-3080/.pyenv/bin:/usr/local/cuda/bin:/usr/local/cuda-12.8/bin:/home/lile-3080/.local/share/pnpm:/home/lile-3080/.nvm/versions/node/v22.19.0/bin:/home/lile-3080/anaconda3/condabin:/home/lile-3080/.cargo/bin:/home/lile-3080/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/go/bin:/home/lile-3080/go/bin:/home/lile-3080/.vscode/extensions/openai.chatgpt-26.1212.42035-linux-x64/bin/linux-x86_64
+PATH=/home/lile-3080/.local/bin:/home/lile-3080/.codex/tmp/arg0-linux/codex-arg0YPCm6J:/home/lile-3080/.local/bin:/home/lile-3080/.bun/bin:/home/lile-3080/.pyenv/shims:/home/lile-3080/.pyenv/bin:/usr/local/cuda/bin:/usr/local/cuda-12.8/bin:/home/lile-3080/.local/share/pnpm:/home/lile-3080/.nvm/versions/node/v22.19.0/bin:/home/lile-3080/anaconda3/condabin:/home/lile-3080/.cargo/bin:/home/lile-3080/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/go/bin:/home/lile-3080/go/bin:/home/lile-3080/.vscode/extensions/openai.chatgpt-26.1212.42035-linux-x64/bin/linux-x86_64
++ for v in PATH PYTHONPATH PXR_PLUGINPATH_NAME LD_LIBRARY_PATH CUDA_HOME VIRTUAL_ENV CONDA_PREFIX
++ printf '%s=%s\n' PYTHONPATH unset
+PYTHONPATH=unset
++ for v in PATH PYTHONPATH PXR_PLUGINPATH_NAME LD_LIBRARY_PATH CUDA_HOME VIRTUAL_ENV CONDA_PREFIX
++ printf '%s=%s\n' PXR_PLUGINPATH_NAME unset
+PXR_PLUGINPATH_NAME=unset
++ for v in PATH PYTHONPATH PXR_PLUGINPATH_NAME LD_LIBRARY_PATH CUDA_HOME VIRTUAL_ENV CONDA_PREFIX
++ printf '%s=%s\n' LD_LIBRARY_PATH /usr/lib/x86_64-linux-gnu:
+LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu:
++ for v in PATH PYTHONPATH PXR_PLUGINPATH_NAME LD_LIBRARY_PATH CUDA_HOME VIRTUAL_ENV CONDA_PREFIX
++ printf '%s=%s\n' CUDA_HOME /usr/local/cuda-12.8
+CUDA_HOME=/usr/local/cuda-12.8
++ for v in PATH PYTHONPATH PXR_PLUGINPATH_NAME LD_LIBRARY_PATH CUDA_HOME VIRTUAL_ENV CONDA_PREFIX
++ printf '%s=%s\n' VIRTUAL_ENV unset
+VIRTUAL_ENV=unset
++ for v in PATH PYTHONPATH PXR_PLUGINPATH_NAME LD_LIBRARY_PATH CUDA_HOME VIRTUAL_ENV CONDA_PREFIX
++ printf '%s=%s\n' CONDA_PREFIX unset
+CONDA_PREFIX=unset
++ python3 -B -
+/home/lile-3080/.pyenv/versions/3.12.12/bin/python3 cpython-312-x86_64-linux-gnu
+pxr None
+ovrtx None
+ovstage None
+warp None
+usd-core no metadata
+types-usd no metadata
+ovrtx no metadata
+ovstage no metadata
+pytest no metadata
+numpy no metadata
+scipy no metadata
+trimesh no metadata
+warp-lang no metadata
+PySide6 no metadata
+PySide2 no metadata
+PyOpenGL no metadata
+MaterialX no metadata
++ dpkg-query -W '-f=${Package} ${Version} ${Status}\n' 'libtbb*' libboost-dev libgl-dev libegl-dev libx11-dev 'libvulkan*' 'python3*-dev' '*openusd*' '*opensubdiv*' '*optix*' nvidia-cuda-toolkit 'libosd*' 'libmaterialx*'
+dpkg-query: no packages found matching libboost-dev
+dpkg-query: no packages found matching *openusd*
+dpkg-query: no packages found matching *opensubdiv*
+dpkg-query: no packages found matching *optix*
+dpkg-query: no packages found matching nvidia-cuda-toolkit
+dpkg-query: no packages found matching libosd*
+dpkg-query: no packages found matching libmaterialx*
+libegl-dev 1.4.0-1 install ok installed
+libgl-dev 1.4.0-1 install ok installed
+libtbb12  unknown ok not-installed
+libtbb2 2020.3-1ubuntu3 install ok installed
+libtbbmalloc2 2021.5.0-7ubuntu2 install ok installed
+libvulkan-dev  unknown ok not-installed
+libvulkan1 1.3.204.1-2 install ok installed
+libx11-dev 2:1.7.5-1ubuntu0.4 install ok installed
+python3-dev  unknown ok not-installed
++ ldconfig -p
++ grep -Ei 'lib(usd|hdStorm|cycles|tbb|vulkan|GLX|EGL|cuda|nvoptix)'
+	libvulkan_virtio.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libvulkan_virtio.so
+	libvulkan_radeon.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libvulkan_radeon.so
+	libvulkan_lvp.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libvulkan_lvp.so
+	libvulkan_intel_hasvk.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libvulkan_intel_hasvk.so
+	libvulkan_intel.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libvulkan_intel.so
+	libvulkan.so.1 (libc6,x86-64) => /lib/x86_64-linux-gnu/libvulkan.so.1
+	libtbbmalloc_proxy.so.2 (libc6,x86-64) => /lib/x86_64-linux-gnu/libtbbmalloc_proxy.so.2
+	libtbbmalloc.so.2 (libc6,x86-64) => /lib/x86_64-linux-gnu/libtbbmalloc.so.2
+	libtbb.so.2 (libc6,x86-64) => /lib/x86_64-linux-gnu/libtbb.so.2
+	libnvoptix.so.1 (libc6,x86-64) => /lib/x86_64-linux-gnu/libnvoptix.so.1
+	libcudart.so.13 (libc6,x86-64) => /usr/local/cuda-13/targets/x86_64-linux/lib/libcudart.so.13
+	libcudart.so.12 (libc6,x86-64) => /usr/local/cuda/targets/x86_64-linux/lib/libcudart.so.12
+	libcudart.so (libc6,x86-64) => /usr/local/cuda/targets/x86_64-linux/lib/libcudart.so
+	libcudart.so (libc6,x86-64) => /usr/local/cuda-13/targets/x86_64-linux/lib/libcudart.so
+	libcudadebugger.so.1 (libc6,x86-64) => /lib/x86_64-linux-gnu/libcudadebugger.so.1
+	libcuda.so.1 (libc6,x86-64) => /lib/x86_64-linux-gnu/libcuda.so.1
+	libcuda.so.1 (libc6) => /lib/i386-linux-gnu/libcuda.so.1
+	libcuda.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libcuda.so
+	libcuda.so (libc6) => /lib/i386-linux-gnu/libcuda.so
+	libGLX_nvidia.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libGLX_nvidia.so.0
+	libGLX_nvidia.so.0 (libc6) => /lib/i386-linux-gnu/libGLX_nvidia.so.0
+	libGLX_mesa.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libGLX_mesa.so.0
+	libGLX.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libGLX.so.0
+	libGLX.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libGLX.so
+	libEGL_nvidia.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libEGL_nvidia.so.0
+	libEGL_nvidia.so.0 (libc6) => /lib/i386-linux-gnu/libEGL_nvidia.so.0
+	libEGL_mesa.so.0 (libc6,x86-64) => /lib/x86_64-linux-gnu/libEGL_mesa.so.0
+	libEGL.so.1 (libc6,x86-64) => /lib/x86_64-linux-gnu/libEGL.so.1
+	libEGL.so (libc6,x86-64) => /lib/x86_64-linux-gnu/libEGL.so
++ find /usr/local /opt -maxdepth 5 '(' -iname '*usd*' -o -iname '*cuda*' -o -iname '*optix*' -o -iname '*cycles*' ')' -print
++ head -n 50
+/usr/local/cuda-13
+/usr/local/cuda-12
+/usr/local/cuda-12.8
+/usr/local/cuda-12.8/compute-sanitizer/include/generated_cuda_gl_interop_meta.h
+/usr/local/cuda-12.8/compute-sanitizer/include/generated_cuda_vdpau_interop_meta.h
+/usr/local/cuda-12.8/compute-sanitizer/include/generated_cuda_runtime_api_meta.h
+/usr/local/cuda-12.8/compute-sanitizer/include/generated_cuda_meta.h
+/usr/local/cuda-12.8/compute-sanitizer/include/generated_cudaVDPAU_meta.h
+/usr/local/cuda-12.8/compute-sanitizer/include/generated_cudaGL_meta.h
+/usr/local/cuda-12.8/compute-sanitizer/include/generated_cuda_profiler_api_meta.h
+/usr/local/cuda-12.8/compute-sanitizer/docs/_static/Logo_and_CUDA.png
+/usr/local/cuda-12.8/nsightee_plugins/com.nvidia.cuda.repo-1.0.0-SNAPSHOT.zip
+/usr/local/cuda-12.8/extras/Debugger/include/cudacoredump.h
+/usr/local/cuda-12.8/extras/Debugger/include/cuda_stdint.h
+/usr/local/cuda-12.8/extras/Debugger/include/cudadebugger.h
+/usr/local/cuda-12.8/extras/CUPTI/samples/cuda_memory_trace
+/usr/local/cuda-12.8/extras/CUPTI/samples/cuda_graphs_trace
+/usr/local/cuda-12.8/bin/cuda-gdb-python3.11-tui
+/usr/local/cuda-12.8/bin/cudafe++
+/usr/local/cuda-12.8/bin/cuda-gdb-python3.12-tui
+/usr/local/cuda-12.8/bin/cuda-gdb-python3.10-tui
+/usr/local/cuda-12.8/bin/cuda-gdbserver
+/usr/local/cuda-12.8/bin/cuda-gdb-minimal
+/usr/local/cuda-12.8/bin/cuda-gdb-python3.8-tui
+/usr/local/cuda-12.8/bin/cuda-gdb-python3.9-tui
+/usr/local/cuda-12.8/bin/cuda-gdb
+/usr/local/cuda-12.8/tools/CUDA_Occupancy_Calculator.xls
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cuda_fp6.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cuda_fp8.hpp
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cuda_gl_interop.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cuda_pipeline_primitives.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/generated_cuda_gl_interop_meta.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cuda_bf16.hpp
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cuda_awbarrier.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cuda_pipeline.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cuda_fp16.hpp
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cudaVDPAU.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/generated_cuda_vdpau_interop_meta.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cuda_bf16.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cuda_egl_interop.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cudaProfilerTypedefs.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cuda.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/generated_cudart_removed_meta.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cuda_awbarrier_helpers.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cuda_profiler_api.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cuda_stdint.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/generated_cuda_runtime_api_meta.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cuda_awbarrier_primitives.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cudaTypedefs.h
+/usr/local/cuda-12.8/targets/x86_64-linux/include/cuda_texture_types.h
++ date -Is
+2026-12-17T01:57:34+08:00
++ export LC_ALL=C
++ LC_ALL=C
++ readlink -f /usr/local/cuda
+/usr/local/cuda-12.8
++ nvcc --version
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
++ /usr/local/cuda-13/bin/nvcc --version
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Wed_Aug_20_01:58:59_PM_PDT_2025
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
++ /usr/bin/python3 --version
+Python 3.10.12
++ python3 -B -c 'import sysconfig as s,pathlib as p;print([(str(f),f.exists()) for f in (p.Path(s.get_path("include"))/"Python.h",p.Path(s.get_config_var("LIBDIR"))/s.get_config_var("LDLIBRARY"))])'
+[('/home/lile-3080/.pyenv/versions/3.12.12/include/python3.12/Python.h', True), ('/home/lile-3080/.pyenv/versions/3.12.12/lib/libpython3.12.so', True)]
++ find /usr/local /opt /home/lile-3080/.local -maxdepth 6 '(' -name usdcat -o -name pxr -o -name optix.h -o -name 'libhdCycles*' -o -name 'libusd*' -o -name ninja ')' -print
+find: '/opt/containerd': Permission denied
++ stat -fc %T /sys/fs/cgroup
+cgroup2fs
++ grep -E 'Cpus_allowed_list|Mems_allowed_list' /proc/self/status
+Cpus_allowed_list:	0-15
+Mems_allowed_list:	0
+++ awk -F: '$1=="0"{print $3}' /proc/self/cgroup
+++ awk -F: '$1=="0"{print $3}' /proc/self/cgroup
++ for f in /sys/fs/cgroup"$(awk -F: '$1=="0"{print $3}' /proc/self/cgroup)"/{cpu.max,memory.max}
++ test -f /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-code-894716.scope/cpu.max
++ for f in /sys/fs/cgroup"$(awk -F: '$1=="0"{print $3}' /proc/self/cgroup)"/{cpu.max,memory.max}
++ test -f /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-code-894716.scope/memory.max
++ cat /sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-code-894716.scope/memory.max
+max
++ ls /usr/share/vulkan/icd.d/
+intel_hasvk_icd.x86_64.json
+intel_icd.x86_64.json
+lvp_icd.x86_64.json
+nvidia_icd.json
+radeon_icd.x86_64.json
+virtio_icd.x86_64.json
++ date -Is
+2026-12-17T01:57:43+08:00

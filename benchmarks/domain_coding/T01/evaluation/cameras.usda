@@ -1,0 +1,37 @@
+#usda 1.0
+(
+    defaultPrim = "Review"
+    upAxis = "Y"
+    metersPerUnit = 1
+    framesPerSecond = 24
+    timeCodesPerSecond = 24
+)
+def Scope "Review"
+{
+    def Camera "front"
+    {
+        float horizontalAperture = 32
+        float verticalAperture = 24
+        float focalLength = 50
+        double3 xformOp:translate = (0, 0.4, 3.6)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+    def Camera "side"
+    {
+        float horizontalAperture = 32
+        float verticalAperture = 24
+        float focalLength = 50
+        double3 xformOp:translate = (3.6, 0.4, 0)
+        float xformOp:rotateY = 90
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateY"]
+    }
+    def Camera "perspective"
+    {
+        float horizontalAperture = 32
+        float verticalAperture = 24
+        float focalLength = 50
+        double3 xformOp:translate = (2.2, 1.9, 3)
+        float3 xformOp:rotateXYZ = (-22, 36.25, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateXYZ"]
+    }
+}

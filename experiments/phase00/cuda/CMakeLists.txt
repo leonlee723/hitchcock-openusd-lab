@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.27)
+project(cuda_probe LANGUAGES CXX CUDA)
+find_package(CUDAToolkit 12.8 REQUIRED)
+if(NOT CUDAToolkit_VERSION MATCHES "^12[.]8[.]" OR
+   NOT CMAKE_CUDA_COMPILER_VERSION MATCHES "^12[.]8[.]")
+  message(FATAL_ERROR "Require CUDA 12.8")
+endif()
+message(STATUS "CUDA headers: ${CUDAToolkit_INCLUDE_DIRS}")
+add_executable(cuda_probe probe.cu)
+set_target_properties(cuda_probe PROPERTIES CUDA_RUNTIME_LIBRARY Shared)

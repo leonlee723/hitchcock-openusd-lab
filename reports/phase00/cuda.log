@@ -1,0 +1,49 @@
+++ dirname scripts/check-cuda.sh
++ cd scripts/..
++ : /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312
++ build=.lab/build/cuda128
++ nvcc --version
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
++ cmake -S experiments/phase00/cuda -B .lab/build/cuda128 -G Ninja -DCMAKE_CUDA_ARCHITECTURES=86 -DCMAKE_CUDA_COMPILER=/usr/local/cuda-12.8/bin/nvcc -DCUDAToolkit_ROOT=/usr/local/cuda-12.8
+-- The CXX compiler identification is GNU 12.3.0
+-- The CUDA compiler identification is NVIDIA 12.8.93 with host compiler GNU 12.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: /usr/local/cuda-12.8/bin/nvcc - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- Found CUDAToolkit: /usr/local/cuda-12.8/targets/x86_64-linux/include (found suitable version "12.8.93", minimum required is "12.8")
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- CUDA headers: /usr/local/cuda-12.8/targets/x86_64-linux/include
+-- Configuring done (6.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/build/cuda128
++ cmake --build .lab/build/cuda128
+[1/2] Building CUDA object CMakeFiles/cuda_probe.dir/probe.cu.o
+[2/2] Linking CUDA executable cuda_probe
++ ldd .lab/build/cuda128/cuda_probe
+	linux-vdso.so.1 (0x00007ffc221b9000)
+	libcudart.so.12 => /usr/local/cuda-12.8/lib64/libcudart.so.12 (0x00007da4a2a00000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007da4a2600000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007da4a2d90000)
+	libdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007da4a2d68000)
+	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007da4a2d63000)
+	librt.so.1 => /lib/x86_64-linux-gnu/librt.so.1 (0x00007da4a2d5c000)
+++ ldd .lab/build/cuda128/cuda_probe
+++ awk '/libcudart.so.12 /{print $3}'
++ lib=/usr/local/cuda-12.8/lib64/libcudart.so.12
+++ readlink -f /usr/local/cuda-12.8/lib64/libcudart.so.12
++ [[ /usr/local/cuda-12.8/targets/x86_64-linux/lib/libcudart.so.12.8.90 == \/\u\s\r\/\l\o\c\a\l\/\c\u\d\a\-\1\2\.\8\/* ]]
++ .lab/build/cuda128/cuda_probe
+device=NVIDIA GeForce RTX 3080 Laptop GPU headers=12080 runtime=12080 result=49

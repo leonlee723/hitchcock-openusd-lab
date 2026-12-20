@@ -26,7 +26,7 @@ flowchart TD
     INV --> SR["Service Registry"]
     INV --> RM["Runtime Manager / Runtime Registry"]
     RM --> W["OpenHands Worker"]
-    INV --> T["Transport"]
+    INV --> T["Transport · 进程内 Python / 跨进程 stdio JSON-RPC 2.0"]
     T --> W
     T --> USD["OpenUSD 执行与独立校验"]
 ```
@@ -40,6 +40,92 @@ flowchart TD
 5. OpenHands 返回程序与测试证据。Prop 通过应用提供的 USD 能力执行生成器和独立校验。可兼容时允许进程内执行，出现 ABI 或依赖冲突时切换 Worker。产物以任务相对路径和哈希关联。
 
 见[运行时](RUNTIME_MANAGEMENT.md)、[通信契约](COMMUNICATION_PROTOCOL.md)、[Agent 设计](AGENT_HARNESS.md)与[接入指南](INTEGRATION_GUIDE.md)。
+
+### 跨 Python 环境的 Agent 调用
+
+**v0.3 用 stdio + JSON-RPC 2.0 调用独立 Worker，正式跨进程接口规划为 gRPC + Protocol Buffers。** 以下是设计样例，尚未实现。RPC 边界由进程决定。即使两个环境都采用同一版本的 Python，OpenHands 仍在独立进程运行。
+
+| 调用段 | 执行位置 | 调用方式 |
+|---|---|---|
+| 测试副导演 → Prop | Core 进程 A，环境 `hitchcock-core` | Strands Tool 适配器调用进程内 Python 方法 |
+| Prop → OpenHands Adapter | 进程 A | Agent Registry 解析 `openhands`，校验权限和输入。Adapter 构造服务 `coding.openhands` 的 `run` 请求 |
+| Invocation → Worker | 进程 A → 进程 B，环境 `openhands` | Service Registry 绑定 `openhands-worker`。Runtime Manager 提供进程和通道，Transport 负责收发 |
+| Worker → OpenHands SDK | 进程 B | Worker 端 Transport 解包，服务处理器创建 SDK 会话并执行 Agent Loop。Core 无需安装或导入 OpenHands SDK |
+| Prop → USD 执行与验证 | 兼容时在 A，否则在独立 USD Worker | 使用返回的生成器和参数引用发起新的服务调用，单独记录 USD 校验结论 |
+
+#### 一次书桌任务的调用顺序
+
+```mermaid
+sequenceDiagram
+    participant P as Prop Agent（A）
+    participant I as Registry / Adapter / Invocation（A）
+    participant M as Runtime Manager（A）
+    participant T as Transport（A）
+    participant W as OpenHands Worker（B）
+    participant S as OpenHands SDK（B）
+    P->>I: 委派 desk-01 的编码任务
+    I->>M: 获取 openhands-worker
+    alt 没有可复用的就绪实例
+        M->>W: 用目标环境的解释器启动入口
+        M->>T: 绑定子进程管道
+        T->>W: initialize（版本与所需服务）
+        W-->>T: 协议版本、服务能力和进程身份
+        T-->>M: 握手通过
+    else 已有兼容的空闲实例
+        M->>M: 检查健康与环境指纹，清理上个任务上下文
+    end
+    M-->>I: 返回就绪通道句柄
+    I->>T: 调用 coding.openhands.run
+    T->>W: invoke（请求 r-17）
+    W->>S: 在 desk-01 工作目录执行编码和测试
+    loop 可有多条进度事件
+        S-->>W: 工具活动
+        W-->>T: event（r-17，序号）
+        T-->>I: 转发到任务事件流
+    end
+    S-->>W: 程序、参数和测试结果
+    W-->>T: r-17 的 result 或 error
+    T-->>I: 统一响应或错误
+    I-->>P: 校验后的产物引用或失败原因
+```
+
+启动示例为 `<openhands-env>/bin/python -m hitchcock_openhands_worker`。Manager 通过 Provider 解析目标解释器的绝对路径，传入指定工作目录和允许的环境变量。Core 保持原解释器和依赖路径。双方交换结构化值与文件引用，不传递 Python 实例、SDK 会话或 USD Stage 对象。握手失败时不下发任务。
+
+#### 当前实验的 JSON-RPC 报文
+
+假设两个本机进程已约定任务目录。下面四行依次是 Core 写入子进程 stdin 的请求、Worker 从 stdout 发出的进度和成功响应，以及同一请求的**替代失败响应**。一次调用只能返回其中一个终态。示例路径、长度和哈希为占位值。
+
+```jsonl
+{"jsonrpc":"2.0","id":"r-17","method":"invoke","params":{"protocol_version":1,"task_id":"desk-01","service_id":"coding.openhands","method":"run","input_schema":"coding.task.v1","input":{"spec":"input/desk.json","output_dir":"candidate/"},"timeout_ms":120000}}
+{"jsonrpc":"2.0","method":"event","params":{"request_id":"r-17","sequence":1,"type":"progress","payload":{"step":"testing"}}}
+{"jsonrpc":"2.0","id":"r-17","result":{"output_schema":"coding.result.v1","output":{"tests_passed":true},"artifacts":[{"task_id":"desk-01","artifact_id":"program","path":"candidate/generator.py","media_type":"text/x-python","size":1024,"sha256":"0000000000000000000000000000000000000000000000000000000000000000"}]}}
+{"jsonrpc":"2.0","id":"r-17","error":{"code":-32001,"message":"生成器测试失败","data":{"code":"TEST_FAILED","retryable":false,"details":{"exit_code":1}}}}
+```
+
+- 一行一帧，UTF-8 编码，以 LF 结束。Worker 捕获 SDK 与子命令输出，普通日志走 stderr。外层 `id` 映射统一消息的 `request_id`。同一 `task_id` 下的修复、执行和验证各用新请求 ID。
+- Core 校验任务归属、相对路径、文件长度与 SHA-256，再把产物交给 USD 执行服务。编码任务成功只说明程序已返回。资产通过还需要独立 pxr 校验。
+- 用户取消或超时后，Core 发出 `{"jsonrpc":"2.0","method":"cancel","params":{"request_id":"r-17"}}`。Worker 必须能在 SDK 执行期间读取控制消息。Core 丢弃迟到结果，宽限期后由 Manager 停止失联实例。异常 EOF 时将未完成请求标记为 Worker 退出，保留候选和诊断，不自动重放写文件操作。
+
+#### 正式方案如何替换为 gRPC
+
+拟由 Worker 提供 gRPC 服务，Core 的 GrpcTransport 持有客户端。Manager 负责进程与端点就绪检查。Agent Registry、Prop 和 OpenHands 业务适配器继续使用原有 Invocation 接口。以下仅为服务签名草案，消息字段沿用[统一消息定义](COMMUNICATION_PROTOCOL.md)。
+
+```proto
+service WorkerService {
+  rpc Initialize(Hello) returns (Capabilities);
+  rpc Invoke(InvokeRequest) returns (stream InvokeFrame);
+}
+```
+
+| 业务语义 | stdio JSON-RPC 2.0 | gRPC + Protobuf 草案 |
+|---|---|---|
+| 协商版本和能力 | initialize 请求与响应 | Initialize 一元调用 |
+| 长任务和进度 | invoke 请求与 event 通知 | Invoke 服务端流，InvokeFrame 用 oneof 区分事件、结果和领域错误 |
+| 终态 | result 或 error | 最后一帧携带结果或领域错误。连接中断等 RPC 故障由状态码映射。已收到终态时不重复结算 |
+| 超时与取消 | 本地截止时间与 cancel 通知 | 传播剩余时间为 RPC deadline，取消调用并由 Worker 通知 SDK 停止 |
+| 文件交付 | 本机任务目录中的 ArtifactRef | 同一引用契约。跨主机需要另行提供可解析的文件传输方式 |
+
+Phase 2 用测试服务验证管道与失败路径，Phase 4–5 用真实 OpenHands 验证委派和产物。Phase 6 用替代 Transport 重跑契约样例，正式 gRPC 互操作仍需另行实测。
 
 ## 2. USD 与长期制作约定
 

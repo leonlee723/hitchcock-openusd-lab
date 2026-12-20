@@ -1,0 +1,78 @@
+git version 2.34.1
+Added dir 'third_party/strands-agents'
+Added dir 'third_party/openhands-sdk'
+Added dir 'third_party/openhands-tools'
+strands-agents 129e3e8399c8fad175df18ab2a0ab24af1c3bc8d pristine
+openhands-sdk 9007c1381fdf00392a738015eded933eced93e7e pristine
+openhands-tools 655b158a033c9050d44d6d6218d7d4f67d903de8 pristine
+c6b805f622671c0b8f8696ef7565c1c2400e92e9 228c085b1053219235b348e9d19503e4de66c331 c47cc853e78db7a1fdcf5eb8cb5c5e446013e248 Add openhands-tools v1.73.1 from 4193e0421bc7cc2de24375888e46ff2985fbf751
+228c085b1053219235b348e9d19503e4de66c331 befea0d8b9c3e598de590a1592b9027c899a08db 699b919aab0ed85167cc190c281b0779a61c927d Add openhands-sdk v1.73.1 from 4193e0421bc7cc2de24375888e46ff2985fbf751
+befea0d8b9c3e598de590a1592b9027c899a08db a2c3e55fbdb2b391c4fee3fdc2ecb85f1cfffa75 7693610a86a06dbcc5ee92047839cfb2916cf573 Add strands-agents python/v1.70.0 from 28fad81faac0d841153f224f3c7b8700755ff982
+a2c3e55fbdb2b391c4fee3fdc2ecb85f1cfffa75 42acb2bf7870ded34b72eb5f50d04f74c0c69c01 Pin filtered Strands and OpenHands Git trees and add reproducible subtree tooling
+c6b805f622671c0b8f8696ef7565c1c2400e92e9
+strands-agents 129e3e8399c8fad175df18ab2a0ab24af1c3bc8d pristine
+openhands-sdk 9007c1381fdf00392a738015eded933eced93e7e pristine
+openhands-tools 655b158a033c9050d44d6d6218d7d4f67d903de8 pristine
+strands-agents 129e3e8399c8fad175df18ab2a0ab24af1c3bc8d pristine
+openhands-sdk 9007c1381fdf00392a738015eded933eced93e7e pristine
+openhands-tools 655b158a033c9050d44d6d6218d7d4f67d903de8 pristine
+c6b805f622671c0b8f8696ef7565c1c2400e92e9
+来自 https://github.com/strands-agents/harness-sdk
+ * tag               python/v1.70.0 -> FETCH_HEAD
+strands-agents 408 files 9d992aa8e3d493303427b7a85544f024b584a057 129e3e8399c8fad175df18ab2a0ab24af1c3bc8d
+来自 https://github.com/OpenHands/software-agent-sdk
+ * tag               v1.73.1    -> FETCH_HEAD
+openhands-sdk 348 files 760cf247cd65213b08b937d388b729e06f33a305 9007c1381fdf00392a738015eded933eced93e7e
+openhands-tools 126 files a249351a6aeef49f4fd29843db281c7a8762a652 655b158a033c9050d44d6d6218d7d4f67d903de8
+strands-agents 129e3e8399c8fad175df18ab2a0ab24af1c3bc8d pristine
+openhands-sdk 9007c1381fdf00392a738015eded933eced93e7e pristine
+openhands-tools 655b158a033c9050d44d6d6218d7d4f67d903de8 pristine
+PASS tag check, clean-tree guard, pair import and fresh clone split reconstruction
+PASS non-overlapping changes merged, both packages updated, repeat sync idempotent
+PASS rollback both packages while keeping local edit
+PASS same-line conflict, abort, manual resolution, resume and upstream unchanged
+.
+1 passed in 1.99s
+P3-05 migration comparison, original vs first Git checkout build
+2,3c2,3
+< 6f0a2470d1092304af6d66ac5ef3012f18d6de381128dc8b28809633823b8e68  openhands_sdk-1.73.1-py3-none-any.whl
+< 339148ad32342a0272ade429de38d8de09bd1d686b0ae8422075fc20895f2019  openhands_tools-1.73.1-py3-none-any.whl
+---
+> 46a4224000842af4bcaaffcfbb12f3d2423fc53cf57a17b4c643594bb0cff597  openhands_sdk-1.73.1-py3-none-any.whl
+> 1a264a4905123a81ec5199baa6d1c9a5dd92e6c001d8e74d75f63a58a69d1b69  openhands_tools-1.73.1-py3-none-any.whl
+Rebuild with normalized package resource modes
+Build directory: <repo>/.lab/p3/run.ekdLwM3i
+Successfully built .lab/p3/run.ekdLwM3i/wheels/strands_agents-1.70.0-py3-none-any.whl
+Successfully built .lab/p3/run.ekdLwM3i/wheels/openhands_sdk-1.73.1-py3-none-any.whl
+Successfully built .lab/p3/run.ekdLwM3i/wheels/openhands_tools-1.73.1-py3-none-any.whl
+Successfully built .lab/p3/run.ekdLwM3i/wheels/func_timeout-4.3.5-py3-none-any.whl
+ffc3cdc1f27f740cc7b7c8dc18b10fc89e0b9bc99cf0b2794fd77bbbd8b1573c  func_timeout-4.3.5-py3-none-any.whl
+6f0a2470d1092304af6d66ac5ef3012f18d6de381128dc8b28809633823b8e68  openhands_sdk-1.73.1-py3-none-any.whl
+339148ad32342a0272ade429de38d8de09bd1d686b0ae8422075fc20895f2019  openhands_tools-1.73.1-py3-none-any.whl
+4d61c74b357e3f8727be32b983fb075b2ab845a893a23763453042b19e114a6a  strands_agents-1.70.0-py3-none-any.whl
+PASS compileall core 399 Python files
+PASS pydantic-core 2.50.5
+PASS metadata, license, installed payload strands-agents 1.70.0 403
+PASS strands-agents 1.70.0 offline model fixture
+PASS compileall openhands 452 Python files
+PASS pydantic-core 2.50.5
+PASS metadata, license, installed payload openhands-sdk 1.73.1 346
+PASS metadata, license, installed payload openhands-tools 1.73.1 124
+PASS metadata, license, installed payload func-timeout 4.3.5 6
+PASS func-timeout normal and timeout paths
+PASS native probe tree-sitter 0.27.0
+PASS native probe tree-sitter-bash 0.25.1
+PASS native probe lupa 2.8
+PASS native probe grpcio 1.86.0
+<repo>/.lab/p3/run.ekdLwM3i/openhands/lib/python3.12/site-packages/openhands/tools/__init__.py PASS openhands-tools 1.73.1 create, str_replace, subprocess exit 0
+PASS openhands-sdk 1.73.1 offline model fixture
+func_timeout-4.3.5-py3-none-any.whl: 成功
+openhands_sdk-1.73.1-py3-none-any.whl: 成功
+openhands_tools-1.73.1-py3-none-any.whl: 成功
+strands_agents-1.70.0-py3-none-any.whl: 成功
+PASS strands-agents 1.70.0 offline model fixture
+<repo>/third_party/openhands-tools/openhands/tools/__init__.py PASS openhands-tools 1.73.1 create, str_replace, subprocess exit 0
+PASS openhands-sdk 1.73.1 offline model fixture
+........................................................................ [ 90%]
+........                                                                 [100%]
+80 passed in 7.17s

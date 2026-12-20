@@ -6,10 +6,12 @@
 
 ## v0.3 源码集成
 
-| Phase 0 要调查的上游 | Phase 3 需要的最小范围 | 许可调查起点 |
+| Phase 0 选定的上游 | Phase 3 需要的最小范围 | 许可调查起点 |
 |---|---|---|
-| [Strands Agents SDK](https://github.com/strands-agents/harness-sdk) | Python Agent、模型和工具接口，在 Core 环境验证。预配置 Harness 按需评估 | 旧调研标示 Apache-2.0，复核目标提交与选用包 |
-| [OpenHands Software Agent SDK](https://github.com/OpenHands/software-agent-sdk) | 最小 Agent Loop、会话、工作区、文件和命令工具。独立环境和 Worker，不默认引入 Web 应用或服务端 | 旧调研标示 MIT，逐项复核依赖和分发条件 |
+| [Strands Agents SDK](https://github.com/strands-agents/harness-sdk) | Python Agent、模型和工具接口，在 Core 环境验证。预配置 Harness 按需评估 | 1.70.0，Apache-2.0，保留 strands-py/LICENSE 与 NOTICE，核验动态版本 |
+| [OpenHands Software Agent SDK](https://github.com/OpenHands/software-agent-sdk) | 最小 Agent Loop、会话、工作区、文件和命令工具。独立环境和 Worker，不默认引入 Web 应用或服务端 | SDK 和 Tools 同为 1.73.1，MIT，保留根 LICENSE，传递依赖另审 |
+
+已核对[指定提交和发布包](reports/v0.3/phase0/README.md)。[清单](reports/v0.3/phase0/packages.json)记录精确 SHA、构建后端和默认依赖。下列操作中源码导入与构建属于 Phase 3。
 
 1. 记录仓库 URL、Tag、SHA、Python 范围、必要目录、构建后端、原生依赖、License 和 NOTICE。检查是否包含未获授权的资产或权重。没有证据的字段标待查。
 2. 研发仓库优先 Git Subtree，分别使用 third_party/strands-agents 和 third_party/openhands。只取选定范围。若需拆分上游子树，保留原 SHA、拆分路径、生成方法与派生 SHA。源码由各环境按本地路径引用，确认运行时导入的实际位置。

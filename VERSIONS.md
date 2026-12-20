@@ -10,13 +10,22 @@
 
 | 范围 | 目标与待锁定项 | 状态 |
 |---|---|---|
-| 前置调查 | 差异与设计已记录。目标 SDK 提交、许可、传递依赖和解释器组合待查 | PARTIAL |
+| 前置调查 | [架构审核与依赖调查](reports/v0.3/phase0/README.md)，首选同版 CPython 3.12.12、独立环境与进程 | PASS |
 | Phase 1 | 受管 uv 与至少两套 Runtime 配置，记录平台、架构、路径、校验和、环境锁 | NOT_RUN |
 | Phase 2 | 协议版本、消息 Schema、Worker 环境和生命周期 | NOT_RUN |
 | Phase 3 | Strands 核心包与 OpenHands 最小 SDK 的版本、SHA、Subtree 范围和本地导入来源 | NOT_RUN |
 | Phase 4 | Registry、Adapter、真实模型及工具事件 | NOT_RUN |
 | Phase 5 | Prop 同进程、OpenHands 跨环境、USD ABI、参数化书桌与报告 | NOT_RUN |
 | Phase 6 | 新组件和传输替换、接入文档与回归矩阵 | NOT_RUN |
+
+### Phase 0 选定的源码基准
+
+| 包 | Tag / Commit | 声明与调查结果 |
+|---|---|---|
+| strands-agents 1.70.0 | python/v1.70.0 · 28fad81faac0d841153f224f3c7b8700755ff982 | Python ≥3.10，Core 默认共 48 包 |
+| openhands-sdk、openhands-tools 1.73.1 | v1.73.1 · 4193e0421bc7cc2de24375888e46ff2985fbf751 | Python ≥3.12，Worker 默认共 178 包，func-timeout 需源码构建验证 |
+
+[解析复核方法](docs/learning_notes/v03-phase0.md)使用开发机 uv 0.13.15。已确定来源与约束，尚未生成产品环境锁或验证真实导入。Phase 1 另测 3.13 系列受管解释器。Phase 3 在固定源码上复核快照。
 
 完整编号见[路线图](ROADMAP.md)。原产品规划的用户 Git、SQLite、NVIDIA 集成与专用安全沙箱均不在本期台账中验收。下方的历史调研和局部实测仅说明当时状态。
 

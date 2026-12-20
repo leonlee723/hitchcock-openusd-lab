@@ -1,0 +1,114 @@
+[
+  {
+    "package": "strands-agents",
+    "repository": "https://github.com/strands-agents/harness-sdk",
+    "ref": "refs/tags/python/v1.70.0",
+    "commit": "28fad81faac0d841153f224f3c7b8700755ff982",
+    "version": "1.70.0",
+    "requires_python": ">=3.10",
+    "build": {
+      "requires": [
+        "hatchling",
+        "hatch-vcs"
+      ],
+      "build-backend": "hatchling.build"
+    },
+    "dependencies": [
+      "boto3>=1.26.0,<2.0.0",
+      "botocore>=1.29.0,<2.0.0",
+      "docstring_parser>=0.15,<1.0",
+      "httpx>=0.28.1,<1.0.0",
+      "jsonschema>=4.0.0,<5.0.0",
+      "mcp>=1.23.0,<2.4",
+      "pydantic>=2.4.0,<3.0.0",
+      "typing-extensions>=4.13.2,<5.0.0",
+      "pyyaml>=6.0.0,<7.0.0",
+      "watchdog>=6.0.0,<8.0.0",
+      "opentelemetry-api>=1.30.0,<2.0.0",
+      "opentelemetry-sdk>=1.30.0,<2.0.0",
+      "opentelemetry-instrumentation-threading>=0.51b0,<1.00b0"
+    ],
+    "pyproject_sha256": "a6e6914b16caae9926f68746bb43ecb7d4cfc2e3c74afaf2a3f3dd6606830cd2",
+    "wheel": "strands_agents-1.70.0-py3-none-any.whl",
+    "wheel_sha256": "8bb960c7b7d9f4d75ef3478e442d658714cf640f3c4c611605613b0309f29691",
+    "source_sample": "strands/agent/agent.py",
+    "sample_sha256": "78481175866c538620c4d8a98f52eb6ede9734fa23875cbf298e220146adc48a"
+  },
+  {
+    "package": "openhands-sdk",
+    "repository": "https://github.com/OpenHands/software-agent-sdk",
+    "ref": "refs/tags/v1.73.1",
+    "commit": "4193e0421bc7cc2de24375888e46ff2985fbf751",
+    "version": "1.73.1",
+    "requires_python": ">=3.12",
+    "build": {
+      "requires": [
+        "setuptools>=84.2.1",
+        "wheel"
+      ],
+      "build-backend": "setuptools.build_meta"
+    },
+    "dependencies": [
+      "agent-client-protocol>=1.0.0,<1.1.0",
+      "authlib>=1.9.11",
+      "certifi>=2026.10.19",
+      "deprecation>=2.1.0",
+      "fakeredis[lua]>=2.40.0",
+      "fastmcp>=4.2.0,<5",
+      "filelock>=4.3.3",
+      "httpx[socks]>=0.29.0",
+      "jsonschema>=4.26.0",
+      "joserfc>=1.8.0",
+      "litellm>=1.108.3,<1.109",
+      "pillow>=13.0.0",
+      "pydantic>=2.14.4",
+      "python-frontmatter>=1.3.0",
+      "python-json-logger>=4.2.0",
+      "tenacity>=9.1.2",
+      "websockets>=12",
+      "lmnr>=0.7.60,<0.8.0",
+      "tree-sitter>=0.27.0",
+      "tree-sitter-bash>=0.25"
+    ],
+    "pyproject_sha256": "4c34ce493c9e176a81a210d3622684480b2780c1704e6631d8c5d8fab6d4fc5c",
+    "wheel": "openhands_sdk-1.73.1-py3-none-any.whl",
+    "wheel_sha256": "dc43ab9a7669d01c5356a050505f2c764e5d48e6b9a0e6f48dc6befba3862eb7",
+    "source_sample": "openhands/sdk/conversation/impl/local_conversation.py",
+    "sample_sha256": "81527f1b4ecc98b9572bd74787c34f296829ed5ed96682e1d3fa261bb10c66fd"
+  },
+  {
+    "package": "openhands-tools",
+    "repository": "https://github.com/OpenHands/software-agent-sdk",
+    "ref": "refs/tags/v1.73.1",
+    "commit": "4193e0421bc7cc2de24375888e46ff2985fbf751",
+    "version": "1.73.1",
+    "requires_python": ">=3.12",
+    "build": {
+      "requires": [
+        "setuptools>=84.2.1",
+        "wheel"
+      ],
+      "build-backend": "setuptools.build_meta"
+    },
+    "dependencies": [
+      "openhands-sdk",
+      "certifi>=2026.10.19",
+      "tree-sitter>=0.27.0",
+      "tree-sitter-bash>=0.23",
+      "binaryornot>=0.6.0",
+      "cachetools",
+      "filelock>=4.3.3",
+      "libtmux>=0.70.0",
+      "psutil>=7.2.2",
+      "pydantic>=2.14.4",
+      "browser-use>=0.8.0",
+      "func-timeout>=4.3.5",
+      "tom-swe>=1.0.3"
+    ],
+    "pyproject_sha256": "3e55dfb2c1b06eb2b3dddd6c261da133bccd8c1108cd521092c97e07f9357c82",
+    "wheel": "openhands_tools-1.73.1-py3-none-any.whl",
+    "wheel_sha256": "387ee827b212b399158e1b1c6a2dd4f4d155f8d3b4c8f4e146118cf05c165619",
+    "source_sample": "openhands/tools/terminal/definition.py",
+    "sample_sha256": "f7c9b6ecc2eec3805b0a464efa348b7994a672bbd2b94e4394904b701125f1df"
+  }
+]

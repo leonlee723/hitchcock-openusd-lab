@@ -16,7 +16,7 @@ Hitchcock 的长期目标是 AI-native DCC 和影视创作平台。一个主仓�
 
 ## 状态与使用
 
-v0.3 是架构与研发计划版本。前置调查 PARTIAL，实施 Phase 1–6 均 NOT_RUN。当前包版本仍为 0.2.0。现有开发机可用下列命令复核旧环境，依赖已准备的 .venv 和 .lab 本机构建。
+v0.3 是架构与研发计划版本。[前置调查](reports/v0.3/phase0/README.md) PASS，实施 Phase 1–6 均 NOT_RUN。当前包版本仍为 0.2.0。现有开发机可用下列命令复核旧环境，依赖已准备的 .venv 和 .lab 本机构建。
 
 ```bash
 bash environments/core.sh python -m pytest -q

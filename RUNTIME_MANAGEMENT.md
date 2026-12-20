@@ -21,7 +21,7 @@ Provider 统一提供探测、准备、定位、启动参数与健康检查。Ph
 
 ## Manifest 最小契约
 
-建议使用 configs/runtimes.yaml。以下为字段约定，实际版本在依赖调查后锁定。
+建议使用 configs/runtimes.yaml。以下为字段约定，SDK 目标版本见[台账](VERSIONS.md)，受管工具及平台制品须在 Phase 1 锁定。
 
 | 对象 | 字段与校验 |
 |---|---|

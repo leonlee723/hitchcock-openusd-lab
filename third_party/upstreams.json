@@ -1,0 +1,33 @@
+{
+  "openhands": {
+    "commit": "4193e0421bc7cc2de24375888e46ff2985fbf751",
+    "packages": {
+      "openhands-sdk": {
+        "path": "openhands-sdk",
+        "split": "9007c1381fdf00392a738015eded933eced93e7e",
+        "tree": "760cf247cd65213b08b937d388b729e06f33a305"
+      },
+      "openhands-tools": {
+        "path": "openhands-tools",
+        "split": "655b158a033c9050d44d6d6218d7d4f67d903de8",
+        "tree": "a249351a6aeef49f4fd29843db281c7a8762a652"
+      }
+    },
+    "repository": "https://github.com/OpenHands/software-agent-sdk.git",
+    "tag": "v1.73.1",
+    "version": "1.73.1"
+  },
+  "strands": {
+    "commit": "28fad81faac0d841153f224f3c7b8700755ff982",
+    "packages": {
+      "strands-agents": {
+        "path": "strands-py",
+        "split": "129e3e8399c8fad175df18ab2a0ab24af1c3bc8d",
+        "tree": "9d992aa8e3d493303427b7a85544f024b584a057"
+      }
+    },
+    "repository": "https://github.com/strands-agents/harness-sdk.git",
+    "tag": "python/v1.70.0",
+    "version": "1.70.0"
+  }
+}

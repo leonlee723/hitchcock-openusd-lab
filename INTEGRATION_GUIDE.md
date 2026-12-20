@@ -1,6 +1,6 @@
 # 组件接入与替换指南 · v0.3 设计
 
-先确定组件需要的能力、进程与许可，再选最小接入方式。以下为设计约定，实际模块路径和可执行示例随阶段测试补齐。
+先确定组件需要的能力、进程与许可，再选最小接入方式。Phase 2 已提供下列服务示例，其他接入方式按后续阶段推进。
 
 | 要接入的对象 | 修改位置与步骤 | 最小验收 |
 |---|---|---|
@@ -15,3 +15,25 @@
 | 替换传输 | 转换[统一消息](COMMUNICATION_PROTOCOL.md)，重跑成功和失败样例 | 不更改 Agent Registry、Prop 或 OpenHands 业务适配逻辑 |
 
 未来 Kit / USD Composer 可作为前端和场景服务，通过 VendorSDKRuntimeProvider 保持独立 Python、扩展、原生库和图形进程。计划经 gRPC 接入 Core，可由自研前端替换。本轮不安装 Kit，不移植专有组件。用户项目 Git 服务接入方案另议。
+
+## Phase 2 · 在同一应用中复用 Worker
+
+在仓库根目录完成 bootstrap 后执行下列代码。开发示例使用 src.hitchcock 导入路径，与测试一致。将服务 ID 换为 probe.local 或 probe.openhands 即可切换执行位置。
+
+```bash
+.lab/p1/envs/core/bin/python -B - <<'PY'
+import asyncio
+from src.hitchcock.invocation import probe_services
+from src.hitchcock.runtime import ROOT, RuntimeManager
+
+async def main():
+    async with probe_services(RuntimeManager(ROOT / ".lab/p1")) as api:
+        for text in ("first", "second"):
+            result = await api.invoke("probe.core", {"text": text}, task_id="example")
+            print(result["output"]["pid"], result["artifacts"][0]["path"])
+
+asyncio.run(main())
+PY
+```
+
+[Invocation.register](src/hitchcock/invocation.py) 将服务 ID、方法、输入与输出 Schema、验证函数绑定到一个异步 handler 或一个已启用的 Worker。新增独立服务时要同时提供相应 Worker 实现和握手信息。当前 worker.py 专供 probe。调用方可用 asyncio.create_task 启动 invoke，收到 started 后用 task.cancel() 取消，等待任务并处理 Failure。单通道不会自动排队或重放。示例见[生命周期测试](tests/test_invocation.py)。

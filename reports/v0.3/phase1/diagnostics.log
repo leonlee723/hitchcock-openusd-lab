@@ -1,0 +1,14 @@
+         LookupError: Error getting the version from source `vcs`: setuptools-scm was unable to detect version for <repo>/third_party.
+py312: py312: unexpected interpreter 3.12.12, prefix=<repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu, base=<repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu
+py313: py313: unexpected interpreter 3.13.13, prefix=<repo>/.lab/p1/python/cpython-3.13.13-linux-x86_64-gnu, base=<repo>/.lab/p1/python/cpython-3.13.13-linux-x86_64-gnu
+  cause: Timeout (300s) when waiting for lock on `<repo>/.lab/clean-p1/cache/wheels-v8/pypi/litellm/1.108.3-cp310-abi3-manylinux_2_28_x86_64.lock` at `.lab/clean-p1/cache/wheels-v8/pypi/litellm/1.108.3-cp310-abi3-manylinux_2_28_x86_64.lock`, is another uv process running? You can set `UV_LOCK_TIMEOUT` to increase the timeout.
+  cause: Network connectivity is disabled, but the requested data wasn't found in the cache: https://files.pythonhosted.org/packages/77/48/deba4c906336f0c9569e00800f9c5a82ac14326d79254bdc0e58d743d6e2/litellm-1.108.3-cp310-abi3-manylinux_2_28_x86_64.whl
+Would use project environment at: .lab/p1/envs/core
+Resolved 49 packages in 3ms
+Checked 48 packages in 0.76ms
+Would make no changes
+Using Python 3.12.12 environment at: .lab/p1/envs/core
+Checked 48 packages in 1ms
+Found 1 incompatibility
+The package `watchdog` is broken or incomplete (unable to read `METADATA`). Consider recreating the virtualenv, or removing the package directory at: <repo>/.lab/p1/envs/core/lib/python3.12/site-packages/watchdog-7.1.1.dist-info.
+core: Command '[PosixPath('<repo>/.lab/p1/uv'), '--no-config', 'pip', 'check', '--offline', '--python', PosixPath('<repo>/.lab/p1/envs/core/bin/python')]' returned non-zero exit status 1.

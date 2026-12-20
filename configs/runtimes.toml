@@ -1,0 +1,51 @@
+schema_version = 1
+
+[runtimes.py312]
+provider = "managed-python"
+python_version = "3.12.12"
+os = "linux"
+arch = "x86_64"
+enabled = true
+
+[runtimes.py313]
+provider = "managed-python"
+python_version = "3.13.13"
+os = "linux"
+arch = "x86_64"
+enabled = true
+
+[environments.core]
+runtime = "py312"
+project = "integrations/strands"
+lockfile = "uv.lock"
+enabled = true
+
+[environments.openhands]
+runtime = "py312"
+project = "integrations/openhands"
+lockfile = "uv.lock"
+enabled = true
+
+[workers]
+
+[workers.core-probe]
+environment = "core"
+entrypoint = "src/hitchcock/worker.py"
+transport = "stdio-jsonrpc"
+startup_ms = 5000
+request_ms = 5000
+idle_ms = 30000
+stop_ms = 500
+reuse = true
+enabled = true
+
+[workers.openhands-probe]
+environment = "openhands"
+entrypoint = "src/hitchcock/worker.py"
+transport = "stdio-jsonrpc"
+startup_ms = 5000
+request_ms = 5000
+idle_ms = 30000
+stop_ms = 500
+reuse = true
+enabled = true

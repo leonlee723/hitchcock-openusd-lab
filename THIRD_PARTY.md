@@ -6,17 +6,21 @@
 
 ## v0.3 源码集成
 
-| Phase 0 选定的上游 | Phase 3 需要的最小范围 | 许可调查起点 |
+| Phase 0 选定的上游 | 当前 Subtree 范围 | 许可调查起点 |
 |---|---|---|
 | [Strands Agents SDK](https://github.com/strands-agents/harness-sdk) | Python Agent、模型和工具接口，在 Core 环境验证。预配置 Harness 按需评估 | 1.70.0，Apache-2.0，保留 strands-py/LICENSE 与 NOTICE，核验动态版本 |
-| [OpenHands Software Agent SDK](https://github.com/OpenHands/software-agent-sdk) | 最小 Agent Loop、会话、工作区、文件和命令工具。独立环境和 Worker，不默认引入 Web 应用或服务端 | SDK 和 Tools 同为 1.73.1，MIT，保留根 LICENSE，传递依赖另审 |
+| [OpenHands Software Agent SDK](https://github.com/OpenHands/software-agent-sdk) | SDK 和 Tools 在独立环境中提供会话、文件编辑和终端工具。不含 Web 应用或 Agent Server | SDK 与 Tools 1.73.1，MIT，保留根 LICENSE，传递依赖另审 |
 
-已核对[指定提交和发布包](reports/v0.3/phase0/README.md)。[清单](reports/v0.3/phase0/packages.json)记录精确 SHA、构建后端和默认依赖。下列操作中源码导入与构建属于 Phase 3。
+已核对[指定提交和发布包](reports/v0.3/phase0/README.md)。[清单](reports/v0.3/phase0/packages.json)记录精确 SHA、构建后端和默认依赖。当前以[筛选和复核步骤](third_party/README.md)为准，已补齐 Phase 0 选定的 Tools。
 
 1. 记录仓库 URL、Tag、SHA、Python 范围、必要目录、构建后端、原生依赖、License 和 NOTICE。检查是否包含未获授权的资产或权重。没有证据的字段标待查。
-2. 研发仓库优先 Git Subtree，分别使用 third_party/strands-agents 和 third_party/openhands。只取选定范围。若需拆分上游子树，保留原 SHA、拆分路径、生成方法与派生 SHA。源码由各环境按本地路径引用，确认运行时导入的实际位置。
+2. 当前使用三个 Git Subtree（--squash），分别位于 third_party/strands-agents、third_party/openhands-sdk 和 third_party/openhands-tools。只取选定范围。[版本锁](third_party/upstreams.json)保存上游 SHA、路径、筛选树与派生提交。源码由各环境按本地路径引用，确认运行时导入的实际位置。
 3. 在 integrations/ 中编写自有 Adapter。只有接口无法满足需求时才维护上游补丁，记录理由、文件、补丁提交和回归。避免发布虚拟环境、Runtime 缓存与密钥。
-4. 更新时使用相同来源和拆分策略，在干净分支取回并验证指定提交。首次用 git subtree add，后续用 git subtree merge 合并已核对的提交。保持前缀和历史策略一致，记录实际命令及 SHA。分别重建环境并运行上游示例、协议和真实 Agent 回归，失败保留旧版。
+4. 更新时使用相同来源和拆分策略，在干净分支取回并验证指定提交。按[更新步骤](third_party/README.md)使用 scripts/subtrees.py，保留 Subtree 合并历史与本地补丁。保持前缀和历史策略一致，记录实际命令及 SHA。分别重建环境并运行上游示例、协议和真实 Agent 回归，失败保留旧版。
+
+## P3-05 构建依赖
+
+OpenHands Tools 引入的 func-timeout 4.3.5 由锁定 sdist 本地构建。METADATA、setup.py 文件头及 LICENSE 中的 LGPL 版本标注不一致，分发前需复核。详见[构建记录](reports/v0.3/phase3/README.md)。
 
 ## 后续与历史候选
 

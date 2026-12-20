@@ -2,6 +2,12 @@
 
 应用服务和 Agent Adapter 面向 Invocation 接口。进程内由 Python 调用，跨进程验证采用 stdio + JSON-RPC 2.0。正式跨进程目标为 gRPC + Protocol Buffers。只有 Transport 负责封包、读取、分帧和协议映射。
 
+## Phase 2 已验证范围
+
+见[协议代码](src/hitchcock/protocol.py)和[实际帧记录](reports/v0.3/phase2/probes.log)。采用 JSON-RPC 2.0 的单请求子集，UTF-8 单行带 LF，总长最多 65536 字节。请求 ID 使用字符串，不接受批量帧。initialize 协商 protocol_version 1 和 service_id，握手成功后发送 invoke。业务 request_id 映射到外层 id。event 和 cancel 为通知，取消确认通过原请求的 CANCELLED 错误返回。只有确认取消的 Worker 可以继续复用。Worker stdout 专供协议，普通输出与日志经 stderr 传递。
+
+测试方法 run 的 probe.input.v1 接收 text（最多 4096 字符）和可选的 delay_ms、fail。probe.output.v1 返回进程身份、文本及环境检查结果，附带同一任务目录内的文本文件引用。当前限制单层文件名，拒绝路径穿越和符号链接。调用方核验任务、文件大小和哈希。失败时通过 Failure 获取 request_id、code、details 和消息。超时、取消或退出在错误中标记 candidate 为 incomplete，未提供磁盘事务或自动回滚。后续真实服务仍需定义各自的消息结构。
+
 ## 统一消息
 
 | 对象 | 最小内容 | 行为 |

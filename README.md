@@ -16,21 +16,38 @@ Hitchcock 的长期目标是 AI-native DCC 和影视创作平台。一个主仓�
 
 ## 状态与使用
 
-v0.3 是架构与研发计划版本。[前置调查](reports/v0.3/phase0/README.md) PASS，实施 Phase 1–6 均 NOT_RUN。当前包版本仍为 0.2.0。现有开发机可用下列命令复核旧环境，依赖已准备的 .venv 和 .lab 本机构建。
+v0.3 是架构与研发计划版本。[前置调查](reports/v0.3/phase0/README.md) PASS，[Phase 1 运行时](reports/v0.3/phase1/README.md) PASS。[Phase 2 进程隔离与调用](reports/v0.3/phase2/README.md) PASS。Phase 3 的[构建与独立安装](reports/v0.3/phase3/README.md)和[上游更新](reports/v0.3/phase3/subtrees.md)均 PASS。Phase 4–6 尚未运行。当前包版本仍为 0.2.0。现有开发机可用下列命令复核旧环境，依赖已准备的 .venv 和 .lab 本机构建。
 
 ```bash
 bash environments/core.sh python -m pytest -q
 ```
 
-以下是**拟议 CLI**，尚未提供可执行入口。完成 Phase 1 后应能由原生启动器准备受管 Python 和 uv，无需用户预装二者。运行时、服务、Agent 分别按版本化配置注册。调用示例按阶段开通。
+在 Linux x86_64 glibc 开发机上从仓库根目录运行。首次准备需要联网、Bash、curl、unzip 和 GNU coreutils，无需全局 Python 或 uv。缓存和环境默认在 .lab/p1。详见[运行时管理](RUNTIME_MANAGEMENT.md)。
 
 ```bash
-hitchcock bootstrap
-hitchcock runtime list
-hitchcock runtime sync
-hitchcock runtime status
-hitchcock runtime doctor
-hitchcock service list
+./hitchcock bootstrap
+./hitchcock runtime list
+./hitchcock runtime sync openhands
+./hitchcock runtime status
+./hitchcock runtime doctor
+./hitchcock runtime run py313 -V
+./hitchcock runtime run core -c 'from strands import Agent'
+./hitchcock runtime run openhands -c 'from openhands.sdk import Conversation; from openhands.tools import FileEditorTool, TerminalTool'
+bash experiments/runtime/check.sh  # 离线复核需要 bwrap 和可用的用户命名空间
+```
+
+Phase 2 提供三个测试服务。每次调用会在受管目录的 tasks/<任务名>/ 下创建一个独立文本文件，stdout 返回 JSON，事件与日志输出到 stderr。单次 CLI 退出会停止 Worker，同一应用内的复用见[接入示例](INTEGRATION_GUIDE.md)。
+
+```bash
+./hitchcock service list
+./hitchcock service invoke probe.local --task demo --text '镜头一'
+./hitchcock service invoke probe.core --task demo --text '镜头一'
+./hitchcock service invoke probe.openhands --task demo --text '镜头一' --timeout-ms 5000
+```
+
+后续阶段规划的 Agent 命令尚未实现。
+
+```bash
 hitchcock agent list
 hitchcock agent info openhands
 hitchcock agent invoke openhands --task "在任务目录编写并测试一个求长方体体积的函数"

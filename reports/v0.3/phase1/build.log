@@ -1,0 +1,26 @@
+uv 0.13.15 (x86_64-unknown-linux-gnu)
+Linux x86_64
+glibc 2.35
+47c768c92ed361f861eb2dad29f78737499b32cb5c4580cbac094fcba02d68b4  .lab/p1/uv
+58264a947daa2a6da71cd7d63542c0cb3369e70aec905fa13d936d7c67c93b28  .lab/p1/uv-0.13.15-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+4045870c4844755bab70e345a06337d895fa0b02612fe904af754cb75812537e  .lab/p1/openhands_sdk-1.73.1.tar.gz
+afa50b443a4d39f012c068b061fb47fa5c7a4f48bd63450c4fc11c4090c487cb  .lab/p1/strands_agents-1.70.0.tar.gz
+4ac55c4a80be5b131659b1f42487de96fed69c6717745953c74fede1d6a5113c  .lab/p1/wheels/litellm-1.108.3-cp310-abi3-manylinux_2_28_x86_64.whl
+3008abbb48c1e2b0fa3072ae72334b9b352e1346ea3a20d34126a455f0c7bc66  .lab/p1/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12
+953cb41c281187d5571eae8c7398eeb2d0cdf8c5a09e08a0afeaa6cd51ee4fd3  .lab/p1/python/cpython-3.13.13-linux-x86_64-gnu/bin/python3.13
+14a9b631c658eee682c6c2973525fbdf808c3457176bc47513052c559cc5ce86  third_party/openhands-sdk/LICENSE
+db14038b5c6f01c07f4c1eaad7f394f05cda97fbeebcc25ebfd601a7489241dd  integrations/openhands/uv.lock
+3ae818a929b045a98e956abf0ab2faa0317cd5fa14e93b1035cd3f3e340eb021  integrations/strands/uv.lock
+Downloading cpython-3.13.13-linux-x86_64-gnu (download) (33.3MiB)
+Downloading cpython-3.12.12-linux-x86_64-gnu (download) (32.3MiB)
+ Downloaded cpython-3.12.12-linux-x86_64-gnu (download)
+ Downloaded cpython-3.13.13-linux-x86_64-gnu (download)
+Installed 2 versions in 6m 22s
+ + cpython-3.12.12-linux-x86_64-gnu
+ + cpython-3.13.13-linux-x86_64-gnu
+   Building strands-agents @ file://<repo>/third_party/strands-agents
+      Built strands-agents @ file://<repo>/third_party/strands-agents
+   Building openhands-sdk @ file://<repo>/third_party/openhands-sdk
+      Built openhands-sdk @ file://<repo>/third_party/openhands-sdk
+.................................................                        [100%]
+49 passed in 0.97s

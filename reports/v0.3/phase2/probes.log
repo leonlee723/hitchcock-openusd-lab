@@ -1,0 +1,73 @@
+..............invoke probe.core 4f8d23c8ae104e569f1684fdea71ea6e
+invoke probe.core d62fa46378954c50b225a1c745247094
+invoke probe.openhands c927ce5c16d448508c2087babce07d50
+invoke probe.openhands 4c95357ea4814dd1a9a5dfa45e6f450c
+probe.local {'request_id': '411ea87016e0473b83d7164cc7456a2a', 'output_schema': 'probe.output.v1', 'output': {'pid': 1210479, 'python': '<repo>/.venv/bin/python', 'text': 'line 1\n中文'}, 'artifacts': [{'task_id': 'test', 'artifact_id': '411ea87016e0473b83d7164cc7456a2a.txt', 'path': '411ea87016e0473b83d7164cc7456a2a.txt', 'media_type': 'text/plain', 'size': 13, 'sha256': 'a9ffd867e4bb5565a93c1d9488c90624622dd92eef19a9ab132e1768504bbf80'}]} [{'request_id': '411ea87016e0473b83d7164cc7456a2a', 'sequence': 1, 'type': 'started', 'payload': {'pid': 1210479}}, {'request_id': '411ea87016e0473b83d7164cc7456a2a', 'sequence': 2, 'type': 'progress', 'payload': {'step': 'write'}}]
+INVALID_INPUT ef6ea91648b445bfbe736d4274ca8582 {}
+EXECUTION_FAILED 891404a6cb904ea9bd3c1f642d90f118 {}
+probe.core {'request_id': '4f8d23c8ae104e569f1684fdea71ea6e', 'output_schema': 'probe.output.v1', 'output': {'pid': 1210487, 'python': '<pytest>/test_transports0/envs/core/bin/python', 'text': 'line 1\n中文', 'package': 'watchdog', 'version': '7.1.1', 'source': '<pytest>/test_transports0/envs/core/lib/python3.12/site-packages/watchdog/__init__.py', 'absent': 'binaryornot', 'created': True}, 'artifacts': [{'task_id': 'test', 'artifact_id': '4f8d23c8ae104e569f1684fdea71ea6e.txt', 'path': '4f8d23c8ae104e569f1684fdea71ea6e.txt', 'media_type': 'text/plain', 'size': 13, 'sha256': 'a9ffd867e4bb5565a93c1d9488c90624622dd92eef19a9ab132e1768504bbf80'}]} [{'request_id': '4f8d23c8ae104e569f1684fdea71ea6e', 'sequence': 1, 'type': 'started', 'payload': {'pid': 1210487}}, {'request_id': '4f8d23c8ae104e569f1684fdea71ea6e', 'sequence': 2, 'type': 'progress', 'payload': {'step': 'write'}}]
+INVALID_INPUT 081be4db4de54a068d1899bdef8897fe {}
+EXECUTION_FAILED d62fa46378954c50b225a1c745247094 {}
+probe.openhands {'request_id': 'c927ce5c16d448508c2087babce07d50', 'output_schema': 'probe.output.v1', 'output': {'pid': 1210489, 'python': '<pytest>/test_transports0/envs/openhands/bin/python', 'text': 'line 1\n中文', 'package': 'binaryornot', 'version': '0.6.0', 'source': '<pytest>/test_transports0/envs/openhands/lib/python3.12/site-packages/binaryornot/__init__.py', 'absent': 'watchdog', 'binary': False}, 'artifacts': [{'task_id': 'test', 'artifact_id': 'c927ce5c16d448508c2087babce07d50.txt', 'path': 'c927ce5c16d448508c2087babce07d50.txt', 'media_type': 'text/plain', 'size': 13, 'sha256': 'a9ffd867e4bb5565a93c1d9488c90624622dd92eef19a9ab132e1768504bbf80'}]} [{'request_id': 'c927ce5c16d448508c2087babce07d50', 'sequence': 1, 'type': 'started', 'payload': {'pid': 1210489}}, {'request_id': 'c927ce5c16d448508c2087babce07d50', 'sequence': 2, 'type': 'progress', 'payload': {'step': 'write'}}]
+INVALID_INPUT b6d176707029477bb35df6a6c1209ddc {}
+EXECUTION_FAILED 4c95357ea4814dd1a9a5dfa45e6f450c {}
+UNAVAILABLE 5c1baccab18d4f8b860d9787ea980c2e {}
+INVALID_INPUT 8d9085cf44214481b73ee1fd783037ba {}
+.invoke probe.core b1525934389b4006803473ad3de2f42e
+invoke probe.core 71b127a27a6646868fe580d0ae19e29f
+invoke probe.core 109affff26b64f2b957814c24cf6f81c
+invoke probe.core 67cafeeb50a14902943b5d41470617e5
+invoke probe.core d26af5f050aa4d3991fe8b26ea97fcc0
+invoke probe.core 9031df622cc84203b9cd52feb385b59a
+invoke probe.core 437c12dce8a445fcbaba08ce7281300c
+invoke probe.core fc2af77578e74873baf34e9a800cac9e
+invoke probe.core 61f23f2964e047bb9018220c24765c5a
+invoke probe.core 7ea6d9c3334541da878e0738760db8e1
+invoke probe.core d0230c3e4f6c417ab724893cec3ca371
+TIMEOUT 109affff26b64f2b957814c24cf6f81c {'acknowledged': True, 'candidate': 'incomplete'}
+BUSY 96190f48ddd8424ca587576f655010dc {}
+CANCELLED d26af5f050aa4d3991fe8b26ea97fcc0 {'acknowledged': True, 'candidate': 'incomplete'}
+reused after timeout and cancel 1210491
+task changed 1210492
+WORKER_EXIT fc2af77578e74873baf34e9a800cac9e {'exit_code': -9, 'candidate': 'incomplete'}
+recovered, idle exit 1210495 0
+context exit 1210526 0
+.fault flood
+PROTOCOL_ERROR 6fcb77c18b51492e975138543a26de0d {}
+peer exit 0
+.fault wrong
+PROTOCOL_ERROR 208fd49ae2bd4d1d86f272a4b9bd735a {}
+peer exit 0
+.fault gap
+PROTOCOL_ERROR 8c6cb778d6e94f739b490266def452af {}
+peer exit 0
+.fault bad
+PROTOCOL_ERROR e6001f41ce684be3b4127c5def4a8e59 {}
+peer exit 0
+.fault version
+HANDSHAKE_FAILED afaf2b72a19c45f39ca95287728288a7 {}
+peer exit 0
+.fault late
+TIMEOUT 7c85fc51fcd54de49908d638d8288ede {'acknowledged': False, 'candidate': 'incomplete'}
+peer exit 0
+.fault stuck
+TIMEOUT 8a047e51099944fba7dd386fea74faac {'acknowledged': False, 'candidate': 'incomplete'}
+peer exit -9
+.fault crash
+WORKER_EXIT af3524227e1748169d91b9eb798b22cb {'exit_code': 23, 'candidate': 'incomplete'}
+peer exit 23
+..stdin {"jsonrpc":"2.0","id":"init","method":"initialize","params":{"protocol_version":1,"service_id":"probe.core"}}
+{"jsonrpc":"2.0","id":"wire","method":"invoke","params":{"protocol_version":1,"task_id":"wire","method":"run","service_id":"probe.core","input_schema":"probe.input.v1","timeout_ms":2000,"input":{"text":"a\n中文"}}}
+ stdout {"jsonrpc":"2.0","id":"init","result":{"protocol_version":1,"service_id":"probe.core","pid":1210587,"python_version":"3.12.12","prefix":"<pytest>/test_wire0/envs/core","environment":"core","method":"run","input_schema":"probe.input.v1","output_schema":"probe.output.v1"}}
+{"jsonrpc":"2.0","method":"event","params":{"request_id":"wire","sequence":1,"type":"started","payload":{"pid":1210587}}}
+{"jsonrpc":"2.0","method":"event","params":{"request_id":"wire","sequence":2,"type":"progress","payload":{"step":"write"}}}
+{"jsonrpc":"2.0","id":"wire","result":{"output_schema":"probe.output.v1","output":{"pid":1210587,"python":"<pytest>/test_wire0/envs/core/bin/python","text":"a\n中文","package":"watchdog","version":"7.1.1","source":"<pytest>/test_wire0/envs/core/lib/python3.12/site-packages/watchdog/__init__.py","absent":"binaryornot","created":true},"artifacts":[{"task_id":"wire","artifact_id":"wire.txt","path":"wire.txt","media_type":"text/plain","size":8,"sha256":"d966be74f3f8b1a94c2776a0cdc04262b75e78f7f1c3407f8c0b54ff1bb5f1c5"}]}}
+ stderr invoke probe.core wire
+
+..TIMEOUT 03cd5e2ecb1a4e0a9c56e8a929cc6c23 {'candidate': 'incomplete'}
+CANCELLED ab7c2a3c84b74b438d0e9046343a3445 {'candidate': 'incomplete'}
+.TIMEOUT 31d347a4500240f8b96f16f654357d77 {'acknowledged': False, 'candidate': 'incomplete'}
+.invoke probe.core 0a54045477ba48ae9316568dfae4fdbe
+invoke probe.openhands f77240d7c5764f04b35dc6217ea0a497
+.
+30 passed in 4.03s

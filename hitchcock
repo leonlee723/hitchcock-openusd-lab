@@ -1,0 +1,37 @@
+#!/bin/bash
+# Linux x86_64 development launcher. No Python or uv on PATH required.
+set -euo pipefail
+root=$(cd -- "$(dirname -- "$0")" && pwd -P)
+[[ $(uname -sm) == "Linux x86_64" ]] || { echo "unsupported host: $(uname -sm)" >&2; exit 2; }
+home=${HITCHCOCK_HOME:-"$root/.lab/p1"}
+[[ $home = /* ]] || { echo "HITCHCOCK_HOME must be absolute" >&2; exit 2; }
+unset PYTHONHOME PYTHONPATH VIRTUAL_ENV CONDA_PREFIX UV_PYTHON UV_PROJECT_ENVIRONMENT UV_CONFIG_FILE UV_PYTHON_DOWNLOADS_JSON_URL UV_PYTHON_INSTALL_MIRROR
+export UV_CACHE_DIR="$home/cache" UV_PYTHON_INSTALL_DIR="$home/python" UV_HTTP_TIMEOUT=600
+uv="$home/uv"
+python="$UV_PYTHON_INSTALL_DIR/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12"
+uv_hash=47c768c92ed361f861eb2dad29f78737499b32cb5c4580cbac094fcba02d68b4
+verify() { printf '%s  %s\n' "$1" "$2" | sha256sum --check --status; }
+if [[ ${1:-} == bootstrap ]]; then
+    mkdir -p "$home"
+    if [[ ! -x $uv ]]; then
+        [[ ${UV_OFFLINE:-0} == 0 ]] || { echo "offline: missing $uv" >&2; exit 1; }
+        temp=$(mktemp -d "$home/.bootstrap.XXXXXXXX")
+        trap 'rm -f "$temp/uv.whl" "$temp/uv"; rmdir "$temp"' EXIT
+        curl -fsSL --retry 3 --connect-timeout 20 --max-time 300 \
+          https://files.pythonhosted.org/packages/3c/02/3b4eb5ec9e7fa1dc7d195a09e46dbc828ba671f728d7fe257ae6ec77c7b5/uv-0.13.15-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl -o "$temp/uv.whl"
+        verify 58264a947daa2a6da71cd7d63542c0cb3369e70aec905fa13d936d7c67c93b28 "$temp/uv.whl" || { echo 'uv archive checksum mismatch' >&2; exit 1; }
+        unzip -p "$temp/uv.whl" uv-0.13.15.data/scripts/uv > "$temp/uv"
+        verify "$uv_hash" "$temp/uv" || { echo 'uv binary checksum mismatch' >&2; exit 1; }
+        chmod 755 "$temp/uv"
+        mv "$temp/uv" "$uv"
+        rm "$temp/uv.whl"
+        rmdir "$temp"
+        trap - EXIT
+    fi
+fi
+[[ -x $uv ]] && verify "$uv_hash" "$uv" || { echo "missing or invalid uv 0.13.15: $uv (run bootstrap)" >&2; exit 1; }
+if [[ ${1:-} == bootstrap && ! -x $python ]]; then
+    "$uv" --no-config python install --no-bin 3.12.12
+fi
+[[ -x $python ]] || { echo "missing $python (run bootstrap)" >&2; exit 1; }
+exec "$python" -I -B "$root/src/hitchcock/cli.py" "$@"

@@ -1,0 +1,3 @@
+.lab/p3/first.log:<repo>/.lab/p3/run.0lMSAmbX/core/bin/python: can't open file '<repo>/experiments/build/check.py': [Errno 2] No such file or directory
+.lab/p3/second.log:error: Failed to download `litellm==1.108.3`
+.lab/p3/second.log:  cause: Network connectivity is disabled, but the requested data wasn't found in the cache: https://files.pythonhosted.org/packages/77/48/deba4c906336f0c9569e00800f9c5a82ac14326d79254bdc0e58d743d6e2/litellm-1.108.3-cp310-abi3-manylinux_2_28_x86_64.whl

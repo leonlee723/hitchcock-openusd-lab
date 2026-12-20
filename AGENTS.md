@@ -16,7 +16,7 @@
 - Runtime Manager 和 Runtime Registry 不得硬编码框架。Service Registry 描述可调用能力，Agent Registry 按配置或 Python API 延迟注册和加载 Agent。通过 Provider、Adapter 和 Invocation Layer 解耦。
 - Strands 驱动 Agents as Tools。测试副导演与 Prop Agent 在 Core 同进程、同环境内调用。OpenHands 是独立环境的 External Agent，按需启动 Worker。自有接口独立于 Strands 类型。产品 Agent 设计不等于授权研发会话启动子代理。
 - 进程内走 Python 调用。跨进程实验用 stdio JSON-RPC 2.0，标准输出仅传协议，日志用标准错误。正式跨进程目标为 gRPC + Protobuf。业务层只依赖统一请求、响应、事件、错误和产物引用。
-- 按 THIRD_PARTY.md 先调查再通过 Git Subtree 优先引入必要源码。保留来源、版本、许可、依赖锁和更新步骤。先写适配层，确需改动上游时单独记录补丁。禁止以放宽依赖约束掩盖冲突。
+- 按 THIRD_PARTY.md 使用 scripts/subtrees.py 核验上游 Git 标签与 SHA，按 third_party/upstreams.json 管理三个 --squash Subtree，包含 strands-agents、openhands-sdk 和 openhands-tools。保留 squash 合并历史，不向上游推送。OpenHands SDK 与 Tools 同版本、同环境。当前不引入其他独立组件、服务端、其他语言实现或可选 extras。保留来源、版本、许可、依赖锁和更新步骤。先写适配层，确需改动上游时单独记录补丁。禁止以放宽依赖约束掩盖冲突。
 
 ## 2. 强制研发原则
 - Programmatic First：几何、纹理、材质、骨骼、蒙皮、动作、表情、灯光和摄影机优先通过程序生成。不得以手工 DCC 操作替代实验。

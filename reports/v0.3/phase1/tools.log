@@ -1,0 +1,25 @@
+2d79a83f0937df4d2f5619e9c71567ddae4f46531888918f91c2e91dba6f5758  .lab/p1/openhands_tools-1.73.1.tar.gz
+14a9b631c658eee682c6c2973525fbdf808c3457176bc47513052c559cc5ce86  third_party/openhands-tools/LICENSE
+2bcebb22b57fa35d20f5ef90755635675ebc4f79c701f43e9929e4db5f524f5c  integrations/openhands/uv.lock
+      Built func-timeout==4.3.5
+      Built openhands-tools @ file://<repo>/third_party/openhands-tools
+Updated openai v3.68.0 -> v2.54.0
+Updated tenacity v9.2.1 -> v9.1.4
+Updated websockets v17.4 -> v16.1.1
+Using Python 3.12.12 environment at: .lab/p1/envs/openhands
+Resolved 48 packages in 1ms
+Prepared 48 packages in 413ms
+Uninstalled 3 packages in 29ms
+Installed 48 packages in 36ms
+Resolved 344 packages in 2ms
+Installed 2 packages in 2ms
+ + func-timeout==4.3.5
+ + openhands-tools==1.73.1 (from file://<repo>/third_party/openhands-tools)
+Would use project environment at: .lab/p1/envs/openhands
+Resolved 344 packages in 2ms
+Checked 178 packages in 1ms
+Would make no changes
+Using Python 3.12.12 environment at: .lab/p1/envs/openhands
+Checked 178 packages in 3ms
+All installed packages are compatible
+{"id": "openhands", "version": "3.12.12", "runtime": "py312", "python": "<repo>/.lab/p1/envs/openhands/bin/python", "installed": true, "lock_sha256": "2bcebb22b57fa35d20f5ef90755635675ebc4f79c701f43e9929e4db5f524f5c", "base": "<repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu", "healthy": true}

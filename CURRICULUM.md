@@ -5,8 +5,8 @@
 | 阶段 | 学习问题 | 练习和证据 |
 |---|---|---|
 | 前置调查 | 旧环境的 Python、原生 ABI 和上游依赖有哪些约束？ | 检查冻结清单，画出环境和进程边界，核对 SDK 依赖与许可 |
-| 1 | 如何管理 Python Runtime、uv 与依赖隔离？ | 无全局工具启动，两套解释器、独立锁、幂等同步与错误诊断 |
-| 2 | 如何管理进程、服务发现和 JSON-RPC？ | 同一请求走两种传输，测试超时、取消、崩溃与复用 |
+| 1 | 如何管理 Python Runtime、uv 与依赖隔离？ | [无全局工具启动、两套解释器、独立锁和 SDK 离线探针](docs/learning_notes/v03-phase1.md) |
+| 2 | 如何管理进程、服务发现和 JSON-RPC？ | [同一请求走两种传输，测试超时、取消、崩溃与复用](docs/learning_notes/v03-phase2.md) |
 | 3 | 如何接入 Strands Agents SDK 和 OpenHands 源码？ | 通过本地源码运行各自最小示例，核对导入来源与升级步骤 |
 | 4 | Agent Registry 如何连接不同框架？ | 配置和 API 注册、延迟实例化、Agents as Tools、真实编码任务 |
 | 5 | 如何验证 Agent 驱动的程序化创作？ | 复用下方 OpenUSD 01–04 的知识，生成带抽屉书桌并独立检查 |

@@ -1,0 +1,32 @@
+PATH=<repo>/.lab/p1/path
+.lab/p1/wheels/litellm-1.108.3-cp310-abi3-manylinux_2_28_x86_64.whl: 成功
+Using CPython 3.12.12 interpreter at: .lab/replay.hI9zbU2V/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12
+Creating virtual environment at: .lab/replay.hI9zbU2V/envs/openhands
+Activate with: source .lab/replay.hI9zbU2V/envs/openhands/bin/activate
+Using Python 3.12.12 environment at: .lab/replay.hI9zbU2V/envs/openhands
+Resolved 1 package in 0.82ms
+Installed 1 package in 45ms
+{"id": "py312", "version": "3.12.12", "runtime": "py312", "python": "<repo>/.lab/replay.hI9zbU2V/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12", "installed": true, "base": "<repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu", "healthy": true}
+{"id": "py313", "version": "3.13.13", "runtime": "py313", "python": "<repo>/.lab/replay.hI9zbU2V/python/cpython-3.13.13-linux-x86_64-gnu/bin/python3.13", "installed": true, "base": "<repo>/.lab/p1/python/cpython-3.13.13-linux-x86_64-gnu", "healthy": true}
+Using CPython 3.12.12 interpreter at: .lab/replay.hI9zbU2V/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12
+Creating virtual environment at: .lab/replay.hI9zbU2V/envs/core
+Resolved 49 packages in 2ms
+Installed 48 packages in 38ms
+Would use project environment at: .lab/replay.hI9zbU2V/envs/core
+Resolved 49 packages in 2ms
+Checked 48 packages in 0.47ms
+Would make no changes
+Using Python 3.12.12 environment at: .lab/replay.hI9zbU2V/envs/core
+Checked 48 packages in 0.71ms
+All installed packages are compatible
+{"id": "core", "version": "3.12.12", "runtime": "py312", "python": "<repo>/.lab/replay.hI9zbU2V/envs/core/bin/python", "installed": true, "lock_sha256": "3ae818a929b045a98e956abf0ab2faa0317cd5fa14e93b1035cd3f3e340eb021", "base": "<repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu", "healthy": true}
+Resolved 132 packages in 1ms
+Installed 130 packages in 91ms
+Would use project environment at: .lab/replay.hI9zbU2V/envs/openhands
+Resolved 132 packages in 1ms
+Checked 131 packages in 1ms
+Would make no changes
+Using Python 3.12.12 environment at: .lab/replay.hI9zbU2V/envs/openhands
+Checked 131 packages in 1ms
+All installed packages are compatible
+{"id": "openhands", "version": "3.12.12", "runtime": "py312", "python": "<repo>/.lab/replay.hI9zbU2V/envs/openhands/bin/python", "installed": true, "lock_sha256": "db14038b5c6f01c07f4c1eaad7f394f05cda97fbeebcc25ebfd601a7489241dd", "base": "<repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu", "healthy": true}

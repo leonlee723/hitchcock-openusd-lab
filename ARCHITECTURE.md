@@ -7,7 +7,7 @@
 | 本机固定 Python 3.12.12、uv 锁与源码 USD | 保留旧环境，新增受管解释器和独立依赖锁。先实测 ABI 再决定 USD 的位置 | Phase 1–3 |
 | Qt Studio 为首个入口 | CLI 先调用 Application API。保留替换前端的能力 | Phase 5–6 |
 | 各脚本直接启动进程 | 以 Provider 管理运行条件，以 Invocation 统一调用并处理错误 | Phase 1–2 |
-| Strands 和 OpenHands 的概念委派 | 自有 Agent Interface，进程内 Prop 与独立 OpenHands Worker，优先 Git Subtree | Phase 3–5 |
+| Strands 和 OpenHands 的概念委派 | 自有 Agent Interface，进程内 Prop 与独立 OpenHands Worker，[三个受管 Git Subtree](third_party/README.md) | Phase 1、3–5 |
 | 电影级椅子与 NVIDIA 材质配对 | 本期先验收带抽屉的参数化书桌。六阶段后再评估 NVIDIA 能力 | Phase 5 |
 | 本地作品 Git、数据库及 OpenHands 沙箱 | 先用独立工作目录、文件清单和事件记录跑通流程。上述产品设施后移 | 后续 |
 
@@ -43,7 +43,7 @@ flowchart TD
 
 ### 跨 Python 环境的 Agent 调用
 
-**v0.3 用 stdio + JSON-RPC 2.0 调用独立 Worker，正式跨进程接口规划为 gRPC + Protocol Buffers。** 以下是设计样例，尚未实现。RPC 边界由进程决定。即使两个环境都采用同一版本的 Python，OpenHands 仍在独立进程运行。
+**v0.3 用 stdio + JSON-RPC 2.0 调用独立 Worker，正式跨进程接口规划为 gRPC + Protocol Buffers。** [Phase 2](reports/v0.3/phase2/README.md) 已用探针服务验证进程边界和通信。下文的 Agent 委派和书桌生成仍是设计样例。RPC 边界由进程决定。即使两个环境都采用同一版本的 Python，OpenHands 仍在独立进程运行。
 
 | 调用段 | 执行位置 | 调用方式 |
 |---|---|---|

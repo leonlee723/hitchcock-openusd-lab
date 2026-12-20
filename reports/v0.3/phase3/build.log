@@ -1,0 +1,71 @@
+Build directory: <repo>/.lab/p3/run.jd15Cg7d
+<repo>/.lab/p3/func_timeout-4.3.5.tar.gz: 成功
+Building wheel...
+Successfully built .lab/p3/run.jd15Cg7d/wheels/strands_agents-1.70.0-py3-none-any.whl
+Building wheel...
+Successfully built .lab/p3/run.jd15Cg7d/wheels/openhands_sdk-1.73.1-py3-none-any.whl
+Building wheel...
+Successfully built .lab/p3/run.jd15Cg7d/wheels/openhands_tools-1.73.1-py3-none-any.whl
+Building wheel from source distribution...
+<repo>/.lab/p1/cache/builds-v0/.tmpfHMJTY/lib/python3.12/site-packages/setuptools/dist.py:765: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+<repo>/.lab/p1/cache/builds-v0/.tmpfHMJTY/lib/python3.12/site-packages/setuptools/dist.py:765: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+Successfully built .lab/p3/run.jd15Cg7d/wheels/func_timeout-4.3.5-py3-none-any.whl
+ffc3cdc1f27f740cc7b7c8dc18b10fc89e0b9bc99cf0b2794fd77bbbd8b1573c  func_timeout-4.3.5-py3-none-any.whl
+6f0a2470d1092304af6d66ac5ef3012f18d6de381128dc8b28809633823b8e68  openhands_sdk-1.73.1-py3-none-any.whl
+339148ad32342a0272ade429de38d8de09bd1d686b0ae8422075fc20895f2019  openhands_tools-1.73.1-py3-none-any.whl
+4d61c74b357e3f8727be32b983fb075b2ab845a893a23763453042b19e114a6a  strands_agents-1.70.0-py3-none-any.whl
+Using CPython 3.12.12 interpreter at: .lab/p1/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12
+Creating virtual environment at: .lab/p3/run.jd15Cg7d/core
+Using CPython 3.12.12 interpreter at: .lab/p1/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12
+Resolved 49 packages in 4ms
+Resolved 47 packages in 10ms
+Installed 47 packages in 73ms
+Resolved 1 package in 2ms
+Installed 1 package in 11ms
+Checked 48 packages in 1ms
+All installed packages are compatible
+PASS compileall core 399 Python files
+PASS pydantic-core 2.50.5
+PASS metadata, license, installed payload strands-agents 1.70.0 403
+<repo>/.lab/p3/run.jd15Cg7d/core/lib/python3.12/site-packages/strands/__init__.py Agent.as_tool: child invoked, result returned
+PASS strands-agents 1.70.0 offline model fixture
+Using CPython 3.12.12 interpreter at: .lab/p1/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12
+Creating virtual environment at: .lab/p3/run.jd15Cg7d/openhands
+Using CPython 3.12.12 interpreter at: .lab/p1/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12
+Resolved 344 packages in 2ms
+Resolved 49 packages in 1ms
+Installed 49 packages in 101ms
+Resolved 175 packages in 28ms
+Installed 126 packages in 117ms
+Resolved 3 packages in 1ms
+Installed 3 packages in 10ms
+Checked 178 packages in 4ms
+All installed packages are compatible
+PASS compileall openhands 452 Python files
+PASS pydantic-core 2.50.5
+PASS metadata, license, installed payload openhands-sdk 1.73.1 346
+PASS metadata, license, installed payload openhands-tools 1.73.1 124
+PASS metadata, license, installed payload func-timeout 4.3.5 6
+PASS func-timeout normal and timeout paths
+PASS native probe tree-sitter 0.27.0
+PASS native probe tree-sitter-bash 0.25.1
+PASS native probe lupa 2.8
+PASS native probe grpcio 1.86.0
+<repo>/.lab/p3/run.jd15Cg7d/openhands/lib/python3.12/site-packages/openhands/tools/__init__.py PASS openhands-tools 1.73.1 create, str_replace, subprocess exit 0
+<repo>/.lab/p3/run.jd15Cg7d/openhands/lib/python3.12/site-packages/openhands/sdk/__init__.py Conversation.run: finished, reply recorded
+PASS openhands-sdk 1.73.1 offline model fixture
+Rebuild against run.a3HYmlgB
+func_timeout-4.3.5-py3-none-any.whl: 成功
+openhands_sdk-1.73.1-py3-none-any.whl: 成功
+openhands_tools-1.73.1-py3-none-any.whl: 成功
+strands_agents-1.70.0-py3-none-any.whl: 成功
+........................................................................ [ 91%]
+.......                                                                  [100%]
+79 passed in 7.50s
+PASS strands-agents 1.70.0 offline model fixture
+<repo>/third_party/openhands-tools/openhands/tools/__init__.py PASS openhands-tools 1.73.1 create, str_replace, subprocess exit 0
+PASS openhands-sdk 1.73.1 offline model fixture
+74cd3c428ec94f4edfba81f9b2f14904846d5ffccc27c92433b8b5939b5575dd  .lab/p3/func_timeout-4.3.5.tar.gz
+77a329be18cbd3c7f358f71f05139ad52d6e2e7a216255ba968d7574e3a36668  reports/v0.3/phase0/build.txt
+2bcebb22b57fa35d20f5ef90755635675ebc4f79c701f43e9929e4db5f524f5c  integrations/openhands/uv.lock
+3ae818a929b045a98e956abf0ab2faa0317cd5fa14e93b1035cd3f3e340eb021  integrations/strands/uv.lock

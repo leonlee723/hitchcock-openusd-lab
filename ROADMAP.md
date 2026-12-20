@@ -16,48 +16,48 @@
 - [x] P0-04　明确 JSON-RPC 向 gRPC 迁移的方式。
 - [x] P0-05　更新 AGENTS.md、README.md、CURRICULUM.md 和 VERSIONS.md。
 
-## Phase 1 · 受管 Python 与环境 · NOT_RUN
+## Phase 1 · 受管 Python 与环境 · PASS
 
 从无全局 Python 和 uv 的入口启动。实现 ManagedPythonProvider、配置校验、Runtime Registry、缓存、同步、诊断与 CLI。
 
-**交付与复核**　在本机实际运行两个受管解释器配置，同时验证同一解释器创建两个独立环境。保存解释器路径、版本、依赖锁哈希、二次初始化与错误诊断记录。
+**交付与复核**　在本机实际运行两个受管解释器配置，同时验证同一解释器创建两个独立环境。见[执行报告与日志](reports/v0.3/phase1/README.md)。
 
-- [ ] P1-01　能够在不依赖全局 Python 和 uv 的情况下准备实验环境。
-- [ ] P1-02　能够管理多个独立 Environment。
-- [ ] P1-03　能够定位和执行多个 Python Runtime。
-- [ ] P1-04　各 Environment 的依赖能够独立同步。
-- [ ] P1-05　能够检测 Runtime 和依赖错误。
-- [ ] P1-06　重复初始化具备幂等性。
-- [ ] P1-07　通过 Runtime CLI 执行对应解释器中的 Python 代码。
-- [ ] P1-08　验证多个 Python Runtime 配置的实际执行能力。
+- [x] P1-01　能够在不依赖全局 Python 和 uv 的情况下准备实验环境。
+- [x] P1-02　能够管理多个独立 Environment。
+- [x] P1-03　能够定位和执行多个 Python Runtime。
+- [x] P1-04　各 Environment 的依赖能够独立同步。
+- [x] P1-05　能够检测 Runtime 和依赖错误。
+- [x] P1-06　重复初始化具备幂等性。
+- [x] P1-07　通过 Runtime CLI 执行对应解释器中的 Python 代码。
+- [x] P1-08　验证多个 Python Runtime 配置的实际执行能力。
 
-## Phase 2 · 进程隔离与调用 · NOT_RUN
+## Phase 2 · 进程隔离与调用 · PASS
 
 先用小型测试服务验证最小 Service Registry、进程内调用、stdio JSON-RPC 和 Worker 生命周期。
 
-**交付与复核**　同一接口通过两种 Transport，记录不同依赖的执行结果、进程 PID、复用、停止、崩溃、超时、取消及日志分流。此处验证依赖和故障隔离。
+**[交付与复核](reports/v0.3/phase2/README.md)**　同一接口通过两种 Transport，记录不同依赖的执行结果、进程 PID、复用、停止、崩溃、超时、取消及日志分流。此处验证依赖和故障隔离。
 
-- [ ] P2-01　能够在指定 Runtime Environment 中启动 Worker。
-- [ ] P2-02　能够实现跨进程请求与响应。
-- [ ] P2-03　能够处理 Worker 异常退出。
-- [ ] P2-04　能够处理请求超时和取消。
-- [ ] P2-05　能够启动、复用及停止 Worker。
-- [ ] P2-06　业务调用接口与具体 Transport 解耦。
-- [ ] P2-07　在两个隔离 Environment 中执行依赖不同的测试任务。
+- [x] P2-01　能够在指定 Runtime Environment 中启动 Worker。
+- [x] P2-02　能够实现跨进程请求与响应。
+- [x] P2-03　能够处理 Worker 异常退出。
+- [x] P2-04　能够处理请求超时和取消。
+- [x] P2-05　能够启动、复用及停止 Worker。
+- [x] P2-06　业务调用接口与具体 Transport 解耦。
+- [x] P2-07　在两个隔离 Environment 中执行依赖不同的测试任务。
 
-## Phase 3 · Strands 与 OpenHands 源码集成 · NOT_RUN
+## Phase 3 · Strands 与 OpenHands 源码集成 · PASS
 
-按锁定提交优先用 Git Subtree 引入必要源码。Strands 装入 Core 环境，OpenHands 使用独立环境及锁。先验证上游最小示例。
+按用户要求在 Phase 1 提前验证[两个 SDK 和 OpenHands Tools 源码快照](third_party/README.md)及离线示例。已完成本地构建、独立安装复测和三个 Git Subtree 的迁移与合并演练。真实模型与编码任务留到 Phase 4。
 
 **交付与复核**　提交来源记录、依赖解析与构建日志、实际导入路径和最小示例结果。分别说明本地运行与需要模型授权的步骤。
 
-- [ ] P3-01　源码集成完成。
-- [ ] P3-02　记录上游版本、Commit 和 License。
-- [ ] P3-03　Strands 成功安装、导入及运行基础示例。
-- [ ] P3-04　OpenHands 成功安装、导入及运行基础示例。
-- [ ] P3-05　需要编译的组件构建成功。
-- [ ] P3-06　Runtime Manager 可以正确启动相关环境。
-- [ ] P3-07　提供可复现的上游更新方式。
+- [x] P3-01　源码集成完成。
+- [x] P3-02　记录上游版本、Commit 和 License。
+- [x] P3-03　Strands 成功安装、导入及运行基础示例。
+- [x] P3-04　OpenHands 成功安装、导入及运行基础示例。
+- [x] P3-05　[构建 wheel、字节码编译与独立安装验证](reports/v0.3/phase3/README.md)通过。
+- [x] P3-06　Runtime Manager 可以正确启动相关环境。
+- [x] P3-07　[可复现的上游更新、冲突处理和回退](reports/v0.3/phase3/subtrees.md)。
 
 ## Phase 4 · Harness 与首个 External Agent · NOT_RUN
 

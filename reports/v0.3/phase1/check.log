@@ -1,0 +1,111 @@
+Resolved 49 packages in 3ms
+Checked 48 packages in 0.59ms
+Would use project environment at: .lab/p1/envs/core
+Resolved 49 packages in 3ms
+Checked 48 packages in 0.62ms
+Would make no changes
+Using Python 3.12.12 environment at: .lab/p1/envs/core
+Checked 48 packages in 1ms
+All installed packages are compatible
+Resolved 344 packages in 1ms
+Checked 178 packages in 1ms
+Would use project environment at: .lab/p1/envs/openhands
+Resolved 344 packages in 2ms
+Checked 178 packages in 1ms
+Would make no changes
+Using Python 3.12.12 environment at: .lab/p1/envs/openhands
+Checked 178 packages in 2ms
+All installed packages are compatible
+Resolved 49 packages in 3ms
+Checked 48 packages in 0.61ms
+Would use project environment at: .lab/p1/envs/core
+Resolved 49 packages in 3ms
+Checked 48 packages in 0.62ms
+Would make no changes
+Using Python 3.12.12 environment at: .lab/p1/envs/core
+Checked 48 packages in 0.95ms
+All installed packages are compatible
+Resolved 344 packages in 1ms
+Checked 178 packages in 1ms
+Would use project environment at: .lab/p1/envs/openhands
+Resolved 344 packages in 1ms
+Checked 178 packages in 1ms
+Would make no changes
+Using Python 3.12.12 environment at: .lab/p1/envs/openhands
+Checked 178 packages in 2ms
+All installed packages are compatible
+{"id": "py312", "version": "3.12.12", "runtime": "py312", "python": "<repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12", "installed": true, "base": "<repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu", "healthy": true}
+{"id": "py313", "version": "3.13.13", "runtime": "py313", "python": "<repo>/.lab/p1/python/cpython-3.13.13-linux-x86_64-gnu/bin/python3.13", "installed": true, "base": "<repo>/.lab/p1/python/cpython-3.13.13-linux-x86_64-gnu", "healthy": true}
+{"id": "core", "version": "3.12.12", "runtime": "py312", "python": "<repo>/.lab/p1/envs/core/bin/python", "installed": true, "lock_sha256": "3ae818a929b045a98e956abf0ab2faa0317cd5fa14e93b1035cd3f3e340eb021", "base": "<repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu", "healthy": true}
+{"id": "openhands", "version": "3.12.12", "runtime": "py312", "python": "<repo>/.lab/p1/envs/openhands/bin/python", "installed": true, "lock_sha256": "2bcebb22b57fa35d20f5ef90755635675ebc4f79c701f43e9929e4db5f524f5c", "base": "<repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu", "healthy": true}
+<repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12 3.12.12 <repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu
+<repo>/.lab/p1/python/cpython-3.13.13-linux-x86_64-gnu/bin/python3.13 3.13.13 <repo>/.lab/p1/python/cpython-3.13.13-linux-x86_64-gnu
+<repo>/.lab/p1/envs/core/bin/python 3.12.12 <repo>/.lab/p1/envs/core
+<repo>/.lab/p1/envs/openhands/bin/python 3.12.12 <repo>/.lab/p1/envs/openhands
+Resolved 49 packages in 3ms
+Checked 48 packages in 0.65ms
+Would use project environment at: .lab/p1/envs/core
+Resolved 49 packages in 3ms
+Checked 48 packages in 0.68ms
+Would make no changes
+Using Python 3.12.12 environment at: .lab/p1/envs/core
+Checked 48 packages in 1ms
+All installed packages are compatible
+{"id": "core", "version": "3.12.12", "runtime": "py312", "python": "<repo>/.lab/p1/envs/core/bin/python", "installed": true, "lock_sha256": "3ae818a929b045a98e956abf0ab2faa0317cd5fa14e93b1035cd3f3e340eb021", "base": "<repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu", "healthy": true}
+Resolved 344 packages in 2ms
+Checked 178 packages in 2ms
+Would use project environment at: .lab/p1/envs/openhands
+Resolved 344 packages in 2ms
+Checked 178 packages in 1ms
+Would make no changes
+Using Python 3.12.12 environment at: .lab/p1/envs/openhands
+Checked 178 packages in 3ms
+All installed packages are compatible
+{"id": "openhands", "version": "3.12.12", "runtime": "py312", "python": "<repo>/.lab/p1/envs/openhands/bin/python", "installed": true, "lock_sha256": "2bcebb22b57fa35d20f5ef90755635675ebc4f79c701f43e9929e4db5f524f5c", "base": "<repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu", "healthy": true}
+{"id": "py312", "version": "3.12.12", "runtime": "py312", "python": "<repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu/bin/python3.12", "installed": true, "base": "<repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu", "healthy": true}
+{"id": "py313", "version": "3.13.13", "runtime": "py313", "python": "<repo>/.lab/p1/python/cpython-3.13.13-linux-x86_64-gnu/bin/python3.13", "installed": true, "base": "<repo>/.lab/p1/python/cpython-3.13.13-linux-x86_64-gnu", "healthy": true}
+Would use project environment at: .lab/p1/envs/core
+Resolved 49 packages in 3ms
+Checked 48 packages in 0.58ms
+Would make no changes
+Using Python 3.12.12 environment at: .lab/p1/envs/core
+Checked 48 packages in 0.96ms
+All installed packages are compatible
+{"id": "core", "version": "3.12.12", "runtime": "py312", "python": "<repo>/.lab/p1/envs/core/bin/python", "installed": true, "lock_sha256": "3ae818a929b045a98e956abf0ab2faa0317cd5fa14e93b1035cd3f3e340eb021", "base": "<repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu", "healthy": true}
+Would use project environment at: .lab/p1/envs/openhands
+Resolved 344 packages in 1ms
+Checked 178 packages in 1ms
+Would make no changes
+Using Python 3.12.12 environment at: .lab/p1/envs/openhands
+Checked 178 packages in 2ms
+All installed packages are compatible
+{"id": "openhands", "version": "3.12.12", "runtime": "py312", "python": "<repo>/.lab/p1/envs/openhands/bin/python", "installed": true, "lock_sha256": "2bcebb22b57fa35d20f5ef90755635675ebc4f79c701f43e9929e4db5f524f5c", "base": "<repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu", "healthy": true}
+<repo>/third_party/strands-agents/src/strands/__init__.py Agent.as_tool: child invoked, result returned
+PASS strands-agents 1.70.0 offline model fixture
+[12/20/26 18:18:55] WARNING  No persistence_dir provided; falling   state.py:681
+                             back to InMemoryFileStore. EventLog
+                             data will not persist across requests.
+[12/20/26 18:18:55] INFO     Created new conversation               state.py:766
+                             8a687dae-7ab3-4ba5-82b5-94fc5ac98c9b
+[12/20/26 18:18:55] INFO     Using forced SubprocessTerminal      factory.py:154
+[12/20/26 18:18:55] INFO     FileEditor initialized with cwd:      editor.py:125
+                             /tmp/tmpk2kr_pam
+[12/20/26 18:18:55] INFO     Using shell:             subprocess_terminal.py:151
+                             /usr/bin/bash
+[12/20/26 18:18:55] INFO     TerminalExecutor initialized with       impl.py:151
+                             working_dir: /tmp/tmpk2kr_pam,
+                             username: None, terminal_type:
+                             subprocess
+[12/20/26 18:18:55] INFO     Loaded 2 tools from spec                base.py:599
+<repo>/third_party/openhands-tools/openhands/tools/__init__.py PASS openhands-tools 1.73.1 create, str_replace, subprocess exit 0
+<repo>/third_party/openhands-sdk/openhands/sdk/__init__.py Conversation.run: finished, reply recorded
+PASS openhands-sdk 1.73.1 offline model fixture
+The package `watchdog` is broken or incomplete (unable to read `METADATA`). Consider recreating the virtualenv, or removing the package directory at: <repo>/.lab/p1/envs/core/lib/python3.12/site-packages/watchdog-7.1.1.dist-info.
+Would use project environment at: .lab/p1/envs/core
+Resolved 49 packages in 2ms
+Checked 48 packages in 0.61ms
+Would make no changes
+Using Python 3.12.12 environment at: .lab/p1/envs/core
+Checked 48 packages in 1ms
+All installed packages are compatible
+{"id": "core", "version": "3.12.12", "runtime": "py312", "python": "<repo>/.lab/p1/envs/core/bin/python", "installed": true, "lock_sha256": "3ae818a929b045a98e956abf0ab2faa0317cd5fa14e93b1035cd3f3e340eb021", "base": "<repo>/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu", "healthy": true}

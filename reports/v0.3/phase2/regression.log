@@ -1,0 +1,16 @@
+........................................................................ [ 91%]
+.......                                                                  [100%]
+79 passed in 5.83s
+PASS strands-agents 1.70.0 offline model fixture
+<repo>/third_party/openhands-tools/openhands/tools/__init__.py PASS openhands-tools 1.73.1 create, str_replace, subprocess exit 0
+PASS openhands-sdk 1.73.1 offline model fixture
+ea2e583e629119a39aa87ebbb69ee82e3ecd9119d9e14a2703143336b065a930  configs/runtimes.toml
+2bcebb22b57fa35d20f5ef90755635675ebc4f79c701f43e9929e4db5f524f5c  integrations/openhands/uv.lock
+3ae818a929b045a98e956abf0ab2faa0317cd5fa14e93b1035cd3f3e340eb021  integrations/strands/uv.lock
+9400b43871a7f2eefa11a33978c820f64c8933a59c54ac03213bd7f10a53ad7e  src/hitchcock/cli.py
+5d972d561e4d7aff3ac74d411977228e0185de3346e3f7936c07f080fac36ef8  src/hitchcock/invocation.py
+4f6e6ee32a381772af4a7c383be8717f03db9ba102cdedb1f82cfa56c950d6e5  src/hitchcock/probe.py
+3c24bf507d1319289473c54f4306399449165c40d4d8780971ec835f36edaa39  src/hitchcock/protocol.py
+f705612fae9ea99772aadfd893932dd3fc20023a8740b76fe743d55cde22a4a2  src/hitchcock/runtime.py
+0e4928a2735bfbdbeeaf5cda720f010174e01ed4bd81ba22d03d69033e4747ee  src/hitchcock/stdio.py
+bfca0d67d956aaa93983f593683f292c6aa3be4213b3837d0d0e70a271668f44  src/hitchcock/worker.py

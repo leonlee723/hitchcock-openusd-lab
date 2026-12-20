@@ -1,0 +1,14 @@
+[project]
+name = "hitchcock-strands"
+version = "0.3.0"
+requires-python = "==3.12.12"
+dependencies = ["strands-agents==1.70.0"]
+
+[tool.uv.sources]
+strands-agents = { path = "../../third_party/strands-agents", editable = true }
+
+[tool.uv]
+package = false
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+exclude-newer = "2026-12-19T16:00:00Z"
+extra-build-variables = { strands-agents = { SETUPTOOLS_SCM_PRETEND_VERSION = "1.70.0" } }

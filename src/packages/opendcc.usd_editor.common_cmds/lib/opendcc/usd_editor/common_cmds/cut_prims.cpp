@@ -8,12 +8,16 @@
 #include "opendcc/app/core/application.h"
 #include "opendcc/app/core/session.h"
 #include "opendcc/base/commands_api/core/command_registry.h"
-#include <opendcc/base/vendor/ghc/filesystem.hpp>
 #include <pxr/usd/sdf/copyUtils.h>
 
 OPENDCC_NAMESPACE_OPEN
 
 PXR_NAMESPACE_USING_DIRECTIVE;
+
+using base::commands::CommandSyntax;
+using base::commands::Command;
+using base::commands::CommandArgs;
+using base::commands::CommandResult;
 
 std::string commands::CutPrimsCommand::cmd_name = "cut_prims";
 

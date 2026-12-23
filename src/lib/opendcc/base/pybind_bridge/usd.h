@@ -23,7 +23,11 @@
 #include <pxr/base/gf/matrix3d.h>
 #include <pxr/base/gf/matrix4d.h>
 #include <pxr/base/gf/matrix4f.h>
+#if PXR_VERSION >= 2505
+#include <pxr/usd/sdr/shaderNodeDiscoveryResult.h>
+#else
 #include <pxr/usd/ndr/nodeDiscoveryResult.h>
+#endif
 
 OPENDCC_PYBIND_BOOST_BRIDGE(PXR_NS::GfVec2i, "pxr.Gf.Vec2i")
 OPENDCC_PYBIND_BOOST_BRIDGE(PXR_NS::GfVec2h, "pxr.Gf.Vec2h")
@@ -61,7 +65,11 @@ OPENDCC_PYBIND_BOOST_BRIDGE(PXR_NS::SdfLayerRefPtr, "pxr.Sdf.Layer")
 OPENDCC_PYBIND_BOOST_BRIDGE(PXR_NS::UsdTimeCode, "pxr.Usd.TimeCode")
 OPENDCC_PYBIND_BOOST_BRIDGE(PXR_NS::SdfPath, "pxr.Sdf.Path")
 OPENDCC_PYBIND_BOOST_BRIDGE(PXR_NS::SdfSpecType, "pxr.Sdf.SpecType")
+#if PXR_VERSION >= 2505
+OPENDCC_PYBIND_BOOST_BRIDGE(PXR_NS::SdrShaderNodeDiscoveryResult, "pxr.Sdr.ShaderNodeDiscoveryResult");
+#else
 OPENDCC_PYBIND_BOOST_BRIDGE(PXR_NS::NdrNodeDiscoveryResult, "pxr.Ndr.NodeDiscoveryResult");
+#endif
 
 namespace pybind11
 {
@@ -75,11 +83,14 @@ namespace pybind11
         {
             using value_type = T;
             PYBIND11_TYPE_CASTER(value_type, _<value_type>());
-            bool load(pybind11::handle src, bool) { return OPENDCC_NAMESPACE::pybind_boost_bridge<value_type>::load(value, src); }
+            bool load(pybind11::handle src, bool)
+            {
+                return OPENDCC_NAMESPACE::base::pybind_bridge::pybind_boost_bridge<value_type>::load(value, src);
+            }
 
             static handle cast(value_type src, pybind11::return_value_policy, pybind11::handle)
             {
-                return OPENDCC_NAMESPACE::pybind_boost_bridge<value_type>::cast(src);
+                return OPENDCC_NAMESPACE::base::pybind_bridge::pybind_boost_bridge<value_type>::cast(src);
             }
         };
 
@@ -98,11 +109,14 @@ namespace pybind11
         struct type_caster<PXR_NS::VtArray<U>>
         {
             PYBIND11_TYPE_CASTER(PXR_NS::VtArray<U>, _("pxr.Vt.Array"));
-            bool load(pybind11::handle src, bool) { return OPENDCC_NAMESPACE::pybind_boost_bridge<PXR_NS::VtArray<U>>::load(value, src); }
+            bool load(pybind11::handle src, bool)
+            {
+                return OPENDCC_NAMESPACE::base::pybind_bridge::pybind_boost_bridge<PXR_NS::VtArray<U>>::load(value, src);
+            }
 
             static handle cast(PXR_NS::VtArray<U> src, pybind11::return_value_policy, pybind11::handle)
             {
-                return OPENDCC_NAMESPACE::pybind_boost_bridge<PXR_NS::VtArray<U>>::cast(src);
+                return OPENDCC_NAMESPACE::base::pybind_bridge::pybind_boost_bridge<PXR_NS::VtArray<U>>::cast(src);
             }
         };
     }

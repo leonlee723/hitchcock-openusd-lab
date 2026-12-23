@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: Apache-2.0
 
 #include "opendcc/usd_editor/uv_editor/uv_scene_delegate.h"
+#include "opendcc/base/logging/logger.h"
 
 #include "opendcc/app/core/application.h"
 #include "opendcc/app/viewport/viewport_hydra_engine.h"
@@ -21,6 +22,7 @@
 #include <pxr/imaging/hio/glslfx.h>
 
 OPENDCC_NAMESPACE_OPEN
+OPENDCC_INITIALIZE_LOG_CHANNEL(OPENDCC_PACKAGE_NAME);
 PXR_NAMESPACE_USING_DIRECTIVE
 
 TF_DEFINE_PRIVATE_TOKENS(UVSceneDelegateTokens,
@@ -132,12 +134,12 @@ static HdMaterialNetworkMap get_background_texture_material_network(const SdfPat
 
     HdMaterialNode st_reader;
     st_reader.path = bg_texture.AppendChild(TfToken("st_reader"));
-    st_reader.identifier = SdrRegistry::GetInstance().GetNodeByIdentifier(TfToken("UsdPrimvarReader_float2"))->GetIdentifier();
+    st_reader.identifier = SdrRegistry::GetInstance().GetShaderNodeByIdentifier(TfToken("UsdPrimvarReader_float2"))->GetIdentifier();
     st_reader.parameters[TfToken("varname")] = VtValue(TfToken("st"));
 
     HdMaterialNode sampler;
     sampler.path = bg_texture_mat;
-    sampler.identifier = SdrRegistry::GetInstance().GetNodeByIdentifier(TfToken("UsdUVTexture"))->GetIdentifier();
+    sampler.identifier = SdrRegistry::GetInstance().GetShaderNodeByIdentifier(TfToken("UsdUVTexture"))->GetIdentifier();
     sampler.parameters[TfToken("file")] = VtValue(SdfAssetPath(texture_file));
 
     HdMaterialNode terminal;
@@ -268,9 +270,9 @@ void UVSceneDelegate::repopulate_geometry(const SdfPathVector& highlighted_paths
                 const auto st_interpolation = st.GetInterpolation();
                 if (st_interpolation == UsdGeomTokens->constant || st_interpolation == UsdGeomTokens->uniform)
                 {
-                    TF_WARN("Unsupported interpolation type for primvar '%s' :"
-                            " expected 'vertex', 'varying' or 'faceVarying', got '%s'.",
-                            st.GetAttr().GetPath().GetText(), st_interpolation.GetText());
+                    OPENDCC_WARN("Unsupported interpolation type for primvar '{}' :"
+                                 " expected 'vertex', 'varying' or 'faceVarying', got '{}'.",
+                                 st.GetAttr().GetPath().GetText(), st_interpolation.GetText());
                     continue;
                 }
 
@@ -304,7 +306,7 @@ SdfPath UVSceneDelegate::get_background_texture_material() const
 
 TfToken OPENDCC_NAMESPACE::UVSceneDelegate::get_texture_node_id() const
 {
-    if (auto node = SdrRegistry::GetInstance().GetNodeFromSourceCode(s_texture_source, HioGlslfxTokens->glslfx, {}))
+    if (auto node = SdrRegistry::GetInstance().GetShaderNodeFromSourceCode(s_texture_source, HioGlslfxTokens->glslfx, {}))
         return node->GetIdentifier();
     else
         return TfToken();
@@ -626,7 +628,7 @@ void UVSceneDelegate::populate_selection(const SelectionList& selection_list, co
 
 HdMaterialNetworkMap UVSceneDelegate::get_mesh_material_network(PXR_NS::SdfPath prim_path)
 {
-    const auto mesh_node = SdrRegistry::GetInstance().GetNodeFromSourceCode(s_mesh_source, HioGlslfxTokens->glslfx, NdrTokenMap());
+    const auto mesh_node = SdrRegistry::GetInstance().GetShaderNodeFromSourceCode(s_mesh_source, HioGlslfxTokens->glslfx, {});
     const auto& mesh_source_id = mesh_node->GetIdentifier();
 
     HdMaterialNetworkMap material_network_map;

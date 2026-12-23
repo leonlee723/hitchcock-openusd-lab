@@ -3,7 +3,7 @@
 
 #include "opendcc/usd_editor/common_cmds/create_mesh.h"
 #include "opendcc/app/core/command_utils.h"
-#include <boost/python.hpp>
+#include "opendcc/base/pybind_bridge/boost_python.h"
 #include <pxr/base/tf/pyError.h>
 #include <pxr/usd/sdf/attributeSpec.h>
 #include <pxr/usd/usdGeom/metrics.h>
@@ -17,6 +17,11 @@
 OPENDCC_NAMESPACE_OPEN
 
 PXR_NAMESPACE_USING_DIRECTIVE;
+
+using base::commands::CommandSyntax;
+using base::commands::Command;
+using base::commands::CommandArgs;
+using base::commands::CommandResult;
 
 std::string commands::CreateMeshCommand::cmd_name = "create_mesh";
 
@@ -47,7 +52,7 @@ enum MeshShape
     Sphere
 };
 
-OPENDCC_NAMESPACE::CommandResult commands::CreateMeshCommand::execute(const CommandArgs& args)
+CommandResult commands::CreateMeshCommand::execute(const CommandArgs& args)
 {
     TfToken name = *args.get_arg<TfToken>(0);
     TfToken shape = *args.get_arg<TfToken>(1);

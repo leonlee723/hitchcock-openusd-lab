@@ -3,7 +3,7 @@
 
 #include "opendcc/app/ui/wrap_panel.h"
 #include "opendcc/base/pybind_bridge/shiboken.h"
-#include <boost/python.hpp>
+#include "opendcc/base/pybind_bridge/boost_python.h"
 
 #include "opendcc/app/core/application.h"
 #include "opendcc/app/ui/application_ui.h"
@@ -12,6 +12,7 @@
 #include <DockAreaWidget.h>
 
 OPENDCC_NAMESPACE_OPEN
+
 using namespace pybind11;
 
 ads::CDockWidget* create_panel(const std::string panel_type, bool floating = true, ads::CDockAreaWidget* parent_panel = nullptr,
@@ -82,7 +83,7 @@ void py_interp::bind::wrap_panel(pybind11::module& m)
                 "register_panel",
                 [](PanelFactory* self, const std::string& type, PanelFactory::PanelFactoryWidgetCallback callback, const std::string& label = "",
                    bool singleton = false, const std::string& icon = "", const std::string& group = "") {
-                    return self->register_panel(type, pybind_safe_callback(callback), label, singleton, icon, group);
+                    return self->register_panel(type, base::pybind_bridge::pybind_safe_callback(callback), label, singleton, icon, group);
                 },
                 arg("name"), arg("callback_fn"), arg("label") = std::string(), arg("singleton") = false, arg("icon") = std::string(),
                 arg("group") = std::string())
@@ -90,7 +91,10 @@ void py_interp::bind::wrap_panel(pybind11::module& m)
             .def("get_registered_panels", &get_registered_panels);
 
     class_<ads::CDockAreaWidget>(m, "CDockAreaWidget");
-    class_<ads::CDockWidget>(m, "CDockWidget").def("dockAreaWidget", &ads::CDockWidget::dockAreaWidget, return_value_policy::reference);
+    class_<ads::CDockWidget>(m, "CDockWidget")
+        .def("dockAreaWidget", &ads::CDockWidget::dockAreaWidget, return_value_policy::reference)
+        .def("widget", &ads::CDockWidget::widget, return_value_policy::reference)
+        .def("objectName", [](const ads::CDockWidget& dock) { return dock.objectName().toStdString(); });
 
     m.def("create_panel", &create_panel, return_value_policy::reference, arg("panel_type"), arg("floating") = true, arg("parent_panel") = nullptr,
           arg("dock_area") = ads::CenterDockWidgetArea, arg("site_index") = 0);

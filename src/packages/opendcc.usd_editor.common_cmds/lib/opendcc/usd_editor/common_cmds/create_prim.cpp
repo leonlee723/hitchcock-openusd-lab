@@ -3,7 +3,7 @@
 
 #include "opendcc/usd_editor/common_cmds/create_prim.h"
 #include "opendcc/app/core/command_utils.h"
-#include <boost/python.hpp>
+#include "opendcc/base/pybind_bridge/boost_python.h"
 #include <pxr/base/tf/pyError.h>
 #include <pxr/usd/sdf/attributeSpec.h>
 #include <pxr/usd/usdGeom/metrics.h>
@@ -16,6 +16,11 @@
 OPENDCC_NAMESPACE_OPEN
 
 PXR_NAMESPACE_USING_DIRECTIVE;
+
+using base::commands::CommandSyntax;
+using base::commands::Command;
+using base::commands::CommandArgs;
+using base::commands::CommandResult;
 
 std::string commands::CreatePrimCommand::cmd_name = "create_prim";
 
@@ -35,7 +40,7 @@ std::shared_ptr<Command> commands::CreatePrimCommand::create_cmd()
     return std::make_shared<commands::CreatePrimCommand>();
 }
 
-OPENDCC_NAMESPACE::CommandResult commands::CreatePrimCommand::execute(const CommandArgs& args)
+CommandResult commands::CreatePrimCommand::execute(const CommandArgs& args)
 {
     TfToken name = *args.get_arg<TfToken>(0);
     TfToken type = *args.get_arg<TfToken>(1);

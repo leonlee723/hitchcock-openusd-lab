@@ -16,6 +16,7 @@
 #include <QStyleOption>
 #include <QApplication>
 #include <QVBoxLayout>
+#include <algorithm>
 
 OPENDCC_NAMESPACE_OPEN
 
@@ -144,12 +145,13 @@ void NodeEditorView::wheelEvent(QWheelEvent* event)
     const float new_w = m_scene_range.width() * delta;
     const float new_h = m_scene_range.height() * delta;
 
-    const float pos_x = event->pos().x();
-    const float pos_y = event->pos().y();
+    // QWheelEvent::pos() was removed in Qt6; position() is QPointF, present since Qt 5.14
+    const float pos_x = event->position().x();
+    const float pos_y = event->position().y();
     const float w = width();
     const float h = height();
 
-    if (new_w / w < 0.55 || new_h / h < 0.55)
+    if (std::max(new_w / w, new_h / h) < 0.55f)
         return;
 
     const float new_x = (float)m_scene_range.x() + ((m_scene_range.width() - new_w) * pos_x / w);

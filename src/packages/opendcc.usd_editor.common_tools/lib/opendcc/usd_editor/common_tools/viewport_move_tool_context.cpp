@@ -23,7 +23,6 @@
 #include "opendcc/usd_editor/common_tools/viewport_usd_snap_strategy.h"
 #include "opendcc/app/viewport/prim_material_override.h"
 #include "pxr/imaging/hd/material.h"
-#include "pxr/usd/ndr/registry.h"
 #include "pxr/usd/sdr/registry.h"
 #include "pxr/usd/usdShade/shader.h"
 #include "pxr/usd/sdr/shaderProperty.h"
@@ -40,6 +39,9 @@ namespace PXR_NS
 OPENDCC_NAMESPACE_OPEN
 
 PXR_NAMESPACE_USING_DIRECTIVE
+
+using base::commands::CommandInterface;
+using base::commands::CommandRegistry;
 
 ViewportMoveToolContext::ViewportMoveToolContext()
     : ViewportSelectToolContext()
@@ -377,7 +379,7 @@ bool ViewportMoveToolContext::on_key_press(QKeyEvent* key_event, const ViewportV
         }
         return true;
     }
-    else if (key_event->key() == Qt::Key_D) // TODO: make separate class with hotkey D logic to get rid of copypast in move, rotate and scale tools
+    else if (key_event->key() == Qt::Key_D && key_event->modifiers() == Qt::NoModifier) // TODO: share pivot hotkey handling between transform tools
     {
         if (!m_edit_pivot)
         {
@@ -398,7 +400,7 @@ bool ViewportMoveToolContext::on_key_release(QKeyEvent* key_event, const Viewpor
 {
     if (m_move_command && m_move_command->is_recording())
         return true;
-    if (key_event->key() == Qt::Key_D)
+    if (key_event->key() == Qt::Key_D && m_edit_pivot)
     {
         if (key_event->isAutoRepeat())
         {

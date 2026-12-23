@@ -29,6 +29,7 @@
 #include <QOpenGLWidget>
 #include <QContextMenuEvent>
 
+#include <optional>
 #include <string>
 
 class QMouseEvent;
@@ -99,6 +100,9 @@ public:
     void set_view_OCIO(const std::string& view_ocio);
     std::string get_view_ocio() const;
 
+    void set_input_color_space(const std::string& color_space);
+    std::string get_input_color_space() const;
+
     void set_gamma(float gamma);
     float get_gamma() const;
 
@@ -167,9 +171,16 @@ Q_SIGNALS:
     void render_settings_changed();
 
 protected:
+    void showEvent(QShowEvent* event) override;
     void resizeEvent(QResizeEvent* e) override;
 
 private:
+    friend class ViewportPanel;
+    void restore_camera_state(ViewportCameraController::ViewPreset preset, const PXR_NS::GfCamera& camera, const PXR_NS::SdfPath& follow_path);
+    PXR_NS::SdfPath get_saved_follow_path() const;
+    void update_stage_camera(const PXR_NS::UsdStageRefPtr& stage, const PXR_NS::TfToken& up_axis, bool reset);
+    void follow_saved_camera(const PXR_NS::UsdStageRefPtr& stage, const PXR_NS::SdfPath& path);
+
     std::pair<PXR_NS::HdxPickHitVector, bool> intersect_impl(const PXR_NS::GfVec2f& start, const PXR_NS::GfVec2f& end,
                                                              SelectionList::SelectionMask pick_target,
                                                              const PXR_NS::HdRprimCollection* custom_collection,
@@ -221,11 +232,14 @@ private:
         bool enable = true;
     } m_grid_settings;
     bool m_engine_enabled = true;
+    // initializeGL() runs again on every GL context recreation; the callbacks must be registered once.
+    bool m_callbacks_registered = false;
     bool m_enable_camera_navigation_undo = false;
     MouseControlMode m_mouse_control_mode = MouseControlMode::NONE;
     MouseMode m_mousemode;
     int m_mousex, m_mousey;
     PXR_NS::SdfPath m_camera_prim_path;
+    std::optional<PXR_NS::SdfPath> m_pending_follow_path;
     bool m_enable_background_gradient = false;
     std::unique_ptr<ViewportBackgroundFiller> m_background_drawer;
     std::unique_ptr<ViewportGrid> m_grid;
@@ -252,6 +266,7 @@ private:
     Settings::SettingChangedHandle m_show_camera_cid;
     UsdRefineHandle m_usd_refine_level_changed_cid;
     UsdStageClearedHandle m_usd_stage_cleared_cid;
+    ViewportSceneContext::DispatcherHandle m_render_settings_cid;
     DefCamSettingsDispatcherHandle m_def_cam_settings_dispatcher_handle;
     std::unordered_map<std::string, Settings::SettingChangedHandle> m_setting_changed_cids;
 

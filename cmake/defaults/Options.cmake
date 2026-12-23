@@ -9,8 +9,10 @@ option(DCC_EMBEDDED_PYTHON_HOME "" ON)
 option(DCC_PYSIDE_CMAKE_FIND
        "PySide2 could be build via setup.py build or cmake. Option will look for cmake exports file" OFF)
 option(DCC_BUILD_ARNOLD_SUPPORT "" ON)
-option(DCC_BUILD_TESTS "" OFF)
-
+option(DCC_BUILD_TESTS "Build C++ doctest tests and register Python unittest tests with CTest" OFF)
+option(DCC_TESTS_GUI "Enable tests that launch the application GUI (requires DCC_BUILD_TESTS)" OFF)
+# needs the crashpad client libraries and headers, which only a crashpad-backend sentry-native ships
+option(DCC_BUILD_CRASH_REPORTER "Build the crash reporter" ON)
 
 option(DCC_USD_FALLBACK_PROXY_BUILD_ARNOLD_USD "" ON)
 option(DCC_USD_FALLBACK_PROXY_BUILD_MOONRAY "" OFF)
@@ -60,10 +62,14 @@ set(DCC_LANG
     "all"
     CACHE STRING "Specify language to build app with (en, all)")
 
-
 option(DCC_BUILD_HYDRA_OP "" OFF)
 
 # Packages
+option(DCC_PACKAGE_OPENDCC_USD_EDITOR_USD_DETAILS_VIEW "opendcc.usd_editor.usd_details_view" ON)
+option(DCC_PACKAGE_OPENDCC_USD_EDITOR_USD_OUTLINER "opendcc.usd_editor.usd_outliner" ON)
+option(DCC_PACKAGE_OPENDCC_USD_EDITOR_LAYER_CMDS "opendcc.usd_editor.layer_cmds" ON)
+option(DCC_PACKAGE_OPENDCC_USD_EDITOR_USD_LAYERS "opendcc.usd_editor.usd_layers" ON)
+option(DCC_PACKAGE_OPENDCC_USD_EDITOR_USD_LAYER_TEXT "opendcc.usd_editor.usd_layer_text" ON)
 option(DCC_PACKAGE_OPENDCC_USD_EDITOR_UV_EDITOR "opendcc.usd_editor.uv_editor" ON)
 option(DCC_PACKAGE_OPENDCC_USD_EDITOR_PAINT_PRIMVAR_TOOL "opendcc.usd_editor.paint_primvar_tool" ON)
 option(DCC_PACKAGE_OPENDCC_USD_EDITOR_SCULPT_TOOL "opendcc.usd_editor.sculpt_tool" ON)

@@ -5,7 +5,7 @@
 #include "opendcc/app/core/application.h"
 #include "opendcc/app/ui/main_window.h"
 #include "opendcc/app/core/undo/stack.h"
-#include <boost/python.hpp>
+#include "opendcc/base/pybind_bridge/boost_python.h"
 #include <pxr/base/tf/pyError.h>
 #include "opendcc/app/core/selection_list.h"
 #include "opendcc/base/commands_api/core/command_registry.h"
@@ -13,6 +13,12 @@
 OPENDCC_NAMESPACE_OPEN
 
 PXR_NAMESPACE_USING_DIRECTIVE
+
+using base::commands::Command;
+using base::commands::CommandSyntax;
+using base::commands::UndoCommand;
+using base::commands::CommandArgs;
+using base::commands::CommandResult;
 
 std::string SelectPrimCommand::cmd_name("select");
 

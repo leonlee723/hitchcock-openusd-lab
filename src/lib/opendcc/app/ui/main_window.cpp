@@ -42,6 +42,7 @@
 #include "opendcc/app/ui/panel_factory.h"
 #include "opendcc/app/core/session.h"
 #include "opendcc/app/viewport/viewport_widget.h"
+#include "opendcc/app/viewport/viewport_panel.h"
 #include "opendcc/app/viewport/viewport_scene_context.h"
 #include "opendcc/app/viewport/iviewport_tool_context.h"
 
@@ -62,20 +63,23 @@
 #include <string>
 
 OPENDCC_NAMESPACE_OPEN
+OPENDCC_INITIALIZE_LOG_CHANNEL("opendcc.app.ui");
 
 PXR_NAMESPACE_USING_DIRECTIVE
+using base::logging::LogLevel;
+
 namespace
 {
-    class StatusBarLoggingDelegate : public LoggingDelegate
+    class StatusBarLoggingDelegate : public base::logging::LoggingDelegate
     {
     public:
         StatusBarLoggingDelegate(MainWindow* window)
             : m_window(window)
         {
-            Logger::add_logging_delegate(this);
+            base::logging::Logger::add_logging_delegate(this);
         }
 
-        void log(const MessageContext& context, const std::string& message) override
+        void log(const base::logging::MessageContext& context, const std::string& message) override
         {
             if (m_window)
             {
@@ -138,7 +142,7 @@ MainWindow::MainWindow()
 
     connect(this, &MainWindow::send_message, this, [this, status_bar_label](QString channel, LogLevel log_level, QString msg) {
         const auto metrics = status_bar_label->fontMetrics();
-        const auto log_level_name = QString::fromStdString(log_level_to_str(log_level));
+        const auto log_level_name = QString::fromStdString(base::logging::log_level_to_str(log_level));
         const auto elided_msg =
             metrics.elidedText(msg, Qt::TextElideMode::ElideRight,
                                (status_bar_label->width() - metrics.horizontalAdvance(log_level_name + "  ")) * status_bar_label->devicePixelRatio());
@@ -189,9 +193,7 @@ MainWindow::MainWindow()
     ViewportCameraMapperFactory::register_camera_mapper(TfToken("UI"), [] { return std::make_shared<UICameraMapper>(); });
 
     PanelFactory::instance().register_panel(
-        "viewport",
-        []() -> QWidget* { return new ViewportWidget(ViewportSceneContextRegistry::get_instance().create_scene_context(TfToken("USD"))); },
-        i18n("panels", "Viewport").toStdString(), false, ":icons/panel_viewport");
+        "viewport", []() -> QWidget* { return new ViewportPanel; }, i18n("panels", "Viewport").toStdString(), false, ":icons/panel_viewport");
 
     PanelFactory::instance().register_panel(
         "logger", [this] { return new LoggerView(m_logger_panel_manager); }, i18n("panels", "Logger").toStdString(), false, ":icons/panel_logger");
@@ -293,6 +295,10 @@ void MainWindow::load_panel_layout(QSettings* settings)
             item->setFeature(ads::CDockWidget::DockWidgetDeleteOnClose, true);
     }
 
+    for (auto dock : m_main_container_widget->dockWidgetsMap())
+        if (auto panel = qobject_cast<ViewportPanel*>(dock->widget()))
+            panel->restore_state(settings->value("ui/viewport_panels/" + dock->objectName()).toByteArray());
+
     // restoreGeometry(m_settings->value("ui/main_window_geometry", saveGeometry()).toByteArray());
     const auto main_window_state = settings->value("ui/main_window_state", QByteArray()).toByteArray();
     if (!main_window_state.isEmpty())
@@ -306,6 +312,7 @@ void MainWindow::closeEvent(QCloseEvent* evt)
     QByteArray content = m_main_container_widget->saveState();
     auto settings = ApplicationUI::instance().get_main_window()->get_settings();
     settings->setValue("ui/panel_layout", content);
+    save_viewport_states(*settings);
     settings->setValue("ui/main_window_geometry", saveGeometry());
     settings->setValue("ui/main_window_state", saveState());
     DefCamSettings::instance().save_settings();
@@ -334,9 +341,20 @@ void MainWindow::closeEvent(QCloseEvent* evt)
 
 void MainWindow::arrange_splitters(ads::CDockWidget* dock_widget, const std::vector<double>& proportion)
 {
+    if (!dock_widget)
+    {
+        OPENDCC_WARN("Cannot arrange splitters: dock widget is null.");
+        return;
+    }
+
     qApp->processEvents(); // forces the ui to update, not gonna work without it
 
     auto dock_area = dock_widget->dockAreaWidget();
+    if (!dock_area)
+    {
+        OPENDCC_WARN("Cannot arrange splitters: dock widget '{}' has no dock area.", dock_widget->objectName().toStdString());
+        return;
+    }
     QList<int> sizes = m_main_container_widget->splitterSizes(dock_area);
     if (sizes.length() != proportion.size())
     {
@@ -379,8 +397,23 @@ void MainWindow::close_panels()
     }
     for (auto widget : m_main_container_widget->floatingWidgets())
     {
+        // Deleting the floating window directly leaves its dock widgets in the manager's map.
+        for (auto dock_widget : widget->dockWidgets())
+            dock_widget->deleteDockWidget();
+#if QT_VERSION < QT_VERSION_CHECK(6, 0, 0)
         widget->hideAndDeleteLater();
+#else
+        widget->finishDropOperation();
+#endif
     }
+}
+
+void MainWindow::save_viewport_states(QSettings& settings)
+{
+    settings.remove("ui/viewport_panels");
+    for (auto dock : m_main_container_widget->dockWidgetsMap())
+        if (auto panel = qobject_cast<ViewportPanel*>(dock->widget()))
+            settings.setValue("ui/viewport_panels/" + dock->objectName(), panel->save_state());
 }
 
 void MainWindow::save_layout(const std::string& path)
@@ -389,6 +422,7 @@ void MainWindow::save_layout(const std::string& path)
 
     QByteArray content = m_main_container_widget->saveState();
     settings.setValue("ui/panel_layout", content);
+    save_viewport_states(settings);
     settings.setValue("ui/main_window_geometry", saveGeometry());
     settings.setValue("ui/main_window_state", saveState());
 }
@@ -403,7 +437,14 @@ void MainWindow::load_layout(const std::string& path)
     }
     for (auto widget : m_main_container_widget->floatingWidgets())
     {
+        // Deleting the floating window directly leaves its dock widgets in the manager's map.
+        for (auto dock_widget : widget->dockWidgets())
+            dock_widget->deleteDockWidget();
+#if QT_VERSION < QT_VERSION_CHECK(6, 0, 0)
         widget->hideAndDeleteLater();
+#else
+        widget->finishDropOperation();
+#endif
     }
 
     qApp->processEvents(); // forces the ui to update, because reasons

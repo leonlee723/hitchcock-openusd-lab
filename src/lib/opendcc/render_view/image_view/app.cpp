@@ -26,7 +26,7 @@
 #include <QDir>
 #include <QUrl>
 
-#include <opendcc/base/vendor/ghc/filesystem.hpp>
+#include <filesystem>
 
 #include <deque>
 #include <locale>
@@ -43,6 +43,8 @@
 #pragma pop_macro("slots")
 
 OPENDCC_NAMESPACE_OPEN
+
+namespace ipc = base::ipc;
 
 static int clamp(int lower, int n, int upper)
 {
@@ -89,7 +91,8 @@ private:
     RenderViewMainWindow* m_app;
 };
 
-RenderViewMainWindow::RenderViewMainWindow(RenderViewPreferences&& preferences, const ApplicationConfig& config /* = ApplicationConfig() */)
+RenderViewMainWindow::RenderViewMainWindow(RenderViewPreferences&& preferences,
+                                           const base::app_config::ApplicationConfig& config /* = ApplicationConfig() */)
     : m_prefs(std::move(preferences))
     , m_app_config(config)
 {
@@ -149,13 +152,13 @@ RenderViewMainWindow::RenderViewMainWindow(RenderViewPreferences&& preferences, 
     info = m_server->get_info();
 
     m_main_server_info.hostname = "127.0.0.1";
-    m_main_server_info.input_port = m_app_config.get<uint32_t>("ipc.command_server.port", 8000);
+    m_main_server_info.input_port = m_app_config.get<uint32_t>("ipc.command_server.port", 5558);
 
     ipc::CommandServer::set_server_timeout(m_app_config.get<int>("ipc.command_server.server_timeout", 1000));
 
     ipc::Command command;
     command.name = "ServerCreated";
-    command.args["pid"] = get_pid_string();
+    command.args["pid"] = base::utils::get_pid_string();
     command.args["hostname"] = info.hostname;
     command.args["input_port"] = std::to_string(info.input_port);
     m_server->send_command(m_main_server_info, command);
@@ -858,8 +861,8 @@ void RenderViewMainWindow::update_status_label()
 
 void RenderViewMainWindow::clear_scratch_images()
 {
-    namespace fs = ghc::filesystem;
-    fs::path full_path(m_prefs.scratch_image_location.toStdString());
+    namespace fs = std::filesystem;
+    auto full_path = fs::u8path(m_prefs.scratch_image_location.toStdString());
 
     if (!fs::exists(full_path) || !fs::is_directory(full_path))
     {
@@ -873,7 +876,7 @@ void RenderViewMainWindow::clear_scratch_images()
         {
             continue;
         }
-        std::string filename = it->path().filename().string();
+        std::string filename = it->path().filename().u8string();
         std::regex expr("render_view.(\\d+).(\\d+).tif");
         if (std::regex_match(filename, expr))
         {
@@ -921,7 +924,9 @@ void RenderViewMainWindow::setup_python_home()
 
 void RenderViewMainWindow::init_python()
 {
+#ifdef OPENDCC_EMBEDDED_PYTHON_HOME
     setup_python_home();
+#endif
 
     if (!Py_IsInitialized())
     {

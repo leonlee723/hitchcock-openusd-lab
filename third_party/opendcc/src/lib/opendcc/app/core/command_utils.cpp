@@ -2,6 +2,8 @@
 // SPDX-License-Identifier: Apache-2.0
 
 #include "opendcc/app/core/command_utils.h"
+#include "opendcc/base/logging/logger.h"
+#include <stdexcept>
 #include <pxr/usd/sdf/attributeSpec.h>
 #include <pxr/usd/sdf/primSpec.h>
 #include <regex>
@@ -19,11 +21,12 @@
 #include "opendcc/app/core/undo/router.h"
 #include "pxr/usd/usd/primRange.h"
 #include "pxr/usd/pcp/node.h"
-#include <opendcc/base/vendor/ghc/filesystem.hpp>
+#include <filesystem>
 #include <pxr/usd/sdf/fileFormat.h>
 #include <pxr/usd/sdf/copyUtils.h>
 
 OPENDCC_NAMESPACE_OPEN
+OPENDCC_INITIALIZE_LOG_CHANNEL("opendcc.app.commands");
 
 PXR_NAMESPACE_USING_DIRECTIVE;
 
@@ -282,22 +285,22 @@ void commands::utils::apply_schema_to_spec(const std::string& schema_name, const
 
     if (!schema_type)
     {
-        TF_WARN("Failed to apply schema '%s': schema doesn't exist.", schema_name.c_str());
-        return;
+        OPENDCC_ERROR("Failed to apply schema '{}': schema doesn't exist.", schema_name.c_str());
+        throw std::runtime_error("Failed to apply schema: schema doesn't exist.");
     }
 #if PXR_VERSION >= 2005
     auto schema_type_name = UsdSchemaRegistry::GetInstance().GetSchemaTypeName(schema_type);
     if (schema_type_name.IsEmpty())
     {
-        TF_WARN("Failed to apply schema '%s': prim definition doesn't exist.", schema_name.c_str());
-        return;
+        OPENDCC_ERROR("Failed to apply schema '{}': prim definition doesn't exist.", schema_name.c_str());
+        throw std::runtime_error("Failed to apply schema: prim definition doesn't exist.");
     }
 #else
     auto schema_spec = UsdSchemaRegistry::GetPrimDefinition(TfToken(schema_name));
     if (!schema_spec)
     {
-        TF_WARN("Failed to apply schema '%s': prim definition doesn't exist.", schema_name.c_str());
-        return;
+        OPENDCC_ERROR("Failed to apply schema '{}': prim definition doesn't exist.", schema_name.c_str());
+        throw std::runtime_error("Failed to apply schema: prim definition doesn't exist.");
     }
 #endif
     for (auto& prim_spec : prim_specs)
@@ -391,21 +394,21 @@ void commands::utils::flatten_prim(const PXR_NS::UsdPrim& src_prim, const PXR_NS
         }
         else
         {
-            namespace fs = ghc::filesystem;
+            namespace fs = std::filesystem;
             const auto& real_path = src_layer->GetRealPath();
-            const auto fs_path = fs::path(real_path);
+            const auto fs_path = fs::u8path(real_path);
             size_t counter = 0;
             while (!dst_layer)
             {
                 const auto tmp_file_name =
-                    fs_path.parent_path() / fs::path(fs_path.stem().string() + std::to_string(counter) + fs_path.extension().string());
+                    fs_path.parent_path() / fs::u8path(fs_path.stem().u8string() + std::to_string(counter) + fs_path.extension().u8string());
                 counter++;
 
-                const auto tmp_file_name_str = tmp_file_name.string();
+                const auto tmp_file_name_str = tmp_file_name.u8string();
                 auto test_tmp = SdfLayer::FindOrOpen(tmp_file_name_str);
                 if (test_tmp)
                     continue;
-                auto format = SdfFileFormat::FindByExtension(fs_path.extension().string());
+                auto format = SdfFileFormat::FindByExtension(fs_path.extension().u8string());
                 dst_layer = SdfLayer::New(format, tmp_file_name_str);
             }
         }

@@ -2,7 +2,8 @@
 // SPDX-License-Identifier: Apache-2.0
 
 #include "opendcc/app/core/py_interp.h"
-#include <opendcc/base/vendor/ghc/filesystem.hpp>
+#include "opendcc/base/logging/logger.h"
+#include <filesystem>
 #include <pxr/pxr.h>
 #include <pxr/base/tf/pyInterpreter.h>
 #include <pxr/base/tf/pyError.h>
@@ -20,8 +21,11 @@
 #endif
 
 OPENDCC_NAMESPACE_OPEN
+OPENDCC_INITIALIZE_LOG_CHANNEL("opendcc.app.python");
 
 PXR_NAMESPACE_USING_DIRECTIVE
+
+namespace py_utils = base::py_utils;
 
 namespace
 {
@@ -178,11 +182,12 @@ void py_interp::init_py_interp(std::vector<std::string>& args)
 #endif
 
 #ifdef OPENDCC_OS_WINDOWS
-    TfPyRunSimpleString("import os;os.environ['PATH'] = \"" + ghc::filesystem::path(ArchGetExecutablePath()).parent_path().generic_string() +
+    TfPyRunSimpleString("import os;os.environ['PATH'] = \"" + std::filesystem::u8path(ArchGetExecutablePath()).parent_path().generic_u8string() +
                         "\" + os.pathsep + os.environ['PATH']");
 #endif
 
     TfPyRunSimpleString("import sys;import opendcc.core as dcc_core;sys.modules['dcc_core'] = dcc_core");
+    TfPyRunSimpleString("import opendcc.logging;opendcc.logging.install()");
     // we override excepthook because exceptions in PyQt5 QActions could close the app
     TfPyRunSimpleString("import sys;sys.excepthook = lambda type, value,tback:sys.__excepthook__(type,value,tback)");
     // Add executable path to PATH env in order to resolove all dll dependencies if current working directory is not "bin"
@@ -209,48 +214,65 @@ void py_interp::init_shell()
     Py_Finalize();
 }
 
+namespace
+{
+    template <class Execute>
+    int run_python(const Execute& execute)
+    {
+        using namespace pybind11;
+        TfPyInitialize();
+        TfPyLock py_lock;
+        try
+        {
+            object main_module = module_::import("__main__");
+            object default_globals = main_module.attr("__dict__");
+            execute(default_globals);
+        }
+        catch (const error_already_set& exc)
+        {
+            if (exc.matches(PyExc_SystemExit))
+            {
+                auto exc_val = exc.value();
+                if (pybind11::hasattr(exc_val, "code"))
+                {
+                    auto code_attr = exc_val.attr("code");
+                    if (code_attr.is_none())
+                        return 0;
+                    if (pybind11::isinstance<pybind11::int_>(code_attr))
+                    {
+                        const auto code = code_attr.cast<int>();
+                        if (code != 0)
+                        {
+                            py_utils::py_log_error(exc.what());
+                        }
+                        return code;
+                    }
+                }
+                py_utils::py_log_error(exc.what());
+                return 1;
+            }
+            else
+            {
+                py_utils::py_log_error(exc.what());
+                return -1;
+            }
+        }
+        return 0;
+    }
+}
+
 int py_interp::run_script(const std::string& filepath)
 {
-    using namespace pybind11;
-    if (!ghc::filesystem::exists(filepath))
+    if (!std::filesystem::exists(std::filesystem::u8path(filepath)))
     {
-        TF_CODING_ERROR("Could not open file '%s'!", filepath.c_str());
+        OPENDCC_ERROR("Could not open file '{}'!", filepath.c_str());
         return -1;
     }
+    return run_python([&filepath](const pybind11::object& globals) { pybind11::eval_file(pybind11::str(filepath), globals, globals); });
+}
 
-    TfPyInitialize();
-    TfPyLock py_lock;
-    try
-    {
-        object main_module = module_::import("__main__");
-        object default_globals = main_module.attr("__dict__");
-        pybind11::eval_file(str(filepath), default_globals, default_globals);
-    }
-    catch (const error_already_set& exc)
-    {
-        if (exc.matches(PyExc_SystemExit))
-        {
-            auto exc_val = exc.value();
-            if (pybind11::hasattr(exc_val, "code"))
-            {
-                if (auto code_attr = exc_val.attr("code"))
-                {
-                    const auto code = code_attr.cast<int>();
-                    if (code != 0)
-                    {
-                        py_log_error(exc.what());
-                    }
-                    return code;
-                }
-            }
-            return -1;
-        }
-        else
-        {
-            py_log_error(exc.what());
-            return -1;
-        }
-    }
-    return 0;
+int py_interp::run_command(const std::string& code)
+{
+    return run_python([&code](const pybind11::object& globals) { pybind11::exec(code, globals, globals); });
 }
 OPENDCC_NAMESPACE_CLOSE

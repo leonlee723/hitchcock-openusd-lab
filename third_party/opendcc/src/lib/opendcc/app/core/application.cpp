@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: Apache-2.0
 
 #include "opendcc/base/pybind_bridge/usd.h"
+#include "opendcc/base/logging/logger.h"
 #include "opendcc/base/pybind_bridge/shiboken.h"
 #include "opendcc/app/core/application.h"
 
@@ -56,12 +57,18 @@
 
 #include <string>
 #include <algorithm>
+#include <stdexcept>
 #include "opendcc/app/core/sentry_logging_delegate.h"
 
 OPENDCC_NAMESPACE_OPEN
-OPENDCC_INITIALIZE_LIBRARY_LOG_CHANNEL("Application");
+OPENDCC_INITIALIZE_LIBRARY_LOG_CHANNEL("opendcc.app");
 
 PXR_NAMESPACE_USING_DIRECTIVE
+
+using base::app_config::ApplicationConfig;
+using base::packaging::PackageRegistry;
+using base::commands::python::PythonCommandInterface;
+namespace ipc = base::ipc;
 
 namespace
 {
@@ -70,8 +77,8 @@ namespace
     {
         static_assert(GfIsGfVec<T>::value, "Specified type is not GfVec");
         Settings::register_type<T>(
-            [](const nonstd::any& val) {
-                const auto vec_val = nonstd::any_cast<T>(val);
+            [](const std::any& val) {
+                const auto vec_val = std::any_cast<T>(val);
                 Json::Value result(Json::ValueType::arrayValue);
                 result.resize(T::dimension);
                 for (int i = 0; i < T::dimension; i++)
@@ -80,16 +87,16 @@ namespace
             },
             [](const Json::Value& val) {
                 if (!val.isArray())
-                    return nonstd::any();
+                    return std::any();
 
                 T result;
                 for (int i = 0; i < T::dimension; i++)
                 {
                     if (!val[i].isDouble())
-                        return nonstd::any();
+                        return std::any();
                     result[i] = val[i].asDouble();
                 }
-                return nonstd::make_any<T>(std::move(result));
+                return std::make_any<T>(std::move(result));
             });
     }
     void register_extra_settings_types()
@@ -108,8 +115,8 @@ namespace
         register_settings_pxr_vector<GfVec4d>();
 
         Settings::register_type<VtValue>(
-            [](const nonstd::any& val) {
-                auto vt_val = nonstd::any_cast<VtValue>(val);
+            [](const std::any& val) {
+                auto vt_val = std::any_cast<VtValue>(val);
                 if (vt_val.IsHolding<bool>())
                 {
                     return Json::Value(vt_val.UncheckedGet<bool>());
@@ -129,15 +136,15 @@ namespace
             },
             [](const Json::Value& val) {
                 if (val.isBool())
-                    return nonstd::make_any<VtValue>(VtValue(val.asBool()));
+                    return std::make_any<VtValue>(VtValue(val.asBool()));
                 else if (val.isInt())
-                    return nonstd::make_any<VtValue>(VtValue(val.asInt()));
+                    return std::make_any<VtValue>(VtValue(val.asInt()));
                 else if (val.isDouble())
-                    return nonstd::make_any<VtValue>(VtValue(val.asDouble()));
+                    return std::make_any<VtValue>(VtValue(val.asDouble()));
                 else if (val.isString())
-                    return nonstd::make_any<VtValue>(VtValue(val.asString()));
+                    return std::make_any<VtValue>(VtValue(val.asString()));
                 // TODO: arrays
-                return nonstd::any();
+                return std::any();
             });
     }
 };
@@ -232,6 +239,9 @@ const std::string Application::event_type_to_string(const EventType& event_type)
     case EventType::UI_ESCAPE_KEY_ACTION:
         result = "ui_escape_key_action";
         break;
+    case EventType::BEFORE_APP_QUIT:
+        result = "before_app_quit";
+        break;
     case EventType::LAYER_SELECTION_CHANGED:
         result = "layer_selection_changed";
         break;
@@ -243,8 +253,6 @@ const std::string Application::event_type_to_string(const EventType& event_type)
 
 OPENDCC_API Application::EventType Application::string_to_event_type(const std::string& event_type)
 {
-    EventType result;
-
     static std::unordered_map<std::string, EventType> types_map;
     types_map["selection_mode_changed"] = EventType::SELECTION_MODE_CHANGED;
     types_map["selection_changed"] = EventType::SELECTION_CHANGED;
@@ -255,6 +263,7 @@ OPENDCC_API Application::EventType Application::string_to_event_type(const std::
     types_map["edit_target_dirtiness_changed"] = EventType::EDIT_TARGET_DIRTINESS_CHANGED;
     types_map["session_stage_list_changed"] = EventType::SESSION_STAGE_LIST_CHANGED;
     types_map["current_viewport_tool_changed"] = EventType::CURRENT_VIEWPORT_TOOL_CHANGED;
+    types_map["before_app_quit"] = EventType::BEFORE_APP_QUIT;
     types_map["after_ui_load"] = EventType::AFTER_UI_LOAD;
     types_map["active_view_changed"] = EventType::ACTIVE_VIEW_CHANGED;
     types_map["active_view_scene_context_changed"] = EventType::ACTIVE_VIEW_SCENE_CONTEXT_CHANGED;
@@ -264,10 +273,10 @@ OPENDCC_API Application::EventType Application::string_to_event_type(const std::
     auto find_it = types_map.find(event_type);
     if (find_it != types_map.end())
     {
-        result = find_it->second;
+        return find_it->second;
     }
 
-    return result;
+    throw std::invalid_argument("Unknown application event: " + event_type);
 }
 
 Session* Application::get_session()
@@ -317,9 +326,9 @@ Application::Application()
     mtlx_stdlib_search.append(ARCH_PATH_LIST_SEP + mtlx_path.path());
     qputenv("PXR_MTLX_STDLIB_SEARCH_PATHS", mtlx_stdlib_search.toStdString().c_str());
     m_package_registry = std::make_shared<PackageRegistry>();
-    auto package_provider = std::make_shared<FileSystemPackageProvider>();
+    auto package_provider = std::make_shared<base::packaging::FileSystemPackageProvider>();
     package_provider->add_path((m_application_root_path + "/packages/*").c_str());
-    package_provider->register_package_parser("toml", std::make_shared<TOMLParser>());
+    package_provider->register_package_parser("toml", std::make_shared<base::packaging::TOMLParser>());
     m_package_registry->add_package_provider(package_provider);
 #if defined(OPENDCC_OS_WINDOWS)
     m_package_registry->define_token("APP_LIB_DIR", m_application_root_path + "/bin");
@@ -349,7 +358,7 @@ Application::Application()
 
     m_usd_logging_delegate = std::make_unique<UsdLoggingDelegate>();
     PXR_NS::TfDiagnosticMgr::GetInstance().AddDelegate(m_usd_logging_delegate.get());
-    if (CrashHandler::is_enabled())
+    if (base::crash_reporting::CrashHandler::is_enabled())
     {
         m_sentry_logging_delegate = std::make_unique<SentryLoggingDelegate>();
     }
@@ -425,7 +434,7 @@ void Application::init_python(std::vector<std::string>& args)
     PythonCommandInterface::instance().register_conversion<GfMatrix4f>("Gf.Matrix4f");
     PythonCommandInterface::instance().register_conversion<GfMatrix3d>("Gf.Matrix3d");
     PythonCommandInterface::instance().register_conversion<GfMatrix4d>("Gf.Matrix4d");
-    CommandRegistry::register_command_interface(PythonCommandInterface::instance());
+    base::commands::CommandRegistry::register_command_interface(PythonCommandInterface::instance());
 }
 
 void Application::run_startup_init()
@@ -508,6 +517,17 @@ std::string Application::get_settings_path()
     }
     else
     {
+        const auto settings_dir = TfGetenv("OPENDCC_SETTINGS_DIR");
+        if (!settings_dir.empty())
+        {
+            m_settings_path = QDir(QString::fromStdString(settings_dir)).absolutePath().toStdString();
+            if (m_settings_path.back() != '/')
+                m_settings_path += '/';
+            if (!QDir().mkpath(QString::fromStdString(m_settings_path)))
+                OPENDCC_ERROR("Failed to create application settings directory '{}'.", m_settings_path.c_str());
+            return m_settings_path;
+        }
+
 #if defined(OPENDCC_OS_WINDOWS)
         const std::string env_name = "USERPROFILE";
 #elif defined(OPENDCC_OS_LINUX)
@@ -521,7 +541,7 @@ std::string Application::get_settings_path()
 
         if (home_dir.empty())
         {
-            TF_RUNTIME_ERROR("Failed to find home directory (%s).", env_name.c_str());
+            OPENDCC_ERROR("Failed to find home directory ({}).", env_name.c_str());
             return m_settings_path;
         }
 
@@ -752,7 +772,7 @@ void Application::create_command_server()
         {
             auto scene_lib_crop = crop;
             scene_lib_crop.name = "CropSceneLibRender";
-            s_server->send_command(get_pid_string(), scene_lib_crop);
+            s_server->send_command(base::utils::get_pid_string(), scene_lib_crop);
         }
     });
 
@@ -781,13 +801,12 @@ void Application::create_command_server()
     ipc::CommandServer::set_server_timeout(config.get<int>("ipc.command_server.server_timeout", 1000));
     ipc::ServerInfo info;
     info.hostname = "127.0.0.1";
-    info.input_port = config.get<uint32_t>("ipc.command_server.port", 8000);
+    info.input_port = config.get<uint32_t>("ipc.command_server.port", 5558);
 
     s_server = std::make_unique<ipc::CommandServer>(info);
-    info = s_server->get_info();
     if (!s_server->valid())
     {
-        OPENDCC_ERROR("Unable to create CommandServer on port {}", info.input_port);
+        OPENDCC_ERROR("Unable to create CommandServer at {}", info.get_tcp_address());
     }
 }
 
@@ -850,17 +869,22 @@ OPENDCC_API std::tuple<int, int, int, int> Application::get_opendcc_version()
 
 OPENDCC_API const std::string Application::get_build_date()
 {
-    return std::string(platform::get_build_date_str());
+    return std::string(base::app_version::get_build_date_str());
 }
 
 OPENDCC_API const std::string Application::get_commit_hash()
 {
-    return std::string(platform::get_git_commit_hash_str());
+    return std::string(base::app_version::get_git_commit_hash_str());
 }
 
 int Application::run_python_script(const std::string& filepath)
 {
     return py_interp::run_script(filepath);
+}
+
+int Application::run_python_command(const std::string& code)
+{
+    return py_interp::run_command(code);
 }
 
 OPENDCC_NAMESPACE_CLOSE

@@ -3,6 +3,7 @@
 
 // workaround
 #include "opendcc/base/qt_python.h"
+#include <QRegularExpression>
 #include "opendcc/app/ui/application_ui.h"
 #include "opendcc/app/core/application.h"
 #include "opendcc/app/ui/main_window.h"
@@ -86,30 +87,36 @@ void ApplicationUI::init_ocio()
     OCIO::SetCurrentConfig(config);
 }
 
+namespace
+{
+    ViewportWidget* find_visible_view(ViewportWidget* excluded = nullptr)
+    {
+        for (auto view : ViewportWidget::get_live_widgets())
+        {
+            if (view != excluded && view->isVisible() && view->isVisibleTo(nullptr))
+                return view;
+        }
+        return nullptr;
+    }
+}
+
 ViewportWidget* ApplicationUI::get_active_view()
 {
-
-    if (m_active_view == nullptr)
-    {
-        // Not sure if its good idea, but fixes case then we close all viewports, and create new viewport, without changing active_view focus
-        auto viewports = ViewportWidget::get_live_widgets();
-        if (viewports.size() > 0)
-        {
-            return *(viewports.begin());
-        }
-        else
-        {
-            return nullptr;
-        }
-    }
-    else
-    {
+    if (m_active_view && m_active_view->isVisible() && m_active_view->isVisibleTo(nullptr))
         return m_active_view;
-    }
+    return find_visible_view();
+}
+
+void ApplicationUI::deactivate_view(ViewportWidget* view)
+{
+    if (m_active_view == view)
+        set_active_view(find_visible_view(view));
 }
 
 void ApplicationUI::set_active_view(ViewportWidget* view)
 {
+    if (m_active_view == view)
+        return;
     m_active_view = view;
     Application::instance().dispatch_event(Application::EventType::ACTIVE_VIEW_CHANGED);
 
@@ -145,7 +152,7 @@ void ApplicationUI::init_ui()
     m_main_window = new MainWindow;
     m_main_window->show();
     Application::instance().m_ui_available = true;
-    CrashHandler::set_tag("ui_available", "yes");
+    base::crash_reporting::CrashHandler::set_tag("ui_available", "yes");
     py_interp::run_init_ui();
     Application::instance().m_event_dispatcher.dispatch(Application::EventType::AFTER_UI_LOAD);
     get_main_window()->load_panel_layout();
@@ -205,14 +212,15 @@ std::vector<std::string> ApplicationUI::get_supported_languages() const
     auto i18n = QDir(Application::instance().get_application_root_path().c_str());
     i18n.cd("i18n");
 
-    QRegExp reg("i18n\\.(.*)\\.qm");
+    QRegularExpression reg("i18n\\.(.*)\\.qm");
     for (const auto& entry : i18n.entryInfoList(QDir::Filter::Files, QDir::SortFlag::Name))
     {
-        if (reg.indexIn(entry.fileName()) == -1)
+        const auto match = reg.match(entry.fileName());
+        if (!match.hasMatch())
         {
             continue;
         }
-        const auto lang = reg.capturedTexts()[1];
+        const auto lang = match.captured(1);
         result.push_back(lang.toStdString());
     }
     return result;
@@ -231,6 +239,12 @@ bool ApplicationUI::set_ui_language(const std::string& language_code)
     i18n.cd("i18n");
     const auto locale = QLocale(language_code.c_str());
     auto res = m_translator->load(locale, "i18n", ".", i18n.path());
+    if (!res)
+    {
+        // Qt6 resolves this overload through QLocale::uiLanguages(), which does not reliably yield
+        // the bare language code, so "i18n.en.qm" is missed where Qt5 found it. Retry the exact name.
+        res = m_translator->load(QStringLiteral("i18n.") + QString::fromStdString(language_code), i18n.path());
+    }
     if (!res)
     {
         OPENDCC_ERROR("Failed to load internationalization file for '{}' language.", locale.languageToString(locale.language()).toStdString());

@@ -18,6 +18,9 @@ H = B / "host"
 D = ROOT / ".lab/studio-deps"
 U = D / "root/usr"
 L = U / "lib/x86_64-linux-gnu"
+Q = B/"qt/6.8.3/gcc_64"
+P = B/"py/cpython-3.12.16-linux-x86_64-gnu"
+M = B/"modules"
 stage = Path(sys.argv[1]).resolve()
 rewritten = {}
 stage.mkdir()
@@ -49,7 +52,7 @@ check(digest(ROOT/studio["overlay"]) == studio["overlay_sha256"], "Studio overla
 for pkg, version in studio["system_inputs"].items():
     check(output(["dpkg-query","-W","-f=${Version}",pkg]) == version, f"unapproved {pkg}")
 
-for rel in ("lib/usd", "lib/python3.10", "plugin/usd", "LICENSE.txt", "NOTICE.txt"):
+for rel in ("lib/usd", "lib/python3.12", "plugin/usd", "LICENSE.txt", "NOTICE.txt"):
     copy(SDK/rel, "sdk/"+rel, "OpenUSD")
 for path in (SDK/"lib").glob("lib*.so*"):
     if path.name.startswith("libusd_") or path.name in ("libtbb.so.12", "libtbbmalloc.so.2", "libosdCPU.so.3.6.1", "libosdGPU.so.3.6.1"):
@@ -59,34 +62,34 @@ check(manifest["build_id"] == BUILD_ID, "stale SDK")
 manifest["files"] = {k:v for k,v in manifest["files"].items() if (stage/"sdk"/k).is_file()}
 (stage/"sdk/usd-sdk-manifest.json").write_text(json.dumps(manifest, indent=2)+"\n")
 sources["sdk/usd-sdk-manifest.json"] = "SDK"
+copy(B/"bin/native-stress", "bin/native-stress", "Hitchcock")
 copy(B/"bin/usd-probe", "bin/usd-probe", "Hitchcock")
-for rel in ("bin/dcc_base.bin", "configs", "packages", "plugin", "i18n", "lib/python3.10"):
+for rel in ("bin/dcc_base.bin", "configs", "packages", "plugin", "i18n", "lib/python3.12"):
     copy(H/rel, "host/"+rel, "OpenDCC")
 built = {p.name for p in (B/"build-host").rglob("*.so")}
 for p in (H/"lib").glob("*.so"):
     if p.name in built:
         copy(p, "host/lib/"+p.name, "OpenDCC")
-for rel in ("platforms/libqxcb.so","xcbglintegrations","imageformats","iconengines"):
-    copy(L/"qt5/plugins"/rel, "plugins/qt/"+rel, "Qt")
-copy(Path("/usr/bin/python3.10"), "runtimes/python/bin/python3.10", "python3.10-minimal")
-for pkg in ("libpython3.10-minimal", "libpython3.10-stdlib"):
-    for line in output(["dpkg-query","-L",pkg]).splitlines():
-        p = Path(line)
-        if p.is_file() and line.startswith("/usr/lib/python3.10/") and p.name!="sitecustomize.py":
-            copy(p,"runtimes/python/"+line[5:],pkg)
-for module in ("PySide2", "shiboken2", "pygments", "six.py", "numpy", "OpenGL"):
-    copy(U/"lib/python3/dist-packages"/module, "packages/"+module, "studio-jammy")
-copy(D/"modules/Qt.py", "packages/Qt.py", "studio-python")
+for rel in ("platforms/libqxcb.so","xcbglintegrations","multimedia","imageformats","iconengines"):
+    copy(Q/"plugins"/rel, "plugins/qt/"+rel, "Qt")
+copy(P/"bin/hitchcock-python", "runtimes/python/bin/python3.12", "CPython launcher")
+for item in (P/"lib/python3.12").iterdir():
+    if item.name not in ("site-packages", "__pycache__", "test", "ensurepip", "idlelib", "tkinter"):
+        copy(item, "runtimes/python/lib/python3.12/"+item.name, "CPython")
+sys.path.insert(0, str(ROOT / "scripts/unified"))
+from runtime_modules import runtime_files
+for rel in runtime_files(M):
+    copy(M/rel, "packages/"+str(rel), "studio-qt6")
 for rel in ("src/hitchcock/dcc", "src/hitchcock/sdk_identity.py", "src/hitchcock/gateway.py",
             "src/hitchcock/protocol.py", "src/hitchcock/usd_host.py", "scripts/unified/boot.py",
-            "scripts/unified/worker.sh", "scripts/unified/slice.sh", "scripts/unified/gui",
+            "scripts/unified/stress.sh", "scripts/unified/worker.sh", "scripts/unified/slice.sh", "scripts/unified/gui",
             "scripts/opendcc/gui", "scripts/opendcc/studio.sh", "scripts/opendcc/studio.ocio",
             "studio/packages/hitchcock", "runtimes/native-deps.lock.yaml", "runtimes/runtime_manifest.yaml", "upstream.lock.yaml",
-            "runtimes/studio-sources.lock", "runtimes/studio-python.lock", "runtimes/studio-jammy.sha256", "runtimes/usd-python/uv.lock",
+            "runtimes/studio-sources.lock", "runtimes/studio-qt6.lock", "runtimes/qt6.sha256", "runtimes/studio-jammy.sha256", "runtimes/usd-python/uv.lock",
             "docs/sdk/CAPABILITY_REGISTRY.yaml"):
     copy(ROOT/rel, rel, "Hitchcock")
 copy(ROOT/"scripts/unified/launcher", "hitchcock", "Hitchcock")
-for dep in ("ads","sentry","openmesh"):
+for dep in ("sentry","openmesh"):
     copy(D/"src"/dep/"LICENSE", "licenses/"+dep, dep)
 for p in (ROOT/"third_party/opendcc").glob("*.txt"):
     if "LICENSE" in p.name or "NOTICE" in p.name:
@@ -95,9 +98,14 @@ for dep in ("osd", "tbb"):
     for f in (ROOT/".lab/src"/dep).glob("*.txt"):
         if f.name in ("LICENSE.txt","NOTICE.txt"):
             copy(f, "licenses/"+dep+"/"+f.name, dep)
-copy(next((D/"modules").glob("qt_py*.dist-info/licenses/LICENSE")), "licenses/qt-py", "Qt.py")
-for pkg in ("libpython3.10-minimal","libpython3.10-stdlib","python3.10-minimal","libtbb2"):
-    copy(Path("/usr/share/doc")/pkg/"copyright", "licenses/ubuntu/"+pkg, pkg)
+copy(B/"oiio/LICENSE.md", "licenses/oiio", "OpenImageIO")
+copy(B/"oiio-deps/usr/share/doc/robin-map-dev/copyright", "licenses/robin-map", "robin-map")
+copy(B/"ads/LICENSE", "licenses/ads", "ADS")
+copy(B/"embree/LICENSE.txt", "licenses/embree", "Embree")
+for f in M.glob("*.dist-info/**/LICENSE*"):
+    copy(f,"licenses/python/"+str(f.relative_to(M)), "Python dependencies")
+copy(Path("/usr/share/common-licenses/LGPL-3"), "licenses/LGPL-3", "Qt/PySide/Shiboken")
+copy(Path("/usr/share/common-licenses/GPL-3"), "licenses/GPL-3", "Qt/PySide/Shiboken")
 for p in (U/"share/doc").glob("*/copyright"):
     if p.is_file():
         copy(p,"licenses/jammy/"+p.parent.name,"studio-jammy")
@@ -106,7 +114,7 @@ for p in (U/"share/doc").glob("*/copyright"):
 copy(Path("/usr/lib/x86_64-linux-gnu/libOpenCL.so.1"),"lib/libOpenCL.so.1","ocl-icd-libopencl1")
 copy(Path("/usr/share/doc/ocl-icd-libopencl1/copyright"),"licenses/ubuntu/ocl-icd-libopencl1","ocl-icd-libopencl1")
 # Resolve dependencies against the approved inputs. Leave distro/platform libraries to dpkg.
-search = [stage/d for d in ("sdk/lib","host/lib","host/plugin/opendcc","host/plugin/usd","lib")]
+search = [stage/d for d in ("sdk/lib","host/lib","host/plugin/opendcc","host/plugin/usd","lib","packages/PySide6","packages/shiboken6","packages/numpy.libs")]
 search.extend(sorted((stage/"host/packages").glob("*/lib")))
 seen = set()
 system = set()
@@ -129,18 +137,13 @@ while elfs:
         seen.add(soname)
         if any((d/soname).exists() for d in search):
             continue
-        for folder in (B/"extra/lib", L, U/"lib"):
+        check(not soname.startswith(("libtbb.so.2", "libQt5", "libpython3.10", "libpyside2", "libshiboken2")), soname)
+        for folder in (B/"extra/lib", B/"image/lib", Q/"lib", P/"lib", L, U/"lib"):
             if (folder/soname).is_file():
                 copy(folder/soname, "lib/"+soname, "studio-deps")
                 break
         else:
-            if soname == "libtbb.so.2":
-                copy(Path("/usr/lib/x86_64-linux-gnu/libtbb.so.2"),"lib/"+soname,"libtbb2 (Embree)")
-            else:
-                system.add(soname)
-if not (stage/"lib/libpython3.10.so.1.0").exists():
-    copy(L/"libpython3.10.so.1.0","lib/libpython3.10.so.1.0","studio-jammy")
-
+            system.add(soname)
 env = {"PATH":"/usr/bin:/bin","LC_ALL":"C","LD_LIBRARY_PATH":":".join(map(str,search))}
 def audit(rel):
     f = stage/rel
@@ -153,7 +156,7 @@ def audit(rel):
 
 with ThreadPoolExecutor(6) as pool:
     paths = sorted(set().union(*pool.map(audit,sources)))
-check(not any(re.search(r"/lib(usd_|tbb|python3|Qt5|osd)", p) for p in paths), f"external SDK {paths}")
+check(not any(re.search(r"/lib(usd_|tbb|python3|Qt|OpenImageIO|embree|shiboken|pyside|osd)", p) for p in paths), f"external SDK {paths}")
 owners = {}
 for listing in Path("/var/lib/dpkg/info").glob("*.list"):
     for line in listing.read_text(errors="ignore").splitlines():

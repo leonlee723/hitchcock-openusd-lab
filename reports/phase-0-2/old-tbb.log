@@ -1,0 +1,9 @@
+.lab/u/host2.log:/usr/bin/ld: warning: libtbb.so.2, needed by /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/libembree3.so, may conflict with libtbb.so.12
+.lab/h/host2.log:/usr/bin/ld: warning: libtbb.so.2, needed by /lib/x86_64-linux-gnu/libopencv_core.so.4.5d, may conflict with libtbb.so.12
+ 0x0000000000000001 (NEEDED)             共享库：[libopencv_core.so.4.5d]
+ 0x0000000000000001 (NEEDED)             共享库：[libopencv_imgproc.so.4.5d]
+ 0x0000000000000001 (NEEDED)             共享库：[libopencv_videoio.so.4.5d]
+ 0x0000000000000001 (NEEDED)             共享库：[libopenvdb.so.8.1]
+ 0x0000000000000001 (NEEDED)             共享库：[libtbb.so.2]
+ 0x0000000000000001 (NEEDED)             共享库：[libtbb.so.2]
+ 0x0000000000000001 (NEEDED)             共享库：[libtbb.so.2]

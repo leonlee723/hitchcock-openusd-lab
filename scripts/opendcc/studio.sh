@@ -13,15 +13,16 @@ if [[ -d "$root/runtimes/python" ]]; then
     libs="$root/lib"
 else
     data="$root/.lab"
-    sdk="$root/.lab/u/sdk"
-    install="$root/.lab/u/host"
+    sdk="$root/.lab/h/sdk"
+    install="$root/.lab/h/host"
     deps="$root/.lab/studio-deps"
     usr="$deps/root/usr"
     lib="$usr/lib/x86_64-linux-gnu"
-    home=/usr
-    modules="$deps/modules:$usr/lib/python3/dist-packages"
-    plugins="$lib/qt5/plugins"
-    libs="$root/.lab/u/extra/lib:$lib:$usr/lib"
+    home=$root/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu
+    qt=$root/.lab/h/qt/6.8.3/gcc_64
+    modules="$root/.lab/h/runtime"
+    plugins="$qt/plugins"
+    libs="$root/.lab/h/extra/lib:$root/.lab/h/image/lib:$qt/lib:$home/lib:$lib:$usr/lib"
 fi
 [[ $data == /* ]] || exit 2
 [[ -x "$install/bin/dcc_base.bin" ]] || { echo "BLOCKED: missing $install/bin/dcc_base.bin" >&2; exit 2; }
@@ -45,7 +46,7 @@ if [[ $mode != host ]]; then ln -s "$root/studio/packages/hitchcock" "$run/app/p
 for directory in "$install"/packages/*/lib; do
     if [[ -d "$directory" ]]; then libs="$libs:$directory"; fi
 done
-python="$root/src:$sdk/lib/python3.10/site-packages:$install/lib/python3.10/site-packages:$modules"
+python="$root/src:$sdk/lib/python3.12/site-packages:$install/lib/python3.12/site-packages:$modules"
 args=()
 if [[ $mode != interactive ]]; then
     hook=opendcc
@@ -59,8 +60,8 @@ exec env -i HOME="$run/home" PATH=/usr/bin:/bin LANG=C.UTF-8 \
  DISPLAY="${DISPLAY:-}" XAUTHORITY="${XAUTHORITY:-$HOME/.Xauthority}" \
  __NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia \
  PYTHONNOUSERSITE=1 PYTHONHOME="$home" PYTHONDONTWRITEBYTECODE=1 PYTHONPATH="$python" \
- QT_PLUGIN_PATH="$plugins" QT_PREFERRED_BINDING=PySide2 \
+ QT_PLUGIN_PATH="$plugins" QT_PREFERRED_BINDING=PySide6 \
  OCIO="$root/scripts/opendcc/studio.ocio" PXR_PLUGINPATH_NAME="$sdk/lib/usd:$sdk/plugin/usd" \
- LD_LIBRARY_PATH="$sdk/lib:$install/lib:$install/plugin/opendcc:$install/plugin/usd:$libs" \
+ LD_LIBRARY_PATH="$sdk/lib:$install/lib:$install/plugin/opendcc:$install/plugin/usd:$modules/PySide6:$modules/shiboken6:$modules/numpy.libs:$libs" \
  HITCHCOCK_DATA="$data" HITCHCOCK_TRACE_PICK=1 HITCHCOCK_EVIDENCE="$run" HITCHCOCK_MODE="$mode" HITCHCOCK_ROOT="$root" HITCHCOCK_SMOKE="$task" \
  "${args[@]}" "$run/app/bin/dcc_base.bin" "$data/dcc/$task/work.usda"

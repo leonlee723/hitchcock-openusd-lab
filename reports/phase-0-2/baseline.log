@@ -1,0 +1,13 @@
+integration/opendcc-phase0
+6ddc3d0f1f83b413f278631f11d4713b21084929
+9aff9c661837c59f4f7b015a0ab94c0b87f7afeb
+6ddc3d0f1f83b413f278631f11d4713b21084929
+tag
+ 248 files changed, 18472 insertions(+), 21 deletions(-)
+https://github.com/opendccplatform/OpenDCC.git
+ac471b75b88425e247ad9b2bd209452ba2c4df924bf8a319337aedb5325142b8  .lab/u/sdk/usd-sdk-manifest.json
+435b2a590d421999d40e9e7faf9a9716bdc8a0238c3960ea073923f03f68179c  hitchcock-0.1.0-linux-amd64.tar.gz
+e556477b9c42dc94ad1bb77c27b4891369bcf8d3390a493da9c999405075a350  hitchcock-0.1.0-linux-amd64.deb
+hitchcock-0.1.0-linux-amd64.tar.gz: 成功
+hitchcock-0.1.0-linux-amd64.deb: 成功
+exit=0

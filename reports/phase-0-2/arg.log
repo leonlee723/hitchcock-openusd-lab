@@ -1,0 +1,7 @@
+base 4
+-fno-strict-aliasing 0
+-fno-delete-null-pointer-checks 4
+-fno-vectorize 4
+-fno-slp-vectorize 4
+-fno-inline-functions 0
+-fwrapv 4

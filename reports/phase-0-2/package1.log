@@ -1,0 +1,36 @@
+Output /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w
+usd-v26.11.1-ec284aa60e6c60ce 5277 files 91 system libraries ['bash', 'coreutils', 'libapparmor1', 'libasyncns0', 'libboost-filesystem1.74.0', 'libbrotli1', 'libbsd0', 'libbz2-1.0', 'libc6', 'libcap2', 'libcom-err2', 'libcrypt1', 'libdbus-1-3', 'libdrm2', 'libegl1', 'libexpat1', 'libflac8', 'libfontconfig1', 'libfreetype6', 'libgcc-s1', 'libgcrypt20', 'libgl1', 'libglib2.0-0', 'libglvnd0', 'libglx0', 'libgpg-error0', 'libgssapi-krb5-2', 'libice6', 'libilmbase25', 'libk5crypto3', 'libkeyutils1', 'libkrb5-3', 'libkrb5support0', 'liblz4-1', 'liblzma5', 'libmd0', 'libnorm1', 'libogg0', 'libopenexr25', 'libopengl0', 'libopus0', 'libpcre3', 'libpgm-5.3-0', 'libpng16-16', 'libpulse0', 'libsm6', 'libsndfile1', 'libsodium23', 'libstdc++6', 'libsystemd0', 'libtinyxml2.6.2v5', 'libuuid1', 'libvorbis0a', 'libvorbisenc2', 'libx11-6', 'libx11-xcb1', 'libxau6', 'libxcb-cursor0', 'libxcb-glx0', 'libxcb-icccm4', 'libxcb-image0', 'libxcb-keysyms1', 'libxcb-randr0', 'libxcb-render-util0', 'libxcb-render0', 'libxcb-shape0', 'libxcb-shm0', 'libxcb-sync1', 'libxcb-util1', 'libxcb-xfixes0', 'libxcb-xkb1', 'libxcb1', 'libxdmcp6', 'libxext6', 'libxkbcommon0', 'libxrandr2', 'libxrender1', 'libyaml-cpp0.7', 'libzstd1', 'zlib1g']
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/cpack
+CPack: Create package using TGZ
+CPack: Install projects
+CPack: - Run preinstall target for: HitchcockTest
+CPack: - Install project: HitchcockTest []
+CPack: Create package
+CPack: - package: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/packages/hitchcock-0.2.0-linux-amd64.tar.gz generated.
+CPack: Create package using DEB
+CPack: Install projects
+CPack: - Run preinstall target for: HitchcockTest
+CPack: - Install project: HitchcockTest []
+CPack: Create package
+CPack: - package: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/packages/hitchcock-0.2.0-linux-amd64.deb generated.
+e71519eadcd92104be456fdf23a717d7a1cc70dfed85019201aa542acee01c49  hitchcock-0.2.0-linux-amd64.tar.gz
+93af00fd8ff164028d1ee525dc2bdafc6f17085b56a26d971278e9137d9cc990  hitchcock-0.2.0-linux-amd64.deb
+165517720 hitchcock-0.2.0-linux-amd64.tar.gz
+165553390 hitchcock-0.2.0-linux-amd64.deb
+ 新格式的 Debian 软件包，格式版本 2.0。
+ 大小 165553390 字节：主控包=148342 字节。
+    1223 字节，   10 行      control              
+  524598 字节， 5278 行      md5sums              
+ Architecture: amd64
+ Depends: bash, coreutils, libapparmor1, libasyncns0, libboost-filesystem1.74.0, libbrotli1, libbsd0, libbz2-1.0, libc6, libcap2, libcom-err2, libcrypt1, libdbus-1-3, libdrm2, libegl1, libexpat1, libflac8, libfontconfig1, libfreetype6, libgcc-s1, libgcrypt20, libgl1, libglib2.0-0, libglvnd0, libglx0, libgpg-error0, libgssapi-krb5-2, libice6, libilmbase25, libk5crypto3, libkeyutils1, libkrb5-3, libkrb5support0, liblz4-1, liblzma5, libmd0, libnorm1, libogg0, libopenexr25, libopengl0, libopus0, libpcre3, libpgm-5.3-0, libpng16-16, libpulse0, libsm6, libsndfile1, libsodium23, libstdc++6, libsystemd0, libtinyxml2.6.2v5, libuuid1, libvorbis0a, libvorbisenc2, libx11-6, libx11-xcb1, libxau6, libxcb-cursor0, libxcb-glx0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1, libxcb-randr0, libxcb-render-util0, libxcb-render0, libxcb-shape0, libxcb-shm0, libxcb-sync1, libxcb-util1, libxcb-xfixes0, libxcb-xkb1, libxcb1, libxdmcp6, libxext6, libxkbcommon0, libxrandr2, libxrender1, libyaml-cpp0.7, libzstd1, zlib1g
+ Description: Internal Linux OpenDCC and OpenUSD SDK test runtime
+ Maintainer: Hitchcock Lab
+ Package: hitchcock-studio-test
+ Priority: optional
+ Section: devel
+ Version: 0.2.0
+ Installed-Size: 597383
+ 
+exit=0

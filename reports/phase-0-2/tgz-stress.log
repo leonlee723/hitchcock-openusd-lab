@@ -1,0 +1,60 @@
+work /tmp/tmp.6QIYA2ZDOh
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+usd-v26.11.1-ec284aa60e6c60ce TBB 2021.12.0 interface 12120 Embree 3.13.5 threads<=4
+VmRSS:	   53820 kB elapsed=0.0167835 cycles=8 threads=4 peakKiB=53472
+VmRSS:	   54404 kB elapsed=0.0239323 cycles=16 threads=4 peakKiB=53964
+VmRSS:	   54516 kB elapsed=0.0303456 cycles=24 threads=4 peakKiB=54356
+VmRSS:	   54616 kB elapsed=0.0369631 cycles=32 threads=4 peakKiB=54484
+VmRSS:	   54676 kB elapsed=0.0435194 cycles=40 threads=4 peakKiB=54484
+VmRSS:	   54696 kB elapsed=0.0500408 cycles=48 threads=4 peakKiB=54592
+VmRSS:	   54876 kB elapsed=0.0568656 cycles=56 threads=4 peakKiB=54592
+VmRSS:	   54920 kB elapsed=0.063844 cycles=64 threads=4 peakKiB=54660
+VmRSS:	   55076 kB elapsed=0.0711066 cycles=72 threads=4 peakKiB=54660
+VmRSS:	   55140 kB elapsed=0.0789073 cycles=80 threads=4 peakKiB=54784
+VmRSS:	   55220 kB elapsed=0.0866882 cycles=88 threads=4 peakKiB=55040
+VmRSS:	   55136 kB elapsed=0.0947161 cycles=96 threads=4 peakKiB=55040
+VmRSS:	   55184 kB elapsed=0.101266 cycles=104 threads=4 peakKiB=55040
+VmRSS:	   55236 kB elapsed=0.108001 cycles=112 threads=4 peakKiB=55040
+VmRSS:	   55272 kB elapsed=0.114889 cycles=120 threads=4 peakKiB=55040
+VmRSS:	   55164 kB elapsed=0.12152 cycles=128 threads=4 peakKiB=55040
+VmRSS:	   55212 kB elapsed=0.128146 cycles=136 threads=4 peakKiB=55040
+VmRSS:	   55376 kB elapsed=0.134908 cycles=144 threads=4 peakKiB=55040
+VmRSS:	   55464 kB elapsed=0.141769 cycles=152 threads=4 peakKiB=55256
+VmRSS:	   55452 kB elapsed=0.148637 cycles=160 threads=4 peakKiB=55256
+VmRSS:	   55540 kB elapsed=0.15589 cycles=168 threads=4 peakKiB=55256
+VmRSS:	   55544 kB elapsed=0.162672 cycles=176 threads=4 peakKiB=55384
+VmRSS:	   55336 kB elapsed=0.169426 cycles=184 threads=4 peakKiB=55512
+VmRSS:	   55588 kB elapsed=0.177004 cycles=192 threads=4 peakKiB=55512
+VmRSS:	   55564 kB elapsed=0.183736 cycles=200 threads=4 peakKiB=55512
+VmRSS:	   55576 kB elapsed=0.190641 cycles=208 threads=4 peakKiB=55512
+VmRSS:	   55508 kB elapsed=0.197237 cycles=216 threads=4 peakKiB=55512
+VmRSS:	   55620 kB elapsed=0.204016 cycles=224 threads=4 peakKiB=55564
+VmRSS:	   55672 kB elapsed=0.210824 cycles=232 threads=4 peakKiB=55564
+VmRSS:	   55596 kB elapsed=0.217389 cycles=240 threads=4 peakKiB=55564
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/lib/libembree3.so.3"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libtbb.so.12"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_ar.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_arch.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_boost.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_cameraUtil.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_gf.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_hd.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_hf.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_js.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_kind.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_pcp.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_pegtl.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_plug.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_pxOsd.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_python.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_sdf.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_sdr.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_tf.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_trace.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_ts.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_usd.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_usdGeom.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_vt.so"
+"/tmp/hitchcock.RJfeDBfQ/hitchcock-0.2.0-linux-amd64/opt/hitchcock-test/sdk/lib/libusd_work.so"

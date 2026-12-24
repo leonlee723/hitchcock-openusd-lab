@@ -1,0 +1,8074 @@
+{
+  "bin/usd-probe": {
+    "needed": [
+      "libusd_usdShade.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdr.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "a4dfda2eb4a42a049d6391c7efd0eddbe2fc61d5"
+    ],
+    "rpath": [
+      "$ORIGIN/../sdk/lib"
+    ]
+  },
+  "host/bin/dcc_base.bin": {
+    "needed": [
+      "libopendcc_core.so",
+      "libcompositing.so",
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libapp_version.so",
+      "libOpenMeshCore.so.9.0",
+      "libOpenMeshTools.so.9.0",
+      "libcrash_reporting.so",
+      "libapp_config.so",
+      "libsentry.so",
+      "libqtadvanceddocking.so.3.8.3",
+      "libpackaging.so",
+      "libtimeline_widget.so",
+      "libipc_commands_api.so",
+      "libusd_fallback_proxy.so",
+      "libusdUIExt.so",
+      "libusd_live_share.so",
+      "liblayer_tree_watcher.so",
+      "libusd_ipc_serialization.so",
+      "liblogger_panel.so",
+      "libcolor_theme.so",
+      "librender_view_display_driver_api.so",
+      "libzmq.so.5",
+      "librender_system.so",
+      "libocio_color_widgets.so",
+      "libcommon_widgets.so",
+      "libhydra_render_session_api.so",
+      "libQt5Svg.so.5",
+      "libQt5OpenGL.so.5",
+      "libQt5Widgets.so.5",
+      "libQt5Multimedia.so.5",
+      "libQt5Network.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libOpenColorIO.so.1",
+      "libembree3.so.3",
+      "libOpenImageIO.so.2.2",
+      "libOpenImageIO_Util.so.2.2",
+      "libpy_commands_api.so",
+      "libpython3.10.so.1.0",
+      "libcommands_api.so",
+      "libtest_runner.so",
+      "libusd_usdImagingGL.so",
+      "libusd_usdUtils.so",
+      "libusd_usdUI.so",
+      "libusd_hdx.so",
+      "libusd_hdSt.so",
+      "libusd_glf.so",
+      "libosdGPU.so.3.6.1",
+      "libusd_hgiInterop.so",
+      "libusd_hgiGL.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGLX.so.0",
+      "libOpenGL.so.0",
+      "libusd_hgi.so",
+      "libopendcc.usd_editor.scene_indices.so",
+      "libusd_usdImaging.so",
+      "libusd_usdHydra.so",
+      "libusd_usdRender.so",
+      "libusd_usdLux.so",
+      "libusd_hio.so",
+      "libusd_hdar.so",
+      "libusd_hdsi.so",
+      "libusd_hd.so",
+      "libusd_cameraUtil.so",
+      "libusd_usdVol.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_hf.so",
+      "libusd_geomUtil.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_usdSkel.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "liblogging.so",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [],
+    "build_id": [
+      "cffaabbad44841ab435e4564dd1ebf766443d14e"
+    ],
+    "rpath": []
+  },
+  "host/lib/libapp_config.so": {
+    "needed": [
+      "liblogging.so",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libapp_config.so"
+    ],
+    "build_id": [
+      "8b9e782ece0727c09bb970244500ea53d491d5cd"
+    ],
+    "rpath": []
+  },
+  "host/lib/libapp_version.so": {
+    "needed": [
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libapp_version.so"
+    ],
+    "build_id": [
+      "0535da61fc8f1cd92062a1d08928a8822bacbe55"
+    ],
+    "rpath": []
+  },
+  "host/lib/libcolor_theme.so": {
+    "needed": [
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libcolor_theme.so"
+    ],
+    "build_id": [
+      "f3779fd183fa5bda5a53fa88389b730744387098"
+    ],
+    "rpath": []
+  },
+  "host/lib/libcommands_api.so": {
+    "needed": [
+      "libtest_runner.so",
+      "liblogging.so",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libcommands_api.so"
+    ],
+    "build_id": [
+      "8e4a464d3a0247bd8cb41f9dec448e56399d464f"
+    ],
+    "rpath": []
+  },
+  "host/lib/libcommon_widgets.so": {
+    "needed": [
+      "libQt5Widgets.so.5",
+      "libpython3.10.so.1.0",
+      "libusd_vt.so",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libcommon_widgets.so"
+    ],
+    "build_id": [
+      "ee70412ec936280f606a9191827f6830291c4496"
+    ],
+    "rpath": []
+  },
+  "host/lib/libcompositing.so": {
+    "needed": [
+      "libusd_usdImagingGL.so",
+      "libusd_usdImaging.so",
+      "libusd_hdar.so",
+      "libusd_usdLux.so",
+      "libusd_usdRender.so",
+      "libusd_usdSkel.so",
+      "libusd_hdx.so",
+      "libusd_hdSt.so",
+      "libusd_glf.so",
+      "libusd_hdsi.so",
+      "libusd_hd.so",
+      "libusd_geomUtil.so",
+      "libusd_usdVol.so",
+      "libusd_cameraUtil.so",
+      "libusd_hgiGL.so",
+      "libosdGPU.so.3.6.1",
+      "libusd_hgiInterop.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGLX.so.0",
+      "libOpenGL.so.0",
+      "libusd_hgi.so",
+      "libusd_hio.so",
+      "libusd_hf.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_usdHydra.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libcompositing.so"
+    ],
+    "build_id": [
+      "555236cc44431609bb901a1ad1db208367647da7"
+    ],
+    "rpath": []
+  },
+  "host/lib/libcrash_reporting.so": {
+    "needed": [
+      "libsentry.so",
+      "libapp_config.so",
+      "liblogging.so",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libcrash_reporting.so"
+    ],
+    "build_id": [
+      "20631c79be69219bfcdc2c40d613612c6fc95719"
+    ],
+    "rpath": []
+  },
+  "host/lib/libipc_commands_api.so": {
+    "needed": [
+      "libzmq.so.5",
+      "liblogging.so",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libipc_commands_api.so"
+    ],
+    "build_id": [
+      "a57cbcf1543a603901f0b83f402aad1f62b991e5"
+    ],
+    "rpath": []
+  },
+  "host/lib/liblayer_tree_watcher.so": {
+    "needed": [
+      "libpython3.10.so.1.0",
+      "libusd_usd.so",
+      "libtest_runner.so",
+      "liblogging.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "liblayer_tree_watcher.so"
+    ],
+    "build_id": [
+      "04a19d8ad7e877365825c6b6a3a11588860a986d"
+    ],
+    "rpath": []
+  },
+  "host/lib/liblogger_panel.so": {
+    "needed": [
+      "liblogging.so",
+      "libcolor_theme.so",
+      "libcommon_widgets.so",
+      "libutils.so",
+      "libQt5Widgets.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libpython3.10.so.1.0",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "liblogger_panel.so"
+    ],
+    "build_id": [
+      "7d25150465a27e974ac5058b05dbe0cf985153d2"
+    ],
+    "rpath": []
+  },
+  "host/lib/liblogging.so": {
+    "needed": [
+      "libutils.so",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "liblogging.so"
+    ],
+    "build_id": [
+      "9283af2949aaea1fa86822998e0e2e3d2ad722f7"
+    ],
+    "rpath": []
+  },
+  "host/lib/libocio_color_widgets.so": {
+    "needed": [
+      "libcommon_widgets.so",
+      "libOpenColorIO.so.1",
+      "libQt5Widgets.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libpython3.10.so.1.0",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libocio_color_widgets.so"
+    ],
+    "build_id": [
+      "07abab26f9286da9ec65404512b03c3de84c393d"
+    ],
+    "rpath": []
+  },
+  "host/lib/libopendcc.usd_editor.scene_indices.so": {
+    "needed": [
+      "liblogging.so",
+      "libusd_usdImaging.so",
+      "libutils.so",
+      "libusd_hdar.so",
+      "libusd_hdsi.so",
+      "libusd_hd.so",
+      "libusd_geomUtil.so",
+      "libusd_cameraUtil.so",
+      "libusd_hio.so",
+      "libusd_hf.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_usdHydra.so",
+      "libusd_usdLux.so",
+      "libusd_usdRender.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdSkel.so",
+      "libusd_usdVol.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libopendcc.usd_editor.scene_indices.so"
+    ],
+    "build_id": [
+      "3ecc12584b706c24539a3e16e4f99b70180eeb54"
+    ],
+    "rpath": []
+  },
+  "host/lib/libopendcc_core.so": {
+    "needed": [
+      "libcompositing.so",
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libapp_version.so",
+      "libOpenMeshCore.so.9.0",
+      "libOpenMeshTools.so.9.0",
+      "libcrash_reporting.so",
+      "libqtadvanceddocking.so.3.8.3",
+      "libpackaging.so",
+      "libtimeline_widget.so",
+      "libipc_commands_api.so",
+      "libusd_fallback_proxy.so",
+      "libusd_live_share.so",
+      "liblogger_panel.so",
+      "librender_view_display_driver_api.so",
+      "librender_system.so",
+      "libocio_color_widgets.so",
+      "libhydra_render_session_api.so",
+      "libQt5Svg.so.5",
+      "libQt5OpenGL.so.5",
+      "libQt5Multimedia.so.5",
+      "libpython3.10.so.1.0",
+      "libOpenColorIO.so.1",
+      "libembree3.so.3",
+      "libOpenImageIO.so.2.2",
+      "libOpenImageIO_Util.so.2.2",
+      "libpy_commands_api.so",
+      "libusd_usdImagingGL.so",
+      "libusd_usdUtils.so",
+      "libusd_hdx.so",
+      "libopendcc.usd_editor.scene_indices.so",
+      "libusd_hdSt.so",
+      "libusd_glf.so",
+      "libusd_hgiGL.so",
+      "libosdGPU.so.3.6.1",
+      "libusd_hgiInterop.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGLX.so.0",
+      "libOpenGL.so.0",
+      "libusd_hgi.so",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libapp_config.so",
+      "libsentry.so",
+      "libQt5Network.so.5",
+      "libusd_usdUI.so",
+      "libusdUIExt.so",
+      "liblayer_tree_watcher.so",
+      "libusd_ipc_serialization.so",
+      "libcolor_theme.so",
+      "libzmq.so.5",
+      "libcommon_widgets.so",
+      "libQt5Widgets.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libcommands_api.so",
+      "libtest_runner.so",
+      "libusd_usdImaging.so",
+      "libusd_usdHydra.so",
+      "libusd_usdRender.so",
+      "libusd_usdLux.so",
+      "libusd_hio.so",
+      "libusd_hdar.so",
+      "libusd_hdsi.so",
+      "libusd_hd.so",
+      "libusd_cameraUtil.so",
+      "libusd_usdVol.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_hf.so",
+      "libusd_geomUtil.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_usdSkel.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "liblogging.so",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libopendcc_core.so"
+    ],
+    "build_id": [
+      "90bbaf4d5feaae41b6a5ac2e9919c7ced922b451"
+    ],
+    "rpath": []
+  },
+  "host/lib/libpackaging.so": {
+    "needed": [
+      "libtest_runner.so",
+      "libpython3.10.so.1.0",
+      "liblogging.so",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libpackaging.so"
+    ],
+    "build_id": [
+      "584ac1caef23be57970421200d94974af0d230e9"
+    ],
+    "rpath": []
+  },
+  "host/lib/libpy_commands_api.so": {
+    "needed": [
+      "libcommands_api.so",
+      "libpython3.10.so.1.0",
+      "libtest_runner.so",
+      "liblogging.so",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libpy_commands_api.so"
+    ],
+    "build_id": [
+      "cd09f71fa482ed4ad38f250644dc5d4b8a0ced29"
+    ],
+    "rpath": []
+  },
+  "host/lib/librender_system.so": {
+    "needed": [
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "librender_system.so"
+    ],
+    "build_id": [
+      "5cc0a30c4a6bcd77d862aec3e55d23a15f445caa"
+    ],
+    "rpath": []
+  },
+  "host/lib/librender_view_display_driver_api.so": {
+    "needed": [
+      "libzmq.so.5",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "librender_view_display_driver_api.so"
+    ],
+    "build_id": [
+      "716b0cc570d58a105d60518c59b84e98c41535c6"
+    ],
+    "rpath": []
+  },
+  "host/lib/libtest_runner.so": {
+    "needed": [
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libtest_runner.so"
+    ],
+    "build_id": [
+      "bff35b65d1b0d7e661df8da5902257c04cd9b9aa"
+    ],
+    "rpath": []
+  },
+  "host/lib/libtimeline_widget.so": {
+    "needed": [
+      "libQt5Widgets.so.5",
+      "libQt5Multimedia.so.5",
+      "libusd_vt.so",
+      "libcolor_theme.so",
+      "libQt5Gui.so.5",
+      "libQt5Network.so.5",
+      "libQt5Core.so.5",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libtimeline_widget.so"
+    ],
+    "build_id": [
+      "86687f63bb2b78b57fd61a3bf345a4409be15e55"
+    ],
+    "rpath": []
+  },
+  "host/lib/libusd_ipc_serialization.so": {
+    "needed": [
+      "libzmq.so.5",
+      "libpython3.10.so.1.0",
+      "libusd_usd.so",
+      "libtest_runner.so",
+      "liblogging.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libusd_ipc_serialization.so"
+    ],
+    "build_id": [
+      "17d77d9dcb96fb2f84f253a90673dfe5a10da9fa"
+    ],
+    "rpath": []
+  },
+  "host/lib/libusd_live_share.so": {
+    "needed": [
+      "liblayer_tree_watcher.so",
+      "libusd_ipc_serialization.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libtest_runner.so",
+      "liblogging.so",
+      "libutils.so",
+      "libzmq.so.5",
+      "libpython3.10.so.1.0",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libusd_pegtl.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libusd_live_share.so"
+    ],
+    "build_id": [
+      "baa68387775941009617ac37ba6bc7dadd6e2873"
+    ],
+    "rpath": []
+  },
+  "host/lib/libutils.so": {
+    "needed": [
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libutils.so"
+    ],
+    "build_id": [
+      "a39a26e1d6e7a40c3ed91e52018f9df4f91b0555"
+    ],
+    "rpath": []
+  },
+  "host/lib/python3.10/site-packages/UsdUIExt/_usdUIExt.so": {
+    "needed": [
+      "libusdUIExt.so",
+      "libpython3.10.so.1.0",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_ts.so",
+      "libusd_pegtl.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdUIExt.so"
+    ],
+    "build_id": [
+      "1bca263b063cc7c3ce599b49945770527d0e2381"
+    ],
+    "rpath": []
+  },
+  "host/lib/python3.10/site-packages/opendcc/UsdHdSession/UsdHdSession.so": {
+    "needed": [
+      "libpython3.10.so.1.0",
+      "libhydra_render_session_api.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_ts.so",
+      "libusd_work.so",
+      "libusd_pegtl.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "UsdHdSession.so"
+    ],
+    "build_id": [
+      "9817274e1feef0f704ec13b7e9daf2701e779b2c"
+    ],
+    "rpath": []
+  },
+  "host/lib/python3.10/site-packages/opendcc/_viewport.so": {
+    "needed": [
+      "libopendcc_core.so",
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libpython3.10.so.1.0",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libcompositing.so",
+      "libapp_version.so",
+      "libOpenMeshCore.so.9.0",
+      "libOpenMeshTools.so.9.0",
+      "libcrash_reporting.so",
+      "libapp_config.so",
+      "libsentry.so",
+      "libqtadvanceddocking.so.3.8.3",
+      "libpackaging.so",
+      "libtimeline_widget.so",
+      "libipc_commands_api.so",
+      "libusd_fallback_proxy.so",
+      "libusdUIExt.so",
+      "libusd_live_share.so",
+      "liblayer_tree_watcher.so",
+      "libusd_ipc_serialization.so",
+      "liblogger_panel.so",
+      "libcolor_theme.so",
+      "librender_view_display_driver_api.so",
+      "libzmq.so.5",
+      "librender_system.so",
+      "libocio_color_widgets.so",
+      "libcommon_widgets.so",
+      "libhydra_render_session_api.so",
+      "libQt5Svg.so.5",
+      "libQt5OpenGL.so.5",
+      "libQt5Widgets.so.5",
+      "libQt5Multimedia.so.5",
+      "libQt5Network.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libOpenColorIO.so.1",
+      "libembree3.so.3",
+      "libOpenImageIO.so.2.2",
+      "libOpenImageIO_Util.so.2.2",
+      "libpy_commands_api.so",
+      "libcommands_api.so",
+      "libtest_runner.so",
+      "libusd_usdImagingGL.so",
+      "libusd_usdUtils.so",
+      "libusd_usdUI.so",
+      "libusd_hdx.so",
+      "libusd_hdSt.so",
+      "libusd_glf.so",
+      "libosdGPU.so.3.6.1",
+      "libusd_hgiInterop.so",
+      "libusd_hgiGL.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGLX.so.0",
+      "libOpenGL.so.0",
+      "libusd_hgi.so",
+      "libopendcc.usd_editor.scene_indices.so",
+      "libusd_usdImaging.so",
+      "libusd_usdHydra.so",
+      "libusd_usdRender.so",
+      "libusd_usdLux.so",
+      "libusd_hio.so",
+      "libusd_hdar.so",
+      "libusd_hdsi.so",
+      "libusd_hd.so",
+      "libusd_cameraUtil.so",
+      "libusd_usdVol.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_hf.so",
+      "libusd_geomUtil.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_usdSkel.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "liblogging.so",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_viewport.so"
+    ],
+    "build_id": [
+      "45e2b9c4a98abcd8046d0f79f438874582e336e2"
+    ],
+    "rpath": []
+  },
+  "host/lib/python3.10/site-packages/opendcc/app_config.so": {
+    "needed": [
+      "libpython3.10.so.1.0",
+      "libapp_config.so",
+      "liblogging.so",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "app_config.so"
+    ],
+    "build_id": [
+      "23ead5e036a202ec9c91f58d93ab06400a629f96"
+    ],
+    "rpath": []
+  },
+  "host/lib/python3.10/site-packages/opendcc/cmds/_cmds.so": {
+    "needed": [
+      "libpy_commands_api.so",
+      "libcommands_api.so",
+      "libtest_runner.so",
+      "libpython3.10.so.1.0",
+      "liblogging.so",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_cmds.so"
+    ],
+    "build_id": [
+      "165ac1f4c6aad2ee6ea211c91004a14b2f92d626"
+    ],
+    "rpath": []
+  },
+  "host/lib/python3.10/site-packages/opendcc/color_theme.so": {
+    "needed": [
+      "libpython3.10.so.1.0",
+      "libcolor_theme.so",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "color_theme.so"
+    ],
+    "build_id": [
+      "cc0576a8e18483c170b7ab3b592255a52df53b17"
+    ],
+    "rpath": []
+  },
+  "host/lib/python3.10/site-packages/opendcc/common_widgets.so": {
+    "needed": [
+      "libcommon_widgets.so",
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libpython3.10.so.1.0",
+      "libQt5Widgets.so.5",
+      "libQt5Gui.so.5",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "common_widgets.so"
+    ],
+    "build_id": [
+      "5cbea3ededb285ce8548d144b0cfb7e3f6cc844a"
+    ],
+    "rpath": []
+  },
+  "host/lib/python3.10/site-packages/opendcc/core/_core.so": {
+    "needed": [
+      "libopendcc_core.so",
+      "libcompositing.so",
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libapp_version.so",
+      "libOpenMeshCore.so.9.0",
+      "libOpenMeshTools.so.9.0",
+      "libcrash_reporting.so",
+      "libapp_config.so",
+      "libsentry.so",
+      "libqtadvanceddocking.so.3.8.3",
+      "libpackaging.so",
+      "libtimeline_widget.so",
+      "libipc_commands_api.so",
+      "libusd_fallback_proxy.so",
+      "libusdUIExt.so",
+      "libusd_live_share.so",
+      "liblayer_tree_watcher.so",
+      "libusd_ipc_serialization.so",
+      "liblogger_panel.so",
+      "libcolor_theme.so",
+      "librender_view_display_driver_api.so",
+      "libzmq.so.5",
+      "librender_system.so",
+      "libocio_color_widgets.so",
+      "libcommon_widgets.so",
+      "libhydra_render_session_api.so",
+      "libQt5Svg.so.5",
+      "libQt5OpenGL.so.5",
+      "libQt5Widgets.so.5",
+      "libQt5Multimedia.so.5",
+      "libQt5Network.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libOpenColorIO.so.1",
+      "libembree3.so.3",
+      "libOpenImageIO.so.2.2",
+      "libOpenImageIO_Util.so.2.2",
+      "libpy_commands_api.so",
+      "libpython3.10.so.1.0",
+      "libcommands_api.so",
+      "libtest_runner.so",
+      "libusd_usdImagingGL.so",
+      "libusd_usdUtils.so",
+      "libusd_usdUI.so",
+      "libusd_hdx.so",
+      "libusd_hdSt.so",
+      "libusd_glf.so",
+      "libosdGPU.so.3.6.1",
+      "libusd_hgiInterop.so",
+      "libusd_hgiGL.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGLX.so.0",
+      "libOpenGL.so.0",
+      "libusd_hgi.so",
+      "libopendcc.usd_editor.scene_indices.so",
+      "liblogging.so",
+      "libutils.so",
+      "libusd_usdImaging.so",
+      "libusd_usdHydra.so",
+      "libusd_usdRender.so",
+      "libusd_usdLux.so",
+      "libusd_hio.so",
+      "libusd_hdar.so",
+      "libusd_hdsi.so",
+      "libusd_hd.so",
+      "libusd_cameraUtil.so",
+      "libusd_usdVol.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_hf.so",
+      "libusd_geomUtil.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_usdSkel.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_core.so"
+    ],
+    "build_id": [
+      "0ded533cc743d93374d630691f0f23057ab9d881"
+    ],
+    "rpath": []
+  },
+  "host/lib/python3.10/site-packages/opendcc/packaging.so": {
+    "needed": [
+      "libpackaging.so",
+      "libtest_runner.so",
+      "libpython3.10.so.1.0",
+      "liblogging.so",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "packaging.so"
+    ],
+    "build_id": [
+      "0b1ab6d0965e87d72a45be791226b13bc1098fd7"
+    ],
+    "rpath": []
+  },
+  "host/lib/python3.10/site-packages/opendcc/rendersystem.so": {
+    "needed": [
+      "libpython3.10.so.1.0",
+      "librender_system.so",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "rendersystem.so"
+    ],
+    "build_id": [
+      "3eff4527de53f3c8eb3b552eccd84dadfbe6599f"
+    ],
+    "rpath": []
+  },
+  "host/lib/python3.10/site-packages/opendcc/timeline_widget.so": {
+    "needed": [
+      "libtimeline_widget.so",
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libpython3.10.so.1.0",
+      "libQt5Widgets.so.5",
+      "libQt5Multimedia.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Network.so.5",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libcolor_theme.so",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "timeline_widget.so"
+    ],
+    "build_id": [
+      "7a1a26aeb8e5a4cd03e720223a0a0fe6cbace22a"
+    ],
+    "rpath": []
+  },
+  "host/lib/python3.10/site-packages/opendcc/usd_fallback_proxy.so": {
+    "needed": [
+      "libusd_fallback_proxy.so",
+      "liblogging.so",
+      "libusd_usdUtils.so",
+      "libusd_usdUI.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusdUIExt.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_ts.so",
+      "libusd_pegtl.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libpython3.10.so.1.0",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "usd_fallback_proxy.so"
+    ],
+    "build_id": [
+      "c4c7bc7a754dd4dbf91335df5cbdd386a249c34f"
+    ],
+    "rpath": []
+  },
+  "host/packages/opendcc.ui.scene_outliner/lib/libopendcc.ui.scene_outliner.so": {
+    "needed": [
+      "libQt5Widgets.so.5",
+      "liblogging.so",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libopendcc.ui.scene_outliner.so"
+    ],
+    "build_id": [
+      "582f7420e974301c6008b54c1893215acff9f85b"
+    ],
+    "rpath": []
+  },
+  "host/packages/opendcc.ui.scene_outliner/python/opendcc/ui/scene_outliner/_scene_outliner.so": {
+    "needed": [
+      "libopendcc.ui.scene_outliner.so",
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libpython3.10.so.1.0",
+      "libQt5Widgets.so.5",
+      "libQt5Gui.so.5",
+      "liblogging.so",
+      "libutils.so",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_scene_outliner.so"
+    ],
+    "build_id": [
+      "4888841753ab7c2ace6c15872b5243bf34e0c0a0"
+    ],
+    "rpath": []
+  },
+  "host/packages/opendcc.usd_editor.common_cmds/lib/libopendcc.usd_editor.common_cmds.so": {
+    "needed": [
+      "libopendcc_core.so",
+      "libcompositing.so",
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libapp_version.so",
+      "libOpenMeshCore.so.9.0",
+      "libOpenMeshTools.so.9.0",
+      "libcrash_reporting.so",
+      "libapp_config.so",
+      "libsentry.so",
+      "libqtadvanceddocking.so.3.8.3",
+      "libpackaging.so",
+      "libtimeline_widget.so",
+      "libipc_commands_api.so",
+      "libusd_fallback_proxy.so",
+      "libusdUIExt.so",
+      "libusd_live_share.so",
+      "liblayer_tree_watcher.so",
+      "libusd_ipc_serialization.so",
+      "liblogger_panel.so",
+      "libcolor_theme.so",
+      "librender_view_display_driver_api.so",
+      "libzmq.so.5",
+      "librender_system.so",
+      "libocio_color_widgets.so",
+      "libcommon_widgets.so",
+      "libhydra_render_session_api.so",
+      "libQt5Svg.so.5",
+      "libQt5OpenGL.so.5",
+      "libQt5Widgets.so.5",
+      "libQt5Multimedia.so.5",
+      "libQt5Network.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libOpenColorIO.so.1",
+      "libembree3.so.3",
+      "libOpenImageIO.so.2.2",
+      "libOpenImageIO_Util.so.2.2",
+      "libpy_commands_api.so",
+      "libpython3.10.so.1.0",
+      "libcommands_api.so",
+      "libtest_runner.so",
+      "libusd_usdImagingGL.so",
+      "libusd_usdUtils.so",
+      "libusd_usdUI.so",
+      "libusd_hdx.so",
+      "libusd_hdSt.so",
+      "libusd_glf.so",
+      "libosdGPU.so.3.6.1",
+      "libusd_hgiInterop.so",
+      "libusd_hgiGL.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGLX.so.0",
+      "libOpenGL.so.0",
+      "libusd_hgi.so",
+      "libopendcc.usd_editor.scene_indices.so",
+      "libusd_usdImaging.so",
+      "libusd_usdHydra.so",
+      "libusd_usdRender.so",
+      "libusd_usdLux.so",
+      "libusd_hio.so",
+      "libusd_hdar.so",
+      "libusd_hdsi.so",
+      "libusd_hd.so",
+      "libusd_cameraUtil.so",
+      "libusd_usdVol.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_hf.so",
+      "libusd_geomUtil.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_usdSkel.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "liblogging.so",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libopendcc.usd_editor.common_cmds.so"
+    ],
+    "build_id": [
+      "dd91fb3addc16c471a58ecd08b0eccb5ab85256c"
+    ],
+    "rpath": []
+  },
+  "host/packages/opendcc.usd_editor.common_tools/lib/libopendcc.usd_editor.common_tools.so": {
+    "needed": [
+      "libopendcc_core.so",
+      "libcompositing.so",
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libapp_version.so",
+      "libOpenMeshCore.so.9.0",
+      "libOpenMeshTools.so.9.0",
+      "libcrash_reporting.so",
+      "libapp_config.so",
+      "libsentry.so",
+      "libqtadvanceddocking.so.3.8.3",
+      "libpackaging.so",
+      "libtimeline_widget.so",
+      "libipc_commands_api.so",
+      "libusd_fallback_proxy.so",
+      "libusdUIExt.so",
+      "libusd_live_share.so",
+      "liblayer_tree_watcher.so",
+      "libusd_ipc_serialization.so",
+      "liblogger_panel.so",
+      "libcolor_theme.so",
+      "librender_view_display_driver_api.so",
+      "libzmq.so.5",
+      "librender_system.so",
+      "libocio_color_widgets.so",
+      "libcommon_widgets.so",
+      "libhydra_render_session_api.so",
+      "libQt5Svg.so.5",
+      "libQt5OpenGL.so.5",
+      "libQt5Widgets.so.5",
+      "libQt5Multimedia.so.5",
+      "libQt5Network.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libOpenColorIO.so.1",
+      "libembree3.so.3",
+      "libOpenImageIO.so.2.2",
+      "libOpenImageIO_Util.so.2.2",
+      "libpy_commands_api.so",
+      "libpython3.10.so.1.0",
+      "libcommands_api.so",
+      "libtest_runner.so",
+      "libusd_usdImagingGL.so",
+      "libusd_usdUtils.so",
+      "libusd_usdUI.so",
+      "libusd_hdx.so",
+      "libusd_hdSt.so",
+      "libusd_glf.so",
+      "libosdGPU.so.3.6.1",
+      "libusd_hgiInterop.so",
+      "libusd_hgiGL.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGLX.so.0",
+      "libOpenGL.so.0",
+      "libusd_hgi.so",
+      "libopendcc.usd_editor.scene_indices.so",
+      "libusd_usdImaging.so",
+      "libusd_usdHydra.so",
+      "libusd_usdRender.so",
+      "libusd_usdLux.so",
+      "libusd_hio.so",
+      "libusd_hdar.so",
+      "libusd_hdsi.so",
+      "libusd_hd.so",
+      "libusd_cameraUtil.so",
+      "libusd_usdVol.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_hf.so",
+      "libusd_geomUtil.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_usdSkel.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "liblogging.so",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libopendcc.usd_editor.common_tools.so"
+    ],
+    "build_id": [
+      "25f2d7811539a47e5aa9cd162269f01ad41537ec"
+    ],
+    "rpath": []
+  },
+  "host/packages/opendcc.usd_editor.layer_cmds/lib/libopendcc.usd_editor.layer_cmds.so": {
+    "needed": [
+      "libopendcc_core.so",
+      "libcompositing.so",
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libapp_version.so",
+      "libOpenMeshCore.so.9.0",
+      "libOpenMeshTools.so.9.0",
+      "libcrash_reporting.so",
+      "libapp_config.so",
+      "libsentry.so",
+      "libqtadvanceddocking.so.3.8.3",
+      "libpackaging.so",
+      "libtimeline_widget.so",
+      "libipc_commands_api.so",
+      "libusd_fallback_proxy.so",
+      "libusdUIExt.so",
+      "libusd_live_share.so",
+      "liblayer_tree_watcher.so",
+      "libusd_ipc_serialization.so",
+      "liblogger_panel.so",
+      "libcolor_theme.so",
+      "librender_view_display_driver_api.so",
+      "libzmq.so.5",
+      "librender_system.so",
+      "libocio_color_widgets.so",
+      "libcommon_widgets.so",
+      "libhydra_render_session_api.so",
+      "libQt5Svg.so.5",
+      "libQt5OpenGL.so.5",
+      "libQt5Widgets.so.5",
+      "libQt5Multimedia.so.5",
+      "libQt5Network.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libOpenColorIO.so.1",
+      "libembree3.so.3",
+      "libOpenImageIO.so.2.2",
+      "libOpenImageIO_Util.so.2.2",
+      "libpy_commands_api.so",
+      "libpython3.10.so.1.0",
+      "libcommands_api.so",
+      "libtest_runner.so",
+      "libusd_usdImagingGL.so",
+      "libusd_usdUtils.so",
+      "libusd_usdUI.so",
+      "libusd_hdx.so",
+      "libusd_hdSt.so",
+      "libusd_glf.so",
+      "libosdGPU.so.3.6.1",
+      "libusd_hgiInterop.so",
+      "libusd_hgiGL.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGLX.so.0",
+      "libOpenGL.so.0",
+      "libusd_hgi.so",
+      "libopendcc.usd_editor.scene_indices.so",
+      "libusd_usdImaging.so",
+      "libusd_usdHydra.so",
+      "libusd_usdRender.so",
+      "libusd_usdLux.so",
+      "libusd_hio.so",
+      "libusd_hdar.so",
+      "libusd_hdsi.so",
+      "libusd_hd.so",
+      "libusd_cameraUtil.so",
+      "libusd_usdVol.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_hf.so",
+      "libusd_geomUtil.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_usdSkel.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "liblogging.so",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libopendcc.usd_editor.layer_cmds.so"
+    ],
+    "build_id": [
+      "26cc00c1b963cfa8f158e61953ba141314d1f025"
+    ],
+    "rpath": []
+  },
+  "host/packages/opendcc.usd_editor.usd_layers/lib/libopendcc.usd_editor.usd_layers.so": {
+    "needed": [
+      "libopendcc_core.so",
+      "libcompositing.so",
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libapp_version.so",
+      "libOpenMeshCore.so.9.0",
+      "libOpenMeshTools.so.9.0",
+      "libcrash_reporting.so",
+      "libapp_config.so",
+      "libsentry.so",
+      "libqtadvanceddocking.so.3.8.3",
+      "libpackaging.so",
+      "libtimeline_widget.so",
+      "libipc_commands_api.so",
+      "libusd_fallback_proxy.so",
+      "libusdUIExt.so",
+      "libusd_live_share.so",
+      "liblayer_tree_watcher.so",
+      "libusd_ipc_serialization.so",
+      "liblogger_panel.so",
+      "libcolor_theme.so",
+      "librender_view_display_driver_api.so",
+      "libzmq.so.5",
+      "librender_system.so",
+      "libocio_color_widgets.so",
+      "libcommon_widgets.so",
+      "libhydra_render_session_api.so",
+      "libQt5Svg.so.5",
+      "libQt5OpenGL.so.5",
+      "libQt5Widgets.so.5",
+      "libQt5Multimedia.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Network.so.5",
+      "libQt5Core.so.5",
+      "libOpenColorIO.so.1",
+      "libembree3.so.3",
+      "libOpenImageIO.so.2.2",
+      "libOpenImageIO_Util.so.2.2",
+      "libpy_commands_api.so",
+      "libpython3.10.so.1.0",
+      "libcommands_api.so",
+      "libtest_runner.so",
+      "libusd_usdImagingGL.so",
+      "libusd_usdUtils.so",
+      "libusd_usdUI.so",
+      "libusd_hdx.so",
+      "libusd_hdSt.so",
+      "libusd_glf.so",
+      "libosdGPU.so.3.6.1",
+      "libusd_hgiInterop.so",
+      "libusd_hgiGL.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGLX.so.0",
+      "libOpenGL.so.0",
+      "libusd_hgi.so",
+      "libopendcc.usd_editor.scene_indices.so",
+      "libusd_usdImaging.so",
+      "libusd_usdHydra.so",
+      "libusd_usdRender.so",
+      "libusd_usdLux.so",
+      "libusd_hio.so",
+      "libusd_hdar.so",
+      "libusd_hdsi.so",
+      "libusd_hd.so",
+      "libusd_cameraUtil.so",
+      "libusd_usdVol.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_hf.so",
+      "libusd_geomUtil.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_usdSkel.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_ts.so",
+      "libusd_pegtl.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "liblogging.so",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libopendcc.usd_editor.usd_layers.so"
+    ],
+    "build_id": [
+      "65f0a027acc3fed230a66ae73984575133f257ad"
+    ],
+    "rpath": []
+  },
+  "host/packages/opendcc.usd_editor.usd_layers/python/opendcc/usd_editor/usd_layers/_usd_layers.so": {
+    "needed": [
+      "libopendcc.usd_editor.usd_layers.so",
+      "libpython3.10.so.1.0",
+      "libopendcc_core.so",
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libcompositing.so",
+      "libapp_version.so",
+      "libOpenMeshCore.so.9.0",
+      "libOpenMeshTools.so.9.0",
+      "libcrash_reporting.so",
+      "libapp_config.so",
+      "libsentry.so",
+      "libqtadvanceddocking.so.3.8.3",
+      "libpackaging.so",
+      "libtimeline_widget.so",
+      "libipc_commands_api.so",
+      "libusd_fallback_proxy.so",
+      "libusdUIExt.so",
+      "libusd_live_share.so",
+      "liblayer_tree_watcher.so",
+      "libusd_ipc_serialization.so",
+      "liblogger_panel.so",
+      "libcolor_theme.so",
+      "librender_view_display_driver_api.so",
+      "libzmq.so.5",
+      "librender_system.so",
+      "libocio_color_widgets.so",
+      "libcommon_widgets.so",
+      "libhydra_render_session_api.so",
+      "libQt5Svg.so.5",
+      "libQt5OpenGL.so.5",
+      "libQt5Widgets.so.5",
+      "libQt5Multimedia.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Network.so.5",
+      "libQt5Core.so.5",
+      "libOpenColorIO.so.1",
+      "libembree3.so.3",
+      "libOpenImageIO.so.2.2",
+      "libOpenImageIO_Util.so.2.2",
+      "libpy_commands_api.so",
+      "libcommands_api.so",
+      "libtest_runner.so",
+      "libusd_usdImagingGL.so",
+      "libusd_usdUtils.so",
+      "libusd_usdUI.so",
+      "libusd_hdx.so",
+      "libusd_hdSt.so",
+      "libusd_glf.so",
+      "libosdGPU.so.3.6.1",
+      "libusd_hgiInterop.so",
+      "libusd_hgiGL.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGLX.so.0",
+      "libOpenGL.so.0",
+      "libusd_hgi.so",
+      "libopendcc.usd_editor.scene_indices.so",
+      "libusd_usdImaging.so",
+      "libusd_usdHydra.so",
+      "libusd_usdRender.so",
+      "libusd_usdLux.so",
+      "libusd_hio.so",
+      "libusd_hdar.so",
+      "libusd_hdsi.so",
+      "libusd_hd.so",
+      "libusd_cameraUtil.so",
+      "libusd_usdVol.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_hf.so",
+      "libusd_geomUtil.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_usdSkel.so",
+      "libusd_usdGeom.so",
+      "liblogging.so",
+      "libutils.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_pegtl.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usd_layers.so"
+    ],
+    "build_id": [
+      "a3e063bcdc223d6a8f59400b241a2234f2b923d3"
+    ],
+    "rpath": []
+  },
+  "host/packages/opendcc.usd_editor.usd_outliner/lib/libopendcc.usd_editor.usd_outliner.so": {
+    "needed": [
+      "libopendcc_core.so",
+      "libopendcc.ui.scene_outliner.so",
+      "libcompositing.so",
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libapp_version.so",
+      "libOpenMeshCore.so.9.0",
+      "libOpenMeshTools.so.9.0",
+      "libcrash_reporting.so",
+      "libapp_config.so",
+      "libsentry.so",
+      "libqtadvanceddocking.so.3.8.3",
+      "libpackaging.so",
+      "libtimeline_widget.so",
+      "libipc_commands_api.so",
+      "libusd_fallback_proxy.so",
+      "libusd_usdUtils.so",
+      "libusd_usdUI.so",
+      "libusdUIExt.so",
+      "libusd_live_share.so",
+      "liblayer_tree_watcher.so",
+      "libusd_ipc_serialization.so",
+      "liblogger_panel.so",
+      "libcolor_theme.so",
+      "librender_view_display_driver_api.so",
+      "libzmq.so.5",
+      "librender_system.so",
+      "libocio_color_widgets.so",
+      "libcommon_widgets.so",
+      "libhydra_render_session_api.so",
+      "libQt5Svg.so.5",
+      "libQt5OpenGL.so.5",
+      "libQt5Multimedia.so.5",
+      "libQt5Network.so.5",
+      "libOpenColorIO.so.1",
+      "libembree3.so.3",
+      "libOpenImageIO.so.2.2",
+      "libOpenImageIO_Util.so.2.2",
+      "libpy_commands_api.so",
+      "libpython3.10.so.1.0",
+      "libcommands_api.so",
+      "libtest_runner.so",
+      "libusd_usdImagingGL.so",
+      "libusd_hdx.so",
+      "libusd_hdSt.so",
+      "libusd_glf.so",
+      "libosdGPU.so.3.6.1",
+      "libusd_hgiInterop.so",
+      "libusd_hgiGL.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGLX.so.0",
+      "libOpenGL.so.0",
+      "libusd_hgi.so",
+      "libopendcc.usd_editor.scene_indices.so",
+      "libusd_usdImaging.so",
+      "libusd_usdHydra.so",
+      "libusd_usdRender.so",
+      "libusd_usdLux.so",
+      "libusd_hio.so",
+      "libusd_hdar.so",
+      "libusd_hdsi.so",
+      "libusd_usdShade.so",
+      "libusd_hd.so",
+      "libusd_cameraUtil.so",
+      "libusd_sdr.so",
+      "libusd_usdVol.so",
+      "libusd_hf.so",
+      "libusd_geomUtil.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_usdSkel.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_ts.so",
+      "libusd_pegtl.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libQt5Widgets.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "liblogging.so",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libopendcc.usd_editor.usd_outliner.so"
+    ],
+    "build_id": [
+      "b393ea27790bbbfe1230dec06df81bb1bbb4d3ff"
+    ],
+    "rpath": []
+  },
+  "host/packages/opendcc.usd_editor.usd_outliner/python/opendcc/usd_editor/usd_outliner/_usd_outliner.so": {
+    "needed": [
+      "libopendcc.usd_editor.usd_outliner.so",
+      "libpython3.10.so.1.0",
+      "libopendcc_core.so",
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libcompositing.so",
+      "libapp_version.so",
+      "libOpenMeshCore.so.9.0",
+      "libOpenMeshTools.so.9.0",
+      "libcrash_reporting.so",
+      "libapp_config.so",
+      "libsentry.so",
+      "libqtadvanceddocking.so.3.8.3",
+      "libpackaging.so",
+      "libtimeline_widget.so",
+      "libipc_commands_api.so",
+      "libusd_fallback_proxy.so",
+      "libusdUIExt.so",
+      "libusd_live_share.so",
+      "liblayer_tree_watcher.so",
+      "libusd_ipc_serialization.so",
+      "liblogger_panel.so",
+      "libcolor_theme.so",
+      "librender_view_display_driver_api.so",
+      "libzmq.so.5",
+      "librender_system.so",
+      "libocio_color_widgets.so",
+      "libcommon_widgets.so",
+      "libhydra_render_session_api.so",
+      "libQt5Svg.so.5",
+      "libQt5OpenGL.so.5",
+      "libQt5Multimedia.so.5",
+      "libQt5Network.so.5",
+      "libOpenColorIO.so.1",
+      "libembree3.so.3",
+      "libOpenImageIO.so.2.2",
+      "libOpenImageIO_Util.so.2.2",
+      "libpy_commands_api.so",
+      "libcommands_api.so",
+      "libtest_runner.so",
+      "libusd_usdImagingGL.so",
+      "libusd_hdx.so",
+      "libusd_hdSt.so",
+      "libusd_glf.so",
+      "libosdGPU.so.3.6.1",
+      "libusd_hgiInterop.so",
+      "libusd_hgiGL.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGLX.so.0",
+      "libOpenGL.so.0",
+      "libusd_hgi.so",
+      "libopendcc.usd_editor.scene_indices.so",
+      "libusd_usdImaging.so",
+      "libusd_usdHydra.so",
+      "libusd_usdRender.so",
+      "libusd_usdLux.so",
+      "libusd_hio.so",
+      "libusd_hdar.so",
+      "libusd_hdsi.so",
+      "libusd_hd.so",
+      "libusd_cameraUtil.so",
+      "libusd_usdVol.so",
+      "libusd_hf.so",
+      "libusd_geomUtil.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_usdSkel.so",
+      "libopendcc.ui.scene_outliner.so",
+      "libQt5Widgets.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "liblogging.so",
+      "libutils.so",
+      "libusd_usdUtils.so",
+      "libusd_usdShade.so",
+      "libusd_usdGeom.so",
+      "libusd_sdr.so",
+      "libusd_usdUI.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_pegtl.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usd_outliner.so"
+    ],
+    "build_id": [
+      "9b01bb102a57f4e0f6b1836d30cd9d20ec588cc1"
+    ],
+    "rpath": []
+  },
+  "host/plugin/opendcc/librender_settings_property_proxy.so": {
+    "needed": [
+      "libhydra_render_session_api.so",
+      "libusd_fallback_proxy_utils.so",
+      "libusd_fallback_proxy.so",
+      "libusd_usdImaging.so",
+      "libusd_usdUtils.so",
+      "libusd_usdUI.so",
+      "libusdUIExt.so",
+      "libpython3.10.so.1.0",
+      "libutils.so",
+      "libusd_usdRender.so",
+      "libusd_hdar.so",
+      "libusd_hdsi.so",
+      "libusd_geomUtil.so",
+      "libusd_hd.so",
+      "libusd_cameraUtil.so",
+      "libusd_hio.so",
+      "libusd_hf.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_usdHydra.so",
+      "libusd_usdLux.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdSkel.so",
+      "libusd_usdVol.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_ts.so",
+      "libusd_pegtl.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "librender_settings_property_proxy.so"
+    ],
+    "build_id": [
+      "8069e8b20f49e5c187d706081e772bffd2d7c481"
+    ],
+    "rpath": []
+  },
+  "host/plugin/usd/libhydra_render_session_api.so": {
+    "needed": [
+      "libpython3.10.so.1.0",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_ts.so",
+      "libusd_pegtl.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libhydra_render_session_api.so"
+    ],
+    "build_id": [
+      "8fc7c2111665fce28738c0d9f391a84c3fe78cfa"
+    ],
+    "rpath": []
+  },
+  "host/plugin/usd/libschema_ext.so": {
+    "needed": [
+      "libusd_fallback_proxy.so",
+      "libusd_usdUtils.so",
+      "libusd_usdUI.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusdUIExt.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_ts.so",
+      "libusd_pegtl.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libschema_ext.so"
+    ],
+    "build_id": [
+      "bec3d0dc564b30d830b0ad7132b0d62159efa811"
+    ],
+    "rpath": []
+  },
+  "host/plugin/usd/libusdUIExt.so": {
+    "needed": [
+      "libpython3.10.so.1.0",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_ts.so",
+      "libusd_pegtl.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusdUIExt.so"
+    ],
+    "build_id": [
+      "c4ea92dd20cdb5a8ed81906b3a025c2ceaf8bdf8"
+    ],
+    "rpath": []
+  },
+  "host/plugin/usd/libusd_fallback_proxy.so": {
+    "needed": [
+      "libusd_usdUtils.so",
+      "libusd_usdShade.so",
+      "libusdUIExt.so",
+      "libutils.so",
+      "libusd_sdr.so",
+      "libusd_usdUI.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_ts.so",
+      "libusd_pegtl.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_fallback_proxy.so"
+    ],
+    "build_id": [
+      "f2925f16bd69a33a6ab89b5f82cbe1588dd675af"
+    ],
+    "rpath": []
+  },
+  "host/plugin/usd/libusd_fallback_proxy_utils.so": {
+    "needed": [
+      "libusd_usdRender.so",
+      "libusd_fallback_proxy.so",
+      "libusd_usdUtils.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdUI.so",
+      "libusdUIExt.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_ts.so",
+      "libusd_pegtl.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libutils.so",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_fallback_proxy_utils.so"
+    ],
+    "build_id": [
+      "9f4b4c7dab150c873f1a70c69651a28e510da30a"
+    ],
+    "rpath": []
+  },
+  "lib/libOpenCL.so.1": {
+    "needed": [
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libOpenCL.so.1"
+    ],
+    "build_id": [
+      "1be86041e7312f877f3487f2394b0a8df1b8baba"
+    ],
+    "rpath": []
+  },
+  "lib/libOpenColorIO.so.1": {
+    "needed": [
+      "libtinyxml.so.2.6.2",
+      "libyaml-cpp.so.0.7",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libOpenColorIO.so.1"
+    ],
+    "build_id": [
+      "2c12d3817d03134a7514e7d568cb0d6a982c1c62"
+    ],
+    "rpath": []
+  },
+  "lib/libOpenImageIO.so.2.2": {
+    "needed": [
+      "libIlmImf-2_5.so.25",
+      "libz.so.1",
+      "libopencv_core.so.4.5d",
+      "libopencv_imgproc.so.4.5d",
+      "libopencv_videoio.so.4.5d",
+      "libsquish.so.0",
+      "libdcmimage.so.16",
+      "libdcmimgle.so.16",
+      "libdcmdata.so.16",
+      "liboflog.so.16",
+      "libofstd.so.16",
+      "libavcodec.so.58",
+      "libavformat.so.58",
+      "libavutil.so.56",
+      "libswscale.so.5",
+      "libgif.so.7",
+      "libheif.so.1",
+      "libpng16.so.16",
+      "libjpeg.so.8",
+      "libopenjp2.so.7",
+      "libImath-2_5.so.25",
+      "libHalf-2_5.so.25",
+      "libIex-2_5.so.25",
+      "libopenvdb.so.8.1",
+      "libraw_r.so.20",
+      "libtiff.so.5",
+      "libwebp.so.7",
+      "libwebpdemux.so.2",
+      "libOpenColorIO.so.1",
+      "libboost_filesystem.so.1.74.0",
+      "libboost_thread.so.1.74.0",
+      "libfreetype.so.6",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libOpenImageIO.so.2.2"
+    ],
+    "build_id": [
+      "0cefc2fddcb8be4eb155cb72b496bbfa8c00b6c9"
+    ],
+    "rpath": []
+  },
+  "lib/libOpenImageIO_Util.so.2.2": {
+    "needed": [
+      "libHalf-2_5.so.25",
+      "libboost_filesystem.so.1.74.0",
+      "libboost_thread.so.1.74.0",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libOpenImageIO_Util.so.2.2"
+    ],
+    "build_id": [
+      "b1990865d3a32b8ce73255472d4b313c812f98eb"
+    ],
+    "rpath": []
+  },
+  "lib/libOpenMeshCore.so.9.0": {
+    "needed": [
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libOpenMeshCore.so.9.0"
+    ],
+    "build_id": [
+      "09bc5989bc4a3aebfc55991c099093af3f8631c2"
+    ],
+    "rpath": [
+      "$ORIGIN/../lib"
+    ]
+  },
+  "lib/libOpenMeshTools.so.9.0": {
+    "needed": [
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libOpenMeshTools.so.9.0"
+    ],
+    "build_id": [
+      "ae3f2a8d9942ec2c68701cd60cba55ddb49e5a29"
+    ],
+    "rpath": [
+      "$ORIGIN/../lib"
+    ]
+  },
+  "lib/libQt5Core.so.5": {
+    "needed": [
+      "libz.so.1",
+      "libdouble-conversion.so.3",
+      "libicui18n.so.70",
+      "libicuuc.so.70",
+      "libpcre2-16.so.0",
+      "libzstd.so.1",
+      "libglib-2.0.so.0",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libQt5Core.so.5"
+    ],
+    "build_id": [
+      "4745cda28772e27ab5124c79ddc26da084782cee"
+    ],
+    "rpath": []
+  },
+  "lib/libQt5DBus.so.5": {
+    "needed": [
+      "libQt5Core.so.5",
+      "libdbus-1.so.3",
+      "libstdc++.so.6",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libQt5DBus.so.5"
+    ],
+    "build_id": [
+      "12c53f929e8ff52b7210dc114591dba275d7bad6"
+    ],
+    "rpath": []
+  },
+  "lib/libQt5Gui.so.5": {
+    "needed": [
+      "libQt5Core.so.5",
+      "libGL.so.1",
+      "libpng16.so.16",
+      "libz.so.1",
+      "libharfbuzz.so.0",
+      "libmd4c.so.0",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libQt5Gui.so.5"
+    ],
+    "build_id": [
+      "9732c114cf66c10694879a302e94acd2199646cb"
+    ],
+    "rpath": []
+  },
+  "lib/libQt5Multimedia.so.5": {
+    "needed": [
+      "libQt5Network.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libpulse.so.0",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libQt5Multimedia.so.5"
+    ],
+    "build_id": [
+      "d8545fa78c1f46300d765ab044d0b8731d0f48f1"
+    ],
+    "rpath": []
+  },
+  "lib/libQt5MultimediaWidgets.so.5": {
+    "needed": [
+      "libQt5Multimedia.so.5",
+      "libQt5Widgets.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libGL.so.1",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libQt5MultimediaWidgets.so.5"
+    ],
+    "build_id": [
+      "ac49dc6a1731495c946a6a122e1cfef9a7837ef1"
+    ],
+    "rpath": []
+  },
+  "lib/libQt5Network.so.5": {
+    "needed": [
+      "libQt5Core.so.5",
+      "libz.so.1",
+      "libgssapi_krb5.so.2",
+      "libstdc++.so.6",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libQt5Network.so.5"
+    ],
+    "build_id": [
+      "c0b9f8ea3565e7a04d3ff3a080d746837395758c"
+    ],
+    "rpath": []
+  },
+  "lib/libQt5OpenGL.so.5": {
+    "needed": [
+      "libQt5Widgets.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libQt5OpenGL.so.5"
+    ],
+    "build_id": [
+      "08d32d6d612fc9a5a27af9e2ff8891b485d7605f"
+    ],
+    "rpath": []
+  },
+  "lib/libQt5PrintSupport.so.5": {
+    "needed": [
+      "libQt5Widgets.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libQt5PrintSupport.so.5"
+    ],
+    "build_id": [
+      "e84cb2bdc18bf50303505d73767aa905179d4b59"
+    ],
+    "rpath": []
+  },
+  "lib/libQt5Qml.so.5": {
+    "needed": [
+      "libQt5Network.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libQt5Qml.so.5"
+    ],
+    "build_id": [
+      "9e7303253022712411ebebaea08174b9af00c569"
+    ],
+    "rpath": []
+  },
+  "lib/libQt5Svg.so.5": {
+    "needed": [
+      "libQt5Widgets.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libz.so.1",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libQt5Svg.so.5"
+    ],
+    "build_id": [
+      "641cddbfcdb33de11626d04417987d104602b9ce"
+    ],
+    "rpath": []
+  },
+  "lib/libQt5Test.so.5": {
+    "needed": [
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libQt5Test.so.5"
+    ],
+    "build_id": [
+      "d4e009cc83880f3134f51a2e6aa8f886a51140cb"
+    ],
+    "rpath": []
+  },
+  "lib/libQt5Widgets.so.5": {
+    "needed": [
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libQt5Widgets.so.5"
+    ],
+    "build_id": [
+      "5dfa607522386957ffec95c0a46150c189e064bd"
+    ],
+    "rpath": []
+  },
+  "lib/libQt5XcbQpa.so.5": {
+    "needed": [
+      "libfontconfig.so.1",
+      "libfreetype.so.6",
+      "libQt5Gui.so.5",
+      "libQt5DBus.so.5",
+      "libQt5Core.so.5",
+      "libX11-xcb.so.1",
+      "libxcb-icccm.so.4",
+      "libxcb-image.so.0",
+      "libxcb-shm.so.0",
+      "libxcb-keysyms.so.1",
+      "libxcb-randr.so.0",
+      "libxcb-render-util.so.0",
+      "libxcb-render.so.0",
+      "libxcb-shape.so.0",
+      "libxcb-sync.so.1",
+      "libxcb-xfixes.so.0",
+      "libxcb-xinerama.so.0",
+      "libxcb-xkb.so.1",
+      "libxcb-xinput.so.0",
+      "libxcb.so.1",
+      "libXrender.so.1",
+      "libX11.so.6",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libxkbcommon-x11.so.0",
+      "libxkbcommon.so.0",
+      "libglib-2.0.so.0",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libQt5XcbQpa.so.5"
+    ],
+    "build_id": [
+      "431728065877d9043132d65c1fafedab195974f6"
+    ],
+    "rpath": []
+  },
+  "lib/libQt5Xml.so.5": {
+    "needed": [
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libQt5Xml.so.5"
+    ],
+    "build_id": [
+      "c12170cea818e39842a787291fad4c5cc56ebf64"
+    ],
+    "rpath": []
+  },
+  "lib/libboost_iostreams.so.1.74.0": {
+    "needed": [
+      "libz.so.1",
+      "libbz2.so.1.0",
+      "liblzma.so.5",
+      "libzstd.so.1",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libboost_iostreams.so.1.74.0"
+    ],
+    "build_id": [
+      "17859730b1f41eda594cad6dcdd63b5fcd49260f"
+    ],
+    "rpath": []
+  },
+  "lib/libboost_thread.so.1.74.0": {
+    "needed": [
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libboost_thread.so.1.74.0"
+    ],
+    "build_id": [
+      "3ee87007d3e209494407f6bf5137a7c297f69f51"
+    ],
+    "rpath": []
+  },
+  "lib/libdcmdata.so.16": {
+    "needed": [
+      "liboflog.so.16",
+      "libz.so.1",
+      "libofstd.so.16",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libdcmdata.so.16"
+    ],
+    "build_id": [
+      "a9da77288d195e2e9ccc35ab9a2eff94a34ec974"
+    ],
+    "rpath": []
+  },
+  "lib/libdcmimage.so.16": {
+    "needed": [
+      "libdcmimgle.so.16",
+      "libtiff.so.5",
+      "libpng16.so.16",
+      "libdcmdata.so.16",
+      "liboflog.so.16",
+      "libofstd.so.16",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libdcmimage.so.16"
+    ],
+    "build_id": [
+      "156c993c9151b433b3fa8e034ba415f07693d2aa"
+    ],
+    "rpath": []
+  },
+  "lib/libdcmimgle.so.16": {
+    "needed": [
+      "libdcmdata.so.16",
+      "liboflog.so.16",
+      "libofstd.so.16",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libdcmimgle.so.16"
+    ],
+    "build_id": [
+      "250f0bb8df7162621276a1696f5533519607626d"
+    ],
+    "rpath": []
+  },
+  "lib/libembree3.so.3": {
+    "needed": [
+      "libtbb.so.2",
+      "libpthread.so.0",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libembree3.so.3"
+    ],
+    "build_id": [
+      "4ee1dc8658518578bbf8dbf53cb8e540f1736a1f"
+    ],
+    "rpath": []
+  },
+  "lib/liblog4cplus-2.0.so.3": {
+    "needed": [
+      "libpthread.so.0",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "liblog4cplus-2.0.so.3"
+    ],
+    "build_id": [
+      "c41e896273ee4b11b908c2d9012a8434774a8602"
+    ],
+    "rpath": []
+  },
+  "lib/liboflog.so.16": {
+    "needed": [
+      "libofstd.so.16",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "liboflog.so.16"
+    ],
+    "build_id": [
+      "228a3d2fb25c76f2419058066998580eb6e3b261"
+    ],
+    "rpath": []
+  },
+  "lib/libofstd.so.16": {
+    "needed": [
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libofstd.so.16"
+    ],
+    "build_id": [
+      "079a00f3f4119cc164ecea68e65335b1b7802dfe"
+    ],
+    "rpath": []
+  },
+  "lib/libopenvdb.so.8.1": {
+    "needed": [
+      "libboost_iostreams.so.1.74.0",
+      "libHalf-2_5.so.25",
+      "liblog4cplus-2.0.so.3",
+      "libblosc.so.1",
+      "libz.so.1",
+      "libtbb.so.2",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libopenvdb.so.8.1"
+    ],
+    "build_id": [
+      "4b90bd195c34072b26adb679cc20ce37b282c8c8"
+    ],
+    "rpath": []
+  },
+  "lib/libpyside2.cpython-310-x86_64-linux-gnu.so.5.15": {
+    "needed": [
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Qml.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15"
+    ],
+    "build_id": [
+      "af0bd230abaa3a5f581a6bfea06d21782ff92236"
+    ],
+    "rpath": []
+  },
+  "lib/libpython3.10.so.1.0": {
+    "needed": [
+      "libexpat.so.1",
+      "libz.so.1",
+      "libm.so.6",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libpython3.10.so.1.0"
+    ],
+    "build_id": [
+      "23d42b3d47aeb25f51bdc4e5cb355b125cf365b9"
+    ],
+    "rpath": []
+  },
+  "lib/libqtadvanceddocking.so.3.8.3": {
+    "needed": [
+      "libQt5Widgets.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libqtadvanceddocking.so.3.8.3"
+    ],
+    "build_id": [
+      "1f1a8c9c407a603edf9167835a608edbc8f53691"
+    ],
+    "rpath": []
+  },
+  "lib/libsentry.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [
+      "libsentry.so"
+    ],
+    "build_id": [
+      "e1ecf8de2ab6fe2a6510677f05df08748da40991"
+    ],
+    "rpath": []
+  },
+  "lib/libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15": {
+    "needed": [
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15"
+    ],
+    "build_id": [
+      "eb306a8e344e3f97b6b2ed65ad29edaf423e5751"
+    ],
+    "rpath": []
+  },
+  "lib/libsquish.so.0": {
+    "needed": [
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgomp.so.1",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libsquish.so.0"
+    ],
+    "build_id": [
+      "3616a9b7e09f5fc618001a623096e61bfac8509f"
+    ],
+    "rpath": []
+  },
+  "lib/libtbb.so.2": {
+    "needed": [
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libtbb.so.2"
+    ],
+    "build_id": [
+      "eb9a7afa49fc8e9842377b8b7af997d0efd4edf8"
+    ],
+    "rpath": []
+  },
+  "lib/libxcb-xinerama.so.0": {
+    "needed": [
+      "libxcb.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libxcb-xinerama.so.0"
+    ],
+    "build_id": [
+      "91315926963de468bd7f88c366bc3715100314ef"
+    ],
+    "rpath": []
+  },
+  "lib/libxkbcommon-x11.so.0": {
+    "needed": [
+      "libxkbcommon.so.0",
+      "libxcb.so.1",
+      "libxcb-xkb.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libxkbcommon-x11.so.0"
+    ],
+    "build_id": [
+      "99c6b6b6c6010c09544caa3c1de42a6f7780a1c2"
+    ],
+    "rpath": []
+  },
+  "lib/libzmq.so.5": {
+    "needed": [
+      "libbsd.so.0",
+      "libsodium.so.23",
+      "libpgm-5.3.so.0",
+      "libnorm.so.1",
+      "libgssapi_krb5.so.2",
+      "libstdc++.so.6",
+      "libc.so.6",
+      "libgcc_s.so.1"
+    ],
+    "soname": [
+      "libzmq.so.5"
+    ],
+    "build_id": [
+      "022b72b2c49611a34424753177ef5109aed7267d"
+    ],
+    "rpath": []
+  },
+  "packages/PySide2/QtConcurrent.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "bec8f500d2f78424c4e47b2a7f059c56b91cb39b"
+    ],
+    "rpath": []
+  },
+  "packages/PySide2/QtCore.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "816cdb4264cb733fd3d21af9311615125384b83b"
+    ],
+    "rpath": []
+  },
+  "packages/PySide2/QtGui.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Gui.so.5",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "ee198386bde3707517d51dbe91a90b803ca29ef1"
+    ],
+    "rpath": []
+  },
+  "packages/PySide2/QtMultimedia.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Multimedia.so.5",
+      "libQt5Gui.so.5",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Network.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "e27f3b1e0935cf8a03dc1d5e267e72a4f2d42fe7"
+    ],
+    "rpath": []
+  },
+  "packages/PySide2/QtMultimediaWidgets.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5MultimediaWidgets.so.5",
+      "libQt5Widgets.so.5",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Multimedia.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "90501a82839e687bdcaa1431737cc24af70309b5"
+    ],
+    "rpath": []
+  },
+  "packages/PySide2/QtNetwork.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Network.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "8351d7db5e037cd796c2a0ecede8f3463b919527"
+    ],
+    "rpath": []
+  },
+  "packages/PySide2/QtOpenGL.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5OpenGL.so.5",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Widgets.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "4259623bc2496e1e8976d00427fb76181a791ea7"
+    ],
+    "rpath": []
+  },
+  "packages/PySide2/QtPrintSupport.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5PrintSupport.so.5",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Widgets.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "be1715f7b8adcdf0af3c683cb32b1c5004901035"
+    ],
+    "rpath": []
+  },
+  "packages/PySide2/QtSvg.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Svg.so.5",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Widgets.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "6c1a6dc6e96ecd3950e562c6ce5a32b9c58afbd5"
+    ],
+    "rpath": []
+  },
+  "packages/PySide2/QtTest.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Test.so.5",
+      "libQt5Widgets.so.5",
+      "libQt5Gui.so.5",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "f2c70604e2f19fdeb419c35b57195ef6c11c6088"
+    ],
+    "rpath": []
+  },
+  "packages/PySide2/QtUiTools.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Widgets.so.5",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "62e978abdd208cf1646f01003fd4db4fef11c56f"
+    ],
+    "rpath": []
+  },
+  "packages/PySide2/QtWidgets.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Widgets.so.5",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "6676f91e1ab0c0ccf6e02b63c8f31175562e4220"
+    ],
+    "rpath": []
+  },
+  "packages/PySide2/QtXml.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libpyside2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Xml.so.5",
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "84e6e79fc79f5d3dc4421bc30a29935c62989a41"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/core/_multiarray_tests.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "ac525b3f76932ac43cc49df312fb441c90ef4c7e"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/core/_multiarray_umath.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libblas.so.3",
+      "libm.so.6",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [],
+    "build_id": [
+      "955132256e77c7143042522ab08db80e33b62e9f"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/core/_operand_flag_tests.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [],
+    "soname": [],
+    "build_id": [
+      "f0d8d6ca0795e884bc0fc3cb74e9dda2648bca9e"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/core/_rational_tests.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "97e2c98354ff8863e3fdb05bcfb3bd107c6fdb55"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/core/_simd.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "d7afa0ba39d8fe9b47b77d39e3e2ebd36c670aba"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/core/_struct_ufunc_tests.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "278c02e33f75ca0cfb93ae960b1165e985bbf0c7"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/core/_umath_tests.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "d817828ed8d67e4e5d2a6abfecf80552e019c900"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/fft/_pocketfft_internal.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "d499f48128ead0676b27f31cfa457fe936ea1ab8"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/linalg/_umath_linalg.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "liblapack.so.3",
+      "libblas.so.3",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "70aff3bdfc1610c9ca225da21ede9a1ac21c9ed2"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/linalg/lapack_lite.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "liblapack.so.3",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "b12d26ca64f78d8019e9aaffe4bade2dbb6eb875"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/random/_bounded_integers.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libm.so.6",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "12b1c8e5972f17d8b85d9bf547fbd7a3329e6cb4"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/random/_common.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "0eda871d67aad44982c757420f0850b1709fab24"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/random/_generator.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libm.so.6",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "b3394dfb874254454620cb41a7630824553d58e3"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/random/_mt19937.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "a2da2c946cfba46c1711ceabdbcbdd5873351aae"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/random/_pcg64.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "559b316bc09615f486720fcb67c357c9a7aeb86e"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/random/_philox.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "55a41117b26a69eca9bede65e1e18a91b62265f1"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/random/_sfc64.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "e6df12feb3e0dc0a2685b2e7a9f2ee2c79bc32e7"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/random/bit_generator.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "9f017d192f97325b513fc3706066740155af9305"
+    ],
+    "rpath": []
+  },
+  "packages/numpy/random/mtrand.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libm.so.6",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "1e6a0104e89977f4c46abc3ba32d22c5d5a842ac"
+    ],
+    "rpath": []
+  },
+  "packages/shiboken2/shiboken2.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libshiboken2.cpython-310-x86_64-linux-gnu.so.5.15",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "2a59e2d3f87331d9fe2b173499f1f4ce45a99ecc"
+    ],
+    "rpath": []
+  },
+  "plugins/qt/iconengines/libqsvgicon.so": {
+    "needed": [
+      "libQt5Svg.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "d563bdd06c30fff8e54a5d82ecc584b54a514cf2"
+    ],
+    "rpath": []
+  },
+  "plugins/qt/imageformats/libqgif.so": {
+    "needed": [
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "a2408afda18131da1e4381d06c1a7e46f10dd5c2"
+    ],
+    "rpath": []
+  },
+  "plugins/qt/imageformats/libqico.so": {
+    "needed": [
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "c4a8a18e71c6d1dbcbc31f256a6823d906dc95c6"
+    ],
+    "rpath": []
+  },
+  "plugins/qt/imageformats/libqjpeg.so": {
+    "needed": [
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libjpeg.so.8",
+      "libstdc++.so.6",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "22a7976b2acd0786178f59f6e36c5e248578f0f8"
+    ],
+    "rpath": []
+  },
+  "plugins/qt/imageformats/libqsvg.so": {
+    "needed": [
+      "libQt5Svg.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "a2073706d05451f261de73248f31da219aecde29"
+    ],
+    "rpath": []
+  },
+  "plugins/qt/platforms/libqxcb.so": {
+    "needed": [
+      "libQt5XcbQpa.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libstdc++.so.6",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "7eb89a0e052376724c13cd4e22b567d7169c042e"
+    ],
+    "rpath": []
+  },
+  "plugins/qt/xcbglintegrations/libqxcb-egl-integration.so": {
+    "needed": [
+      "libQt5XcbQpa.so.5",
+      "libEGL.so.1",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libGL.so.1",
+      "libX11.so.6",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "ebdcb2d3e2b5bc732b744d3e37dc913bbc5d4401"
+    ],
+    "rpath": []
+  },
+  "plugins/qt/xcbglintegrations/libqxcb-glx-integration.so": {
+    "needed": [
+      "libQt5XcbQpa.so.5",
+      "libQt5Gui.so.5",
+      "libQt5Core.so.5",
+      "libGL.so.1",
+      "libxcb-glx.so.0",
+      "libxcb.so.1",
+      "libX11.so.6",
+      "libstdc++.so.6",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "7dec1579330fe2ee0ed5021c5fd03b256055d445"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/bin/python3.10": {
+    "needed": [
+      "libm.so.6",
+      "libexpat.so.1",
+      "libz.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "a224e59e8fd3a7255edb9a0bbf1a9f2189d9a38a"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_asyncio.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "3202873b1860f778624090be9d5c2cd1de2006be"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_bz2.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libbz2.so.1.0",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "fafa928bfd6faf369a0d5cede830a4fb9c1c5e2e"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_codecs_cn.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "1b4f84f89ab4ac5a584d3a2f86ea7c4678dd6463"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_codecs_hk.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "349732eb3127fb533eb511d0a088085ca29c2f27"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_codecs_iso2022.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "adbef5fdd26f0f42c5f451e8cc6dc9f2bb1df42a"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_codecs_jp.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "c459b17468f97ad289f1e2cf967f40e5f56ba19b"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_codecs_kr.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "cc4774fc66d0bcac03706718347616e7e5c4b319"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_codecs_tw.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "ed8c89a3e0ce3a3122623a08f9ba1eade0afe3d0"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_contextvars.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [],
+    "soname": [],
+    "build_id": [
+      "c8f01bc8a8b811160372d915633601289e9abe00"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_crypt.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libcrypt.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "f365a71c4ed2d77a826b9647192b6739c6e6b592"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_ctypes.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libffi.so.8",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "3c056a4bb47de2e7f34fe380aba878677b980467"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_ctypes_test.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libm.so.6",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "7c148a7da70605c853256a574ef706203085a3df"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_curses.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libncursesw.so.6",
+      "libtinfo.so.6",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "1f024d5a34ac11e72690d0e88dbbc7dac5b745bb"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_curses_panel.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libpanelw.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "2ad9878c33d6fbcc15cc9b4a5f7382f74e17477f"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_dbm.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libdb-5.3.so",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "311a02bb369657a85eb4c2f5dbd33f1fac433a1f"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_decimal.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libmpdec.so.3",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "a0b214cabed92c1cfc29744bdac3323c1078f9c5"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_hashlib.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libcrypto.so.3",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "4303e187c753ec2b70dd0d0c9747e06224d14498"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_json.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [],
+    "soname": [],
+    "build_id": [
+      "e7ee9b78e62952f7fcc50d403ba890589617a20a"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_lsprof.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [],
+    "soname": [],
+    "build_id": [
+      "c18b68344bc217f2885faf40e0c6ab999a766739"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_lzma.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "liblzma.so.5",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "2eedefbc0ff7eb4088761d3a005afd619c2d6f42"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_multibytecodec.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "8a993ce7381fb41f4ac8475a435de658fffaded1"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_multiprocessing.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "c3d36dbb46bb97fde6c552445452dec3b823daeb"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_opcode.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [],
+    "soname": [],
+    "build_id": [
+      "9cf90ec37f94e8fb7eb20af7b5358bfffc37eaff"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_posixshmem.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "828d6e3c836d579a3b2d4ad2c9c793ac10020756"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_queue.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [],
+    "soname": [],
+    "build_id": [
+      "66bf2b288c30c4bbc45fd33266105ca4e181e551"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_sqlite3.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libsqlite3.so.0",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "ef4decda786c239dbe79159c74c688d30b06e433"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_ssl.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libssl.so.3",
+      "libcrypto.so.3",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "0e78dcf4475fcfa6d7efad43faba60a9001af612"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_testbuffer.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "dd5022ebdb2fd7f3e071beb7c7784f56ba936cf7"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_testcapi.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "9012844da58a08f6b2a1bc8c2e4f95234c8d3fef"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_testclinic.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "3836c633ba65af4431550b778f188a8bfbf82a04"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_testimportmultiple.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [],
+    "soname": [],
+    "build_id": [
+      "0781b6ce69153a98f3d000b8224751d25bd6648e"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_testinternalcapi.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "822b232c9c888571b2e5a19455f03effc8716c9d"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_testmultiphase.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [],
+    "soname": [],
+    "build_id": [
+      "aa05269bf65e3415d715bcce1116aa11795f42a7"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_uuid.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libuuid.so.1",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "620cd0b0cb3883db74a12f441ecc91eb9b8e30a1"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_xxsubinterpreters.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "a537c922f557b1eca4cd279614dc08cc56240dbe"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_xxtestfuzz.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "3696cdb700cbc2188d91a1ee157375e35ed8f760"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/_zoneinfo.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "2d09c1a0d4665978eaf33a0632b092caba225f98"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/audioop.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libm.so.6",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "f68b0e92f21538ec650d72903bc6ebcc01613231"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/mmap.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "7fa0ed1ded1d4fa5d89d6c7101202b679345dc08"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/nis.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libnsl.so.2",
+      "libtirpc.so.3",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "bebbd0e039084d890b1a3dac9f5d5c2e3e920be8"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/ossaudiodev.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "d50ba5a4e34e59f2f0cdf4c97350905d7dc551e8"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/readline.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libreadline.so.8",
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "a4137f517e3080b82aa902872d5bf96b727b5f0b"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/resource.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "3d72387ad739ccb8c734e87583d221458d57fe7f"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/termios.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [],
+    "build_id": [
+      "f88ad3ec1b2783141817b38e91c3e7d30262325f"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/xxlimited.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [],
+    "soname": [],
+    "build_id": [
+      "6322464de4ed07237ae8001d48b030daa106365d"
+    ],
+    "rpath": []
+  },
+  "runtimes/python/lib/python3.10/lib-dynload/xxlimited_35.cpython-310-x86_64-linux-gnu.so": {
+    "needed": [],
+    "soname": [],
+    "build_id": [
+      "2a9b28c3e44ad50c59522454f88585fb629be16c"
+    ],
+    "rpath": []
+  },
+  "sdk/lib/libosdCPU.so.3.6.1": {
+    "needed": [
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libosdCPU.so.3.6.1"
+    ],
+    "build_id": [
+      "62817d6d55cc6528d54824a68ea93fbe0f22dba7"
+    ],
+    "rpath": []
+  },
+  "sdk/lib/libosdGPU.so.3.6.1": {
+    "needed": [
+      "libosdCPU.so.3.6.1",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libosdGPU.so.3.6.1"
+    ],
+    "build_id": [
+      "024c9af274260e4319a065b4acc9ac922c4aac78"
+    ],
+    "rpath": []
+  },
+  "sdk/lib/libtbb.so.12": {
+    "needed": [
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libtbb.so.12"
+    ],
+    "build_id": [
+      "3b96e50d94043bb005bbd27a421cfda5c7377e72"
+    ],
+    "rpath": []
+  },
+  "sdk/lib/libtbbmalloc.so.2": {
+    "needed": [
+      "libc.so.6"
+    ],
+    "soname": [
+      "libtbbmalloc.so.2"
+    ],
+    "build_id": [
+      "8c9b55a564f7851a7122b51cf187667c60a380b7"
+    ],
+    "rpath": []
+  },
+  "sdk/lib/libusd_ar.so": {
+    "needed": [
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_ar.so"
+    ],
+    "build_id": [
+      "894a87604b04cdbdfee3e66ec1ab5ba931c7744d"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_arch.so": {
+    "needed": [
+      "libm.so.6",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_arch.so"
+    ],
+    "build_id": [
+      "ac4c1e2d0e2b8a2ffaab8c8b0c02688bac02c6ac"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_boost.so": {
+    "needed": [
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_boost.so"
+    ],
+    "build_id": [
+      "57e78d1b037fb7caef5de37a7ebfe3febadadb6d"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_cameraUtil.so": {
+    "needed": [
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_cameraUtil.so"
+    ],
+    "build_id": [
+      "6a8c89d736aab6578932461a6e3b2fa12ed1b71b"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_garch.so": {
+    "needed": [
+      "libusd_tf.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGL.so.1",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_garch.so"
+    ],
+    "build_id": [
+      "4034d627b9187fb1e2591db52b3cbb530137baea"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_geomUtil.so": {
+    "needed": [
+      "libusd_pxOsd.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libosdCPU.so.3.6.1",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_geomUtil.so"
+    ],
+    "build_id": [
+      "759504114e2b513cb7c3c682cfb3a8cf0bc6b7a5"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_gf.so": {
+    "needed": [
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libpython3.10.so.1.0",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_gf.so"
+    ],
+    "build_id": [
+      "ec7a579271c770905bc5a70f6da5d3d8c363bbe4"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_glf.so": {
+    "needed": [
+      "libusd_garch.so",
+      "libusd_hio.so",
+      "libusd_sdf.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGL.so.1",
+      "libusd_hf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_glf.so"
+    ],
+    "build_id": [
+      "e28f635ebac30f6108106ce01ce3f54a1760569c"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_hd.so": {
+    "needed": [
+      "libusd_cameraUtil.so",
+      "libusd_hf.so",
+      "libusd_pxOsd.so",
+      "libusd_sdr.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_gf.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libusd_hd.so"
+    ],
+    "build_id": [
+      "2913c5c017a954cbf57069139340ea96cbdf0d47"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_hdGp.so": {
+    "needed": [
+      "libusd_hd.so",
+      "libusd_hf.so",
+      "libusd_cameraUtil.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_sdr.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_gf.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_hdGp.so"
+    ],
+    "build_id": [
+      "827cd92259f2e9a5654159b9b6788c68d31dc4f5"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_hdSt.so": {
+    "needed": [
+      "libusd_glf.so",
+      "libusd_hdsi.so",
+      "libusd_hgiGL.so",
+      "libusd_hgiInterop.so",
+      "libosdGPU.so.3.6.1",
+      "libusd_hd.so",
+      "libusd_cameraUtil.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdVol.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_geomUtil.so",
+      "libusd_pxOsd.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGL.so.1",
+      "libusd_hgi.so",
+      "libusd_hio.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_hf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libosdCPU.so.3.6.1",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libusd_hdSt.so"
+    ],
+    "build_id": [
+      "d61242a1b9c71d1432110fcb8cbcd8619d4faafa"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_hdar.so": {
+    "needed": [
+      "libusd_hd.so",
+      "libusd_cameraUtil.so",
+      "libusd_hf.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_sdr.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_hdar.so"
+    ],
+    "build_id": [
+      "4bb9162ce2c659079bd6c98ff7fcd6e5cfaa7c35"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_hdsi.so": {
+    "needed": [
+      "libusd_usdShade.so",
+      "libusd_usdVol.so",
+      "libusd_geomUtil.so",
+      "libusd_hd.so",
+      "libusd_pxOsd.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_cameraUtil.so",
+      "libusd_hf.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_sdr.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_gf.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libusd_hdsi.so"
+    ],
+    "build_id": [
+      "c2456692e11cf44fc261c51e167ec041145c3d9b"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_hdx.so": {
+    "needed": [
+      "libusd_hdSt.so",
+      "libusd_hgiInterop.so",
+      "libusd_glf.so",
+      "libusd_hdsi.so",
+      "libusd_hd.so",
+      "libusd_cameraUtil.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdVol.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_geomUtil.so",
+      "libusd_pxOsd.so",
+      "libusd_hgiGL.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGL.so.1",
+      "libusd_hgi.so",
+      "libusd_hio.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_hf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libosdGPU.so.3.6.1",
+      "libosdCPU.so.3.6.1",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_hdx.so"
+    ],
+    "build_id": [
+      "9c1d4bfebdefad63214a2d4873e34a6fe7131307"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_hf.so": {
+    "needed": [
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_hf.so"
+    ],
+    "build_id": [
+      "0260b7b9186fe527255c27ea78c32661cfd9b00d"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_hgi.so": {
+    "needed": [
+      "libusd_hio.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_hf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_hgi.so"
+    ],
+    "build_id": [
+      "d2f0554ad0c332d31f678ee7294afd93fd61aecc"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_hgiGL.so": {
+    "needed": [
+      "libusd_garch.so",
+      "libusd_hgi.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGL.so.1",
+      "libusd_hio.so",
+      "libusd_hf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libusd_hgiGL.so"
+    ],
+    "build_id": [
+      "d41f4765a6715098417553d7ed0dc0423d56d928"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_hgiInterop.so": {
+    "needed": [
+      "libusd_hgi.so",
+      "libusd_garch.so",
+      "libusd_hio.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_hf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGL.so.1",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_hgiInterop.so"
+    ],
+    "build_id": [
+      "42ae2558574871564e52d54c9a94202d6a5ee05f"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_hio.so": {
+    "needed": [
+      "libusd_ar.so",
+      "libusd_hf.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libusd_hio.so"
+    ],
+    "build_id": [
+      "4bbd93303b38cb364e96633f411e9a32863012a9"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_js.so": {
+    "needed": [
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_js.so"
+    ],
+    "build_id": [
+      "ec7d5b974cc353bd869f4c9b2d8385b0e8a46698"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_kind.so": {
+    "needed": [
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_kind.so"
+    ],
+    "build_id": [
+      "5d75923b93695a7a4552a5b4edec550f10ed8d74"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_pcp.so": {
+    "needed": [
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_pcp.so"
+    ],
+    "build_id": [
+      "cb3e34daf26952914ec60e69a3815108a1c80b47"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_pegtl.so": {
+    "needed": [
+      "libusd_arch.so",
+      "libm.so.6",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_pegtl.so"
+    ],
+    "build_id": [
+      "2618ddffb4dba95c766daece91dc680144f85a9f"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_plug.so": {
+    "needed": [
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libusd_plug.so"
+    ],
+    "build_id": [
+      "8631d281bcebf46508e7f8dfb306a7ed77d7b8ad"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_pxOsd.so": {
+    "needed": [
+      "libusd_vt.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_pxOsd.so"
+    ],
+    "build_id": [
+      "2dfd3de6e9dbd4281eb9b599a51cea9752fcd6c2"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_python.so": {
+    "needed": [
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libm.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_python.so"
+    ],
+    "build_id": [
+      "61bd55be87227d9b2b842a0643cd5d1fc71fb34a"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_sdf.so": {
+    "needed": [
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libusd_sdf.so"
+    ],
+    "build_id": [
+      "7d645eb0ec486a8282181bfd71940b85b02c8172"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_sdr.so": {
+    "needed": [
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_sdr.so"
+    ],
+    "build_id": [
+      "2e0fe13cab2699ce638c2083030f65cfd18f52d0"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_tf.so": {
+    "needed": [
+      "libusd_arch.so",
+      "libusd_python.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libm.so.6",
+      "libusd_boost.so",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libusd_tf.so"
+    ],
+    "build_id": [
+      "8441717b8d72529d9862f9f7a9e7a86d99a77ecb"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_trace.so": {
+    "needed": [
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libusd_trace.so"
+    ],
+    "build_id": [
+      "1b5c7b8d261a74a3d303629f154e3b343525e473"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_ts.so": {
+    "needed": [
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_ts.so"
+    ],
+    "build_id": [
+      "d3aca79051b49b750b5d6c674b04ab1b828e7634"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usd.so": {
+    "needed": [
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_work.so",
+      "libusd_pegtl.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libusd_usd.so"
+    ],
+    "build_id": [
+      "6bb5d109518b5865ffe7bdba2fe40f5496a67c6c"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdAppUtils.so": {
+    "needed": [
+      "libusd_usdImagingGL.so",
+      "libusd_hdx.so",
+      "libusd_hdSt.so",
+      "libusd_glf.so",
+      "libusd_hgiGL.so",
+      "libosdGPU.so.3.6.1",
+      "libusd_hgiInterop.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGL.so.1",
+      "libusd_hgi.so",
+      "libusd_usdImaging.so",
+      "libusd_hio.so",
+      "libusd_hdsi.so",
+      "libusd_usdHydra.so",
+      "libusd_usdVol.so",
+      "libusd_geomUtil.so",
+      "libusd_hdar.so",
+      "libusd_hd.so",
+      "libusd_hf.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_cameraUtil.so",
+      "libusd_usdLux.so",
+      "libusd_usdRender.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdSkel.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdAppUtils.so"
+    ],
+    "build_id": [
+      "7d021aa9422a492d2e998d14138f127cd3ccb7cf"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdGeom.so": {
+    "needed": [
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdGeom.so"
+    ],
+    "build_id": [
+      "2f2d9494f1915f033f131ea0f6ce78f4f9c0c4b3"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdGeomValidators.so": {
+    "needed": [
+      "libusd_usdGeom.so",
+      "libusd_usdValidation.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdGeomValidators.so"
+    ],
+    "build_id": [
+      "b8effaf4906f4bbbb552ecbbfbac1a15440364c8"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdHydra.so": {
+    "needed": [
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_ts.so",
+      "libusd_pegtl.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdHydra.so"
+    ],
+    "build_id": [
+      "833e773d02231dbee03d3b824733e9434e5b4feb"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdImaging.so": {
+    "needed": [
+      "libusd_hdar.so",
+      "libusd_hdsi.so",
+      "libusd_hio.so",
+      "libusd_usdHydra.so",
+      "libusd_usdLux.so",
+      "libusd_usdRender.so",
+      "libusd_usdShade.so",
+      "libusd_usdSkel.so",
+      "libusd_usdVol.so",
+      "libusd_geomUtil.so",
+      "libusd_hd.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_cameraUtil.so",
+      "libusd_hf.so",
+      "libusd_sdr.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdImaging.so"
+    ],
+    "build_id": [
+      "7be16f7b101d774f09ab6b123ffa6861e8b93d30"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdImagingGL.so": {
+    "needed": [
+      "libusd_hdx.so",
+      "libusd_usdImaging.so",
+      "libusd_hdSt.so",
+      "libusd_glf.so",
+      "libusd_hgiGL.so",
+      "libosdGPU.so.3.6.1",
+      "libusd_hgiInterop.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGL.so.1",
+      "libusd_hgi.so",
+      "libusd_hio.so",
+      "libusd_hdsi.so",
+      "libusd_usdHydra.so",
+      "libusd_usdVol.so",
+      "libusd_geomUtil.so",
+      "libusd_hdar.so",
+      "libusd_hd.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_hf.so",
+      "libusd_cameraUtil.so",
+      "libusd_usdLux.so",
+      "libusd_usdRender.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdSkel.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libusd_usdImagingGL.so"
+    ],
+    "build_id": [
+      "55798ea7063431a253dd812914db8c6d8deb5bfd"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdLod.so": {
+    "needed": [
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdLod.so"
+    ],
+    "build_id": [
+      "14c42f7b6fe262b9eb6ea7464471eefcb3c13233"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdLux.so": {
+    "needed": [
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdLux.so"
+    ],
+    "build_id": [
+      "34f9aca874c62c59ccf622ca33d8adbe399c7b58"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdLuxValidators.so": {
+    "needed": [
+      "libusd_usdLux.so",
+      "libusd_usdValidation.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdLuxValidators.so"
+    ],
+    "build_id": [
+      "779f14ab5bc52780f14a9e08f13995046c508473"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdMedia.so": {
+    "needed": [
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdMedia.so"
+    ],
+    "build_id": [
+      "3367745e315d99c545de539c5068b11e686e8898"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdMediaValidators.so": {
+    "needed": [
+      "libusd_usdMedia.so",
+      "libusd_usdValidation.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdMediaValidators.so"
+    ],
+    "build_id": [
+      "1b1c0c0c4021282eeba16ed5dec7c92cb4b206a1"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdPhysics.so": {
+    "needed": [
+      "libusd_usdShade.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdr.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_gf.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdPhysics.so"
+    ],
+    "build_id": [
+      "422cfc3cee2279fb3432c20a94f8e25765706108"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdPhysicsValidators.so": {
+    "needed": [
+      "libusd_usdPhysics.so",
+      "libusd_usdValidation.so",
+      "libusd_usdShade.so",
+      "libusd_usdGeom.so",
+      "libusd_sdr.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdPhysicsValidators.so"
+    ],
+    "build_id": [
+      "ea36296f9cd996d278ce08c321a0a134e76c7ee5"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdProc.so": {
+    "needed": [
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_ts.so",
+      "libusd_pegtl.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdProc.so"
+    ],
+    "build_id": [
+      "f22267c1d1b74da97959be0824f2352e55568f74"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdProcImaging.so": {
+    "needed": [
+      "libusd_usdImaging.so",
+      "libusd_usdProc.so",
+      "libusd_hdar.so",
+      "libusd_hdsi.so",
+      "libusd_geomUtil.so",
+      "libusd_hd.so",
+      "libusd_cameraUtil.so",
+      "libusd_hio.so",
+      "libusd_hf.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_usdHydra.so",
+      "libusd_usdLux.so",
+      "libusd_usdRender.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdSkel.so",
+      "libusd_usdVol.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdProcImaging.so"
+    ],
+    "build_id": [
+      "cf397fd6533c19130ee46a6328198605ee29ad67"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdProfiles.so": {
+    "needed": [
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_gf.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdProfiles.so"
+    ],
+    "build_id": [
+      "994c8d2def9252a416d2cfb6595e939416bc8a65"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdRender.so": {
+    "needed": [
+      "libusd_usdShade.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdr.so",
+      "libusd_sdf.so",
+      "libusd_ts.so",
+      "libusd_pegtl.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdRender.so"
+    ],
+    "build_id": [
+      "16eaebd28ce50c0ad0e53c7c38f1d1250d922f54"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdRi.so": {
+    "needed": [
+      "libusd_usdShade.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdr.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdRi.so"
+    ],
+    "build_id": [
+      "6ba2cf89d0a451bd91001d8e9ffc1b511526ed84"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdSemantics.so": {
+    "needed": [
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdSemantics.so"
+    ],
+    "build_id": [
+      "7b6c59fcf6f7dd93b2d3ca763a6e22aa050921d8"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdShade.so": {
+    "needed": [
+      "libusd_sdr.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdShade.so"
+    ],
+    "build_id": [
+      "62d41c777d4aeed58cab278a0c4ff738255dd53c"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdShadeValidators.so": {
+    "needed": [
+      "libusd_usdShade.so",
+      "libusd_usdValidation.so",
+      "libusd_sdr.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdShadeValidators.so"
+    ],
+    "build_id": [
+      "afb6e3cd7f1f374996930f7007e3e4ea85a7baed"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdSkel.so": {
+    "needed": [
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdSkel.so"
+    ],
+    "build_id": [
+      "ff4b0f742f2a6a47e3a17ae3483410fbc9d2b77c"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdSkelImaging.so": {
+    "needed": [
+      "libusd_usdImaging.so",
+      "libusd_usdSkel.so",
+      "libusd_hio.so",
+      "libusd_hdar.so",
+      "libusd_hdsi.so",
+      "libusd_hd.so",
+      "libusd_hf.so",
+      "libusd_cameraUtil.so",
+      "libusd_geomUtil.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_usdHydra.so",
+      "libusd_usdLux.so",
+      "libusd_usdRender.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdVol.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdSkelImaging.so"
+    ],
+    "build_id": [
+      "2e451b84017edd16956d9a5e35966e35a2b1066c"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdSkelValidators.so": {
+    "needed": [
+      "libusd_usdSkel.so",
+      "libusd_usdValidation.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdSkelValidators.so"
+    ],
+    "build_id": [
+      "65f2836d7e21dd82086499144e8f1632ca461978"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdUI.so": {
+    "needed": [
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdUI.so"
+    ],
+    "build_id": [
+      "8824b5c16a02f46d1753011e0ddca924f06c2f7b"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdUtils.so": {
+    "needed": [
+      "libusd_usdShade.so",
+      "libusd_usdUI.so",
+      "libusd_usdGeom.so",
+      "libusd_sdr.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "libusd_usdUtils.so"
+    ],
+    "build_id": [
+      "a63d9c8cb316e4b8421a20170933c40abd793518"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdUtilsValidators.so": {
+    "needed": [
+      "libusd_usdUtils.so",
+      "libusd_usdValidation.so",
+      "libusd_usdShade.so",
+      "libusd_usdGeom.so",
+      "libusd_sdr.so",
+      "libusd_usdUI.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdUtilsValidators.so"
+    ],
+    "build_id": [
+      "671f8849300135aef26174cd36cae3bb24951321"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdValidation.so": {
+    "needed": [
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdValidation.so"
+    ],
+    "build_id": [
+      "344ec6f4c2ca5958df1ade9be103f7d50422dce5"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdVol.so": {
+    "needed": [
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_ts.so",
+      "libusd_pegtl.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdVol.so"
+    ],
+    "build_id": [
+      "405bfbe452943c7548316b14882e4fb03f192795"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_usdVolImaging.so": {
+    "needed": [
+      "libusd_usdImaging.so",
+      "libusd_hdar.so",
+      "libusd_hdsi.so",
+      "libusd_geomUtil.so",
+      "libusd_hd.so",
+      "libusd_cameraUtil.so",
+      "libusd_hio.so",
+      "libusd_hf.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_usdHydra.so",
+      "libusd_usdLux.so",
+      "libusd_usdRender.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdSkel.so",
+      "libusd_usdVol.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_usdVolImaging.so"
+    ],
+    "build_id": [
+      "04ee33d1bbfc54e6f5c0a4a5cc8d85c7141b16ea"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_vt.so": {
+    "needed": [
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_vt.so"
+    ],
+    "build_id": [
+      "21667adf6052e17fa7c1f852df5ca6cb393af781"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/libusd_work.so": {
+    "needed": [
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "libusd_work.so"
+    ],
+    "build_id": [
+      "cfbd2b9472d5b5867cbee88764a56f2a42db3c3d"
+    ],
+    "rpath": [
+      "$ORIGIN/."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/Ar/_ar.so": {
+    "needed": [
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_ar.so"
+    ],
+    "build_id": [
+      "042fed4977cef6e497eff79e6da5c20dec25319d"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/CameraUtil/_cameraUtil.so": {
+    "needed": [
+      "libusd_cameraUtil.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libtbb.so.12",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_cameraUtil.so"
+    ],
+    "build_id": [
+      "d595041e5cfb95996dab3bd7df8771bfd608ec43"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/GeomUtil/_geomUtil.so": {
+    "needed": [
+      "libusd_geomUtil.so",
+      "libusd_pxOsd.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libosdCPU.so.3.6.1",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_geomUtil.so"
+    ],
+    "build_id": [
+      "4644ece663b039b24e1dab6f068041b9b64075b3"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/Gf/_gf.so": {
+    "needed": [
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_gf.so"
+    ],
+    "build_id": [
+      "fec3bace96df54e78364fe860d619b019d365f31"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/Glf/_glf.so": {
+    "needed": [
+      "libusd_glf.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGL.so.1",
+      "libusd_hio.so",
+      "libusd_hf.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_glf.so"
+    ],
+    "build_id": [
+      "44aa7b004b6f1b7bc4d5413523285dfa0b9fda0c"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/Kind/_kind.so": {
+    "needed": [
+      "libusd_kind.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_kind.so"
+    ],
+    "build_id": [
+      "7a90731055bcc2966035078847d1baf29976f004"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/Pcp/_pcp.so": {
+    "needed": [
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_pcp.so"
+    ],
+    "build_id": [
+      "cf6998aa936d59e17caa679b2fc80f0e9f95244e"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/Plug/_plug.so": {
+    "needed": [
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_plug.so"
+    ],
+    "build_id": [
+      "a719d14b8505e4621203acaa428208ad59ca2735"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/PxOsd/_pxOsd.so": {
+    "needed": [
+      "libusd_pxOsd.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libosdCPU.so.3.6.1",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_pxOsd.so"
+    ],
+    "build_id": [
+      "1e750abb988f7c425d2539cd6abefc048b1e6bf8"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/Sdf/_sdf.so": {
+    "needed": [
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6",
+      "ld-linux-x86-64.so.2"
+    ],
+    "soname": [
+      "_sdf.so"
+    ],
+    "build_id": [
+      "d951b482042958d9eba977a98b41d52267408a50"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/Sdr/_sdr.so": {
+    "needed": [
+      "libusd_sdr.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_sdr.so"
+    ],
+    "build_id": [
+      "7b894d0da2c3144eb83be2ff0695d296d5f7d762"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/Tf/_tf.so": {
+    "needed": [
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_tf.so"
+    ],
+    "build_id": [
+      "6f33d9338a40cc6bd9a0723fae2ecfee8dbf0328"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/Trace/_trace.so": {
+    "needed": [
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_trace.so"
+    ],
+    "build_id": [
+      "8e43d79568e4c38a241bb831691b4560a7b10c52"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/Ts/_ts.so": {
+    "needed": [
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_ts.so"
+    ],
+    "build_id": [
+      "481f18631162b0122066fcb7278bcdd8c9cc9273"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/Usd/_usd.so": {
+    "needed": [
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usd.so"
+    ],
+    "build_id": [
+      "fbedd466f492b909affa7baecac3b17aa3d7a277"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdAppUtils/_usdAppUtils.so": {
+    "needed": [
+      "libusd_usdAppUtils.so",
+      "libusd_usdImagingGL.so",
+      "libusd_hdx.so",
+      "libusd_hdSt.so",
+      "libusd_glf.so",
+      "libusd_hgiGL.so",
+      "libosdGPU.so.3.6.1",
+      "libusd_hgiInterop.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGL.so.1",
+      "libusd_hgi.so",
+      "libusd_usdImaging.so",
+      "libusd_hio.so",
+      "libusd_hdsi.so",
+      "libusd_usdHydra.so",
+      "libusd_usdVol.so",
+      "libusd_geomUtil.so",
+      "libusd_hdar.so",
+      "libusd_hd.so",
+      "libusd_hf.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_cameraUtil.so",
+      "libusd_usdLux.so",
+      "libusd_usdRender.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdSkel.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdAppUtils.so"
+    ],
+    "build_id": [
+      "9db38d27298cb7d1e1c8ac882b9ac192b8d123ee"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdGeom/_usdGeom.so": {
+    "needed": [
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdGeom.so"
+    ],
+    "build_id": [
+      "bddc55d2c432fff91a98b9e83292ce72af93a733"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdHydra/_usdHydra.so": {
+    "needed": [
+      "libusd_usdHydra.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_ts.so",
+      "libusd_pegtl.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdHydra.so"
+    ],
+    "build_id": [
+      "77347dfb7eaedb2183715b5d4940ebdacc1d62a1"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdImagingGL/_usdImagingGL.so": {
+    "needed": [
+      "libusd_usdImagingGL.so",
+      "libusd_hdx.so",
+      "libusd_hdSt.so",
+      "libusd_glf.so",
+      "libusd_hgiGL.so",
+      "libosdGPU.so.3.6.1",
+      "libusd_hgiInterop.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGL.so.1",
+      "libusd_hgi.so",
+      "libusd_usdImaging.so",
+      "libusd_hio.so",
+      "libusd_hdsi.so",
+      "libusd_usdHydra.so",
+      "libusd_usdVol.so",
+      "libusd_geomUtil.so",
+      "libusd_hdar.so",
+      "libusd_hd.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_hf.so",
+      "libusd_cameraUtil.so",
+      "libusd_usdLux.so",
+      "libusd_usdRender.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdSkel.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdImagingGL.so"
+    ],
+    "build_id": [
+      "8658d4ebd89a23988d2586e559e1dfdd7d8756f8"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdLod/_usdLod.so": {
+    "needed": [
+      "libusd_usdLod.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdLod.so"
+    ],
+    "build_id": [
+      "74adee399779841126f14e832d89886dc5616593"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdLux/_usdLux.so": {
+    "needed": [
+      "libusd_usdLux.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdLux.so"
+    ],
+    "build_id": [
+      "c7346cd248b68e2859ca0bf418d200ac4a0d1bd6"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdMedia/_usdMedia.so": {
+    "needed": [
+      "libusd_usdMedia.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdMedia.so"
+    ],
+    "build_id": [
+      "a69c379caa7fad6850fa225dda9a05a1e08a9727"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdPhysics/_usdPhysics.so": {
+    "needed": [
+      "libusd_usdPhysics.so",
+      "libusd_usdShade.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdr.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdPhysics.so"
+    ],
+    "build_id": [
+      "705e363ebe40b729d2901ae28466087883862d31"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdProc/_usdProc.so": {
+    "needed": [
+      "libusd_usdProc.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_ts.so",
+      "libusd_pegtl.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdProc.so"
+    ],
+    "build_id": [
+      "21d20d50abafc0133289528d3f69740a348b492c"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdProfiles/_usdProfiles.so": {
+    "needed": [
+      "libusd_usdProfiles.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_gf.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdProfiles.so"
+    ],
+    "build_id": [
+      "87ba916d848b787193a76989526393493a8618f4"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdRender/_usdRender.so": {
+    "needed": [
+      "libusd_usdRender.so",
+      "libusd_usdShade.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdr.so",
+      "libusd_sdf.so",
+      "libusd_ts.so",
+      "libusd_pegtl.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdRender.so"
+    ],
+    "build_id": [
+      "99370b5b509d8f48e0a760b6baab19aca78f690c"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdRi/_usdRi.so": {
+    "needed": [
+      "libusd_usdRi.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdRi.so"
+    ],
+    "build_id": [
+      "dad50f6b36fbb862a61b91e1098d10c380a287a4"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdSemantics/_usdSemantics.so": {
+    "needed": [
+      "libusd_usdSemantics.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdSemantics.so"
+    ],
+    "build_id": [
+      "8cbaf80b6e8eb278ad7e49579b262802cf0d15f8"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdShade/_usdShade.so": {
+    "needed": [
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdShade.so"
+    ],
+    "build_id": [
+      "62192c4731db64e068248cfaa62cf92b8b711953"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdSkel/_usdSkel.so": {
+    "needed": [
+      "libusd_usdSkel.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdSkel.so"
+    ],
+    "build_id": [
+      "5a7fe68d847366731b26eebb00aee4086355d1ac"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdUI/_usdUI.so": {
+    "needed": [
+      "libusd_usdUI.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdUI.so"
+    ],
+    "build_id": [
+      "0a09af9463dad4432cddcf0698318f67f44108ba"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdUtils/_usdUtils.so": {
+    "needed": [
+      "libusd_usdUtils.so",
+      "libusd_usdShade.so",
+      "libusd_usdGeom.so",
+      "libusd_sdr.so",
+      "libusd_usdUI.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdUtils.so"
+    ],
+    "build_id": [
+      "655fb44d5f964ead5f5e8ea3c7b4a757c7decd57"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdValidation/_usdValidation.so": {
+    "needed": [
+      "libusd_usdValidation.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdValidation.so"
+    ],
+    "build_id": [
+      "51fea63356cabc8db660ceb54c376f36f3ff6f0c"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/UsdVol/_usdVol.so": {
+    "needed": [
+      "libusd_usdVol.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_ts.so",
+      "libusd_pegtl.so",
+      "libusd_plug.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_usdVol.so"
+    ],
+    "build_id": [
+      "8f786e71c65d801a8fe75a8e51ae9dbc8136832b"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/Vt/_vt.so": {
+    "needed": [
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libtbb.so.12",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_vt.so"
+    ],
+    "build_id": [
+      "0a097cdcbed96baf42c3090b14393e503b4211dc"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/lib/python3.10/site-packages/pxr/Work/_work.so": {
+    "needed": [
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "_work.so"
+    ],
+    "build_id": [
+      "f29bcab6401d1a3b54a4244ae3c8eb2768ab8b83"
+    ],
+    "rpath": [
+      "$ORIGIN/../../../.."
+    ]
+  },
+  "sdk/plugin/usd/hdStorm.so": {
+    "needed": [
+      "libusd_hdSt.so",
+      "libosdGPU.so.3.6.1",
+      "libusd_glf.so",
+      "libusd_hdsi.so",
+      "libusd_hd.so",
+      "libusd_cameraUtil.so",
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdVol.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_geomUtil.so",
+      "libusd_pxOsd.so",
+      "libosdCPU.so.3.6.1",
+      "libusd_hgiGL.so",
+      "libusd_hgiInterop.so",
+      "libusd_garch.so",
+      "libSM.so.6",
+      "libICE.so.6",
+      "libX11.so.6",
+      "libXext.so.6",
+      "libGL.so.1",
+      "libusd_hgi.so",
+      "libusd_hio.so",
+      "libusd_hf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_gf.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "hdStorm.so"
+    ],
+    "build_id": [
+      "baa5e55817c18a1f693f3cbd8676e0dbb104d471"
+    ],
+    "rpath": [
+      "$ORIGIN/../../lib"
+    ]
+  },
+  "sdk/plugin/usd/hioAvif.so": {
+    "needed": [
+      "libusd_hio.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_hf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "hioAvif.so"
+    ],
+    "build_id": [
+      "6fc851eb696c3a0c9975a96452f8dc33b699525a"
+    ],
+    "rpath": [
+      "$ORIGIN/../../lib"
+    ]
+  },
+  "sdk/plugin/usd/hioOpenEXR.so": {
+    "needed": [
+      "libusd_hio.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_hf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "hioOpenEXR.so"
+    ],
+    "build_id": [
+      "51a5d38f447d2b6e149ac2c63fa835f4ce7ea711"
+    ],
+    "rpath": [
+      "$ORIGIN/../../lib"
+    ]
+  },
+  "sdk/plugin/usd/sdrGlslfx.so": {
+    "needed": [
+      "libusd_sdr.so",
+      "libusd_hio.so",
+      "libusd_sdf.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_ar.so",
+      "libusd_vt.so",
+      "libusd_gf.so",
+      "libusd_hf.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libtbb.so.12",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "sdrGlslfx.so"
+    ],
+    "build_id": [
+      "192f9b68ff29dd59c3f9b9b4647bfd47953589dd"
+    ],
+    "rpath": [
+      "$ORIGIN/../../lib"
+    ]
+  },
+  "sdk/plugin/usd/usdShaders.so": {
+    "needed": [
+      "libusd_usdShade.so",
+      "libusd_sdr.so",
+      "libusd_usdGeom.so",
+      "libusd_usd.so",
+      "libusd_kind.so",
+      "libusd_pcp.so",
+      "libusd_sdf.so",
+      "libusd_ar.so",
+      "libusd_plug.so",
+      "libusd_work.so",
+      "libusd_pegtl.so",
+      "libusd_ts.so",
+      "libusd_vt.so",
+      "libusd_trace.so",
+      "libusd_js.so",
+      "libusd_gf.so",
+      "libusd_tf.so",
+      "libusd_arch.so",
+      "libm.so.6",
+      "libtbb.so.12",
+      "libusd_python.so",
+      "libusd_boost.so",
+      "libpython3.10.so.1.0",
+      "libstdc++.so.6",
+      "libgcc_s.so.1",
+      "libc.so.6"
+    ],
+    "soname": [
+      "usdShaders.so"
+    ],
+    "build_id": [
+      "c50f8687b9cd14bd41e0d1c644c891b31aacb664"
+    ],
+    "rpath": [
+      "$ORIGIN/../../lib"
+    ]
+  }
+}

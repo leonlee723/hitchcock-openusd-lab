@@ -6,10 +6,11 @@ from pathlib import Path
 import shutil
 import traceback
 
-from PySide2 import QtCore, QtGui, QtWidgets
+from PySide6 import QtCore, QtGui, QtWidgets, QtOpenGLWidgets
 from pxr import Gf, Sdf, Usd, UsdGeom, UsdShade
 from opendcc import core
-from hitchcock.sdk_identity import BUILD_ID, probe
+from hitchcock.sdk_identity import BUILD_ID
+from studio_identity import studio_probe as probe
 
 
 class Slice:
@@ -95,14 +96,14 @@ class Slice:
     def camera(self):
         self.view = self.app.get_active_view()
         self.view.look_through(Sdf.Path("/World/Cameras/Top"))
-        self.widget = next(w for w in self.window.findChildren(QtWidgets.QOpenGLWidget)
+        self.widget = next(w for w in self.window.findChildren(QtOpenGLWidgets.QOpenGLWidget)
                            if w.isVisible() and w.width() > 200)
         self.app.clear_prim_selection()
 
     def capture(self, name):
         image = self.widget.grabFramebuffer()
         assert not image.isNull() and image.save(str(self.out / (name + ".png")))
-        self.event(name, tile=self.pos(self.tile), marker=self.pos(self.marker), fixture=self.digest())
+        self.event(name, dpr=self.widget.devicePixelRatioF(), size=[image.width(), image.height()], selection=list(map(str,self.app.get_prim_selection())), tile=self.pos(self.tile), marker=self.pos(self.marker), fixture=self.digest())
         return image
 
     def project(self, path):
@@ -161,8 +162,9 @@ class Slice:
         self.later(self.hover, 900)
 
     def mouse(self, kind, dx, button=QtCore.Qt.NoButton, buttons=QtCore.Qt.NoButton):
-        point = QtCore.QPointF(self.x + dx, self.y)
-        self.qt.sendEvent(self.widget, QtGui.QMouseEvent(kind, point, button, buttons, QtCore.Qt.NoModifier))
+        point = QtCore.QPointF(self.x + dx, self.y) / self.widget.devicePixelRatioF()
+        self.event("mouse", kind=str(kind), logical=[point.x(), point.y()], pixels=[self.x + dx, self.y])
+        self.qt.sendEvent(self.widget, QtGui.QMouseEvent(kind, point, self.widget.mapToGlobal(point), button, buttons, QtCore.Qt.NoModifier))
 
     def hover(self):
         self.capture("selected")

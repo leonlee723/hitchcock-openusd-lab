@@ -1,0 +1,59 @@
+{"ok": true, "artifacts": [{"task_id": "unified-1798084877-1884085", "artifact_id": "work.usda", "path": "work.usda", "media_type": "model/vnd.usda", "size": 420, "sha256": "e78173442e96883248de63fc886be776737721d6d9882cd3fc383833db4ea0a8"}, {"task_id": "unified-1798084877-1884085", "artifact_id": "fixture.usda", "path": "fixture.usda", "media_type": "model/vnd.usda", "size": 1892, "sha256": "f016da75e27f5da865246a6ba2d82fdb41a3b27d9cd3fe8c63390d5295b4e8d7"}, {"task_id": "unified-1798084877-1884085", "artifact_id": "manifest.json", "path": "manifest.json", "media_type": "application/json", "size": 639, "sha256": "26a0ef4dc58cac340d3c140248478d4916c1731b9472465ff0b2f97016ef3e95"}], "diagnostics": [], "error": null, "status": "completed", "request_id": "preflight", "capability_id": "scene.inspect", "version": "1", "workspace": "unified-1798084877-1884085", "output": {"build_id": "usd-v26.11.1-1893fa694d40133d", "pid": 1886680, "usd": [0, 26, 11], "python": "3.12.16", "pxr": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/python3.12/site-packages/pxr/Usd/__init__.py", "sdk": "0.1.0", "prim": "/World/Props/Tile", "marker": [1.5, 0.0, 0.0], "translation": [-0.5, 0.0, 0.0], "size_m": [2, 1, 0], "weight": 0.25, "prim_count": 11, "axis": "Z", "layer": "work.usda", "revision": "e78173442e96883248de63fc886be776737721d6d9882cd3fc383833db4ea0a8"}, "metrics": {"elapsed_ms": 715.17}}
+Studio run /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio.P5TA6KS0
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+process 1886752 is executing new program: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio.P5TA6KS0/app/bin/dcc_base.bin
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+[New Thread 0x7fffd8d49640 (LWP 1886843)]
+[New Thread 0x7fffd8548640 (LWP 1886844)]
+[New Thread 0x7fffd7d47640 (LWP 1886845)]
+[New Thread 0x7fffd7546640 (LWP 1886846)]
+[12:02:04.930] [warning][opendcc.app.settings]: Failed to open application settings file. The settings file will be recreated. (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/app/core/settings.cpp:107)
+[New Thread 0x7fffb6fff640 (LWP 1886881)]
+Hitchcock Qt compiled=6.8.3 loaded=6.8.3
+[New Thread 0x7fffb6035640 (LWP 1886883)]
+[New Thread 0x7fffb5c34640 (LWP 1886884)]
+[New Thread 0x7fffb5833640 (LWP 1886885)]
+[New Thread 0x7fffb5432640 (LWP 1886886)]
+[New Thread 0x7fffb5031640 (LWP 1886887)]
+[New Thread 0x7fffb4c30640 (LWP 1886888)]
+[New Thread 0x7fffb482f640 (LWP 1886889)]
+[New Thread 0x7fffb442e640 (LWP 1886890)]
+[New Thread 0x7fff9ffff640 (LWP 1886891)]
+[New Thread 0x7fff9fbfe640 (LWP 1886892)]
+[New Thread 0x7fff9ebfa640 (LWP 1886893)]
+[New Thread 0x7fff9f7fd640 (LWP 1886894)]
+[New Thread 0x7fff9f3fc640 (LWP 1886895)]
+[New Thread 0x7fff9effb640 (LWP 1886896)]
+[New Thread 0x7fff9e7f9640 (LWP 1886897)]
+
+Thread 1 "dcc_base.bin" received signal SIGSEGV, Segmentation fault.
+0x00007ffff20f56e6 in PyType_GenericAlloc () from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#0  0x00007ffff20f56e6 in PyType_GenericAlloc () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#1  0x00007ffff79d67e5 in PyStaticMethod_New () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/runtime/shiboken6/libshiboken6.abi3.so.6.8
+#2  0x00007fffef1dc41b in pxrInternal_v0_26_11__pxrReserved__::pxr_boost::python::objects::class_base::make_method_static(char const*) () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_python.so
+#3  0x00007fff9db27275 in wrapDebug() () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/python3.12/site-packages/pxr/Tf/_tf.so
+#4  0x00007fff9db24040 in WrapModule() () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/python3.12/site-packages/pxr/Tf/_tf.so
+#5  0x00007fffed300fe7 in pxrInternal_v0_26_11__pxrReserved__::Tf_PyInitWrapModule(void (*)(), char const*, char const*, char const*, char const*) () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_tf.so
+#6  0x00007fffef1d8b2f in pxrInternal_v0_26_11__pxrReserved__::pxr_boost::python::handle_exception_impl(std::function<void ()>) () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_python.so
+#7  0x00007fffef1da739 in pxrInternal_v0_26_11__pxrReserved__::pxr_boost::python::detail::init_module(PyModuleDef&, void (*)(), bool) () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_python.so
+#8  0x00007ffff21ed665 in _PyImport_LoadDynamicModuleWithSpec () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#9  0x00007ffff21ec6a9 in _imp_create_dynamic () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#10 0x00007ffff22daeb5 in cfunction_vectorcall_FASTCALL () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#11 0x00007ffff208fbfb in _PyEval_EvalFrameDefault () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#12 0x00007ffff2198c97 in PyEval_EvalCode () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#13 0x00007ffff21987c7 in builtin_exec () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#14 0x00007ffff22dafab in cfunction_vectorcall_FASTCALL_KEYWORDS () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#15 0x00007ffff208fbfb in _PyEval_EvalFrameDefault () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#16 0x00007ffff20a7e38 in _PyObject_VectorcallTstate.766 () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#17 0x00007ffff20a7d19 in object_vacall () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#18 0x00007ffff20a7b92 in PyObject_CallMethodObjArgs () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#19 0x00007ffff209dbe8 in PyImport_ImportModuleLevelObject () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#20 0x00007ffff209cbf6 in builtin___import__ () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#21 0x00007ffff22dafab in cfunction_vectorcall_FASTCALL_KEYWORDS () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#22 0x00007ffff208fbfb in _PyEval_EvalFrameDefault () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#23 0x00007ffff20a7e38 in _PyObject_VectorcallTstate.766 () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#24 0x00007ffff20a7d19 in object_vacall () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#25 0x00007ffff20a7b92 in PyObject_CallMethodObjArgs () at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+exit=0

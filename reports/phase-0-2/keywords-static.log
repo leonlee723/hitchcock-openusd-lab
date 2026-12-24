@@ -1,0 +1,3 @@
+-fstrict-aliasing exit=0
+-fno-strict-aliasing exit=0
+exit=0

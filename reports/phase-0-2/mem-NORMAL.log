@@ -1,0 +1,37 @@
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+usd-v26.11.1-1893fa694d40133d TBB 2021.12.0 interface 12120 Embree 3.13.5 threads<=4
+heap=2845520 VmRSS:	   50812 kB elapsed=0.0565092 cycles=8 threads=4 peakKiB=53320
+heap=2990240 VmRSS:	   51248 kB elapsed=0.342645 cycles=240 threads=4 peakKiB=56108
+heap=7700192 VmRSS:	   56104 kB elapsed=10.3502 cycles=9096 threads=4 peakKiB=63372
+heap=12942960 VmRSS:	   61252 kB elapsed=20.3577 cycles=19112 threads=4 peakKiB=66488
+heap=18833552 VmRSS:	   67120 kB elapsed=30.3621 cycles=30368 threads=4 peakKiB=70724
+heap=24289840 VmRSS:	   72592 kB elapsed=40.3639 cycles=40848 threads=4 peakKiB=75872
+heap=30216160 VmRSS:	   78396 kB elapsed=50.3649 cycles=52200 threads=4 peakKiB=82164
+heap=35877712 VmRSS:	   84208 kB elapsed=60.0003 cycles=62944 threads=4 peakKiB=87316
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/extra/lib/libembree3.so.3.13.5"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libtbb.so.12.12"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_ar.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_arch.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_boost.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_cameraUtil.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_gf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_js.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_kind.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_pcp.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_pegtl.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_plug.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_pxOsd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_python.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_sdf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_sdr.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_tf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_trace.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_ts.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdGeom.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_vt.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_work.so"

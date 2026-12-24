@@ -15,7 +15,7 @@ packages = release / "packages"
 subprocess.run(["sha256sum", "-c", "../SHA256SUMS"], cwd=packages, check=True)
 deb, = packages.glob("*.deb")
 for key, value in {"Architecture": "amd64", "Depends": manifest["deb_depends"],
-                   "Package": "hitchcock-studio-test", "Version": "0.1.0"}.items():
+                   "Package": "hitchcock-studio-test", "Version": "0.2.0"}.items():
     actual = subprocess.check_output(["dpkg-deb", "-f", deb, key], text=True).strip()
     check(actual == value, key)
 print("control fields verified", len(manifest["deb_depends"].split(", ")), "packages")

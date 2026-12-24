@@ -1,0 +1,12 @@
+shiboken6-generator==6.8.3
+PySide6-Essentials==6.8.3
+shiboken6==6.8.3
+PySide6-Addons==6.8.3
+pybind11==3.0.1
+Qt.py==2.0.5
+numpy==1.26.4
+PyOpenGL==3.1.9
+pygments==2.19.2
+six==1.17.0
+jinja2==3.1.6
+markupsafe==3.0.4

@@ -11,7 +11,7 @@ from src.hitchcock.protocol import Failure
 from src.hitchcock.runtime import ROOT, RuntimeManager
 
 SAMPLE = ROOT / "reports/v0.3/phase5/prop"
-HOST = ROOT / ".lab/u/sdk/lib/python3.10/site-packages/pxr"
+HOST = ROOT / ".lab/h/sdk/lib/python3.12/site-packages/pxr"
 usd = pytest.mark.skipif(not HOST.exists(), reason="requires unified OpenUSD SDK")
 
 

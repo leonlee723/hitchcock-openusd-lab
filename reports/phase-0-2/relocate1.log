@@ -1,0 +1,33 @@
+hitchcock-0.2.0-linux-amd64.tar.gz: 成功
+hitchcock-0.2.0-linux-amd64.deb: 成功
+stage /tmp/hitchcock.Mu0zq4Qs
+5277 hashes verified
+usd-v26.11.1-ec284aa60e6c60ce PXR_VERSION=2611 ABI=1
+C++ reopen OK, Python fixture OK, Tile x=0 -> -0.5, Marker x=1.5
+Studio run /tmp/hitchcock.Mu0zq4Qs/tasks/studio.1EARfq2b
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Marker type=mesh
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Tile type=mesh
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Marker type=mesh
+Slice /tmp/hitchcock.Mu0zq4Qs/tasks/dcc/unified-1798085645-1931979
+stage OK
+tgz /tmp/hitchcock.RJfeDBfQ
+5277 hashes verified
+usd-v26.11.1-ec284aa60e6c60ce PXR_VERSION=2611 ABI=1
+C++ reopen OK, Python fixture OK, Tile x=0 -> -0.5, Marker x=1.5
+Studio run /tmp/hitchcock.RJfeDBfQ/tasks/studio.sjaKWzub
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Marker type=mesh
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Tile type=mesh
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Marker type=mesh
+Slice /tmp/hitchcock.RJfeDBfQ/tasks/dcc/unified-1798085674-1933692
+tgz OK
+deb /tmp/hitchcock.y6FEIB6m
+5277 hashes verified
+usd-v26.11.1-ec284aa60e6c60ce PXR_VERSION=2611 ABI=1
+C++ reopen OK, Python fixture OK, Tile x=0 -> -0.5, Marker x=1.5
+Studio run /tmp/hitchcock.y6FEIB6m/tasks/studio.iFiTr225
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Marker type=mesh
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Tile type=mesh
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Marker type=mesh
+Slice /tmp/hitchcock.y6FEIB6m/tasks/dcc/unified-1798085703-1935194
+deb OK
+exit=0

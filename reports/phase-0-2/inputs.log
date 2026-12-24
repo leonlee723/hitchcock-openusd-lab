@@ -1,0 +1,58 @@
+=== usd ===
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_CXX_COMPILER:FILEPATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14
+CMAKE_CXX_FLAGS_RELEASE:STRING=-O2 -fno-strict-aliasing -DNDEBUG
+CMAKE_INSTALL_PREFIX:PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk
+Python3_EXECUTABLE:UNINITIALIZED=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12
+Python3_INCLUDE_DIR:UNINITIALIZED=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/include/python3.12
+Python3_LIBRARY:UNINITIALIZED=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so
+TBB_DIR:PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/cmake/TBB
+TBB_ROOT:UNINITIALIZED=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk
+=== host ===
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_CXX_COMPILER:FILEPATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14
+CMAKE_CXX_FLAGS_RELEASE:STRING=-O2 -fno-strict-aliasing -DNDEBUG
+CMAKE_INSTALL_PREFIX:PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/host
+EMBREE_INCLUDE_DIR:PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/extra/include
+EMBREE_LIBRARY:FILEPATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/extra/lib/libembree3.so
+OIIO_OpenImageIO_LIBRARY:FILEPATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/image/lib/libOpenImageIO.so
+Python3_EXECUTABLE:UNINITIALIZED=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/hitchcock-python
+Python3_INCLUDE_DIR:UNINITIALIZED=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/include/python3.12
+Python3_LIBRARY:UNINITIALIZED=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so
+Qt6_DIR:UNINITIALIZED=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/lib/cmake/Qt6
+SHIBOKEN_CLANG_INSTALL_DIR:UNINITIALIZED=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/parser/usr/lib/llvm-18
+TBB_DIR:UNINITIALIZED=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/cmake/TBB
+USD_ROOT:UNINITIALIZED=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk
+=== probe ===
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_CXX_COMPILER:FILEPATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14
+CMAKE_CXX_FLAGS_RELEASE:STRING=-O2 -fno-strict-aliasing -DNDEBUG
+CMAKE_INSTALL_PREFIX:PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h
+TBB_DIR:PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/cmake/TBB
+TBB_ROOT:UNINITIALIZED=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk
+=== oiio ===
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_CXX_COMPILER:FILEPATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14
+CMAKE_CXX_FLAGS_RELEASE:STRING=-O3 -DNDEBUG
+CMAKE_INSTALL_PREFIX:PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/image
+=== embree ===
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_CXX_COMPILER:FILEPATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14
+CMAKE_CXX_FLAGS_RELEASE:STRING=-O3 -DNDEBUG
+CMAKE_INSTALL_PREFIX:PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/extra
+EMBREE_TASKING_SYSTEM:STRING=TBB
+TBB_DIR:PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/cmake/TBB
+TBB_ROOT:UNINITIALIZED=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk
+=== ads ===
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_CXX_COMPILER:FILEPATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14
+CMAKE_CXX_FLAGS_RELEASE:STRING=-O3 -DNDEBUG
+CMAKE_INSTALL_PREFIX:PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/extra
+Qt6_DIR:UNINITIALIZED=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/lib/cmake/Qt6
+8be78abd03a5399ef42682d1bf1e9b81ecc48ecbd6301204a4e004315550eeac  .lab/h/host/bin/dcc_base.bin
+b4e2f28812334acfd8bd3b63078669468ca098a847a786c046a4e83d8b464b77  .lab/h/host/lib/libopendcc_core.so
+013998938aa2a89c0e98179c6256aca7eb0d2f5e8619b0753d1ee70c500c9705  .lab/h/sdk/lib/libusd_usd.so
+aae29bb856307543b0ba4cc7057b268a18f2b4e256e6647b3db4da40cc7a9a7f  .lab/h/sdk/lib/libtbb.so.12
+19a524050f80d177f7bb15c05bff192916d110e7ab3915bf1796ce1fb33aa8f5  .lab/h/extra/lib/libembree3.so
+92885045543bb820a885359dbd9ee48d747074fae175ac3218fbf0fd414b6876  .lab/h/image/lib/libOpenImageIO.so
+c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c  .lab/h/sdk/usd-sdk-manifest.json

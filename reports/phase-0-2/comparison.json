@@ -1,0 +1,651 @@
+{
+  "old": {
+    "stage": {
+      "metrics": [
+        {
+          "sdk": "usd-v26.11.1-7581aa85e3918720",
+          "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+          "module": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/release.NSgFYGr8/stage/sdk/lib/python3.10/site-packages/pxr/Usd/__init__.py",
+          "prims": 386,
+          "instances": 128,
+          "meshes": 256,
+          "unique_mesh": 1,
+          "points": 73984,
+          "triangles": 131072,
+          "bytes_by_layer": {
+            "mesh.usdc": 4512,
+            "scene.usdc": 12206,
+            "result.usdc": 6152
+          },
+          "samples_ms": [
+            {
+              "open": 46.43272600515047,
+              "author": 156.4372220018413,
+              "save": 48.09467599989148,
+              "reopen": 44.21966000518296,
+              "inspect": 87.06990999780828,
+              "bounds": 66.59810099517927
+            },
+            {
+              "open": 43.78777599777095,
+              "author": 153.59479800099507,
+              "save": 47.094777997699566,
+              "reopen": 48.08356900321087,
+              "inspect": 86.85159100423334,
+              "bounds": 67.75447099789744
+            },
+            {
+              "open": 46.931379998568445,
+              "author": 162.97349800152006,
+              "save": 48.38569599814946,
+              "reopen": 48.144664004212245,
+              "inspect": 87.41143899533199,
+              "bounds": 65.83112599764718
+            },
+            {
+              "open": 43.18579499522457,
+              "author": 161.1101959933876,
+              "save": 47.66930500045419,
+              "reopen": 47.042444995895494,
+              "inspect": 86.08657099830452,
+              "bounds": 67.70304599922383
+            },
+            {
+              "open": 46.61133900663117,
+              "author": 161.14591600489803,
+              "save": 47.394532994076144,
+              "reopen": 44.73950600367971,
+              "inspect": 88.282035998418,
+              "bounds": 66.7864360002568
+            },
+            {
+              "open": 42.93688100005966,
+              "author": 153.42123199661728,
+              "save": 47.31528700358467,
+              "reopen": 45.93111899885116,
+              "inspect": 85.62099700066028,
+              "bounds": 67.4410360006732
+            }
+          ],
+          "warm_min_median_max_ms": {
+            "open": [
+              42.93688100005966,
+              43.78777599777095,
+              46.931379998568445
+            ],
+            "author": [
+              153.42123199661728,
+              161.1101959933876,
+              162.97349800152006
+            ],
+            "save": [
+              47.094777997699566,
+              47.394532994076144,
+              48.38569599814946
+            ],
+            "reopen": [
+              44.73950600367971,
+              47.042444995895494,
+              48.144664004212245
+            ],
+            "inspect": [
+              85.62099700066028,
+              86.85159100423334,
+              88.282035998418
+            ],
+            "bounds": [
+              65.83112599764718,
+              67.4410360006732,
+              67.75447099789744
+            ]
+          },
+          "peak_kib": 280172
+        },
+        {
+          "sdk": "usd-v26.11.1-7581aa85e3918720",
+          "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+          "module": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/release.NSgFYGr8/stage/sdk/lib/python3.10/site-packages/pxr/Usd/__init__.py",
+          "prims": 2402,
+          "instances": 800,
+          "meshes": 1600,
+          "unique_mesh": 1,
+          "points": 1742400,
+          "triangles": 3276800,
+          "bytes_by_layer": {
+            "mesh.usdc": 14120,
+            "scene.usdc": 71670,
+            "result.usdc": 31669
+          },
+          "samples_ms": [
+            {
+              "open": 250.7029680054984,
+              "author": 959.007905999897,
+              "save": 277.16175800014753,
+              "reopen": 254.90238700149348,
+              "inspect": 562.117080000462,
+              "bounds": 409.6305650018621
+            },
+            {
+              "open": 241.4361339979223,
+              "author": 932.2827110008802,
+              "save": 275.7107309953426,
+              "reopen": 249.6749659985653,
+              "inspect": 558.5241100052372,
+              "bounds": 413.83914399921196
+            },
+            {
+              "open": 240.21811899729073,
+              "author": 944.1886370041175,
+              "save": 279.3995879983413,
+              "reopen": 250.5116239990457,
+              "inspect": 571.1865260018385,
+              "bounds": 414.75416000321275
+            },
+            {
+              "open": 240.5221930021071,
+              "author": 947.9610700000194,
+              "save": 275.96056899346877,
+              "reopen": 247.40881699835882,
+              "inspect": 572.6959849998821,
+              "bounds": 411.96249300264753
+            },
+            {
+              "open": 244.03982199874008,
+              "author": 929.7277500008931,
+              "save": 275.2403240010608,
+              "reopen": 245.29675299709197,
+              "inspect": 572.9658760028542,
+              "bounds": 408.70300799724646
+            },
+            {
+              "open": 244.53317699953914,
+              "author": 949.4401849951828,
+              "save": 281.13847500208067,
+              "reopen": 243.7920199954533,
+              "inspect": 563.4043300015037,
+              "bounds": 415.5874740026775
+            }
+          ],
+          "warm_min_median_max_ms": {
+            "open": [
+              240.21811899729073,
+              241.4361339979223,
+              244.53317699953914
+            ],
+            "author": [
+              929.7277500008931,
+              944.1886370041175,
+              949.4401849951828
+            ],
+            "save": [
+              275.2403240010608,
+              275.96056899346877,
+              281.13847500208067
+            ],
+            "reopen": [
+              243.7920199954533,
+              247.40881699835882,
+              250.5116239990457
+            ],
+            "inspect": [
+              558.5241100052372,
+              571.1865260018385,
+              572.9658760028542
+            ],
+            "bounds": [
+              408.70300799724646,
+              413.83914399921196,
+              415.5874740026775
+            ]
+          },
+          "peak_kib": 292712
+        }
+      ],
+      "process": "wall=30.63 peakKiB=292712 exit=0"
+    },
+    "16": {
+      "metrics": [
+        {
+          "first_observed_ms": 4700.576996,
+          "qt": "5.15.3",
+          "scene": "/tmp/tmp.5qI1ZNEk1B/16/scene.usdc",
+          "prims": 386,
+          "resolution": [
+            960,
+            540
+          ],
+          "dpr": 1.0,
+          "swap_interval": 1,
+          "renderer": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+          "gl": "4.6.0 NVIDIA 580.196.07",
+          "imaging": [
+            "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/release.NSgFYGr8/stage/sdk/lib/libusd_hgiGL.so",
+            "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/release.NSgFYGr8/stage/sdk/plugin/usd/hdStorm.so"
+          ],
+          "camera": "/World/Top",
+          "target": "/World/M136.xformOp:translate",
+          "samples_ms": {
+            "camera": [
+              39.161786,
+              413.888179,
+              1011.199667,
+              1008.813787,
+              1010.880568,
+              1009.312233
+            ],
+            "transform": [
+              1009.340976,
+              1008.912953,
+              1009.205929,
+              1009.632785,
+              1009.680383,
+              1009.732366
+            ]
+          },
+          "warm_min_median_max_ms": {
+            "camera": [
+              413.888179,
+              1009.312233,
+              1011.199667
+            ],
+            "transform": [
+              1008.912953,
+              1009.632785,
+              1009.732366
+            ]
+          }
+        }
+      ],
+      "process": "wall=25.86 peakKiB=923372 exit=0"
+    },
+    "40": {
+      "metrics": [
+        {
+          "first_observed_ms": 6303.843787,
+          "qt": "5.15.3",
+          "scene": "/tmp/tmp.5qI1ZNEk1B/40/scene.usdc",
+          "prims": 2402,
+          "resolution": [
+            960,
+            540
+          ],
+          "dpr": 1.0,
+          "swap_interval": 1,
+          "renderer": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+          "gl": "4.6.0 NVIDIA 580.196.07",
+          "imaging": [
+            "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/release.NSgFYGr8/stage/sdk/lib/libusd_hgiGL.so",
+            "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/release.NSgFYGr8/stage/sdk/plugin/usd/hdStorm.so"
+          ],
+          "camera": "/World/Top",
+          "target": "/World/M820.xformOp:translate",
+          "samples_ms": {
+            "camera": [
+              72.81397,
+              889.738509,
+              1025.234528,
+              1028.781949,
+              1030.008991,
+              1029.714624
+            ],
+            "transform": [
+              1029.446554,
+              1030.670294,
+              1029.8359,
+              1028.712387,
+              1029.904752,
+              1029.079781
+            ]
+          },
+          "warm_min_median_max_ms": {
+            "camera": [
+              889.738509,
+              1028.781949,
+              1030.008991
+            ],
+            "transform": [
+              1028.712387,
+              1029.8359,
+              1030.670294
+            ]
+          }
+        }
+      ],
+      "process": "wall=28.04 peakKiB=940344 exit=0"
+    }
+  },
+  "new": {
+    "stage": {
+      "metrics": [
+        {
+          "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+          "python": "3.12.16 (main, Dec 11 2026, 14:14:00) [Clang 23.1.3 ]",
+          "module": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/python3.12/site-packages/pxr/Usd/__init__.py",
+          "prims": 386,
+          "instances": 128,
+          "meshes": 256,
+          "unique_mesh": 1,
+          "points": 73984,
+          "triangles": 131072,
+          "bytes_by_layer": {
+            "mesh.usdc": 4512,
+            "scene.usdc": 12206,
+            "result.usdc": 6152
+          },
+          "samples_ms": [
+            {
+              "open": 2.5778310009627603,
+              "author": 6.427574997360352,
+              "save": 3.0330590016092174,
+              "reopen": 3.061329000047408,
+              "inspect": 6.6267180009162985,
+              "bounds": 2.2522310027852654
+            },
+            {
+              "open": 3.052018000744283,
+              "author": 5.93962799757719,
+              "save": 2.8147670018370263,
+              "reopen": 2.7488790001370944,
+              "inspect": 6.692082002700772,
+              "bounds": 2.573081001173705
+            },
+            {
+              "open": 2.7463579972391017,
+              "author": 5.7683740014908835,
+              "save": 2.996673996676691,
+              "reopen": 2.6501040047151037,
+              "inspect": 7.0787919976282865,
+              "bounds": 1.9529740020516329
+            },
+            {
+              "open": 2.750256004219409,
+              "author": 6.375655000738334,
+              "save": 2.775214998109732,
+              "reopen": 2.8754100057994947,
+              "inspect": 6.657575002464,
+              "bounds": 1.7918770026881248
+            },
+            {
+              "open": 2.7180990000488237,
+              "author": 5.52552800218109,
+              "save": 2.504300995497033,
+              "reopen": 2.708620006160345,
+              "inspect": 6.644317996688187,
+              "bounds": 1.8772229959722608
+            },
+            {
+              "open": 3.171682998072356,
+              "author": 5.703932001779322,
+              "save": 2.6355239970143884,
+              "reopen": 2.499442001862917,
+              "inspect": 6.9412450029631145,
+              "bounds": 1.9070849957643077
+            }
+          ],
+          "warm_min_median_max_ms": {
+            "open": [
+              2.7180990000488237,
+              2.750256004219409,
+              3.171682998072356
+            ],
+            "author": [
+              5.52552800218109,
+              5.7683740014908835,
+              6.375655000738334
+            ],
+            "save": [
+              2.504300995497033,
+              2.775214998109732,
+              2.996673996676691
+            ],
+            "reopen": [
+              2.499442001862917,
+              2.708620006160345,
+              2.8754100057994947
+            ],
+            "inspect": [
+              6.644317996688187,
+              6.692082002700772,
+              7.0787919976282865
+            ],
+            "bounds": [
+              1.7918770026881248,
+              1.9070849957643077,
+              2.573081001173705
+            ]
+          },
+          "peak_kib": 110648
+        },
+        {
+          "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+          "python": "3.12.16 (main, Dec 11 2026, 14:14:00) [Clang 23.1.3 ]",
+          "module": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/python3.12/site-packages/pxr/Usd/__init__.py",
+          "prims": 2402,
+          "instances": 800,
+          "meshes": 1600,
+          "unique_mesh": 1,
+          "points": 1742400,
+          "triangles": 3276800,
+          "bytes_by_layer": {
+            "mesh.usdc": 14120,
+            "scene.usdc": 71670,
+            "result.usdc": 31669
+          },
+          "samples_ms": [
+            {
+              "open": 12.80525399488397,
+              "author": 34.502513000916224,
+              "save": 14.304655996966176,
+              "reopen": 12.913509002828505,
+              "inspect": 44.063134999305476,
+              "bounds": 11.748472003091592
+            },
+            {
+              "open": 11.651828004687559,
+              "author": 35.13255700090667,
+              "save": 16.38397000351688,
+              "reopen": 11.61999299802119,
+              "inspect": 45.56682799739065,
+              "bounds": 12.049550001393072
+            },
+            {
+              "open": 11.65332700475119,
+              "author": 36.508612996840384,
+              "save": 15.280065003025811,
+              "reopen": 11.654589994577691,
+              "inspect": 45.053895002638455,
+              "bounds": 11.128244004794396
+            },
+            {
+              "open": 11.90389499970479,
+              "author": 34.98416399816051,
+              "save": 13.834213001246098,
+              "reopen": 11.426834003941622,
+              "inspect": 44.5405659993412,
+              "bounds": 11.403917000279762
+            },
+            {
+              "open": 12.32744300068589,
+              "author": 34.58888500608737,
+              "save": 14.035013999091461,
+              "reopen": 12.480534001952037,
+              "inspect": 44.7792990016751,
+              "bounds": 11.065104001318105
+            },
+            {
+              "open": 12.511472996266093,
+              "author": 33.76524499617517,
+              "save": 14.030913000169676,
+              "reopen": 12.721200997475535,
+              "inspect": 44.0631419987767,
+              "bounds": 11.638140000286512
+            }
+          ],
+          "warm_min_median_max_ms": {
+            "open": [
+              11.651828004687559,
+              11.90389499970479,
+              12.511472996266093
+            ],
+            "author": [
+              33.76524499617517,
+              34.98416399816051,
+              36.508612996840384
+            ],
+            "save": [
+              13.834213001246098,
+              14.035013999091461,
+              16.38397000351688
+            ],
+            "reopen": [
+              11.426834003941622,
+              11.654589994577691,
+              12.721200997475535
+            ],
+            "inspect": [
+              44.0631419987767,
+              44.7792990016751,
+              45.56682799739065
+            ],
+            "bounds": [
+              11.065104001318105,
+              11.403917000279762,
+              12.049550001393072
+            ]
+          },
+          "peak_kib": 123328
+        }
+      ],
+      "process": "wall=1.85 peakKiB=123328 exit=0"
+    },
+    "16": {
+      "metrics": [
+        {
+          "first_observed_ms": 2418.403434,
+          "qt": "6.8.3",
+          "scene": "/tmp/tmp.5qI1ZNEk1B/16/scene.usdc",
+          "prims": 386,
+          "resolution": [
+            960,
+            540
+          ],
+          "dpr": 1.25,
+          "swap_interval": 1,
+          "renderer": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+          "gl": "4.6.0 NVIDIA 580.196.07",
+          "imaging": [
+            "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_hgiGL.so",
+            "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/plugin/usd/hdStorm.so"
+          ],
+          "camera": "/World/Top",
+          "target": "/World/M136.xformOp:translate",
+          "samples_ms": {
+            "camera": [
+              5.780674,
+              3.587543,
+              3.618021,
+              3.182515,
+              3.36595,
+              3.153691
+            ],
+            "transform": [
+              3.0504,
+              3.000595,
+              2.39363,
+              2.349395,
+              2.298712,
+              3.490476
+            ]
+          },
+          "warm_min_median_max_ms": {
+            "camera": [
+              3.153691,
+              3.36595,
+              3.618021
+            ],
+            "transform": [
+              2.298712,
+              2.39363,
+              3.490476
+            ]
+          }
+        }
+      ],
+      "process": "wall=5.94 peakKiB=545688 exit=0"
+    },
+    "40": {
+      "metrics": [
+        {
+          "first_observed_ms": 2529.803118,
+          "qt": "6.8.3",
+          "scene": "/tmp/tmp.5qI1ZNEk1B/40/scene.usdc",
+          "prims": 2402,
+          "resolution": [
+            960,
+            540
+          ],
+          "dpr": 1.25,
+          "swap_interval": 1,
+          "renderer": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+          "gl": "4.6.0 NVIDIA 580.196.07",
+          "imaging": [
+            "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_hgiGL.so",
+            "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/plugin/usd/hdStorm.so"
+          ],
+          "camera": "/World/Top",
+          "target": "/World/M820.xformOp:translate",
+          "samples_ms": {
+            "camera": [
+              10.811503,
+              7.19767,
+              7.263314,
+              6.525924,
+              7.192324,
+              6.917669
+            ],
+            "transform": [
+              7.375796,
+              11.726774,
+              18.932037,
+              25.239444,
+              27.5725,
+              27.448999
+            ]
+          },
+          "warm_min_median_max_ms": {
+            "camera": [
+              6.525924,
+              7.192324,
+              7.263314
+            ],
+            "transform": [
+              11.726774,
+              25.239444,
+              27.5725
+            ]
+          }
+        }
+      ],
+      "process": "wall=9.92 peakKiB=576532 exit=0"
+    }
+  },
+  "geometry": {
+    "seconds": [
+      0.144379,
+      0.14131,
+      0.137683,
+      0.140662,
+      0.134531,
+      0.137362
+    ],
+    "median": 0.137683,
+    "process": [
+      "sample=1 wall=0.18 peakKiB=55452 exit=0",
+      "sample=2 wall=0.18 peakKiB=56696 exit=0",
+      "sample=3 wall=0.18 peakKiB=54976 exit=0",
+      "sample=4 wall=0.18 peakKiB=55296 exit=0",
+      "sample=5 wall=0.17 peakKiB=56572 exit=0",
+      "sample=6 wall=0.18 peakKiB=56720 exit=0"
+    ]
+  }
+}

@@ -10,7 +10,7 @@
 |Qt emit 宏破坏 oneTBB profiling.h|opendcc_lib 和 C++ 消费方先包含 tbb/profiling.h，保留 Qt 信号语法|
 |glf/drawTarget.h 已移除|删除未使用 include，保留原视口与拾取代码|
 |HdRendererPluginRegistry 与 HdRendererPlugin 参数变化|向 GetDefaultPluginId、IsSupported 传带 GPU 标志的 HdRendererCreateArgsSchema。仍由注册表选择，未硬编码替代 renderer|
-|通知、着色和绑定|沿用上游 RevokeAndWait。OCIO 分支按 OCIO 版本选，保留 Qt5 安装路径、Shiboken 类型和旧 Linux 构建修补。OpenUSD 不链接系统 Boost.Python|
+|通知、着色和绑定|沿用上游 RevokeAndWait。OCIO 分支按 OCIO 版本选，使用 Qt6 的上游条件分支和显式 Shiboken6 imported targets。OpenUSD 不链接系统 Boost.Python|
 |旧 Python 代码依赖 file_digest|改为分块 SHA256，保持 Artifact 格式和旧任务语义|
 
 ## 视口路径的判定
@@ -22,3 +22,7 @@ Studio 使用自己的 ViewportHydraEngine，并未直接实例化 UsdImagingGL.
 ## 范围
 
 沿用最小宿主，具体排除项见 [host.sh](../../scripts/unified/host.sh)。Arnold、Cycles、Bullet、动画及表达式、节点编辑、Render View、崩溃上传、UV、绘制、雕刻、实例工具、Bezier、协作包均不作本次验收。保留选择、移动、相机、基本着色、层和面板。复杂拓扑、软选择和独立 HydraOps 未覆盖。升级时先比较注册表、场景索引适配器和拾取输出，再评估迁移到直接 Scene Index。旧接口移除是持续风险。
+
+## Phase 0.2 适配边界
+
+继承上游 Qt 版本选择、OpenGLWidgets、SvgWidgets、容器 XML 生成和 Qt 6 事件分支。只允许 Qt6，使用 ADS 4.3.1；为 wheel 中的头、类型系统、生成器和动态库补充 [CMake 导入](../../scripts/unified/bindings.cmake)。移除 Qt 5 诊断与旧绑定专用改动。私有源码从固定 Git tree 导出，以零模糊匹配应用补丁。调整 Unix 安装收集边界，由外层 ELF 扫描负责依赖。每次升级需复查生成器参数、PySide ABI、拖放、鼠标坐标与 Storm picking。[兼容组](NATIVE_RUNTIME_MODERNIZATION.md)列出证据路径。

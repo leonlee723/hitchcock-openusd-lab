@@ -1,5 +1,6 @@
 #!/bin/bash
 set -euo pipefail
+verifier=$(realpath "$(dirname "$0")/../../.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12")
 release=$(realpath "$1")
 cd "$release/packages"
 shift
@@ -16,7 +17,7 @@ for type in "$@"; do
       deb) dpkg-deb -x ./*.deb "$sandbox"; app="$sandbox/opt/hitchcock-test" ;;
     esac
     # Validate the installed file hashes before executing anything in the bundle.
-    /usr/bin/python3.10 -I - "$app" <<'PY'
+    "$verifier" -I - "$app" <<'PY'
 from pathlib import Path
 import sys,json,hashlib
 root=Path(sys.argv[1])
@@ -35,9 +36,10 @@ PY
     grep -q '"event": "completed"' "$run/events.jsonl"
     grep -Eq 'HITCHCOCK_PICK .*terminal=1 .*Tile type=mesh' "$release/$type-smoke.log"
     if [[ $type != stage ]]; then
-        if grep -Eq '\.lab/(u|install|studio-deps)/|\.venv/|/usr/lib/python3/dist-packages' "$run/events.jsonl"; then
+        if grep -Eq '\.lab/(u|h|install|studio-deps)/|\.venv/|/usr/lib/python3/dist-packages' "$run/events.jsonl"; then
             echo "Development tree loaded"; exit 1
         fi
     fi
+    bash "$app/scripts/unified/stress.sh" 0 >"$release/$type-stress.log" 2>&1
     echo "$type OK"
 done

@@ -6,7 +6,7 @@ from pathlib import Path
 import sys
 import traceback
 
-from PySide2 import QtCore, QtWidgets
+from PySide6 import QtCore, QtWidgets, QtOpenGLWidgets
 from pxr import Sdf, Usd, UsdGeom, UsdImagingGL
 from opendcc import core
 
@@ -53,8 +53,8 @@ class StudioTest:
 
     def begin(self):
         import Qt
-        import PySide2
-        import shiboken2
+        import PySide6
+        import shiboken6
         self.window = self.app.get_main_window()
         manipulator = core.ViewportMoveManipulator()
         states = []
@@ -63,12 +63,12 @@ class StudioTest:
             states.append(manipulator.is_locked())
         assert states == [True, False]
         self.event("host", move_lock=states, qt_py=Qt.__version__, python=sys.version, usd=Usd.GetVersion(), pxr=Usd.__file__,
-                   qt=QtCore.qVersion(), pyside=PySide2.__version__, shiboken=shiboken2.__version__,
+                   qt=QtCore.qVersion(), pyside=PySide6.__version__, shiboken=shiboken6.__version__,
                    plugins=UsdImagingGL.Engine.GetRendererPlugins(),
                    package="hitchcock_panel" in sys.modules)
         paths = {line.split()[-1] for line in Path("/proc/self/maps").read_text().splitlines()}
         libs = sorted(p for p in paths if Path(p).name.startswith(
-            ("libQt5Core", "libpython", "libusd_", "libtbb.", "libboost_python", "libopendcc_core")))
+            ("libQt6Core", "libpython", "libusd_", "libtbb.", "libboost_python", "libopendcc_core")))
         (self.out / "libs.log").write_text("\n".join(libs) + "\n")
         assert all("usd-96c1989" not in p for p in libs)
         assert self.bridge == ("hitchcock_panel" in sys.modules)
@@ -113,7 +113,7 @@ class StudioTest:
         xyz = list(mesh.ComputeLocalToWorldTransform(Usd.TimeCode.Default()).ExtractTranslation())
         assert xyz == self.expected()
         label = "after" if hasattr(self, "edit") else "before"
-        widget = next(w for w in self.window.findChildren(QtWidgets.QOpenGLWidget)
+        widget = next(w for w in self.window.findChildren(QtOpenGLWidgets.QOpenGLWidget)
                       if w.isVisible() and w.width() > 200)
         assert widget.isValid()
         assert widget.grabFramebuffer().save(str(self.out / (label + "-viewport.png")))

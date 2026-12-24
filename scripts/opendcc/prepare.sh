@@ -25,12 +25,14 @@ fetch_checked() {
     return 1
 }
 while read -r sum path; do
+    if [[ $2 == --modern && $path =~ /(qt[^/]*|pyside2|shiboken2|python3.10|embree|onetbb|tbb)/ ]]; then continue; fi
     file=archives/${path##*/}
     fetch_checked "$sum" "$file" "https://archive.ubuntu.com/ubuntu/$path" \
         "https://mirrors.tuna.tsinghua.edu.cn/ubuntu/$path" "https://security.ubuntu.com/ubuntu/$path"
     dpkg-deb -x "$file" root
 done < ../../runtimes/studio-jammy.sha256
 while read -r sum name url; do
+    if [[ $2 == --modern && ($name == usd2405 || $name == tbb || $name == ads) ]]; then continue; fi
     if [[ $2 == --unified && ($name == usd2405 || $name == tbb) ]]; then continue; fi
     file=archives/$name.tar.gz
     fetch_checked "$sum" "$file" "$url"
@@ -43,9 +45,11 @@ while read -r sum name url; do
         tar -xzf "$file" --strip-components=1 -C "$dest"
     fi
 done < ../../runtimes/studio-sources.lock
+if [[ $2 != --modern ]]; then
 ../p1/uv pip install --target "$PWD/modules" --python /usr/bin/python3.10 --no-deps --require-hashes -r ../../runtimes/studio-python.lock
+fi
 source ../../scripts/opendcc/native-env.sh
-sed -i "s|\"/usr/|\"$U/|g" "$L"/cmake/{PySide2,Shiboken2}-*/*.cmake
+if [[ $2 != --modern ]]; then sed -i "s|\"/usr/|\"$U/|g" "$L"/cmake/{PySide2,Shiboken2}-*/*.cmake; fi
 if [[ $2 == --legacy ]]; then
 ln -sfn "$D/src/tbb/include/tbb" prefix/include/tbb
 for lib in tbb tbbmalloc; do
@@ -53,9 +57,11 @@ for lib in tbb tbbmalloc; do
     ln -sfn "/usr/lib/x86_64-linux-gnu/lib$lib.so.2" "prefix/lib/lib$lib.so"
 done
 fi
+if [[ $2 != --modern ]]; then
 ln -sfn libboost_python310.so "$L/libboost_python.so"
 ln -sfn ../lib/qt5/bin/lrelease "$U/bin/lrelease"
 ln -sfn /usr/share/qt5/translations "$U/translations"
+fi
 build_library() {
     local name=$1
     shift
@@ -65,6 +71,7 @@ build_library() {
 }
 build_library openmesh -DBUILD_APPS=OFF -DOPENMESH_BUILD_SHARED=ON
 build_library sentry -DSENTRY_BACKEND=none -DSENTRY_TRANSPORT=none -DSENTRY_BUILD_TESTS=OFF -DSENTRY_BUILD_EXAMPLES=OFF
+if [[ $2 == --modern ]]; then exit 0; fi
 build_library ads -DADS_VERSION=3.8.3 -DBUILD_EXAMPLES=OFF
 if [[ $2 == --unified ]]; then exit 0; fi
 exec bash ../../scripts/opendcc/build-usd.sh

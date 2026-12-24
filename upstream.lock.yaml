@@ -13,6 +13,8 @@ patches: []
 build_overlay: scripts/unified/studio.patch
 legacy_overlay: scripts/opendcc/studio.patch
 build_adr: docs/architecture/ADR/0003-opendcc-platform.md
+native_lock: runtimes/native-deps.lock.yaml
+native_adr: docs/architecture/ADR/0004-native-abi.md
 adr: docs/architecture/ADR/0001-opendcc.md
 compatibility: runtimes/native-deps.lock.yaml
 evidence: reports/opendcc-phase0

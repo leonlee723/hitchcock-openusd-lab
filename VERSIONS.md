@@ -114,3 +114,7 @@ core、rtx、cycles、openexec 可隔离 Python 与 native runtime；Storm 与 C
 ## OpenDCC 专项 Phase 0.1
 
 Studio 与直接使用 USD 的 Worker 已切换到 [统一原生锁](runtimes/native-deps.lock.yaml)，配置 ID 为 usd-v26.11.1-7581aa85e3918720，CPython 3.10.12、Qt 5.15.3，原上游 pin 不变。24.05 与旧 3.12 绑定仅用于历史研究。[真实验收](PHASE_0_1_REPORT.md)按进程和平台分别判定。
+
+## OpenDCC 专项 Phase 0.2
+
+[原生兼容组](docs/architecture/NATIVE_RUNTIME_MODERNIZATION.md)采用同一 OpenUSD 和 OpenDCC pin，升级到 Qt / PySide / Shiboken 6.8.3、CPython 3.12.16、Embree 3.13.5 + oneTBB 2021.12.0。新配置 usd-v26.11.1-ec284aa60e6c60ce。旧 0.1 配置从同名阶段的 Git tag 读取。实际验收见[专项报告](reports/PHASE_0_2_REPORT.md)。

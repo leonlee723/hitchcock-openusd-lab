@@ -1,0 +1,4 @@
+scripts/unified/keywords.sh: 第 5 行： 1821593 段错误               （核心已转储） PYTHONHOME="$P" "$B/keywords$option"
+-fstrict-aliasing exit=139
+-fno-strict-aliasing exit=0
+exit=0

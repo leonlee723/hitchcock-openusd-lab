@@ -95,7 +95,7 @@ class Panel(QtWidgets.QWidget):
 
 class HitchcockEntryPoint(PackageEntryPoint):
     def initialize(self, package):
-        from hitchcock.sdk_identity import probe
+        from studio_identity import studio_probe as probe
         probe()
         if QtWidgets.QApplication.instance():
             core.PanelFactory.instance().register_panel("hitchcock", Panel, "Hitchcock", True, "")

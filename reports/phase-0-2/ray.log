@@ -1,0 +1,10 @@
+work /tmp/tmp.sRM3J7UWd1
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+usd-v26.11.1-87ce99094ee84c33 TBB 2021.12.0 interface 12120 Embree 3.13.5 threads<=4
+k=k=k=0 geom=0 geom=00 id=00 t= id=0 geom=0 id=0 t= t=k=0 geom=0 id=01.9999998811.9999998811.999999881
+
+ t=
+1.999999881
+ray.hit.geomID==id && ray.ray.tfar==2

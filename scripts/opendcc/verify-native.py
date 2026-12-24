@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 import subprocess
 
@@ -21,7 +22,8 @@ def check_inputs(legacy=False) -> None:
         rows = (ROOT / "runtimes" / name).read_text().splitlines()
         for row in rows:
             digest, filename, *url = row.split()
-            if filename in ("tbb", "usd2405") and not legacy:
+            if not legacy and (filename in ("tbb", "usd2405", "ads") or re.search(
+                    r"/(qt[^/]*|pyside2|shiboken2|python3.10|embree|onetbb|tbb)/", filename)):
                 continue
             path = ROOT / ".lab/studio-deps/archives" / (filename + ".tar.gz" if url else Path(filename).name)
             with path.open("rb") as stream:

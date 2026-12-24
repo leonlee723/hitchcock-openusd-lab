@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 root=$PWD
-out=$(mktemp -d "$root/.lab/u/release.XXXXXXXX")
+out=$(mktemp -d "$root/.lab/h/release.XXXXXXXX")
 echo "Output $out"
 .venv/bin/python scripts/unified/package/assemble.py "$out/stage"
 .venv/bin/cmake -S scripts/unified/package -B "$out/cpack" -DSTAGE="$out/stage"

@@ -1,0 +1,16 @@
+Output /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/comparison.yWO4OiuH
+old stage ok
+new stage ok
+/tmp/tmp.5qI1ZNEk1B/16/scene.usdc: 成功
+/tmp/tmp.5qI1ZNEk1B/16/mesh.usdc: 成功
+old 16 ok
+/tmp/tmp.5qI1ZNEk1B/16/scene.usdc: 成功
+/tmp/tmp.5qI1ZNEk1B/16/mesh.usdc: 成功
+new 16 ok
+/tmp/tmp.5qI1ZNEk1B/40/scene.usdc: 成功
+/tmp/tmp.5qI1ZNEk1B/40/mesh.usdc: 成功
+old 40 ok
+/tmp/tmp.5qI1ZNEk1B/40/scene.usdc: 成功
+/tmp/tmp.5qI1ZNEk1B/40/mesh.usdc: 成功
+new 40 ok
+exit=0

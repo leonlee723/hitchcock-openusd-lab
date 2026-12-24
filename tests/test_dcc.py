@@ -8,7 +8,7 @@ import pytest
 from src.hitchcock.gateway import dispatch
 from src.hitchcock.runtime import ROOT
 
-usd = pytest.mark.skipif(not (ROOT / ".lab/u/sdk/pxrConfig.cmake").exists(),
+usd = pytest.mark.skipif(not (ROOT / ".lab/h/sdk/pxrConfig.cmake").exists(),
                          reason="requires existing 26.11 build")
 EDIT = "scene.apply_operations"
 PARAMS = dict(prim="/World/Props/Tile", translation=[.55, 0, 0])

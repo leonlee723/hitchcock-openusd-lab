@@ -13,7 +13,7 @@ for key in ("on", "off"):
         check(values["PXR_" + flag] == key.upper(), flag)
 for name, value in dict(CMAKE_INSTALL_PREFIX=str(SDK), CMAKE_CXX_FLAGS_RELEASE=LOCK["flags"],
                         PXR_PYTHON_INSTALL_DIR=LOCK["python_path"], TBB_ROOT=str(SDK),
-                        Python3_EXECUTABLE="/usr/bin/python3.10").items():
+                        Python3_EXECUTABLE=str(ROOT / LOCK["interpreter"])).items():
     check(values[name] == value, name)
 for patch, expected in LOCK["patches"].items():
     check(digest(ROOT / patch) == expected, "changed SDK overlay")

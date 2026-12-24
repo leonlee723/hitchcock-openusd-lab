@@ -70,13 +70,51 @@ def probe() -> dict:
     check(LOCK["delegate"] in UsdImagingGL.Engine.GetRendererPlugins(), "Storm unavailable")
     maps = sorted({line.split()[-1] for line in Path("/proc/self/maps").read_text().splitlines()
                    if "/" in line and Path(line.split()[-1]).name.startswith(
-                       ("libusd_", "libtbb.", "libosd", "libpython", "libQt5Core", "libopendcc_core", "hdStorm.so", "libGLX_nvidia", "libnvidia-glcore", "libqxcb.so"))})
+                       ("libusd_", "libtbb.", "libosd", "libpython", "libQt", "libpyside", "libshiboken", "libembree", "libOpenImageIO", "PySide", "Shiboken", "libopendcc_core", "hdStorm.so", "libGLX_nvidia", "libnvidia-glcore", "libqxcb.so"))})
     usd = [p for p in maps if Path(p).name.startswith(("libusd_", "libtbb.", "libosd"))
            and Path(p).name not in ("libusd_ipc_serialization.so", "libusd_live_share.so",
-                                    "libusd_fallback_proxy.so", "libusd_fallback_proxy_utils.so",
-                                    "libtbb.so.2")]
+                                    "libusd_fallback_proxy.so", "libusd_fallback_proxy_utils.so")]
     check(any(Path(p).name == "libusd_usd.so" for p in usd) and
           any(Path(p).name.startswith("libtbb.so.12") for p in usd) and
           all(Path(p).resolve().is_relative_to(SDK) for p in usd), f"foreign dependency {usd}")
-    return dict(build_id=BUILD_ID, python=sys.executable, python_version=sys.version, soabi=LOCK["soabi"],
+    check_native(maps, False)
+    import ctypes
+    tbb = ctypes.CDLL("libtbb.so.12")
+    tbb.TBB_runtime_version.restype = ctypes.c_char_p
+    return dict(tbb=tbb.TBB_runtime_version().decode(), interface=tbb.TBB_runtime_interface_version(),
+                executable=str(Path("/proc/self/exe").resolve()), build_id=BUILD_ID, python=sys.executable, python_version=sys.version, soabi=LOCK["soabi"],
                 version=Usd.GetVersion(), paths=list(map(str, paths)), plugins=plugins, maps=maps)
+
+
+def check_native(maps: list[str], studio: bool) -> None:
+    packaged = SDK == ROOT / "sdk"
+    base = SDK.parent
+    qt = base / "qt/6.8.3/gcc_64"
+    modules = base / ("packages" if packaged else "runtime")
+    required = {
+        "libtbb.so.12": SDK / "lib",
+        "libpython3.12.so": base / ("lib" if packaged else "py/cpython-3.12.16-linux-x86_64-gnu/lib"),
+    }
+    if studio:
+        required.update({
+            "libembree3.so": base / ("lib" if packaged else "extra/lib"),
+            "libOpenImageIO.so.2.2": base / ("lib" if packaged else "image/lib"),
+            "libpyside6.": modules / "PySide6",
+            "libshiboken6.": modules / "shiboken6",
+            "libqxcb.so": (base / "plugins/qt" if packaged else qt / "plugins") / "platforms",
+            **{"libQt6" + name + ".so": (base if packaged else qt) / "lib"
+               for name in ("Core", "Gui", "Widgets", "OpenGL", "OpenGLWidgets")},
+        })
+    files = {Path(p).resolve() for p in maps}
+    for file in files:
+        name = file.name
+        for family, abi in (("libtbb.so", "libtbb.so.12"), ("libpython", "libpython3.12."),
+                            ("libQt", "libQt6"), ("libpyside", "libpyside6."),
+                            ("libshiboken", "libshiboken6."), ("libembree", "libembree3.so")):
+            if name.startswith(family):
+                check(name.startswith(abi), f"wrong ABI {file}")
+        if name.startswith("libQt6"):
+            check(file.parent == (base if packaged else qt) / "lib", f"foreign Qt {file}")
+    for library, directory in required.items():
+        matches = [p for p in files if p.name.startswith(library)]
+        check(len(matches) == 1 and matches[0].parent == directory, f"missing or foreign {library}: {matches}")

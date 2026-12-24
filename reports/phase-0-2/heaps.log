@@ -1,0 +1,42 @@
+383 9192
+libusd_sdf.so Sdf_IdRegistryImpl::Identify(SdfPath const&)
+libusd_sdf.so Sdf_IdentityRegistry::Identify(SdfPath const&)
+libusd_sdf.so SdfLayer::GetPseudoRoot() const
+libusd_sdf.so Sdf_SubLayerListEditor::Sdf_SubLayerListEditor(TfWeakPtr<SdfLayer> const&)
+libusd_sdf.so SdfLayer::GetSubLayerPaths() const
+libusd_pcp.so PcpLayerStack::_BuildLayerStack(TfWeakPtr<SdfLayer> const&, SdfLayerOffset const&, double, ArResolverContext const
+373 8952
+libusd_sdf.so Sdf_IdRegistryImpl::Identify(SdfPath const&)
+libusd_sdf.so Sdf_IdentityRegistry::Identify(SdfPath const&)
+libusd_sdf.so SdfLayer::GetPseudoRoot() const
+libusd_sdf.so Sdf_SubLayerListEditor::Sdf_SubLayerListEditor(TfWeakPtr<SdfLayer> const&)
+libusd_sdf.so SdfLayer::GetSubLayerPaths() const
+libusd_pcp.so PcpLayerStack::_BuildLayerStack(TfWeakPtr<SdfLayer> const&, SdfLayerOffset const&, double, ArResolverContext const
+289 6936
+libusd_sdf.so Sdf_IdRegistryImpl::Identify(SdfPath const&)
+libusd_sdf.so Sdf_IdentityRegistry::Identify(SdfPath const&)
+libusd_sdf.so SdfLayer::GetPseudoRoot() const
+libusd_sdf.so Sdf_SubLayerListEditor::Sdf_SubLayerListEditor(TfWeakPtr<SdfLayer> const&)
+libusd_sdf.so SdfLayer::GetSubLayerPaths() const
+libusd_pcp.so PcpLayerStack::_BuildLayerStack(TfWeakPtr<SdfLayer> const&, SdfLayerOffset const&, double, ArResolverContext const
+289 6936
+libusd_sdf.so Sdf_IdRegistryImpl::Identify(SdfPath const&)
+libusd_sdf.so Sdf_IdentityRegistry::Identify(SdfPath const&)
+libusd_sdf.so SdfLayer::GetPseudoRoot() const
+libusd_sdf.so Sdf_SubLayerListEditor::Sdf_SubLayerListEditor(TfWeakPtr<SdfLayer> const&)
+libusd_sdf.so SdfLayer::GetSubLayerPaths() const
+libusd_pcp.so PcpLayerStack::_BuildLayerStack(TfWeakPtr<SdfLayer> const&, SdfLayerOffset const&, double, ArResolverContext const
+288 6912
+libusd_sdf.so Sdf_IdRegistryImpl::Identify(SdfPath const&)
+libusd_sdf.so Sdf_IdentityRegistry::Identify(SdfPath const&)
+libusd_sdf.so SdfHandle<SdfAttributeSpec> SdfLayer::_GetSpecAtPath<SdfAttributeSpec>(SdfPath const&)
+libusd_sdf.so SdfLayer::GetAttributeAtPath(SdfPath const&)
+libusd_sdf.so SdfAttributeSpec::New(SdfHandle<SdfPrimSpec> const&, std::__cxx11::basic_string<char, std::char_traits<char>, std:
+libusd_usd.so UsdStage::_CreateNewSpecFromSchemaAttribute(UsdPrim const&, UsdPrimDefinition::Attribute const&)
+288 6912
+libusd_sdf.so Sdf_IdRegistryImpl::Identify(SdfPath const&)
+libusd_sdf.so Sdf_IdentityRegistry::Identify(SdfPath const&)
+libusd_sdf.so SdfHandle<SdfAttributeSpec> SdfLayer::_GetSpecAtPath<SdfAttributeSpec>(SdfPath const&)
+libusd_sdf.so SdfLayer::GetAttributeAtPath(SdfPath const&)
+libusd_sdf.so SdfAttributeSpec::New(SdfHandle<SdfPrimSpec> const&, std::__cxx11::basic_string<char, std::char_traits<char>, std:
+libusd_usd.so UsdStage::_CreateNewSpecFromSchemaAttribute(UsdPrim const&, UsdPrimDefinition::Attribute const&)

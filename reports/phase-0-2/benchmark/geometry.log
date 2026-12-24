@@ -1,0 +1,366 @@
+work /tmp/tmp.mcGRyTdLVi
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+usd-v26.11.1-ec284aa60e6c60ce TBB 2021.12.0 interface 12120 Embree 3.13.5 threads<=4
+VmRSS:	   54060 kB elapsed=0.0140752 cycles=8 threads=4 peakKiB=53504
+VmRSS:	   54548 kB elapsed=0.0216378 cycles=16 threads=4 peakKiB=54016
+VmRSS:	   54648 kB elapsed=0.0257442 cycles=24 threads=4 peakKiB=54144
+VmRSS:	   54796 kB elapsed=0.0300227 cycles=32 threads=4 peakKiB=54400
+VmRSS:	   54864 kB elapsed=0.0348894 cycles=40 threads=4 peakKiB=54400
+VmRSS:	   54796 kB elapsed=0.0390187 cycles=48 threads=4 peakKiB=54436
+VmRSS:	   54916 kB elapsed=0.0431371 cycles=56 threads=4 peakKiB=54488
+VmRSS:	   54948 kB elapsed=0.0471337 cycles=64 threads=4 peakKiB=54488
+VmRSS:	   54988 kB elapsed=0.0513423 cycles=72 threads=4 peakKiB=54488
+VmRSS:	   55100 kB elapsed=0.0554598 cycles=80 threads=4 peakKiB=54744
+VmRSS:	   55100 kB elapsed=0.0599833 cycles=88 threads=4 peakKiB=54744
+VmRSS:	   55148 kB elapsed=0.0643436 cycles=96 threads=4 peakKiB=54744
+VmRSS:	   54996 kB elapsed=0.069035 cycles=104 threads=4 peakKiB=54744
+VmRSS:	   55080 kB elapsed=0.07323 cycles=112 threads=4 peakKiB=54744
+VmRSS:	   55104 kB elapsed=0.0774081 cycles=120 threads=4 peakKiB=54872
+VmRSS:	   55020 kB elapsed=0.0816428 cycles=128 threads=4 peakKiB=54872
+VmRSS:	   55160 kB elapsed=0.0865612 cycles=136 threads=4 peakKiB=54872
+VmRSS:	   55220 kB elapsed=0.0908843 cycles=144 threads=4 peakKiB=54872
+VmRSS:	   55192 kB elapsed=0.0953078 cycles=152 threads=4 peakKiB=54872
+VmRSS:	   55388 kB elapsed=0.099756 cycles=160 threads=4 peakKiB=54992
+VmRSS:	   55400 kB elapsed=0.104032 cycles=168 threads=4 peakKiB=55120
+VmRSS:	   55564 kB elapsed=0.108215 cycles=176 threads=4 peakKiB=55248
+VmRSS:	   55416 kB elapsed=0.112605 cycles=184 threads=4 peakKiB=55248
+VmRSS:	   55368 kB elapsed=0.117302 cycles=192 threads=4 peakKiB=55248
+VmRSS:	   55416 kB elapsed=0.121682 cycles=200 threads=4 peakKiB=55248
+VmRSS:	   55500 kB elapsed=0.125997 cycles=208 threads=4 peakKiB=55248
+VmRSS:	   55520 kB elapsed=0.130758 cycles=216 threads=4 peakKiB=55248
+VmRSS:	   55512 kB elapsed=0.135758 cycles=224 threads=4 peakKiB=55336
+VmRSS:	   55620 kB elapsed=0.140141 cycles=232 threads=4 peakKiB=55336
+VmRSS:	   55564 kB elapsed=0.144379 cycles=240 threads=4 peakKiB=55452
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/lib/libembree3.so.3"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libtbb.so.12"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_ar.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_arch.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_boost.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_cameraUtil.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_gf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_hd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_hf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_js.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_kind.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_pcp.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_pegtl.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_plug.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_pxOsd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_python.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_sdf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_sdr.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_tf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_trace.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_ts.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_usd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_usdGeom.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_vt.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_work.so"
+sample=1 wall=0.18 peakKiB=55452 exit=0
+work /tmp/tmp.MJyX7SJIwV
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+usd-v26.11.1-ec284aa60e6c60ce TBB 2021.12.0 interface 12120 Embree 3.13.5 threads<=4
+VmRSS:	   54092 kB elapsed=0.0138003 cycles=8 threads=4 peakKiB=53520
+VmRSS:	   54536 kB elapsed=0.0180169 cycles=16 threads=4 peakKiB=54288
+VmRSS:	   54752 kB elapsed=0.0220506 cycles=24 threads=4 peakKiB=54416
+VmRSS:	   55012 kB elapsed=0.0260052 cycles=32 threads=4 peakKiB=54544
+VmRSS:	   55228 kB elapsed=0.03006 cycles=40 threads=4 peakKiB=54800
+VmRSS:	   55420 kB elapsed=0.0342291 cycles=48 threads=4 peakKiB=55020
+VmRSS:	   55576 kB elapsed=0.0385014 cycles=56 threads=4 peakKiB=55404
+VmRSS:	   55620 kB elapsed=0.0432392 cycles=64 threads=4 peakKiB=55468
+VmRSS:	   55828 kB elapsed=0.0473222 cycles=72 threads=4 peakKiB=55636
+VmRSS:	   55988 kB elapsed=0.0515736 cycles=80 threads=4 peakKiB=55636
+VmRSS:	   56096 kB elapsed=0.055701 cycles=88 threads=4 peakKiB=56020
+VmRSS:	   56212 kB elapsed=0.0607969 cycles=96 threads=4 peakKiB=56020
+VmRSS:	   56256 kB elapsed=0.0662511 cycles=104 threads=4 peakKiB=56020
+VmRSS:	   56300 kB elapsed=0.0709701 cycles=112 threads=4 peakKiB=56072
+VmRSS:	   56464 kB elapsed=0.075126 cycles=120 threads=4 peakKiB=56200
+VmRSS:	   56544 kB elapsed=0.0795505 cycles=128 threads=4 peakKiB=56200
+VmRSS:	   56600 kB elapsed=0.0838118 cycles=136 threads=4 peakKiB=56284
+VmRSS:	   56652 kB elapsed=0.0880754 cycles=144 threads=4 peakKiB=56412
+VmRSS:	   56640 kB elapsed=0.0923817 cycles=152 threads=4 peakKiB=56412
+VmRSS:	   56720 kB elapsed=0.096751 cycles=160 threads=4 peakKiB=56412
+VmRSS:	   56612 kB elapsed=0.101151 cycles=168 threads=4 peakKiB=56412
+VmRSS:	   56804 kB elapsed=0.105579 cycles=176 threads=4 peakKiB=56468
+VmRSS:	   56816 kB elapsed=0.110099 cycles=184 threads=4 peakKiB=56468
+VmRSS:	   56856 kB elapsed=0.114511 cycles=192 threads=4 peakKiB=56468
+VmRSS:	   56660 kB elapsed=0.118724 cycles=200 threads=4 peakKiB=56520
+VmRSS:	   56836 kB elapsed=0.123098 cycles=208 threads=4 peakKiB=56520
+VmRSS:	   56932 kB elapsed=0.12784 cycles=216 threads=4 peakKiB=56640
+VmRSS:	   56944 kB elapsed=0.132166 cycles=224 threads=4 peakKiB=56640
+VmRSS:	   56828 kB elapsed=0.136535 cycles=232 threads=4 peakKiB=56640
+VmRSS:	   56992 kB elapsed=0.14131 cycles=240 threads=4 peakKiB=56640
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/lib/libembree3.so.3"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libtbb.so.12"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_ar.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_arch.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_boost.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_cameraUtil.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_gf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_hd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_hf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_js.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_kind.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_pcp.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_pegtl.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_plug.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_pxOsd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_python.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_sdf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_sdr.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_tf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_trace.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_ts.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_usd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_usdGeom.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_vt.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_work.so"
+sample=2 wall=0.18 peakKiB=56696 exit=0
+work /tmp/tmp.SDMHbFNvfP
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+usd-v26.11.1-ec284aa60e6c60ce TBB 2021.12.0 interface 12120 Embree 3.13.5 threads<=4
+VmRSS:	   53920 kB elapsed=0.0125817 cycles=8 threads=4 peakKiB=53388
+VmRSS:	   54544 kB elapsed=0.016989 cycles=16 threads=4 peakKiB=54156
+VmRSS:	   54704 kB elapsed=0.0213278 cycles=24 threads=4 peakKiB=54412
+VmRSS:	   54760 kB elapsed=0.025828 cycles=32 threads=4 peakKiB=54412
+VmRSS:	   54688 kB elapsed=0.0299036 cycles=40 threads=4 peakKiB=54412
+VmRSS:	   54788 kB elapsed=0.0339884 cycles=48 threads=4 peakKiB=54540
+VmRSS:	   54772 kB elapsed=0.0382957 cycles=56 threads=4 peakKiB=54540
+VmRSS:	   54660 kB elapsed=0.0428644 cycles=64 threads=4 peakKiB=54540
+VmRSS:	   54704 kB elapsed=0.0469055 cycles=72 threads=4 peakKiB=54540
+VmRSS:	   54768 kB elapsed=0.0511506 cycles=80 threads=4 peakKiB=54644
+VmRSS:	   54768 kB elapsed=0.0556308 cycles=88 threads=4 peakKiB=54644
+VmRSS:	   54748 kB elapsed=0.0599345 cycles=96 threads=4 peakKiB=54644
+VmRSS:	   54724 kB elapsed=0.0639524 cycles=104 threads=4 peakKiB=54644
+VmRSS:	   54816 kB elapsed=0.0684229 cycles=112 threads=4 peakKiB=54644
+VmRSS:	   54784 kB elapsed=0.0730894 cycles=120 threads=4 peakKiB=54644
+VmRSS:	   54672 kB elapsed=0.0772465 cycles=128 threads=4 peakKiB=54644
+VmRSS:	   54756 kB elapsed=0.0813191 cycles=136 threads=4 peakKiB=54644
+VmRSS:	   54816 kB elapsed=0.0856611 cycles=144 threads=4 peakKiB=54764
+VmRSS:	   54808 kB elapsed=0.0901877 cycles=152 threads=4 peakKiB=54764
+VmRSS:	   54544 kB elapsed=0.0942625 cycles=160 threads=4 peakKiB=54764
+VmRSS:	   54540 kB elapsed=0.0985366 cycles=168 threads=4 peakKiB=54764
+VmRSS:	   54672 kB elapsed=0.102846 cycles=176 threads=4 peakKiB=54764
+VmRSS:	   54608 kB elapsed=0.107588 cycles=184 threads=4 peakKiB=54764
+VmRSS:	   54612 kB elapsed=0.111689 cycles=192 threads=4 peakKiB=54764
+VmRSS:	   54708 kB elapsed=0.115797 cycles=200 threads=4 peakKiB=54764
+VmRSS:	   54624 kB elapsed=0.1202 cycles=208 threads=4 peakKiB=54764
+VmRSS:	   54740 kB elapsed=0.125031 cycles=216 threads=4 peakKiB=54764
+VmRSS:	   54748 kB elapsed=0.129163 cycles=224 threads=4 peakKiB=54764
+VmRSS:	   54800 kB elapsed=0.133342 cycles=232 threads=4 peakKiB=54764
+VmRSS:	   54804 kB elapsed=0.137683 cycles=240 threads=4 peakKiB=54848
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/lib/libembree3.so.3"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libtbb.so.12"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_ar.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_arch.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_boost.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_cameraUtil.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_gf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_hd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_hf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_js.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_kind.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_pcp.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_pegtl.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_plug.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_pxOsd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_python.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_sdf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_sdr.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_tf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_trace.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_ts.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_usd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_usdGeom.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_vt.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_work.so"
+sample=3 wall=0.18 peakKiB=54976 exit=0
+work /tmp/tmp.WRqqpcGC3I
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+usd-v26.11.1-ec284aa60e6c60ce TBB 2021.12.0 interface 12120 Embree 3.13.5 threads<=4
+VmRSS:	   54120 kB elapsed=0.0143763 cycles=8 threads=4 peakKiB=53660
+VmRSS:	   54488 kB elapsed=0.0190071 cycles=16 threads=4 peakKiB=54296
+VmRSS:	   54628 kB elapsed=0.0239478 cycles=24 threads=4 peakKiB=54424
+VmRSS:	   54676 kB elapsed=0.0279402 cycles=32 threads=4 peakKiB=54552
+VmRSS:	   54768 kB elapsed=0.0320542 cycles=40 threads=4 peakKiB=54552
+VmRSS:	   54932 kB elapsed=0.0365012 cycles=48 threads=4 peakKiB=54680
+VmRSS:	   54928 kB elapsed=0.0414177 cycles=56 threads=4 peakKiB=54808
+VmRSS:	   54860 kB elapsed=0.0455235 cycles=64 threads=4 peakKiB=54936
+VmRSS:	   55100 kB elapsed=0.0496779 cycles=72 threads=4 peakKiB=54936
+VmRSS:	   55192 kB elapsed=0.0540648 cycles=80 threads=4 peakKiB=55064
+VmRSS:	   55204 kB elapsed=0.0586979 cycles=88 threads=4 peakKiB=55064
+VmRSS:	   55124 kB elapsed=0.062691 cycles=96 threads=4 peakKiB=55064
+VmRSS:	   55300 kB elapsed=0.0668584 cycles=104 threads=4 peakKiB=55064
+VmRSS:	   55300 kB elapsed=0.0712804 cycles=112 threads=4 peakKiB=55192
+VmRSS:	   55164 kB elapsed=0.0757431 cycles=120 threads=4 peakKiB=55192
+VmRSS:	   55128 kB elapsed=0.0797695 cycles=128 threads=4 peakKiB=55192
+VmRSS:	   55228 kB elapsed=0.083932 cycles=136 threads=4 peakKiB=55192
+VmRSS:	   55228 kB elapsed=0.0883839 cycles=144 threads=4 peakKiB=55192
+VmRSS:	   55316 kB elapsed=0.0929796 cycles=152 threads=4 peakKiB=55192
+VmRSS:	   55296 kB elapsed=0.0970817 cycles=160 threads=4 peakKiB=55192
+VmRSS:	   55280 kB elapsed=0.101326 cycles=168 threads=4 peakKiB=55192
+VmRSS:	   55292 kB elapsed=0.105981 cycles=176 threads=4 peakKiB=55192
+VmRSS:	   55316 kB elapsed=0.1102 cycles=184 threads=4 peakKiB=55192
+VmRSS:	   55532 kB elapsed=0.114321 cycles=192 threads=4 peakKiB=55296
+VmRSS:	   55380 kB elapsed=0.118676 cycles=200 threads=4 peakKiB=55296
+VmRSS:	   55372 kB elapsed=0.123372 cycles=208 threads=4 peakKiB=55296
+VmRSS:	   55404 kB elapsed=0.127544 cycles=216 threads=4 peakKiB=55296
+VmRSS:	   55288 kB elapsed=0.131609 cycles=224 threads=4 peakKiB=55296
+VmRSS:	   55368 kB elapsed=0.135961 cycles=232 threads=4 peakKiB=55296
+VmRSS:	   55360 kB elapsed=0.140662 cycles=240 threads=4 peakKiB=55296
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/lib/libembree3.so.3"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libtbb.so.12"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_ar.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_arch.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_boost.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_cameraUtil.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_gf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_hd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_hf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_js.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_kind.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_pcp.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_pegtl.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_plug.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_pxOsd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_python.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_sdf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_sdr.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_tf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_trace.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_ts.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_usd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_usdGeom.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_vt.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_work.so"
+sample=4 wall=0.18 peakKiB=55296 exit=0
+work /tmp/tmp.h78njEE42I
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+usd-v26.11.1-ec284aa60e6c60ce TBB 2021.12.0 interface 12120 Embree 3.13.5 threads<=4
+VmRSS:	   54068 kB elapsed=0.0125696 cycles=8 threads=4 peakKiB=53528
+VmRSS:	   54556 kB elapsed=0.0167388 cycles=16 threads=4 peakKiB=54168
+VmRSS:	   54868 kB elapsed=0.0211147 cycles=24 threads=4 peakKiB=54552
+VmRSS:	   55076 kB elapsed=0.0259935 cycles=32 threads=4 peakKiB=54552
+VmRSS:	   55236 kB elapsed=0.0300551 cycles=40 threads=4 peakKiB=54808
+VmRSS:	   55464 kB elapsed=0.0340769 cycles=48 threads=4 peakKiB=55064
+VmRSS:	   55600 kB elapsed=0.0383094 cycles=56 threads=4 peakKiB=55192
+VmRSS:	   55720 kB elapsed=0.0424178 cycles=64 threads=4 peakKiB=55320
+VmRSS:	   55840 kB elapsed=0.0463838 cycles=72 threads=4 peakKiB=55576
+VmRSS:	   56032 kB elapsed=0.0505468 cycles=80 threads=4 peakKiB=55576
+VmRSS:	   56044 kB elapsed=0.0548989 cycles=88 threads=4 peakKiB=55692
+VmRSS:	   56072 kB elapsed=0.0595729 cycles=96 threads=4 peakKiB=55724
+VmRSS:	   56152 kB elapsed=0.0636601 cycles=104 threads=4 peakKiB=55724
+VmRSS:	   56240 kB elapsed=0.0676598 cycles=112 threads=4 peakKiB=55952
+VmRSS:	   56312 kB elapsed=0.071717 cycles=120 threads=4 peakKiB=56080
+VmRSS:	   56372 kB elapsed=0.0756973 cycles=128 threads=4 peakKiB=56080
+VmRSS:	   56424 kB elapsed=0.0797515 cycles=136 threads=4 peakKiB=56080
+VmRSS:	   56356 kB elapsed=0.0840781 cycles=144 threads=4 peakKiB=56192
+VmRSS:	   56360 kB elapsed=0.0889801 cycles=152 threads=4 peakKiB=56192
+VmRSS:	   56552 kB elapsed=0.093093 cycles=160 threads=4 peakKiB=56300
+VmRSS:	   56556 kB elapsed=0.0970729 cycles=168 threads=4 peakKiB=56300
+VmRSS:	   56508 kB elapsed=0.101429 cycles=176 threads=4 peakKiB=56300
+VmRSS:	   56540 kB elapsed=0.105461 cycles=184 threads=4 peakKiB=56428
+VmRSS:	   56552 kB elapsed=0.109399 cycles=192 threads=4 peakKiB=56428
+VmRSS:	   56592 kB elapsed=0.113509 cycles=200 threads=4 peakKiB=56428
+VmRSS:	   56592 kB elapsed=0.117844 cycles=208 threads=4 peakKiB=56428
+VmRSS:	   56612 kB elapsed=0.122509 cycles=216 threads=4 peakKiB=56428
+VmRSS:	   56616 kB elapsed=0.1265 cycles=224 threads=4 peakKiB=56428
+VmRSS:	   56652 kB elapsed=0.130479 cycles=232 threads=4 peakKiB=56428
+VmRSS:	   56704 kB elapsed=0.134531 cycles=240 threads=4 peakKiB=56444
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/lib/libembree3.so.3"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libtbb.so.12"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_ar.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_arch.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_boost.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_cameraUtil.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_gf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_hd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_hf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_js.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_kind.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_pcp.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_pegtl.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_plug.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_pxOsd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_python.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_sdf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_sdr.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_tf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_trace.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_ts.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_usd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_usdGeom.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_vt.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_work.so"
+sample=5 wall=0.17 peakKiB=56572 exit=0
+work /tmp/tmp.nJ39MWkBIs
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+usd-v26.11.1-ec284aa60e6c60ce TBB 2021.12.0 interface 12120 Embree 3.13.5 threads<=4
+VmRSS:	   54060 kB elapsed=0.0148433 cycles=8 threads=4 peakKiB=53768
+VmRSS:	   54712 kB elapsed=0.0189927 cycles=16 threads=4 peakKiB=54532
+VmRSS:	   54980 kB elapsed=0.0229892 cycles=24 threads=4 peakKiB=54788
+VmRSS:	   55148 kB elapsed=0.0271178 cycles=32 threads=4 peakKiB=54872
+VmRSS:	   55372 kB elapsed=0.0310264 cycles=40 threads=4 peakKiB=55128
+VmRSS:	   55428 kB elapsed=0.0352886 cycles=48 threads=4 peakKiB=55384
+VmRSS:	   55692 kB elapsed=0.0401148 cycles=56 threads=4 peakKiB=55384
+VmRSS:	   55776 kB elapsed=0.0443518 cycles=64 threads=4 peakKiB=55640
+VmRSS:	   55852 kB elapsed=0.0491828 cycles=72 threads=4 peakKiB=55640
+VmRSS:	   56020 kB elapsed=0.0532583 cycles=80 threads=4 peakKiB=55640
+VmRSS:	   55936 kB elapsed=0.0573501 cycles=88 threads=4 peakKiB=55768
+VmRSS:	   55928 kB elapsed=0.0614136 cycles=96 threads=4 peakKiB=55768
+VmRSS:	   55996 kB elapsed=0.0655692 cycles=104 threads=4 peakKiB=55768
+VmRSS:	   56072 kB elapsed=0.0698396 cycles=112 threads=4 peakKiB=55768
+VmRSS:	   56164 kB elapsed=0.074006 cycles=120 threads=4 peakKiB=55824
+VmRSS:	   56144 kB elapsed=0.0786266 cycles=128 threads=4 peakKiB=55824
+VmRSS:	   56204 kB elapsed=0.0840983 cycles=136 threads=4 peakKiB=55952
+VmRSS:	   56228 kB elapsed=0.0882326 cycles=144 threads=4 peakKiB=56080
+VmRSS:	   56296 kB elapsed=0.0922241 cycles=152 threads=4 peakKiB=56080
+VmRSS:	   56276 kB elapsed=0.0961816 cycles=160 threads=4 peakKiB=56080
+VmRSS:	   56328 kB elapsed=0.100141 cycles=168 threads=4 peakKiB=56080
+VmRSS:	   56424 kB elapsed=0.104285 cycles=176 threads=4 peakKiB=56080
+VmRSS:	   56484 kB elapsed=0.108548 cycles=184 threads=4 peakKiB=56208
+VmRSS:	   56520 kB elapsed=0.11317 cycles=192 threads=4 peakKiB=56208
+VmRSS:	   56636 kB elapsed=0.117224 cycles=200 threads=4 peakKiB=56208
+VmRSS:	   56688 kB elapsed=0.121312 cycles=208 threads=4 peakKiB=56464
+VmRSS:	   56756 kB elapsed=0.125325 cycles=216 threads=4 peakKiB=56592
+VmRSS:	   56696 kB elapsed=0.129248 cycles=224 threads=4 peakKiB=56592
+VmRSS:	   56704 kB elapsed=0.133175 cycles=232 threads=4 peakKiB=56592
+VmRSS:	   56760 kB elapsed=0.137362 cycles=240 threads=4 peakKiB=56592
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/lib/libembree3.so.3"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libtbb.so.12"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_ar.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_arch.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_boost.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_cameraUtil.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_gf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_hd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_hf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_js.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_kind.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_pcp.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_pegtl.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_plug.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_pxOsd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_python.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_sdf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_sdr.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_tf.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_trace.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_ts.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_usd.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_usdGeom.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_vt.so"
+"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/sdk/lib/libusd_work.so"
+sample=6 wall=0.18 peakKiB=56720 exit=0

@@ -39,7 +39,7 @@ if fault=='plugin':
 validate(target, 'wrong' if fault=='id' else BUILD_ID)
 """
     target = tmp_path
-    python = ROOT/(".venv/bin/python" if fault == "abi" else ".lab/u/worker/bin/python")
+    python = ROOT/("/usr/bin/python3.10" if fault == "abi" else ".lab/h/usd-worker/bin/python")
     result = subprocess.run([python, "-I", "-c", program,
                                  ROOT/"src", target, fault], capture_output=True)
     message = dict(id=b"wrong build ID", version=b"version/configuration", abi=b"wrong Python ABI",

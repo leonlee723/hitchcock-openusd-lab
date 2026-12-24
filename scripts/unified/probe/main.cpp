@@ -25,6 +25,7 @@ int main(int argc, char** argv) try {
         auto slash = line.find('/');
         if (slash == std::string::npos) continue;
         fs::path file = line.substr(slash);
+        if (file.filename().string().find("libtbb.so") == 0) CHECK(file.filename().string().find("libtbb.so.12") == 0);
         if (file.filename() == "libusd_usd.so" || file.filename().string().find("libtbb.so.12") == 0) {
             CHECK(file.parent_path() == sdk / "lib");
             if (file.filename() == "libusd_usd.so") found = true;

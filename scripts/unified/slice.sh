@@ -6,7 +6,7 @@ if [[ -d runtimes/python ]]; then
     cpp=(./hitchcock cpp)
 else
     data=$PWD/.lab
-    cpp=(env -i PATH=/usr/bin:/bin LD_LIBRARY_PATH="$PWD/.lab/u/sdk/lib:$PWD/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu" "$PWD/.lab/u/bin/usd-probe")
+    cpp=(env -i PATH=/usr/bin:/bin LD_LIBRARY_PATH="$PWD/.lab/h/sdk/lib:$PWD/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib" "$PWD/.lab/h/bin/usd-probe")
 fi
 task="unified-$(date +%s)-$$"
 work="$data/dcc/$task"

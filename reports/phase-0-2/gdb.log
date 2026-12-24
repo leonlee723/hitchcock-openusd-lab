@@ -1,0 +1,24 @@
+gdb: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libncursesw.so.6: no version information available (required by gdb)
+gdb: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libncursesw.so.6: no version information available (required by gdb)
+gdb: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libncursesw.so.6: no version information available (required by gdb)
+gdb: warning: Couldn't determine a path for the index cache directory.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Program received signal SIGSEGV, Segmentation fault.
+0x00007ffff7cb67e9 in _Py_Dealloc () from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#0  0x00007ffff7cb67e9 in _Py_Dealloc () from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#1  0x00007ffff4f4996d in wrapMath() () from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/python3.12/site-packages/pxr/Gf/_gf.so
+#2  0x00007ffff4eedd51 in WrapModule() () from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/python3.12/site-packages/pxr/Gf/_gf.so
+#3  0x00007ffff5b011b7 in pxrInternal_v0_26_11__pxrReserved__::Tf_PyInitWrapModule(void (*)(), char const*, char const*, char const*, char const*) () from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_tf.so
+#4  0x00007ffff6cd8cdb in pxrInternal_v0_26_11__pxrReserved__::pxr_boost::python::detail::exception_handler::operator()(std::function<void ()> const&) const () from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_python.so
+#5  0x00007ffff5f3f346 in std::_Function_handler<bool (pxrInternal_v0_26_11__pxrReserved__::pxr_boost::python::detail::exception_handler const&, std::function<void ()> const&), std::_Bind_result<bool, pxrInternal_v0_26_11__pxrReserved__::pxr_boost::python::detail::translate_exception<pxrInternal_v0_26_11__pxrReserved__::TfBaseException, void (*)(pxrInternal_v0_26_11__pxrReserved__::TfBaseException const&)> (std::_Placeholder<1>, std::_Placeholder<2>, void (*)(pxrInternal_v0_26_11__pxrReserved__::TfBaseException const&))> >::_M_invoke(std::_Any_data const&, pxrInternal_v0_26_11__pxrReserved__::pxr_boost::python::detail::exception_handler const&, std::function<void ()> const&) () from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/python3.12/site-packages/pxr/Tf/_tf.so
+#6  0x00007ffff6cd8b20 in pxrInternal_v0_26_11__pxrReserved__::pxr_boost::python::handle_exception_impl(std::function<void ()>) () from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_python.so
+#7  0x00007ffff6cda739 in pxrInternal_v0_26_11__pxrReserved__::pxr_boost::python::detail::init_module(PyModuleDef&, void (*)(), bool) () from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_python.so
+#8  0x00007ffff77ed665 in _PyImport_LoadDynamicModuleWithSpec () from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#9  0x00007ffff77ec6a9 in _imp_create_dynamic () from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#10 0x00007ffff78daeb5 in cfunction_vectorcall_FASTCALL () from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#11 0x00007ffff768fbfb in _PyEval_EvalFrameDefault () from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#12 0x00007ffff7798c97 in PyEval_EvalCode () from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#13 0x00007ffff77987c7 in builtin_exec () from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+#14 0x00007ffff78dafab in cfunction_vectorcall_FASTCALL_KEYWORDS () from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0

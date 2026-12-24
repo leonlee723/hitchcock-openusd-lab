@@ -1,0 +1,13 @@
+b8c22d275d9128741265537c559d0ea73074adbf2f2b66b0a766ca52c52d665b  embree.tar.gz
+d7c244d9accaa78766e90124c0ce6054327b78625dae8ba2cfe22fc29dfba37d  ads.tar.gz
+d8fe882cae71284a7ca906b70b42840376882fe96f22fce1ba5a7a70ceeec799  qt/qtbase-Linux-RHEL_8_10-GCC-Linux-RHEL_8_10-X86_64.7z
+6330a5ed0138393468be3ddcca458606e14a607f7191d8dbad3978004bdf29ee  qt/qtdeclarative-Linux-RHEL_8_10-GCC-Linux-RHEL_8_10-X86_64.7z
+5d4fa3b0f8b84ad0d83b423362ccba8a77f295fbaf0bcdc19f1d355b8eb7cfaa  qt/qtmultimedia-Linux-RHEL_8_10-GCC-Linux-RHEL_8_10-X86_64.7z
+e330eb3abed3e0b9c9a278da971ec67306969f35020a3d54350a6ee86d57983d  qt/qtsvg-Linux-RHEL_8_10-GCC-Linux-RHEL_8_10-X86_64.7z
+a39477caa537743afb5575e5c65018a7d62e47ccf15a4e3444ecc43208ac1047  qt/qttools-Linux-RHEL_8_10-GCC-Linux-RHEL_8_10-X86_64.7z
+a2543496e1280c6fa348e0791def5026d5bde9e5749d9fc2244866ab0bee8aed  qt/icufetch/icu-linux-Rhel8.6-x86_64.7z
+869ff4b1d2d51e48d4b8cbba2decabccf5a4dc1c57c3890079dd486070eb6dff  py/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12
+6b550ef114fe0c5ee457943b834a5bbb5d7c91917985d147b8e41be8ac8d297e  py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+d41631bb752815a8196261d1030c096591c59678c8adfbf2e6a740a691b49e80  clang-headers.deb
+4e0f0f88a6024197f74452784e5fde8da3c9af5c544c7a7fb600e0272815f73d  oiio.tar.xz
+98523e62fd66bd48586df306a5cf5d5e7da01b2ed1abec45e1aeaf938b54503c  robin-map-dev.deb

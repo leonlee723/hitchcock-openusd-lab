@@ -1,64 +1,102 @@
 --- a/cmake/defaults/Packages.cmake
 +++ b/cmake/defaults/Packages.cmake
-@@ -1,6 +1,6 @@
+@@ -1,5 +1,5 @@
  include(ExternalProject)
- 
+
 -if(CMAKE_COMPILER_IS_GNUCC)
 +if(UNIX)
      find_package(Threads)
  endif()
- 
-@@ -240,6 +240,9 @@
- endif()
- get_filename_component(_dcc_qt_core_dir "${_dcc_qt_core_loc}" DIRECTORY)
- get_filename_component(DCC_QT_INSTALL_PREFIX "${_dcc_qt_core_dir}" DIRECTORY)
-+if(QT_VERSION_MAJOR EQUAL 5 AND _qt5Core_install_prefix)
-+    set(DCC_QT_INSTALL_PREFIX "${_qt5Core_install_prefix}")
+@@ -15,5 +15,10 @@
+
+ find_package(doctest REQUIRED)
+-find_package(TBB REQUIRED)
++find_package(TBB CONFIG REQUIRED PATHS "${USD_ROOT}/lib/cmake/TBB" NO_DEFAULT_PATH)
++set(TBB_LIBRARIES TBB::tbb)
++set(TBB_INCLUDE_DIRS "${USD_ROOT}/include")
++if(NOT TBB_DIR STREQUAL "${USD_ROOT}/lib/cmake/TBB")
++    message(FATAL_ERROR "Unexpected TBB root")
 +endif()
- message(STATUS "Qt install prefix: ${DCC_QT_INSTALL_PREFIX}")
- 
- # Qt6 does not populate Qt5Widgets_INCLUDE_DIRS et al, and shiboken's clang parser needs real -I paths.
-@@ -310,8 +313,10 @@
-     find_package(OpenTimelineIO REQUIRED)
+
+ # Qt's emit macro conflicts with oneTBB; include profiling first, including in AUTOMOC output.
+@@ -39,4 +44,8 @@
  endif()
- 
+ find_package(Embree 3 REQUIRED)
++if(NOT EMBREE_LIBRARY STREQUAL "${HITCHCOCK_EXTRA}/lib/libembree3.so"
++   OR NOT EMBREE_INCLUDE_DIR STREQUAL "${HITCHCOCK_EXTRA}/include")
++    message(FATAL_ERROR "Unexpected Embree")
++endif()
+ if(DCC_BUILD_ARNOLD_SUPPORT OR DCC_USD_FALLBACK_PROXY_BUILD_ARNOLD_USD)
+     find_package(Arnold REQUIRED)
+@@ -205,5 +214,5 @@
+ find_package(OpenMesh REQUIRED)
+ # CMAKE_PREFIX_PATH decides Qt5 or Qt6. Everything below uses Qt${QT_VERSION_MAJOR}::.
+-find_package(QT NAMES Qt6 Qt5 REQUIRED COMPONENTS Core)
++find_package(QT NAMES Qt6 REQUIRED COMPONENTS Core NO_DEFAULT_PATH PATHS "${HITCHCOCK_QT_ROOT}/lib/cmake/Qt6")
+ # PySide2 binds Qt5 and PySide6 binds Qt6. There is no PySide5, so this is not QT_VERSION_MAJOR.
+ if(QT_VERSION_MAJOR GREATER_EQUAL 6)
+@@ -300,6 +309,6 @@
+ # ADS 4.x (used by the Qt6 deps) renamed the package and target; Qt5 stays on 3.8.4.
+ if(QT_VERSION_MAJOR GREATER_EQUAL 6)
+-    find_package(qtadvanceddocking-qt6 REQUIRED)
+-    set(DCC_ADS_TARGET ads::qtadvanceddocking-qt6)
++    find_package(qt6advanceddocking REQUIRED)
++    set(DCC_ADS_TARGET ads::qt6advanceddocking)
+ else()
+     find_package(qtadvanceddocking REQUIRED)
+@@ -311,22 +320,11 @@
+ endif()
+
 -find_package(Imath REQUIRED)
 -find_package(OpenEXR REQUIRED)
+-
+-if(DCC_PYSIDE_CMAKE_FIND)
+-    find_package(Shiboken${DCC_PYSIDE_VERSION} REQUIRED)
+-    if(DCC_PYSIDE_VERSION GREATER_EQUAL 6)
+-        # PySide6 ships the generator in a separate Shiboken6Tools package.
+-        find_package(Shiboken${DCC_PYSIDE_VERSION}Tools REQUIRED)
+-    endif()
+-    find_package(PySide${DCC_PYSIDE_VERSION} REQUIRED)
+-else()
+-    # PySideConfig shells out to pyside2_config.py and is Qt5 only.
+-    if(QT_VERSION_MAJOR GREATER_EQUAL 6)
+-        message(FATAL_ERROR "Qt6 requires DCC_PYSIDE_CMAKE_FIND=ON (PySideConfig is PySide2-only)")
+-    endif()
+-    include(PySideConfig)
 +if(DCC_BUILD_RENDER_VIEW)
 +    find_package(Imath REQUIRED)
 +    find_package(OpenEXR REQUIRED)
-+endif()
- 
- if(DCC_PYSIDE_CMAKE_FIND)
-     find_package(Shiboken${DCC_PYSIDE_VERSION} REQUIRED)
-@@ -348,7 +353,9 @@
-     add_definitions(-DOPENEXR_DLL)
  endif()
- 
+
++include("${HITCHCOCK_BINDINGS}")
++
+ # Target names carry the version: PySide6::pyside6, Shiboken6::shiboken6
+ set(DCC_PYSIDE_TARGET PySide${DCC_PYSIDE_VERSION}::pyside${DCC_PYSIDE_VERSION})
+@@ -349,5 +347,7 @@
+ endif()
+
 -find_package(OSL REQUIRED)
 +if(DCC_USD_FALLBACK_PROXY_BUILD_CYCLES)
 +    find_package(OSL REQUIRED)
 +endif()
  find_package(OpenSubdiv REQUIRED)
- 
- if(NOT ALEMBIC_FOUND AND DCC_INSTALL_ALEMBIC)
+
 --- a/cmake/macros/InstallDependencies.cmake
 +++ b/cmake/macros/InstallDependencies.cmake
-@@ -850,7 +850,7 @@
- 			LIBRARIES ${_library_targets}
-       UNRESOLVED_DEPENDENCIES_VAR _unresolved
- 	  RESOLVED_DEPENDENCIES_VAR _resolved
--			POST_EXCLUDE_REGEXES ${_excluded_libs} ${_excluded_install_targets}
-+			POST_EXCLUDE_REGEXES "/sdk/lib/" ${_excluded_libs} ${_excluded_install_targets}
- 			DIRECTORIES ${_search_dirs}
- 		)
- 		file(INSTALL ${_resolved}
+@@ -753,4 +753,8 @@
+ endif()
+
++if(UNIX AND HITCHCOCK_BINDINGS)
++    # Hitchcock collects and audits the runtime ELF closure in package/assemble.py.
++    return()
++endif()
+ if(WIN32)
+     install(CODE "file(INSTALL ${INSTALL_SHARED_LIBS} DESTINATION \"${CMAKE_INSTALL_PREFIX}/bin\")")
 --- a/cmake/modules/FindPxrUSD.cmake
 +++ b/cmake/modules/FindPxrUSD.cmake
-@@ -45,6 +45,19 @@
-     PATHS ${USD_ROOT} $ENV{USD_ROOT}
+@@ -46,4 +46,17 @@
      DOC "USD cmake configuration file")
- 
+
 +# Hitchcock only accepts a complete, explicitly identified upstream installation.
 +foreach(pair "USD_INCLUDE_DIR|include" "USD_LIBRARY_DIR|lib" "USD_GENSCHEMA_SCRIPT|bin/usdGenSchema" "USD_CONFIG_FILE|pxrConfig.cmake")
 +    string(REPLACE "|" ";" parts "${pair}")
@@ -73,23 +111,34 @@
 +endif()
 +
  # USD Maya components
- 
- find_path(
+
+--- a/src/bin/dcc_base/CMakeLists.txt
++++ b/src/bin/dcc_base/CMakeLists.txt
+@@ -11,4 +11,6 @@
+     ${resources}
+     LIBRARY_DEPENDENCIES
++    # Resolve CPython API symbols before the limited ABI helpers exported by Shiboken.
++    ${PYTHON_LIBRARY}
+     opendcc_lib
+     common_widgets
 --- a/src/bin/dcc_base/main.cpp
 +++ b/src/bin/dcc_base/main.cpp
-@@ -278,7 +278,7 @@
-     configure_crash_reporter(app_config);
- 
+@@ -279,5 +279,5 @@
+
      Application::set_app_config(app_config);
 -    Application::create_command_server();
 +    // Hitchcock local smoke uses stdio only. Do not open a command server.
- 
+
      std::vector<std::string> args { app_args[0].toStdString() };
-     for (auto i = application_arg_count; i < app_args.size(); i++)
+@@ -302,4 +302,5 @@
+         setup_attributes();
+         s_qapp = new QApplication(qt_arg_count, qt_args.data());
++        fprintf(stderr, "Hitchcock Qt compiled=%s loaded=%s\n", QT_VERSION_STR, qVersion());
+
+         auto& app = Application::instance();
 --- a/src/lib/opendcc/CMakeLists.txt
 +++ b/src/lib/opendcc/CMakeLists.txt
-@@ -5,4 +5,6 @@
- add_subdirectory(app)
+@@ -6,3 +6,5 @@
  if(DCC_BUILD_RENDER_VIEW)
      add_subdirectory(render_view)
 +else()
@@ -97,60 +146,44 @@
  endif()
 --- a/src/lib/opendcc/app/CMakeLists.txt
 +++ b/src/lib/opendcc/app/CMakeLists.txt
-@@ -322,6 +322,8 @@
- set_target_properties(opendcc_lib PROPERTIES QT_NO_UNICODE_DEFINES ON)
- target_link_libraries(opendcc_lib PUBLIC app_version app_config color_theme)
- set_target_properties(opendcc_lib PROPERTIES OUTPUT_NAME opendcc_core)
-+# Parse oneTBB event::emit before Qt defines its emit macro, including MOC and consumers.
-+target_compile_options(opendcc_lib PUBLIC "$<$<COMPILE_LANGUAGE:CXX>:-includetbb/profiling.h>")
- 
- include_directories(${OPENMESH_INCLUDE_DIRS})
- target_link_libraries(opendcc_lib PUBLIC ${OPENMESH_LIBRARIES})
-@@ -347,7 +349,7 @@
-            usd_fallback_proxy
+@@ -348,5 +348,5 @@
             usd_live_share
             logger_panel
 -           $<$<BOOL:${DCC_BUILD_RENDER_VIEW}>:render_view_display_driver_api>
 +           render_view_display_driver_api
             render_system
             opendcc_base_tiny_process
-            ocio_color_widgets
---- a/src/lib/opendcc/app/viewport/bind/viewport.h
-+++ b/src/lib/opendcc/app/viewport/bind/viewport.h
-@@ -4,6 +4,10 @@
-  */
- 
- #pragma once
-+#if defined(__clang__) && !defined(QT_NOT_GEN)
-+#pragma clang diagnostic ignored "-Wdeprecated-declarations"
-+#pragma clang diagnostic ignored "-W#pragma-messages"
-+#endif
- 
- #ifndef NOMINMAX
- #define NOMINMAX
-@@ -13,6 +17,7 @@
- #define _MT
- #endif
- 
-+#include <tbb/profiling.h>
- #include "opendcc/base/qt_python.h"
- #ifndef QT_NOT_GEN
- #define QT_ANNOTATE_ACCESS_SPECIFIER(a) __attribute__((annotate(#a)))
+--- a/src/lib/opendcc/app/ui/wrap_shiboken.cpp
++++ b/src/lib/opendcc/app/ui/wrap_shiboken.cpp
+@@ -21,10 +21,10 @@
+ #if QT_VERSION >= QT_VERSION_CHECK(6, 0, 0)
+ #define DCC_PYSIDE_PKG "PySide6"
+-PyTypeObject **SbkPySide6_QtCoreTypes = NULL;
+-PyTypeObject **SbkPySide6_QtGuiTypes = NULL;
+-PyTypeObject **SbkPySide6_QtWidgetsTypes = NULL;
+-#define DCC_SBK_QTCORE_TYPES SbkPySide6_QtCoreTypes
+-#define DCC_SBK_QTGUI_TYPES SbkPySide6_QtGuiTypes
+-#define DCC_SBK_QTWIDGETS_TYPES SbkPySide6_QtWidgetsTypes
++Shiboken::Module::TypeInitStruct *SbkPySide6_QtCoreTypeStructs = nullptr;
++Shiboken::Module::TypeInitStruct *SbkPySide6_QtGuiTypeStructs = nullptr;
++Shiboken::Module::TypeInitStruct *SbkPySide6_QtWidgetsTypeStructs = nullptr;
++#define DCC_SBK_QTCORE_TYPES SbkPySide6_QtCoreTypeStructs
++#define DCC_SBK_QTGUI_TYPES SbkPySide6_QtGuiTypeStructs
++#define DCC_SBK_QTWIDGETS_TYPES SbkPySide6_QtWidgetsTypeStructs
+ #else
+ #define DCC_PYSIDE_PKG "PySide2"
 --- a/src/lib/opendcc/app/viewport/viewport_color_correction.cpp
 +++ b/src/lib/opendcc/app/viewport/viewport_color_correction.cpp
-@@ -30,7 +30,7 @@
-     uv = inUV;
+@@ -31,5 +31,5 @@
  }
  )";
 -#if PXR_VERSION < 2108
 +#if OCIO_VERSION_HEX < 0x02000000
      const char* base_fragment_src = R"(in vec2 uv;
  uniform sampler2D inColor;
- uniform sampler3D inLUT3d;
 --- a/src/lib/opendcc/app/viewport/viewport_engine_proxy.cpp
 +++ b/src/lib/opendcc/app/viewport/viewport_engine_proxy.cpp
-@@ -4,6 +4,10 @@
- #include "opendcc/app/viewport/viewport_engine_proxy.h"
+@@ -5,4 +5,8 @@
  #include <pxr/imaging/hf/pluginDesc.h>
  #include <pxr/imaging/hd/rendererPluginRegistry.h>
 +#include <pxr/imaging/hd/rendererCreateArgsSchema.h>
@@ -159,31 +192,25 @@
 +#include <cstdlib>
  #include <pxr/base/tf/getenv.h>
  #include <pxr/imaging/hdx/colorCorrectionTask.h>
- #include "viewport_locator_delegate.h"
-@@ -189,7 +193,7 @@
- {
+@@ -190,5 +194,5 @@
      auto renderer_plugin_id = id;
      if (id.IsEmpty())
 -        renderer_plugin_id = HdRendererPluginRegistry::GetInstance().GetDefaultPluginId();
 +        renderer_plugin_id = HdRendererPluginRegistry::GetInstance().GetDefaultPluginId(HdRendererCreateArgsSchema(HdRendererCreateArgsSchema::Builder().SetGpuEnabled(HdRetainedTypedSampledDataSource<bool>::New(true)).Build()));
- 
+
      if (m_main_renderer->get_current_render_id() == id)
-         return false;
 --- a/src/lib/opendcc/app/viewport/viewport_hydra_engine.cpp
 +++ b/src/lib/opendcc/app/viewport/viewport_hydra_engine.cpp
-@@ -17,6 +17,10 @@
- #include <pxr/imaging/hd/renderBuffer.h>
+@@ -18,4 +18,8 @@
  #include <pxr/imaging/hd/rendererPlugin.h>
  #include <pxr/imaging/hd/rendererPluginRegistry.h>
 +#include <pxr/imaging/hd/rendererCreateArgsSchema.h>
 +#include <pxr/imaging/hd/retainedDataSource.h>
 +#include <cstdio>
 +#include <cstdlib>
- 
+
  #include <pxr/imaging/hdx/tokens.h>
- #include <pxr/imaging/hdx/taskController.h>
-@@ -809,12 +813,12 @@
- 
+@@ -810,10 +814,10 @@
      if (id.IsEmpty())
      {
 -        actual_id = HdRendererPluginRegistry::GetInstance().GetDefaultPluginId();
@@ -196,10 +223,8 @@
 +        if (plugin && plugin->IsSupported(HdRendererCreateArgsSchema(HdRendererCreateArgsSchema::Builder().SetGpuEnabled(HdRetainedTypedSampledDataSource<bool>::New(true)).Build())))
          {
              actual_id = id;
-         }
-@@ -1341,6 +1345,16 @@
-     m_engine.SetTaskContextData(HdxPickTokens->pickParams, VtValue(pick_params));
- 
+@@ -1342,4 +1346,14 @@
+
      execute(params.engine_params, m_task_controller->GetPickingTasks());
 +    if (std::getenv("HITCHCOCK_TRACE_PICK"))
 +    {
@@ -211,77 +236,29 @@
 +                         m_renderer_id.GetText(), int(use_hydra2()), int(bool(terminal)), hit.objectId.GetText(), type.GetText());
 +        }
 +    }
- 
+
      // Since HdxPickTask in ResolveAll mode very slow, we prefer to use ResolveUnique mode.
-     // But HdxPickResult::_GetHash doesn't takes into account component hash unless explicitly specified HdxPickTokens->pickPoints,
-@@ -1667,7 +1681,7 @@
- 
+@@ -1668,5 +1682,5 @@
  bool ViewportHydraEngine::is_hd_st() const
  {
 -    return m_renderer_id == HdRendererPluginRegistry::GetInstance().GetDefaultPluginId();
 +    return m_renderer_id == HdRendererPluginRegistry::GetInstance().GetDefaultPluginId(HdRendererCreateArgsSchema(HdRendererCreateArgsSchema::Builder().SetGpuEnabled(HdRetainedTypedSampledDataSource<bool>::New(true)).Build()));
  }
- 
- HdRenderSettingDescriptorList ViewportHydraEngine::get_render_setting_descriptors() const
+
 --- a/src/lib/opendcc/app/viewport/viewport_hydra_engine.h
 +++ b/src/lib/opendcc/app/viewport/viewport_hydra_engine.h
-@@ -30,7 +30,6 @@
- #if PXR_VERSION >= 2108
+@@ -31,5 +31,4 @@
  #include <pxr/imaging/cameraUtil/framing.h>
  #endif
 -#include <pxr/imaging/glf/drawTarget.h>
  #include <pxr/imaging/hd/renderDelegate.h>
  #include "opendcc/app/viewport/viewport_scene_delegate.h"
- #include "opendcc/app/core/rich_selection.h"
 --- a/src/lib/opendcc/app/viewport/wrap_dnd_callback.cpp
 +++ b/src/lib/opendcc/app/viewport/wrap_dnd_callback.cpp
-@@ -17,7 +17,7 @@
- 
+@@ -18,5 +18,5 @@
  using namespace pybind11;
- 
+
 -struct ViewportDndCallbackWrap : ViewportDndCallback
 +struct ViewportDndCallbackWrap : ViewportDndCallback, pybind11::trampoline_self_life_support
  {
      using ViewportDndCallback::ViewportDndCallback;
- 
---- a/src/packages/opendcc.usd_editor.usd_layers/lib/opendcc/usd_editor/usd_layers/python/opendcc.usd_editor.usd_layers.h
-+++ b/src/packages/opendcc.usd_editor.usd_layers/lib/opendcc/usd_editor/usd_layers/python/opendcc.usd_editor.usd_layers.h
-@@ -4,7 +4,12 @@
-  */
- 
- #pragma once
-+#if defined(__clang__) && !defined(QT_NOT_GEN)
-+#pragma clang diagnostic ignored "-Wdeprecated-declarations"
-+#pragma clang diagnostic ignored "-W#pragma-messages"
-+#endif
- 
-+#include <tbb/profiling.h>
- #include <opendcc/base/qt_python.h>
- 
- // Make "signals:", "slots:" visible as access specifiers to the binding parser.
---- a/src/packages/opendcc.usd_editor.usd_layers/lib/opendcc/usd_editor/usd_layers/python/opendcc.usd_editor.usd_layers.xml
-+++ b/src/packages/opendcc.usd_editor.usd_layers/lib/opendcc/usd_editor/usd_layers/python/opendcc.usd_editor.usd_layers.xml
-@@ -5,6 +5,8 @@
-     <load-typesystem name="typesystem_gui.xml" generate="no"/>
-     <load-typesystem name="typesystem_widgets.xml" generate="no"/>
- 
-+    <!-- Use the inherited QAbstractItemModel binding for the virtual mimeData method on PySide2. -->
-+    <rejection class="OpenDCC::UsdLayersModel" function-name="mimeData"/>
-     <rejection class="OpenDCC::UsdLayersModel" function-name="set_stage"/>
-     <rejection class="OpenDCC::UsdLayersModel" function-name="stage"/>
-     <rejection class="OpenDCC::UsdLayersModel" function-name="layer_for_index"/>
---- a/src/packages/opendcc.usd_editor.usd_outliner/lib/opendcc/usd_editor/usd_outliner/python/opendcc.usd_editor.usd_outliner.h
-+++ b/src/packages/opendcc.usd_editor.usd_outliner/lib/opendcc/usd_editor/usd_outliner/python/opendcc.usd_editor.usd_outliner.h
-@@ -3,7 +3,12 @@
-  * SPDX-License-Identifier: Apache-2.0
-  */
- #pragma once
-+#if defined(__clang__) && !defined(QT_NOT_GEN)
-+#pragma clang diagnostic ignored "-Wdeprecated-declarations"
-+#pragma clang diagnostic ignored "-W#pragma-messages"
-+#endif
- 
-+#include <tbb/profiling.h>
- #include "opendcc/base/defines.h"
- #if defined(OPENDCC_OS_WINDOWS)
- #ifndef NOMINMAX

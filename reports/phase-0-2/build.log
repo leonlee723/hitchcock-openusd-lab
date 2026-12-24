@@ -1,0 +1,86 @@
+=== .lab/h/py.log ===
+exit=0
+=== .lab/h/qt2.log ===
+exit=0
+=== .lab/h/icu.log ===
+exit=0
+=== .lab/h/modules.log ===
+exit=0
+=== .lab/h/usd1.log ===
+[4536/4536] Linking CXX executable pxr/bin/usdauthors/usdauthors
+usd-v26.11.1-87ce99094ee84c33 2541 SDK files
+exit=0
+=== .lab/h/usd2.log ===
+[112/112] Linking CXX shared library pxr/usdImaging/usdAppUtils/_usdAppUtils.so
+usd-v26.11.1-87ce99094ee84c33 2554 SDK files
+exit=0
+=== .lab/h/usd3.log ===
+[2144/2144] Linking CXX executable pxr/bin/usdzip/usdzip
+usd-v26.11.1-1893fa694d40133d 2554 SDK files
+exit=0
+=== .lab/h/usd4.log ===
+[76/76] Linking CXX shared library pxr/usdImaging/usdAppUtils/_usdAppUtils.so
+usd-v26.11.1-ec284aa60e6c60ce 2554 SDK files
+exit=0
+=== .lab/h/embree1.log ===
+[279/279] Creating library symlink libembree3.so.3 libembree3.so
+exit=0
+=== .lab/h/oiio1.log ===
+CMake Error at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/cmake/IlmBase/IlmBaseTargets.cmake:133 (message):
+exit=1
+=== .lab/h/oiio2.log ===
+CMake Error at src/cmake/checked_find_package.cmake:161 (message):
+exit=1
+=== .lab/h/oiio4.log ===
+[52/52] Creating library symlink lib/libOpenImageIO.so.2.2 lib/libOpenImageIO.so
+exit=0
+=== .lab/h/oiio5.log ===
+[71/71] Creating library symlink lib/libOpenImageIO.so.2.2 lib/libOpenImageIO.so
+exit=0
+=== .lab/h/ads1.log ===
+[29/29] Creating library symlink x64/lib/libqt6advanceddocking.so
+exit=0
+=== .lab/h/probe1.log ===
+[4/4] Linking CXX executable usd-probe
+exit=0
+=== .lab/h/probe3.log ===
+[4/4] Linking CXX executable native-stress
+exit=0
+=== .lab/h/probe4.log ===
+[4/4] Linking CXX executable native-stress
+exit=0
+=== .lab/h/host1.log ===
+Segmentation fault
+CMake Error at cmake/macros/MakeTargets.cmake:135 (message):
+exit=1
+=== .lab/h/host2.log ===
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/app/ui/wrap_shiboken.cpp:53:36: error: incompatible pointer types assigning to 'PyTypeObject **' (aka '_typeobject **') from 'Shiboken::Module::TypeInitStruct *'
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/app/ui/wrap_shiboken.cpp:58:35: error: incompatible pointer types assigning to 'PyTypeObject **' (aka '_typeobject **') from 'Shiboken::Module::TypeInitStruct *'
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/app/ui/wrap_shiboken.cpp:63:39: error: incompatible pointer types assigning to 'PyTypeObject **' (aka '_typeobject **') from 'Shiboken::Module::TypeInitStruct *'
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/llvm-14/lib/clang/14.0.0/include/emmintrin.h:2228:19: error: use of undeclared identifier '__builtin_ia32_paddsb128'
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/llvm-14/lib/clang/14.0.0/include/emmintrin.h:2250:19: error: use of undeclared identifier '__builtin_ia32_paddsw128'
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/llvm-14/lib/clang/14.0.0/include/emmintrin.h:2271:19: error: use of undeclared identifier '__builtin_ia32_paddusb128'
+exit=1
+=== .lab/h/host3.log ===
+[30/30] Linking CXX shared library src/packages/opendcc.usd_editor.usd_outliner/_usd_outliner.so
+exit=0
+=== .lab/h/host4.log ===
+CMake Error at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/scripts/unified/check-inputs.cmake:5 (message):
+  Unapproved OIIO_OpenImageIO_Util_LIBRARY:
+exit=1
+=== .lab/h/host5.log ===
+[24/24] Linking CXX shared library src/packages/opendcc.usd_editor.usd_outliner/_usd_outliner.so
+exit=0
+=== .lab/h/host6.log ===
+[29/29] Linking CXX shared library src/packages/opendcc.usd_editor.usd_layers/_usd_layers.so
+exit=0
+=== .lab/h/slice3.log ===
+Hitchcock Qt compiled=6.8.3 loaded=6.8.3
+scripts/unified/slice.sh: 第 30 行： 1884960 段错误               bash scripts/opendcc/studio.sh "$task" unified
+exit=139
+=== .lab/h/slice4.log ===
+Hitchcock Qt compiled=6.8.3 loaded=6.8.3
+exit=1
+=== .lab/h/slice5.log ===
+Hitchcock Qt compiled=6.8.3 loaded=6.8.3
+exit=0

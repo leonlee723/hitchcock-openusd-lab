@@ -1,0 +1,303 @@
+tag phase-0.1
+Tagger: leonlee723 <leonlee723@gmail.com>
+Date:   Thu Dec 24 11:09:53 2026 +0800
+
+Hitchcock Phase 0.1: unified OpenUSD v26.11.1 and verified Linux DCC baseline
+
+commit 6ddc3d0f1f83b413f278631f11d4713b21084929
+Author: leonlee723 <leonlee723@gmail.com>
+Date:   Thu Dec 24 11:09:53 2026 +0800
+
+    chore: freeze verified Phase 0.1 unified OpenUSD baseline
+## integration/opendcc-phase0
+ M AGENT_HARNESS.md
+ M ARCHITECTURE.md
+ M COMMUNICATION_PROTOCOL.md
+ M INTEGRATION_GUIDE.md
+ M ROADMAP.md
+?? docs/learning_notes/v03-phase4.md
+?? docs/learning_notes/v03-phase5.md
+?? experiments/agents/check.py
+?? experiments/desk/recheck.py
+?? experiments/desk/review.usda
+?? prompts/
+?? reports/phase-0-2/
+?? reports/v0.3/phase4/
+?? reports/v0.3/phase5/README.md
+?? reports/v0.3/phase5/all-tests.log
+?? reports/v0.3/phase5/chat/
+?? reports/v0.3/phase5/desk.png
+?? reports/v0.3/phase5/first-failure.log
+?? reports/v0.3/phase5/loop/
+?? reports/v0.3/phase5/prop/desk.validation.json
+?? reports/v0.3/phase5/prop/manifest.json
+?? reports/v0.3/phase5/prop/rejected.json
+?? reports/v0.3/phase5/prop/repeat.json
+?? reports/v0.3/phase5/prop/repeat.usda
+?? reports/v0.3/phase5/prop/repeat.validation.json
+?? reports/v0.3/phase5/prop/spec.json
+?? reports/v0.3/phase5/prop/trace.jsonl
+?? reports/v0.3/phase5/prop/wide.json
+?? reports/v0.3/phase5/prop/wide.usda
+?? reports/v0.3/phase5/prop/wide.validation.json
+?? reports/v0.3/phase5/recheck.log
+?? reports/v0.3/phase5/usdchecker.log
+?? reports/v0.3/phase5/wide.png
+6ddc3d0f1f83b413f278631f11d4713b21084929
+9aff9c661837c59f4f7b015a0ab94c0b87f7afeb
+6ddc3d0f1f83b413f278631f11d4713b21084929
+ac471b75b88425e247ad9b2bd209452ba2c4df924bf8a319337aedb5325142b8  .lab/u/sdk/usd-sdk-manifest.json
+e78173442e96883248de63fc886be776737721d6d9882cd3fc383833db4ea0a8  reports/phase-0-1/fixture/cpp-edit.usda
+bcbaaebcf55f5ea108949b066811552a3b221999806939dd9203788d7936fe2e  reports/phase-0-1/fixture/cpp.usda
+f016da75e27f5da865246a6ba2d82fdb41a3b27d9cd3fe8c63390d5295b4e8d7  reports/phase-0-1/fixture/fixture.usda
+ead8a06976810e568638ade070b1e18f824d1ad5a856e2167ecb5f1cbafdb7f7  reports/phase-0-1/fixture/initial.usda
+c81f4e32e0ec9a5e8d827ea0b57524b09115eef30230bf7e79fd6e052bb25ce2  reports/phase-0-1/fixture/studio-edit.usda
+02512d0ed19cf02c22a6176e697279b309dcefb93e42c6fd92476cda41223205  reports/phase-0-1/fixture/work.usda
+.gitignore
+.vscode/settings.json
+PHASE_0_1_REPORT.md
+PHASE_0_REPORT.md
+PHASE_1_BACKLOG.md
+README.md
+RUNTIME_MANAGEMENT.md
+VERSIONS.md
+configs/agents.toml
+configs/models.example.toml
+configs/runtimes.toml
+docs/architecture/ADR/0001-opendcc.md
+docs/architecture/ADR/0002-studio-linux.md
+docs/architecture/ADR/0003-opendcc-platform.md
+docs/architecture/BASELINE_AUDIT.md
+docs/architecture/BUILD_AND_DISTRIBUTION.md
+docs/architecture/OPENDCC_UPSTREAM_INVENTORY.md
+docs/architecture/OPENDCC_USD_26_11_MIGRATION.md
+docs/architecture/RUNTIME_ARCHITECTURE.md
+docs/architecture/UNIFIED_OPENUSD_SDK.md
+docs/learning_notes/opendcc-phase-0-1.md
+docs/learning_notes/opendcc-phase0.md
+docs/sdk/API_CONVENTIONS.md
+docs/sdk/API_REFERENCE.md
+docs/sdk/CAPABILITY_MAP.md
+docs/sdk/CAPABILITY_REGISTRY.yaml
+docs/sdk/OPENUSD_MIGRATION_MATRIX.md
+docs/sdk/SDK_TESTING_GUIDE.md
+docs/sdk/skills/discovery.md
+docs/sdk/skills/work-layer.md
+experiments/agents/replay.py
+experiments/desk/loop_replay.py
+hitchcock
+reports/opendcc-phase0/abi.log
+reports/opendcc-phase0/blender.log
+reports/opendcc-phase0/checks.log
+reports/opendcc-phase0/clipped.log
+reports/opendcc-phase0/configure-final.log
+reports/opendcc-phase0/configure-first.log
+reports/opendcc-phase0/configure-python.log
+reports/opendcc-phase0/configure.log
+reports/opendcc-phase0/doc-cli.log
+reports/opendcc-phase0/first-sdk.log
+reports/opendcc-phase0/host.log
+reports/opendcc-phase0/initial-status.log
+reports/opendcc-phase0/native/ads.log
+reports/opendcc-phase0/native/ads2.log
+reports/opendcc-phase0/native/ads3.log
+reports/opendcc-phase0/native/bridge/after-panel.png
+reports/opendcc-phase0/native/bridge/after-viewport.png
+reports/opendcc-phase0/native/bridge/after.png
+reports/opendcc-phase0/native/bridge/application.log
+reports/opendcc-phase0/native/bridge/before-panel.png
+reports/opendcc-phase0/native/bridge/before-viewport.png
+reports/opendcc-phase0/native/bridge/before.png
+reports/opendcc-phase0/native/bridge/events.jsonl
+reports/opendcc-phase0/native/bridge/libs.log
+reports/opendcc-phase0/native/build-excerpts.log
+reports/opendcc-phase0/native/check.log
+reports/opendcc-phase0/native/gl.log
+reports/opendcc-phase0/native/gui.log
+reports/opendcc-phase0/native/host/application.log
+reports/opendcc-phase0/native/host/before-viewport.png
+reports/opendcc-phase0/native/host/before.png
+reports/opendcc-phase0/native/host/events.jsonl
+reports/opendcc-phase0/native/host/libs.log
+reports/opendcc-phase0/native/inputs.log
+reports/opendcc-phase0/native/qtpy.log
+reports/opendcc-phase0/native/regression-final.log
+reports/opendcc-phase0/native/regression.log
+reports/opendcc-phase0/native/studio-usd-first.log
+reports/opendcc-phase0/native/studio-usd.log
+reports/opendcc-phase0/native/usd.log
+reports/opendcc-phase0/native/verify.log
+reports/opendcc-phase0/platform/bridge/after-panel.png
+reports/opendcc-phase0/platform/bridge/after-viewport.png
+reports/opendcc-phase0/platform/bridge/after.png
+reports/opendcc-phase0/platform/bridge/application.log
+reports/opendcc-phase0/platform/bridge/before-panel.png
+reports/opendcc-phase0/platform/bridge/before-viewport.png
+reports/opendcc-phase0/platform/bridge/before.png
+reports/opendcc-phase0/platform/bridge/events.jsonl
+reports/opendcc-phase0/platform/bridge/libs.log
+reports/opendcc-phase0/platform/build-excerpts.log
+reports/opendcc-phase0/platform/gui.log
+reports/opendcc-phase0/platform/host/application.log
+reports/opendcc-phase0/platform/host/before-viewport.png
+reports/opendcc-phase0/platform/host/before.png
+reports/opendcc-phase0/platform/host/events.jsonl
+reports/opendcc-phase0/platform/host/libs.log
+reports/opendcc-phase0/platform/probe-first.log
+reports/opendcc-phase0/platform/probe.log
+reports/opendcc-phase0/platform/regression-final.log
+reports/opendcc-phase0/platform/regression.log
+reports/opendcc-phase0/platform/replay.log
+reports/opendcc-phase0/platform/source.log
+reports/opendcc-phase0/platform/verify.log
+reports/opendcc-phase0/probes.log
+reports/opendcc-phase0/pytest-final.log
+reports/opendcc-phase0/pytest.log
+reports/opendcc-phase0/regression-final.log
+reports/opendcc-phase0/regression.log
+reports/opendcc-phase0/replay.log
+reports/opendcc-phase0/smoke/after.png
+reports/opendcc-phase0/smoke/after/fixture.usda
+reports/opendcc-phase0/smoke/after/manifest.json
+reports/opendcc-phase0/smoke/after/work.usda
+reports/opendcc-phase0/smoke/before.png
+reports/opendcc-phase0/smoke/before/fixture.usda
+reports/opendcc-phase0/smoke/before/manifest.json
+reports/opendcc-phase0/smoke/before/work.usda
+reports/opendcc-phase0/sources.log
+reports/opendcc-phase0/studio.log
+reports/opendcc-phase0/subtrees.log
+reports/phase-0-1/SHA256SUMS
+reports/phase-0-1/baseline.log
+reports/phase-0-1/build.log
+reports/phase-0-1/deb-after.png
+reports/phase-0-1/deb-smoke.log
+reports/phase-0-1/deb.jsonl
+reports/phase-0-1/deb2.log
+reports/phase-0-1/distribution.log
+reports/phase-0-1/failures.log
+reports/phase-0-1/first/SHA256SUMS
+reports/phase-0-1/first/deb-first.jsonl
+reports/phase-0-1/first/distribution.log
+reports/phase-0-1/first/metadata.txt
+reports/phase-0-1/first/package1.log
+reports/phase-0-1/first/relocate-first.log
+reports/phase-0-1/first/stage-smoke.log
+reports/phase-0-1/first/stage.jsonl
+reports/phase-0-1/first/stage.log
+reports/phase-0-1/fixture/cpp-edit.usda
+reports/phase-0-1/fixture/cpp.usda
+reports/phase-0-1/fixture/fixture.usda
+reports/phase-0-1/fixture/initial.usda
+reports/phase-0-1/fixture/manifest.json
+reports/phase-0-1/fixture/studio-edit.usda
+reports/phase-0-1/fixture/work.usda
+reports/phase-0-1/gui1.log
+reports/phase-0-1/headless2.log
+reports/phase-0-1/metadata.txt
+reports/phase-0-1/package2.log
+reports/phase-0-1/probe1.log
+reports/phase-0-1/replay/after-viewport.png
+reports/phase-0-1/replay/after.png
+reports/phase-0-1/replay/before-viewport.png
+reports/phase-0-1/replay/before.png
+reports/phase-0-1/replay/libs.log
+reports/phase-0-1/replay2.log
+reports/phase-0-1/runtime-pre.json
+reports/phase-0-1/runtime.log
+reports/phase-0-1/slice3.log
+reports/phase-0-1/slice4.log
+reports/phase-0-1/source.log
+reports/phase-0-1/stage-after.png
+reports/phase-0-1/stage-smoke.log
+reports/phase-0-1/stage.jsonl
+reports/phase-0-1/stage2.log
+reports/phase-0-1/studio/adaptive.jsonl
+reports/phase-0-1/studio/after.png
+reports/phase-0-1/studio/before.png
+reports/phase-0-1/studio/display-color.png
+reports/phase-0-1/studio/events.jsonl
+reports/phase-0-1/studio/panel.png
+reports/phase-0-1/studio/selected.png
+reports/phase-0-1/studio/studio-edit.png
+reports/phase-0-1/studio/window.png
+reports/phase-0-1/tag.log
+reports/phase-0-1/tests2.log
+reports/phase-0-1/tgz-after.png
+reports/phase-0-1/tgz-smoke.log
+reports/phase-0-1/tgz.jsonl
+reports/phase-0-1/tgz2.log
+reports/phase-0-1/usd-sdk-manifest.json
+reports/v0.3/phase5/prop/desk.json
+reports/v0.3/phase5/prop/desk.usda
+reports/v0.3/phase5/prop/solution.py
+reports/v0.3/phase5/prop/test_solution.py.txt
+runtimes/native-deps.lock.yaml
+runtimes/runtime_manifest.yaml
+runtimes/studio-jammy.sha256
+runtimes/studio-python.lock
+runtimes/studio-sources.lock
+runtimes/usd-python/pyproject.toml
+runtimes/usd-python/uv.lock
+scripts/opendcc/build-usd.sh
+scripts/opendcc/build.sh
+scripts/opendcc/catalog.py
+scripts/opendcc/gui-test.sh
+scripts/opendcc/gui/dcc_user_setup.py
+scripts/opendcc/native-env.sh
+scripts/opendcc/native-probe.sh
+scripts/opendcc/prepare.sh
+scripts/opendcc/probe.sh
+scripts/opendcc/replay.py
+scripts/opendcc/studio.ocio
+scripts/opendcc/studio.patch
+scripts/opendcc/studio.sh
+scripts/opendcc/upgrade.sh
+scripts/opendcc/verify-native.py
+scripts/unified/audit.py
+scripts/unified/boot.py
+scripts/unified/clang14.cmake
+scripts/unified/env.sh
+scripts/unified/gui/dcc_user_setup.py
+scripts/unified/host.sh
+scripts/unified/launcher
+scripts/unified/manifest.py
+scripts/unified/package.sh
+scripts/unified/package/CMakeLists.txt
+scripts/unified/package/assemble.py
+scripts/unified/package/rpath.cmake
+scripts/unified/probe.sh
+scripts/unified/probe/CMakeLists.txt
+scripts/unified/probe/main.cpp
+scripts/unified/relocate.sh
+scripts/unified/slice.sh
+scripts/unified/studio.patch
+scripts/unified/sync.sh
+scripts/unified/tool.sh
+scripts/unified/usd.sh
+scripts/unified/verify-source.py
+scripts/unified/worker.sh
+src/hitchcock/agents.py
+src/hitchcock/cli.py
+src/hitchcock/coding.py
+src/hitchcock/dcc/smoke.py
+src/hitchcock/desk.py
+src/hitchcock/desk_tools.py
+src/hitchcock/gateway.py
+src/hitchcock/invocation.py
+src/hitchcock/models.py
+src/hitchcock/openhands_worker.py
+src/hitchcock/protocol.py
+src/hitchcock/runtime.py
+src/hitchcock/sdk_identity.py
+src/hitchcock/stdio.py
+src/hitchcock/usd_host.py
+src/hitchcock/usd_service.py
+src/hitchcock/worker.py
+studio/packages/hitchcock/package.toml
+studio/packages/hitchcock/python/hitchcock_panel.py
+tests/test_agents.py
+tests/test_dcc.py
+tests/test_desk.py
+tests/test_unified_sdk.py
+upstream.lock.yaml

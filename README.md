@@ -81,3 +81,7 @@ Phase 5 需要已构建的本机 OpenUSD 环境。以下前两行不调用模型
 ## Phase 0.1 · Linux 统一 SDK
 
 Studio、DCC Worker 与书桌服务使用同一份 OpenUSD v26.11.1。查看[专项报告](PHASE_0_1_REPORT.md)、[构建和测试包](docs/architecture/BUILD_AND_DISTRIBUTION.md)及[OpenDCC 迁移](docs/architecture/OPENDCC_USD_26_11_MIGRATION.md)。已有构建可运行 `bash scripts/unified/slice.sh headless`，在图形会话中去掉 headless 运行完整交互。
+
+## Phase 0.2 · Linux 原生运行时
+
+活动前缀为 `.lab/h`，使用 Qt 6.8.3、CPython 3.12.16 和 oneTBB 2021.12。见[构建顺序](docs/architecture/BUILD_AND_DISTRIBUTION.md)、[依赖与回退](docs/architecture/NATIVE_RUNTIME_MODERNIZATION.md)及[验收报告](reports/PHASE_0_2_REPORT.md)。已有安装可用 `./hitchcock runtime sdk` 查询配置，运行 `bash scripts/opendcc/probe.sh` 核验真实进程。

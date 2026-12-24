@@ -1,0 +1,3 @@
+qt.shiboken: (opendcc_lib) CLANG v0.64, builtins includes directory: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/parser/usr/lib/llvm-18/lib/clang/18/include
+Done, (opendcc_lib) 18s
+exit=0

@@ -1,0 +1,234 @@
+## integration/opendcc-phase0
+ M .vscode/settings.json
+ M AGENT_HARNESS.md
+ M ARCHITECTURE.md
+ M COMMUNICATION_PROTOCOL.md
+ M INTEGRATION_GUIDE.md
+ M README.md
+ M ROADMAP.md
+ M VERSIONS.md
+ M docs/architecture/BUILD_AND_DISTRIBUTION.md
+ M docs/architecture/OPENDCC_USD_26_11_MIGRATION.md
+ M docs/architecture/UNIFIED_OPENUSD_SDK.md
+ M runtimes/native-deps.lock.yaml
+ M runtimes/runtime_manifest.yaml
+ M runtimes/usd-python/pyproject.toml
+ M runtimes/usd-python/uv.lock
+ M scripts/opendcc/gui/dcc_user_setup.py
+ M scripts/opendcc/prepare.sh
+ M scripts/opendcc/studio.sh
+ M scripts/opendcc/verify-native.py
+ M scripts/unified/audit.py
+ M scripts/unified/env.sh
+ M scripts/unified/gui/dcc_user_setup.py
+ M scripts/unified/host.sh
+ M scripts/unified/manifest.py
+ M scripts/unified/package.sh
+ M scripts/unified/package/CMakeLists.txt
+ M scripts/unified/package/assemble.py
+ M scripts/unified/probe.sh
+ M scripts/unified/probe/CMakeLists.txt
+ M scripts/unified/probe/main.cpp
+ M scripts/unified/relocate.sh
+ M scripts/unified/slice.sh
+ M scripts/unified/studio.patch
+ M scripts/unified/sync.sh
+ M scripts/unified/tool.sh
+ M scripts/unified/usd.sh
+ M scripts/unified/worker.sh
+ M src/hitchcock/sdk_identity.py
+ M studio/packages/hitchcock/python/hitchcock_panel.py
+ M tests/test_dcc.py
+ M tests/test_desk.py
+ M tests/test_unified_sdk.py
+ M upstream.lock.yaml
+?? docs/architecture/ADR/0004-native-abi.md
+?? docs/architecture/NATIVE_RUNTIME_MODERNIZATION.md
+?? docs/learning_notes/phase-0-2-native.md
+?? docs/learning_notes/v03-phase4.md
+?? docs/learning_notes/v03-phase5.md
+?? experiments/agents/check.py
+?? experiments/desk/recheck.py
+?? experiments/desk/review.usda
+?? prompts/OPENUSD_PHASE_0_1_PROMPT.md
+?? prompts/OPENUSD_PHASE_0_2_PROMPT.md
+?? prompts/OPENUSD_PHASE_0_3_PROMPT.md
+?? prompts/OPENUSD_PHASE_0_PROMPT.md
+?? reports/PHASE_0_2_REPORT.md
+?? reports/phase-0-2/after.png
+?? reports/phase-0-2/agent2.log
+?? reports/phase-0-2/arg.log
+?? reports/phase-0-2/assemble1.log
+?? reports/phase-0-2/assemble2.log
+?? reports/phase-0-2/audit1.log
+?? reports/phase-0-2/baseline.log
+?? reports/phase-0-2/before.png
+?? reports/phase-0-2/benchmark/16.sha256
+?? reports/phase-0-2/benchmark/40.sha256
+?? reports/phase-0-2/benchmark/geometry.log
+?? reports/phase-0-2/benchmark/new-16.log
+?? reports/phase-0-2/benchmark/new-40.log
+?? reports/phase-0-2/benchmark/new.log
+?? reports/phase-0-2/benchmark/old-16.log
+?? reports/phase-0-2/benchmark/old-40.log
+?? reports/phase-0-2/benchmark/old.log
+?? reports/phase-0-2/bindcheck.log
+?? reports/phase-0-2/build.log
+?? reports/phase-0-2/compare1.log
+?? reports/phase-0-2/comparison.json
+?? reports/phase-0-2/compiler.json
+?? reports/phase-0-2/deb-smoke.log
+?? reports/phase-0-2/deb-stress.log
+?? reports/phase-0-2/deb.jsonl
+?? reports/phase-0-2/delta.json
+?? reports/phase-0-2/display-color.png
+?? reports/phase-0-2/drag-failed.jsonl
+?? reports/phase-0-2/elf-edges.json
+?? reports/phase-0-2/freeze.log
+?? reports/phase-0-2/gdb.log
+?? reports/phase-0-2/gdbhost2.log
+?? reports/phase-0-2/gui2.log
+?? reports/phase-0-2/hardware.log
+?? reports/phase-0-2/headers.log
+?? reports/phase-0-2/heap.log
+?? reports/phase-0-2/heap.py
+?? reports/phase-0-2/heap.sh
+?? reports/phase-0-2/heaps.log
+?? reports/phase-0-2/iddiagnose.log
+?? reports/phase-0-2/inputs.log
+?? reports/phase-0-2/keywords-static.log
+?? reports/phase-0-2/keywords4.log
+?? reports/phase-0-2/lifecycle2.log
+?? reports/phase-0-2/mem-DISK.log
+?? reports/phase-0-2/mem-NORMAL.log
+?? reports/phase-0-2/mem-SKIP_RAY.log
+?? reports/phase-0-2/mem.sh
+?? reports/phase-0-2/old-edges.json
+?? reports/phase-0-2/old-elf.log
+?? reports/phase-0-2/old-tbb.log
+?? reports/phase-0-2/old.jsonl
+?? reports/phase-0-2/old.log
+?? reports/phase-0-2/package1.log
+?? reports/phase-0-2/packages.jpg
+?? reports/phase-0-2/panel.png
+?? reports/phase-0-2/pytest1.log
+?? reports/phase-0-2/pytest2.log
+?? reports/phase-0-2/pytest3.log
+?? reports/phase-0-2/qt-hashes.log
+?? reports/phase-0-2/ray.log
+?? reports/phase-0-2/relocate1.log
+?? reports/phase-0-2/replay.jpg
+?? reports/phase-0-2/replay2.log
+?? reports/phase-0-2/selected.png
+?? reports/phase-0-2/sequence.jpg
+?? reports/phase-0-2/slice6.log
+?? reports/phase-0-2/slice7.log
+?? reports/phase-0-2/stage-smoke.log
+?? reports/phase-0-2/stage-stress.log
+?? reports/phase-0-2/stage.jsonl
+?? reports/phase-0-2/stress3.log
+?? reports/phase-0-2/stress4.log
+?? reports/phase-0-2/stress5.log
+?? reports/phase-0-2/studio-edit.png
+?? reports/phase-0-2/studio.jsonl
+?? reports/phase-0-2/tgz-smoke.log
+?? reports/phase-0-2/tgz-stress.log
+?? reports/phase-0-2/tgz.jsonl
+?? reports/phase-0-2/viewport.jpg
+?? reports/phase-0-2/window.png
+?? reports/phase-0-2/worker3.log
+?? reports/v0.3/phase4/README.md
+?? reports/v0.3/phase4/auth.log
+?? reports/v0.3/phase4/bytecode.log
+?? reports/v0.3/phase4/events.log
+?? reports/v0.3/phase4/independent.log
+?? reports/v0.3/phase4/live-cli.log
+?? reports/v0.3/phase4/live-strands.log
+?? reports/v0.3/phase4/p405-1797789251/solution.py
+?? reports/v0.3/phase4/p405-1797789251/test_solution.py.txt
+?? reports/v0.3/phase4/regression.log
+?? reports/v0.3/phase4/routes.log
+?? reports/v0.3/phase4/strands-68f1b54338f54e918ea2a639c2b2aa58/solution.py
+?? reports/v0.3/phase4/strands-68f1b54338f54e918ea2a639c2b2aa58/test_solution.py.txt
+?? reports/v0.3/phase5/README.md
+?? reports/v0.3/phase5/all-tests.log
+?? reports/v0.3/phase5/chat/comparison.json
+?? reports/v0.3/phase5/chat/desk.json
+?? reports/v0.3/phase5/chat/desk.usda
+?? reports/v0.3/phase5/chat/desk.validation.json
+?? reports/v0.3/phase5/chat/director.json
+?? reports/v0.3/phase5/chat/manifest.json
+?? reports/v0.3/phase5/chat/repeat.json
+?? reports/v0.3/phase5/chat/repeat.usda
+?? reports/v0.3/phase5/chat/repeat.validation.json
+?? reports/v0.3/phase5/chat/solution.py
+?? reports/v0.3/phase5/chat/spec.json
+?? reports/v0.3/phase5/chat/test_solution.py.txt
+?? reports/v0.3/phase5/chat/trace.jsonl
+?? reports/v0.3/phase5/chat/wide.json
+?? reports/v0.3/phase5/chat/wide.usda
+?? reports/v0.3/phase5/chat/wide.validation.json
+?? reports/v0.3/phase5/desk.png
+?? reports/v0.3/phase5/first-failure.log
+?? reports/v0.3/phase5/loop/README.md
+?? reports/v0.3/phase5/loop/comparison.json
+?? reports/v0.3/phase5/loop/desk.json
+?? reports/v0.3/phase5/loop/desk.png
+?? reports/v0.3/phase5/loop/desk.usda
+?? reports/v0.3/phase5/loop/desk.validation.json
+?? reports/v0.3/phase5/loop/director.json
+?? reports/v0.3/phase5/loop/loop-rebuild.log
+?? reports/v0.3/phase5/loop/loop-tests.log
+?? reports/v0.3/phase5/loop/manifest.json
+?? reports/v0.3/phase5/loop/repeat.json
+?? reports/v0.3/phase5/loop/repeat.usda
+?? reports/v0.3/phase5/loop/repeat.validation.json
+?? reports/v0.3/phase5/loop/replay.log
+?? reports/v0.3/phase5/loop/solution.py
+?? reports/v0.3/phase5/loop/spec.json
+?? reports/v0.3/phase5/loop/test_solution.py.txt
+?? reports/v0.3/phase5/loop/trace.jsonl
+?? reports/v0.3/phase5/loop/usdchecker.log
+?? reports/v0.3/phase5/loop/wide.json
+?? reports/v0.3/phase5/loop/wide.usda
+?? reports/v0.3/phase5/loop/wide.validation.json
+?? reports/v0.3/phase5/prop/desk.validation.json
+?? reports/v0.3/phase5/prop/manifest.json
+?? reports/v0.3/phase5/prop/rejected.json
+?? reports/v0.3/phase5/prop/repeat.json
+?? reports/v0.3/phase5/prop/repeat.usda
+?? reports/v0.3/phase5/prop/repeat.validation.json
+?? reports/v0.3/phase5/prop/spec.json
+?? reports/v0.3/phase5/prop/trace.jsonl
+?? reports/v0.3/phase5/prop/wide.json
+?? reports/v0.3/phase5/prop/wide.usda
+?? reports/v0.3/phase5/prop/wide.validation.json
+?? reports/v0.3/phase5/recheck.log
+?? reports/v0.3/phase5/usdchecker.log
+?? reports/v0.3/phase5/wide.png
+?? runtimes/qt6.sha256
+?? runtimes/studio-qt6.in
+?? runtimes/studio-qt6.lock
+?? scripts/unified/ads.sh
+?? scripts/unified/bench.sh
+?? scripts/unified/bench/dcc_user_setup.py
+?? scripts/unified/bench/stage.py
+?? scripts/unified/bindings.cmake
+?? scripts/unified/check-inputs.cmake
+?? scripts/unified/compare.py
+?? scripts/unified/compare.sh
+?? scripts/unified/embree.sh
+?? scripts/unified/keywords.sh
+?? scripts/unified/lifecycle.py
+?? scripts/unified/native_audit.py
+?? scripts/unified/oiio.sh
+?? scripts/unified/prepare.sh
+?? scripts/unified/probe/keywords.cpp
+?? scripts/unified/probe/stress.cpp
+?? scripts/unified/python-main.c
+?? scripts/unified/runtime_modules.py
+?? scripts/unified/sdf-identity.cmake
+?? scripts/unified/stress.sh
+?? scripts/unified/viewport.sh
+?? studio/packages/hitchcock/python/studio_identity.py
+?? tests/test_native_modern.py

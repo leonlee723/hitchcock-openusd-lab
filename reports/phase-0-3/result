@@ -1,0 +1,4 @@
+verify 0 .venv/bin/python scripts/opendcc/verify-native.py
+edges 0 .venv/bin/python scripts/unified/native_audit.py .lab/h/release.2EvId81w/stage
+slice 0 bash scripts/unified/slice.sh headless
+tests 0 bash environments/core.sh python -B -m pytest -q -p no:cacheprovider

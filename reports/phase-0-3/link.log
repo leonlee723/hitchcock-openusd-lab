@@ -1,0 +1,4 @@
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/runtimes/python/bin/python3.12: error while loading shared libraries: libpython3.12.so.1.0: cannot open shared object file: No such file or directory
+exit=127
+18628
+exit=0

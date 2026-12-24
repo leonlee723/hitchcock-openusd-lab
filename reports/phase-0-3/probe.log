@@ -1,0 +1,9 @@
+(0, 26, 11) True False (1, 1, 1) ['anon:0x5aad3ec63120:.usda', 'anon:0x5aad3eba0d10:tmp.usda'] #usda 1.0
+
+over "World"
+{
+    double3 xformOp:translate = (1, 1, 1)
+}
+
+
+ErrorException (1, 1, 1)

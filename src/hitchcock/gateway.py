@@ -31,6 +31,9 @@ def catalog(action: str, params: dict) -> dict:
 
 
 def validate(request: dict) -> None:
+    if request.get("version") == "2":
+        from .dcc.contract import validate_managed
+        return validate_managed(request)
     key = request.get("capability_id")
     require(isinstance(key, str) and key in TOOLS, "UNKNOWN_TOOL")
     fields = {"capability_id", "request_id", "version", "workspace", "parameters"}
@@ -66,13 +69,14 @@ def check_translation(xyz: list) -> None:
 def worker(root: Path, request: dict) -> dict:
     frame = encode(dict(id=request["request_id"], method="invoke", params=request))
     require(not root.is_symlink(), "BAD_PATH")
-    if request["capability_id"] == "scene.create_fixture":
+    if request["capability_id"] in ("scene.create_fixture", "author.create"):
         root.mkdir(parents=True, exist_ok=True)
     elif request["capability_id"] == "runtime.check":
         root = ROOT
     else:
         require(root.is_dir(), "BAD_PATH")
-    proc = subprocess.run(["/bin/bash", runtime("dcc-worker")["launcher"], "smoke"], cwd=root, input=frame,
+    proc = subprocess.run(["/bin/bash", runtime("dcc-worker")["launcher"],
+                           "author" if request["version"] == "2" else "smoke"], cwd=root, input=frame,
                           env={"PATH": "/usr/bin:/bin", "LANG": "C.UTF-8", "HOME": str(root)},
                           stdout=subprocess.PIPE, timeout=15)
     require(proc.returncode == 0 and len(proc.stdout) <= LIMIT, "WORKER_ERROR")
@@ -80,7 +84,7 @@ def worker(root: Path, request: dict) -> dict:
     require(reply["id"] == request["request_id"] and reply["jsonrpc"] == "2.0")
     if "error" in reply:
         error = reply["error"]
-        raise Failure(error["data"]["code"], error["message"])
+        raise Failure(error["data"]["code"], error["message"], **error["data"].get("details", {}))
     return reply["result"]
 
 
@@ -95,6 +99,8 @@ def dispatch(raw: bytes, root: Path) -> dict:
         for k in ("request_id", "capability_id", "workspace"):
             if identifier(request.get(k)):
                 result[k] = request[k]
+        if request.get("version") == "2":
+            result["version"] = "2"
         validate(request)
         key = request["capability_id"]
         if key.startswith("capability."):
@@ -104,6 +110,8 @@ def dispatch(raw: bytes, root: Path) -> dict:
         result.update(ok=True, status="completed")
     except Failure as exc:
         result["error"] = exc.code
+        if exc.details:
+            result["details"] = exc.details
     except (ValueError, RecursionError):
         result["error"] = "INVALID_INPUT"
     except subprocess.TimeoutExpired:

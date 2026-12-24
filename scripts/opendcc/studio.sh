@@ -29,9 +29,17 @@ fi
 task=${1:-}
 mode=${2:-interactive}
 [[ $task =~ ^[A-Za-z0-9][A-Za-z0-9_.-]{0,79}$ && $task != publish ]] || exit 2
-[[ $mode == interactive || $mode == host || $mode == bridge || $mode == unified ]] || exit 2
+[[ $mode == interactive || $mode == host || $mode == bridge || $mode == unified || $mode == author ]] || exit 2
 # The CLI validates the two layers, workspace, links and composition before GUI access.
+scene=work.usda
+if [[ $mode == author ]]; then
+    check=$(printf '{"request_id":"preflight","workspace":"%s","version":"2","capability_id":"author.read","parameters":{}}' "$task" | ./hitchcock dcc)
+    echo "$check"
+    [[ $check =~ \"root\"[[:space:]]*:[[:space:]]*\"(rev-[0-9a-f]{32}\.usda)\" ]] || exit 2
+    scene=${BASH_REMATCH[1]}
+else
 printf '{"request_id":"preflight","workspace":"%s","version":"1","capability_id":"scene.inspect","parameters":{}}' "$task" | ./hitchcock dcc
+fi
 run=$(mktemp -d "$data/studio.XXXXXXXX")
 echo "Studio run $run"
 mkdir "$run/home" "$run/app" "$run/app/bin" "$run/app/packages"
@@ -50,7 +58,7 @@ python="$root/src:$sdk/lib/python3.12/site-packages:$install/lib/python3.12/site
 args=()
 if [[ $mode != interactive ]]; then
     hook=opendcc
-    [[ $mode != unified ]] || hook=unified
+    [[ $mode != unified && $mode != author ]] || hook=unified
     python="$root/scripts/$hook/gui:$python"
     args=(timeout -k 5s 75s)
 fi
@@ -64,4 +72,4 @@ exec env -i HOME="$run/home" PATH=/usr/bin:/bin LANG=C.UTF-8 \
  OCIO="$root/scripts/opendcc/studio.ocio" PXR_PLUGINPATH_NAME="$sdk/lib/usd:$sdk/plugin/usd" \
  LD_LIBRARY_PATH="$sdk/lib:$install/lib:$install/plugin/opendcc:$install/plugin/usd:$modules/PySide6:$modules/shiboken6:$modules/numpy.libs:$libs" \
  HITCHCOCK_DATA="$data" HITCHCOCK_TRACE_PICK=1 HITCHCOCK_EVIDENCE="$run" HITCHCOCK_MODE="$mode" HITCHCOCK_ROOT="$root" HITCHCOCK_SMOKE="$task" \
- "${args[@]}" "$run/app/bin/dcc_base.bin" "$data/dcc/$task/work.usda"
+ "${args[@]}" "$run/app/bin/dcc_base.bin" "$data/dcc/$task/$scene"

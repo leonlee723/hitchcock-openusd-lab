@@ -82,6 +82,7 @@ for rel in runtime_files(M):
     copy(M/rel, "packages/"+str(rel), "studio-qt6")
 for rel in ("src/hitchcock/dcc", "src/hitchcock/sdk_identity.py", "src/hitchcock/gateway.py",
             "src/hitchcock/protocol.py", "src/hitchcock/usd_host.py", "scripts/unified/boot.py",
+            "scripts/unified/authoring-slice.sh", "scripts/unified/authoring.py",
             "scripts/unified/stress.sh", "scripts/unified/worker.sh", "scripts/unified/slice.sh", "scripts/unified/gui",
             "scripts/opendcc/gui", "scripts/opendcc/studio.sh", "scripts/opendcc/studio.ocio",
             "studio/packages/hitchcock", "runtimes/native-deps.lock.yaml", "runtimes/runtime_manifest.yaml", "upstream.lock.yaml",
@@ -174,7 +175,8 @@ for key in rewritten:
 files = {k:dict(origin=v,sha256=digest(stage/k)) for k,v in sorted(sources.items())}
 data = dict(build_id=BUILD_ID,platform="Ubuntu 22.04 amd64",commercial_release=False,
             before_rpath_change=rewritten,
-            entrypoints=["hitchcock probe","hitchcock dcc","hitchcock studio TASK","hitchcock cpp DIR"],
+            entrypoints=["hitchcock probe","hitchcock dcc","hitchcock studio TASK","hitchcock cpp DIR",
+                         "bash scripts/unified/authoring-slice.sh headless|gui"],
             deb_depends=", ".join(deps), system=paths,files=files)
 (stage/"manifest.json").write_text(json.dumps(data,indent=2)+"\n")
 print(BUILD_ID,len(files),"files",len(paths),"system libraries",deps)

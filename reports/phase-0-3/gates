@@ -1,0 +1,19 @@
+native 0 .venv/bin/python scripts/unified/native_audit.py
+verify2 0 .venv/bin/python scripts/opendcc/verify-native.py
+original 0 bash scripts/unified/slice.sh
+recheck 0 bash scripts/unified/slice.sh headless
+gui 0 bash scripts/unified/authoring-slice.sh gui
+package 0 bash scripts/unified/package.sh
+headless 0 bash scripts/unified/authoring-slice.sh headless
+pytest 0 bash environments/core.sh python -B -m pytest -q -p no:cacheprovider
+old-package 0 bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.2EvId81w/stage/scripts/unified/slice.sh headless
+replay 0 .venv/bin/python scripts/opendcc/replay.py .lab/u30.MuCsTWC1/replay
+tgz 0 bash /tmp/hitchcock-u41.PMWqk8Gl/hitchcock-0.3.0-linux-amd64/opt/hitchcock-test/scripts/unified/authoring-slice.sh gui
+rev-5a15d0e54d0540a58dc710a742f35c5d.usda 0 bash scripts/unified/tool.sh usdchecker .lab/dcc/author.2okgbZBY/rev-5a15d0e54d0540a58dc710a742f35c5d.usda
+rev-611695354a52438793fc1e9ed6c23b5d.usda 0 bash scripts/unified/tool.sh usdchecker .lab/dcc/author.2okgbZBY/rev-611695354a52438793fc1e9ed6c23b5d.usda
+rev-64c70f3cc3e94b63b2f8605816c6cb06.usda 0 bash scripts/unified/tool.sh usdchecker .lab/dcc/author.2okgbZBY/rev-64c70f3cc3e94b63b2f8605816c6cb06.usda
+rev-a84bd12705254877baca31dd6b4faab1.usda 0 bash scripts/unified/tool.sh usdchecker .lab/dcc/author.2okgbZBY/rev-a84bd12705254877baca31dd6b4faab1.usda
+relocate 0 bash scripts/unified/relocate.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6
+audit 0 .venv/bin/python scripts/unified/audit.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6
+deb 0 bash /tmp/hitchcock-u41.o3JPSJOY/opt/hitchcock-test/scripts/unified/authoring-slice.sh headless
+negatives 0 bash environments/core.sh python -B -m pytest -vv -p no:cacheprovider tests/test_authoring.py

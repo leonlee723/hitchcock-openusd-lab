@@ -1,0 +1,13 @@
+#usda 1.0
+
+over "World"
+{
+    over "Props"
+    {
+        over "Tile"
+        {
+            double3 xformOp:translate = (0.19014465112752438, 0, 0)
+        }
+    }
+}
+

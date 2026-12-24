@@ -38,6 +38,8 @@ class Panel(QtWidgets.QWidget):
                              ("Open / Reload", "reload"), ("Cancel", "cancel")]:
             button = QtWidgets.QPushButton(name)
             button.clicked.connect(lambda checked=False, key=action: self.send(key))
+            if os.environ.get("HITCHCOCK_MODE") == "author":
+                button.setEnabled(False)
             layout.addWidget(button)
 
     def send(self, action, *, marker=None, revision=None):
@@ -54,6 +56,10 @@ class Panel(QtWidgets.QWidget):
         if action == "scene.apply_operations":
             request.update(parameters=dict(prim="/World/Props/Marker", translation=marker),
                            expected_revision=revision)
+        self.submit(request)
+
+    def submit(self, request):
+        self.rid = request["request_id"]
         self.proc.start(str(self.root / "hitchcock"), ["dcc"])
         self.proc.write(json.dumps(request).encode())
         self.proc.closeWriteChannel()
@@ -63,6 +69,13 @@ class Panel(QtWidgets.QWidget):
         self.timer.stop()
         try:
             response = json.loads(bytes(self.proc.readAllStandardOutput()))
+            if os.environ.get("HITCHCOCK_MODE") == "author":
+                if response["request_id"] != self.rid:
+                    raise RuntimeError("Request mismatch")
+                self.label.setText(str(response.get("details") or response["error"] or
+                                       (response["capability_id"], response["output"]["current"])))
+                self.completed.emit(response)
+                return
             if response["request_id"] != self.rid or not response["ok"]:
                 self.label.setText(str(response["error"]))
                 return

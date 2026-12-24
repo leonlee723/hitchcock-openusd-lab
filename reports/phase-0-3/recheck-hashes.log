@@ -1,0 +1,9 @@
+.lab/h/sdk/usd-sdk-manifest.json: 成功
+.lab/h/release.2EvId81w/stage/manifest.json: 成功
+.lab/h/release.2EvId81w/packages/hitchcock-0.2.0-linux-amd64.deb: 成功
+.lab/h/release.2EvId81w/packages/hitchcock-0.2.0-linux-amd64.tar.gz: 成功
+runtimes/native-deps.lock.yaml: 成功
+runtimes/runtime_manifest.yaml: 成功
+runtimes/studio-qt6.lock: 成功
+runtimes/usd-python/uv.lock: 成功
+upstream.lock.yaml: 成功

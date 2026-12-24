@@ -176,7 +176,7 @@ class Slice:
         self.later(self.drag, 500)
 
     def drag(self):
-        layer = self.stage().GetRootLayer()
+        layer = self.stage().GetEditTarget().GetLayer()
         stack = self.app.get_undo_stack()
         stack.clear()
         before = layer.ExportToString()
@@ -196,6 +196,9 @@ class Slice:
         stack.redo()
         assert layer.ExportToString() == after
         assert self.pos(self.marker) == [1.5, 0, 0] and self.digest() == self.base
+        self.after_drag(layer)
+
+    def after_drag(self, layer):
         assert layer.Save()
         shutil.copyfile(self.work / "work.usda", self.work / "studio-edit.usda")
         self.event("undo-redo-save", translation=self.edited)
@@ -219,4 +222,8 @@ class Slice:
         self.qt.exit(0)
 
 
-unified_test = Slice()
+if os.environ["HITCHCOCK_MODE"] == "author":
+    from managed import managed_slice
+    unified_test = managed_slice(Slice)
+else:
+    unified_test = Slice()

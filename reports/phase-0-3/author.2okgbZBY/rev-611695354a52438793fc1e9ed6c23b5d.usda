@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    framesPerSecond = 24
+    metersPerUnit = 1
+    subLayers = [
+        @base.usda@
+    ]
+    timeCodesPerSecond = 24
+    upAxis = "Y"
+)
+

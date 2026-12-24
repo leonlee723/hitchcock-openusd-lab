@@ -1,5 +1,7 @@
 # Hitchcock v0.3 系统架构
 
+> OpenUSD 专项 0.3 使用[托管项目和独立工作层](docs/architecture/UNIFIED_USD_CORE.md)。OpenDCC 与独立 Worker 各自持有 Stage，经版本化 Gateway 合同发布，使用 Storm 验证，不依赖真实 Agent。下文沿用此前 v0.3 编号。
+
 ## 1. 从原方案到本期实现
 
 | 原有基础或评审提案 | v0.3 决策 | 验证位置 |

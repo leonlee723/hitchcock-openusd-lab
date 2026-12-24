@@ -1,0 +1,100 @@
+[
+  {
+    "directory": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-usd",
+    "commands_sha256": "69394b2e7fe7919a705e75b4616f6d66a9e8264fd4687165c511be07016e6be0",
+    "counts": {
+      "-O2": 2032,
+      "-O3": 89
+    },
+    "compiled": {
+      "-O2": 2032,
+      "-O3": 89
+    },
+    "example": {
+      "directory": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-usd",
+      "command": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 -DBOOST_NO_CXX98_FUNCTION_BASE -DGLX_GLXEXT_PROTOTYPES -DGL_GLEXT_PROTOTYPES -DMFB_ALT_PACKAGE_NAME=usd -DMFB_PACKAGE_MODULE=Usd -DMFB_PACKAGE_NAME=usd -DPXR_BOOST_PYTHON_NO_PY_SIGNATURES -DPXR_BUILD_LOCATION=usd -DPXR_GL_SUPPORT_ENABLED -DPXR_PLUGIN_BUILD_LOCATION=../plugin/usd -DPXR_X11_SUPPORT_ENABLED -DUSD_EXPORTS=1 -Dusd_EXPORTS -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-usd/pxr/usd/usd -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usd/usd -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-usd/include -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/include/python3.12 -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/include  -Wall -Wformat-security -Wmismatched-tags -pthread -Wno-deprecated -Wno-deprecated-declarations -Wno-unused-local-typedefs -Wno-unused-command-line-argument  -O2 -fno-strict-aliasing -DNDEBUG -std=c++17 -fPIC -o pxr/usd/usd/CMakeFiles/usd.dir/stage.cpp.o -c /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usd/usd/stage.cpp",
+      "file": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usd/usd/stage.cpp",
+      "output": "pxr/usd/usd/CMakeFiles/usd.dir/stage.cpp.o"
+    }
+  },
+  {
+    "directory": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-ads",
+    "commands_sha256": "a21e374792b320dc4fb18afd6c1e2e1429753dc254df5bb314f870d8eaec2c00",
+    "counts": {
+      "-O3": 25
+    },
+    "compiled": {
+      "-O3": 25
+    },
+    "example": {
+      "directory": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-ads",
+      "command": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 -DADS_SHARED_EXPORT -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -Dqt6advanceddocking_EXPORTS -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-ads/src -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/ads/src -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-ads/src/qt6advanceddocking_autogen/include -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include/QtGui/6.8.3 -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include/QtGui/6.8.3/QtGui -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include/QtCore/6.8.3 -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include/QtCore/6.8.3/QtCore -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include/QtDBus/6.8.3 -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include/QtDBus/6.8.3/QtDBus -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include/QtCore -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/mkspecs/linux-g++ -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include/QtGui -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include/QtWidgets -O3 -DNDEBUG -std=c++17 -fPIC -fPIC -o src/CMakeFiles/qt6advanceddocking.dir/qt6advanceddocking_autogen/mocs_compilation.cpp.o -c /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-ads/src/qt6advanceddocking_autogen/mocs_compilation.cpp",
+      "file": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-ads/src/qt6advanceddocking_autogen/mocs_compilation.cpp",
+      "output": "src/CMakeFiles/qt6advanceddocking.dir/qt6advanceddocking_autogen/mocs_compilation.cpp.o"
+    }
+  },
+  {
+    "directory": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-embree",
+    "commands_sha256": "696b30776399d10bc7f433ca5ff4574f4fb3dd9c3c282364648debd831381ea4",
+    "counts": {
+      "-O3": 169
+    },
+    "compiled": {
+      "-O3": 169
+    },
+    "example": {
+      "directory": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-embree",
+      "command": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 -DEMBREE_TARGET_AVX -DEMBREE_TARGET_AVX2 -DEMBREE_TARGET_SSE2 -DEMBREE_TARGET_SSE42 -DTASKING_TBB  -Wall -Wformat -Wformat-security -fsigned-char -fPIE -fPIC -std=c++11 -fvisibility=hidden -fvisibility-inlines-hidden -fno-strict-aliasing -fno-tree-vectorize -D_FORTIFY_SOURCE=2  -DNDEBUG -O3  -msse -msse2 -mno-sse4.2 -o common/sys/CMakeFiles/sys.dir/sysinfo.cpp.o -c /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/embree/common/sys/sysinfo.cpp",
+      "file": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/embree/common/sys/sysinfo.cpp",
+      "output": "common/sys/CMakeFiles/sys.dir/sysinfo.cpp.o"
+    }
+  },
+  {
+    "directory": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-oiio",
+    "commands_sha256": "830d244cc964d77987e348692fe0d34067b9226bda7a05593ff266f6f1fb8558",
+    "counts": {
+      "-O3": 138
+    },
+    "compiled": {
+      "-O3": 67
+    },
+    "example": {
+      "directory": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-oiio",
+      "command": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 -DOpenImageIO_EXPORTS -DOpenImageIO_Util_EXPORTS -DUSE_FREETYPE=1 -DUSE_JPEG_TURBO=1 -DUSE_STD_REGEX -D__STDC_CONSTANT_MACROS -D__STDC_LIMIT_MACROS -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-oiio/include/OpenImageIO -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-oiio/include -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-oiio/src/include -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/oiio/src/include -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include/OpenImageIO/detail -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/image/include -O3 -DNDEBUG -std=c++17 -fPIC -Wall -Wno-unused-function -Wno-overloaded-virtual -Wno-unneeded-internal-declaration -Wno-unused-private-field -Wno-tautological-compare -Qunused-arguments -Wunknown-warning-option -Wno-unused-local-typedefs -Wno-expansion-to-defined -fno-math-errno -o src/libutil/CMakeFiles/OpenImageIO_Util.dir/argparse.cpp.o -c /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/oiio/src/libutil/argparse.cpp",
+      "file": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/oiio/src/libutil/argparse.cpp",
+      "output": "src/libutil/CMakeFiles/OpenImageIO_Util.dir/argparse.cpp.o"
+    }
+  },
+  {
+    "directory": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-probe",
+    "commands_sha256": "15862999c8285ad34dd15bfd400c6bb832b8f4f65a9e5199c89756e9aa1973ed",
+    "counts": {
+      "-O2": 2
+    },
+    "compiled": {
+      "-O2": 2
+    },
+    "example": {
+      "directory": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-probe",
+      "command": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 -DPXR_BOOST_PYTHON_NO_PY_SIGNATURES -DSDK_ID=\\\"usd-v26.11.1-ec284aa60e6c60ce\\\" -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/include -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/include/python3.12 -O2 -fno-strict-aliasing -DNDEBUG -std=gnu++17 -o CMakeFiles/usd-probe.dir/main.cpp.o -c /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/scripts/unified/probe/main.cpp",
+      "file": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/scripts/unified/probe/main.cpp",
+      "output": "CMakeFiles/usd-probe.dir/main.cpp.o"
+    }
+  },
+  {
+    "directory": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-host",
+    "commands_sha256": "7b7c681e7a9b220df82dc91f8cc26ae73d8f38dadc1dedd1e6862890dd03a1a0",
+    "counts": {
+      "-O2": 351
+    },
+    "compiled": {
+      "-O2": 351
+    },
+    "example": {
+      "directory": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-host",
+      "command": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 -DBOOST_ALL_DYN_LINK -DBOOST_ALL_NO_LIB -DOPENDCC_EXPORT -DOPENSUBDIV_HAS_GLSL_COMPUTE -DOPENSUBDIV_HAS_GLSL_TRANSFORM_FEEDBACK -DOPENSUBDIV_HAS_OPENGL -DOPENSUBDIV_HAS_PATCH_SHADER_SOURCE_GLSL -DPXR_BOOST_PYTHON_NO_PY_SIGNATURES -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_NO_SIGNALS_SLOTS_KEYWORDS -DQT_OPENGLWIDGETS_LIB -DQT_OPENGL_LIB -DQT_SVGWIDGETS_LIB -DQT_SVG_LIB -DQT_WIDGETS_LIB -DUSD_IPC_SERIALIZATION_EXPORT -Dopendcc_lib_EXPORTS -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-host/ag/opendcc_lib/include -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-host/include -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/usd -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/modules/PySide6/include/QtCore -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/modules/PySide6/include/QtGui -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/modules/PySide6/include/QtWidgets -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include/OpenEXR -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include/Imath -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-host/src/lib/usd/usd_ui_ext/generated_src -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-host/src/lib/usd/usd_ui_ext/generated_src/usdUIExt -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/vendor/tiny_process -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/build-host/src/lib/opendcc/usd/hydra_render_session_api/generated_src -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/packages/opendcc.usd_editor.scene_indices/lib -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/include -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/include/python3.12 -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/extra/include -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/modules/PySide6/include -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/modules/shiboken6_generator/include -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include/QtNetwork -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include/QtCore -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/mkspecs/linux-g++ -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/extra/include/qt6advanceddocking -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include/QtGui -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include/QtWidgets -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/modules/pybind11/include -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include/QtMultimedia -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include/QtSvg -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include/QtSvgWidgets -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include/QtOpenGL -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/qt/6.8.3/gcc_64/include/QtOpenGLWidgets  -Werror=return-type -Werror=return-stack-address -fPIC -DTBB_SUPPRESS_DEPRECATED_MESSAGES -DBOOST_BIND_GLOBAL_PLACEHOLDERS -O2 -fno-strict-aliasing -DNDEBUG -std=c++17 -fPIC -include/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/include/oneapi/tbb/profiling.h -fPIC -o src/lib/opendcc/app/CMakeFiles/opendcc_lib.dir/viewport/viewport_hydra_engine.cpp.o -c /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/app/viewport/viewport_hydra_engine.cpp",
+      "file": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/app/viewport/viewport_hydra_engine.cpp",
+      "output": "src/lib/opendcc/app/CMakeFiles/opendcc_lib.dir/viewport/viewport_hydra_engine.cpp.o"
+    }
+  }
+]

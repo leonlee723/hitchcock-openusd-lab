@@ -19,6 +19,9 @@ sys.path.insert(0, str(SDK / LOCK["python_path"]))
 record = probe()
 if command == "probe":
     print(json.dumps(record))
+elif command == "author":
+    from hitchcock.dcc.authoring import serve
+    serve()
 elif command in ("smoke", "desk"):
     entry = "dcc/smoke.py" if command == "smoke" else "usd_host.py"
     runpy.run_path(str(root / "src/hitchcock" / entry), run_name="__main__")

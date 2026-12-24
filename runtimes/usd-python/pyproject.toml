@@ -1,0 +1,9 @@
+[project]
+name = "hitchcock-usd-worker"
+version = "0.1.0"
+requires-python = "==3.10.12"
+# pxr comes from the native SDK. Never resolve a USD wheel in this environment.
+dependencies = []
+
+[tool.uv]
+package = false

@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/src/hitchcock/dcc/smoke.py", line 153, in <module>
+    response = dict(result=execute(msg["params"]))
+                           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/src/hitchcock/dcc/smoke.py", line 113, in execute
+    (temp / work.name).write_text(override(ZERO))
+                                  ^^^^^^^^^^^^^^
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/src/hitchcock/dcc/smoke.py", line 62, in override
+    layer.subLayerPaths = ["fixture.usda"]
+    ^^^^^^^^^^^^^^^^^^^
+Boost.Python.ArgumentError: Python argument types in
+    None.None(Layer, list)
+did not match C++ signature:
+    None(pxrInternal_v0_26_11__pxrReserved__::SdfLayer {lvalue}, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >)
+{"ok": false, "artifacts": [], "diagnostics": ["WORKER_ERROR"], "error": "WORKER_ERROR", "status": "failed", "request_id": "p0", "capability_id": "scene.create_fixture", "version": "1", "workspace": "probe", "metrics": {"elapsed_ms": 533.26}}

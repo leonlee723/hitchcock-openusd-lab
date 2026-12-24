@@ -1,0 +1,6675 @@
+{
+  "schema_version": 1,
+  "domains": {
+    "geo": "Geometry",
+    "mat": "Material",
+    "sim": "Physics & Simulation",
+    "anim": "Animation",
+    "char": "Character & Rigging",
+    "env": "Environment",
+    "fx": "VFX",
+    "scene": "Scene & Asset Composition",
+    "camera": "Camera & Lighting",
+    "render": "Rendering",
+    "qa": "Validation & Visual Feedback",
+    "io": "Interoperability"
+  },
+  "capabilities": [
+    {
+      "capability_id": "scene.asset.assemble",
+      "name": "独立可编辑组件层级",
+      "domain": "Scene & Asset Composition",
+      "description": "独立可编辑组件层级，输出根对象",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "scene": "bpy.types.Scene",
+        "name": "str",
+        "components": "list",
+        "material": "bpy.types.Material"
+      },
+      "outputs": "根对象",
+      "constraints": "场景、根名、非空组件列表和材质，组件键唯一",
+      "module": "hitchcock_blender_lab.dcc.blender.scene",
+      "entry": "assemble",
+      "source": "src/hitchcock_blender_lab/dcc/blender/scene.py",
+      "dependencies": [
+        "bpy",
+        "numpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_adapter"
+      ],
+      "case": "aged-sofa",
+      "phase": "1",
+      "limitations": "原位创建，失败后应丢弃临时场景",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          1
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "scene",
+            "name",
+            "components",
+            "material"
+          ],
+          "properties": {
+            "scene": {
+              "description": "bpy.types.Scene"
+            },
+            "name": {
+              "description": "str"
+            },
+            "components": {
+              "description": "list"
+            },
+            "material": {
+              "description": "bpy.types.Material"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#scene-asset-assemble",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.contour.round",
+      "name": "圆角截面",
+      "domain": "Geometry",
+      "description": "圆角截面，输出80×2 轮廓",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "w": "float",
+        "h": "float",
+        "r": "float"
+      },
+      "outputs": "80×2 轮廓",
+      "constraints": "宽高及半径为米，0 < 2r < 短边",
+      "module": "hitchcock_blender_lab.dcc.geometry",
+      "entry": "outline",
+      "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_sections"
+      ],
+      "case": "aged-sofa",
+      "phase": "1",
+      "limitations": "固定采样数",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          3
+        ]
+      },
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "w",
+            "h",
+            "r"
+          ],
+          "properties": {
+            "w": {
+              "description": "float"
+            },
+            "h": {
+              "description": "float"
+            },
+            "r": {
+              "description": "float"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#geo-contour-round",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.curve.cubic",
+      "name": "三次 Bézier 采样",
+      "domain": "Geometry",
+      "description": "三次 Bézier 采样，输出K·samples × D",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "curves": "np.ndarray",
+        "samples": "int"
+      },
+      "outputs": "K·samples × D",
+      "constraints": "K×4×D 控制点，每段正整数采样",
+      "module": "hitchcock_blender_lab.dcc.geometry",
+      "entry": "bezier",
+      "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_sections"
+      ],
+      "case": "aged-sofa",
+      "phase": "1",
+      "limitations": "不含段右端点",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          3
+        ]
+      },
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "curves"
+          ],
+          "properties": {
+            "curves": {
+              "description": "np.ndarray"
+            },
+            "samples": {
+              "description": "int"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#geo-curve-cubic",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.surface.loft",
+      "name": "对齐环放样",
+      "domain": "Geometry",
+      "description": "对齐环放样，输出顶点与面索引",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "rings": "list[np.ndarray]"
+      },
+      "outputs": "顶点与面索引",
+      "constraints": "至少两环，每环相同数量的三维点，至少三点",
+      "module": "hitchcock_blender_lab.dcc.geometry",
+      "entry": "loft",
+      "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_sections"
+      ],
+      "case": "aged-sofa",
+      "phase": "1",
+      "limitations": "不自动对齐或修复绕序",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          3
+        ]
+      },
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "rings"
+          ],
+          "properties": {
+            "rings": {
+              "description": "list[np.ndarray]"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#geo-surface-loft",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.surface.revolve",
+      "name": "回转体",
+      "domain": "Geometry",
+      "description": "回转体，输出带盖网格",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "profile": "np.ndarray",
+        "segments": "int"
+      },
+      "outputs": "带盖网格",
+      "constraints": "高度严格递增，正半径，至少三段",
+      "module": "hitchcock_blender_lab.dcc.geometry",
+      "entry": "revolve",
+      "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_sections"
+      ],
+      "case": "aged-sofa",
+      "phase": "1",
+      "limitations": "轴固定为 Z",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          3
+        ]
+      },
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "profile"
+          ],
+          "properties": {
+            "profile": {
+              "description": "np.ndarray"
+            },
+            "segments": {
+              "description": "int"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#geo-surface-revolve",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.surface.padded",
+      "name": "圆角冠顶与调和填充",
+      "domain": "Geometry",
+      "description": "圆角冠顶与调和填充，输出四边形网格",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "w": "float",
+        "h": "float",
+        "t": "float",
+        "r": "float",
+        "edge": "float",
+        "bulge": "float",
+        "front": "bool"
+      },
+      "outputs": "四边形网格",
+      "constraints": "边圆角小于半厚与平面半径，拱高非负",
+      "module": "hitchcock_blender_lab.dcc.geometry",
+      "entry": "padded",
+      "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_sections"
+      ],
+      "case": "aged-sofa",
+      "phase": "1",
+      "limitations": "固定 240 次松弛与包边截面",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          4
+        ]
+      },
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "w",
+            "h",
+            "t",
+            "r",
+            "edge"
+          ],
+          "properties": {
+            "w": {
+              "description": "float"
+            },
+            "h": {
+              "description": "float"
+            },
+            "t": {
+              "description": "float"
+            },
+            "r": {
+              "description": "float"
+            },
+            "edge": {
+              "description": "float"
+            },
+            "bulge": {
+              "description": "float"
+            },
+            "front": {
+              "description": "bool"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#geo-surface-padded",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.mesh.refine",
+      "name": "带路径线性细分",
+      "domain": "Geometry",
+      "description": "带路径线性细分，输出顶点、面和新路径索引",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "v": "np.ndarray",
+        "faces": "list",
+        "paths": "list",
+        "levels": "int"
+      },
+      "outputs": "顶点、面和新路径索引",
+      "constraints": "N×D 顶点、四边形和相邻闭环，0–2 级",
+      "module": "hitchcock_blender_lab.dcc.geometry",
+      "entry": "refine_quads",
+      "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_seam"
+      ],
+      "case": "aged-sofa",
+      "phase": "2",
+      "limitations": "非 Catmull-Clark，端盖边须邻接四边形",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          12,
+          17
+        ]
+      },
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "v",
+            "faces",
+            "paths",
+            "levels"
+          ],
+          "properties": {
+            "v": {
+              "description": "np.ndarray"
+            },
+            "faces": {
+              "description": "list"
+            },
+            "paths": {
+              "description": "list"
+            },
+            "levels": {
+              "description": "int"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#geo-mesh-refine",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.curve.stitch",
+      "name": "接缝弧长采样",
+      "domain": "Geometry",
+      "description": "接缝弧长采样，输出K×3×3 线段采样",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "path": "np.ndarray",
+        "pitch": "float"
+      },
+      "outputs": "K×3×3 线段采样",
+      "constraints": "隐式闭合 N×3 折线，0 < 针距 ≤ 周长",
+      "module": "hitchcock_blender_lab.dcc.geometry",
+      "entry": "stitches",
+      "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_seam"
+      ],
+      "case": "aged-sofa",
+      "phase": "2",
+      "limitations": "仅折线，不处理拓扑重映射",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          14,
+          15
+        ]
+      },
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "path",
+            "pitch"
+          ],
+          "properties": {
+            "path": {
+              "description": "np.ndarray"
+            },
+            "pitch": {
+              "description": "float"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#geo-curve-stitch",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.field.fade",
+      "name": "边界平滑衰减",
+      "domain": "Geometry",
+      "description": "边界平滑衰减，输出同形数组",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "x": "np.ndarray"
+      },
+      "outputs": "同形数组",
+      "constraints": "有限浮点数组，0–1 外截断",
+      "module": "hitchcock_blender_lab.dcc.fields",
+      "entry": "ease",
+      "source": "src/hitchcock_blender_lab/dcc/fields.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_fields"
+      ],
+      "case": "aged-sofa",
+      "phase": "2",
+      "limitations": "无距离求解",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          11
+        ]
+      },
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "x"
+          ],
+          "properties": {
+            "x": {
+              "description": "np.ndarray"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#geo-field-fade",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.field.pressure",
+      "name": "非对称椭圆压力核",
+      "domain": "Geometry",
+      "description": "非对称椭圆压力核，输出N 权重",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "x": "np.ndarray",
+        "b": "np.ndarray",
+        "zones": "list",
+        "asym": "float"
+      },
+      "outputs": "N 权重",
+      "constraints": "等长一维坐标，区域为 cx cy rx ry 权重，正半径非负权，非对称 0–1",
+      "module": "hitchcock_blender_lab.dcc.fields",
+      "entry": "pressure_map",
+      "source": "src/hitchcock_blender_lab/dcc/fields.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_fields"
+      ],
+      "case": "aged-sofa",
+      "phase": "2",
+      "limitations": "叠加未归一化，不预测材料寿命",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          10,
+          11
+        ]
+      },
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "x",
+            "b",
+            "zones",
+            "asym"
+          ],
+          "properties": {
+            "x": {
+              "description": "np.ndarray"
+            },
+            "b": {
+              "description": "np.ndarray"
+            },
+            "zones": {
+              "description": "list"
+            },
+            "asym": {
+              "description": "float"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#geo-field-pressure",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.field.fold",
+      "name": "局部褶皱脊谷",
+      "domain": "Geometry",
+      "description": "局部褶皱脊谷，输出振幅与遮罩",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "offset": "np.ndarray",
+        "r": "np.ndarray",
+        "width": "float",
+        "reach": "float"
+      },
+      "outputs": "振幅与遮罩",
+      "constraints": "同形纵横偏移，宽和长度为正",
+      "module": "hitchcock_blender_lab.dcc.fields",
+      "entry": "ridge",
+      "source": "src/hitchcock_blender_lab/dcc/fields.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_fields"
+      ],
+      "case": "aged-sofa",
+      "phase": "2",
+      "limitations": "不包含家具锚点与随机布置",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          18
+        ]
+      },
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "offset",
+            "r",
+            "width",
+            "reach"
+          ],
+          "properties": {
+            "offset": {
+              "description": "np.ndarray"
+            },
+            "r": {
+              "description": "np.ndarray"
+            },
+            "width": {
+              "description": "float"
+            },
+            "reach": {
+              "description": "float"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#geo-field-fold",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.params.fabric",
+      "name": "非金属平纹 PBR 参数",
+      "domain": "Material",
+      "description": "非金属平纹 PBR 参数，输出原配方字典",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "p": "dict"
+      },
+      "outputs": "原配方字典",
+      "constraints": "完整配方见 material.LIMITS，填充率 0.5–1",
+      "module": "hitchcock_blender_lab.dcc.material",
+      "entry": "validate_fabric",
+      "source": "src/hitchcock_blender_lab/dcc/material.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_material"
+      ],
+      "case": "aged-sofa",
+      "phase": "3",
+      "limitations": "不适用于金属",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          20,
+          21,
+          22
+        ]
+      },
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "p"
+          ],
+          "properties": {
+            "p": {
+              "description": "dict"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#mat-params-fabric",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.uv.rotate",
+      "name": "平面采样旋转",
+      "domain": "Material",
+      "description": "平面采样旋转，输出旋转坐标",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "uv": "np.ndarray",
+        "angle": "float"
+      },
+      "outputs": "旋转坐标",
+      "constraints": "末维 2，角度制",
+      "module": "hitchcock_blender_lab.dcc.material",
+      "entry": "rotate",
+      "source": "src/hitchcock_blender_lab/dcc/material.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_material"
+      ],
+      "case": "aged-sofa",
+      "phase": "3",
+      "limitations": "行向量右乘",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          23
+        ]
+      },
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "uv",
+            "angle"
+          ],
+          "properties": {
+            "uv": {
+              "description": "np.ndarray"
+            },
+            "angle": {
+              "description": "float"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#mat-uv-rotate",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.uv.project",
+      "name": "静止空间米制投影",
+      "domain": "Material",
+      "description": "静止空间米制投影，输出逐角 UV 与逐面主轴",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "v": "np.ndarray",
+        "ids": "np.ndarray",
+        "start": "np.ndarray",
+        "count": "np.ndarray",
+        "scale": "tuple",
+        "basis": "np.ndarray"
+      },
+      "outputs": "逐角 UV 与逐面主轴",
+      "constraints": "顶点、面角索引、偏移、面长、正比例、3×2 轴表",
+      "module": "hitchcock_blender_lab.dcc.material",
+      "entry": "project",
+      "source": "src/hitchcock_blender_lab/dcc/material.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_material"
+      ],
+      "case": "aged-sofa",
+      "phase": "3",
+      "limitations": "不展开任意曲面",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          16,
+          29
+        ]
+      },
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "v",
+            "ids",
+            "start",
+            "count",
+            "scale",
+            "basis"
+          ],
+          "properties": {
+            "v": {
+              "description": "np.ndarray"
+            },
+            "ids": {
+              "description": "np.ndarray"
+            },
+            "start": {
+              "description": "np.ndarray"
+            },
+            "count": {
+              "description": "np.ndarray"
+            },
+            "scale": {
+              "description": "tuple"
+            },
+            "basis": {
+              "description": "np.ndarray"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#mat-uv-project",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "qa.data.compare",
+      "name": "结构差异定位",
+      "domain": "Validation & Visual Feedback",
+      "description": "结构差异定位，输出差异路径列表",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "reference": "object",
+        "current": "object",
+        "path": "str"
+      },
+      "outputs": "差异路径列表",
+      "constraints": "两个 JSON 树，绝对容差 1e-6",
+      "module": "hitchcock_blender_lab.dcc.validation",
+      "entry": "compare",
+      "source": "src/hitchcock_blender_lab/dcc/validation.py",
+      "dependencies": [],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_compare"
+      ],
+      "case": "aged-sofa",
+      "phase": "3.5",
+      "limitations": "数组哈希严格比较",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          6
+        ]
+      },
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "reference",
+            "current"
+          ],
+          "properties": {
+            "reference": {
+              "description": "object"
+            },
+            "current": {
+              "description": "object"
+            },
+            "path": {
+              "description": "str"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#qa-data-compare",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.mesh.create",
+      "name": "网格与法线修正",
+      "domain": "Geometry",
+      "description": "网格与法线修正，输出已链接对象",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "s": "bpy.types.Scene",
+        "name": "str",
+        "v": "np.ndarray",
+        "f": "list",
+        "mat": "bpy.types.Material"
+      },
+      "outputs": "已链接对象",
+      "constraints": "场景、唯一名称、有效顶点与面、材质",
+      "module": "hitchcock_blender_lab.dcc.blender.mesh",
+      "entry": "mesh",
+      "source": "src/hitchcock_blender_lab/dcc/blender/mesh.py",
+      "dependencies": [
+        "bpy",
+        "numpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_adapter"
+      ],
+      "case": "aged-sofa",
+      "phase": "1",
+      "limitations": "会修改场景",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          6
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "s",
+            "name",
+            "v",
+            "f",
+            "mat"
+          ],
+          "properties": {
+            "s": {
+              "description": "bpy.types.Scene"
+            },
+            "name": {
+              "description": "str"
+            },
+            "v": {
+              "description": "np.ndarray"
+            },
+            "f": {
+              "description": "list"
+            },
+            "mat": {
+              "description": "bpy.types.Material"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#geo-mesh-create",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "qa.mesh.inspect",
+      "name": "流形体积与 BVH",
+      "domain": "Validation & Visual Feedback",
+      "description": "流形体积与 BVH，输出计数、世界 BVH、世界点",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "o": "bpy.types.Object"
+      },
+      "outputs": "计数、世界 BVH、世界点",
+      "constraints": "封闭正体积 Blender 对象",
+      "module": "hitchcock_blender_lab.dcc.blender.mesh",
+      "entry": "inspect_mesh",
+      "source": "src/hitchcock_blender_lab/dcc/blender/mesh.py",
+      "dependencies": [
+        "bpy",
+        "numpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_adapter"
+      ],
+      "case": "aged-sofa",
+      "phase": "1",
+      "limitations": "接触白名单归案例",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          6,
+          7
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "o"
+          ],
+          "properties": {
+            "o": {
+              "description": "bpy.types.Object"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#qa-mesh-inspect",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.graph.weave",
+      "name": "交织、纱色、Bump 与绒光",
+      "domain": "Material",
+      "description": "交织、纱色、Bump 与绒光，输出节点组",
+      "interface_version": "0.1.0",
+      "inputs": {},
+      "outputs": "节点组",
+      "constraints": "无参数，复用同名组",
+      "module": "hitchcock_blender_lab.dcc.blender.shader",
+      "entry": "weave",
+      "source": "src/hitchcock_blender_lab/dcc/blender/shader.py",
+      "dependencies": [
+        "bpy",
+        "numpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_adapter"
+      ],
+      "case": "aged-sofa",
+      "phase": "3",
+      "limitations": "Cycles 着色，未实现真实位移",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          26,
+          27,
+          29
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [],
+          "properties": {}
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#mat-graph-weave",
+      "migration": "OpenDCC reuse candidate",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.graph.cloth",
+      "name": "创建布料节点网络",
+      "domain": "Material",
+      "description": "创建布料节点网络，输出材质",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "name": "str",
+        "p": "dict"
+      },
+      "outputs": "材质",
+      "constraints": "名称及合法 fabric 配方",
+      "module": "hitchcock_blender_lab.dcc.blender.shader",
+      "entry": "cloth",
+      "source": "src/hitchcock_blender_lab/dcc/blender/shader.py",
+      "dependencies": [
+        "bpy",
+        "numpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_adapter"
+      ],
+      "case": "aged-sofa",
+      "phase": "3",
+      "limitations": "需要预备米制坐标",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          26,
+          27
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "name",
+            "p"
+          ],
+          "properties": {
+            "name": {
+              "description": "str"
+            },
+            "p": {
+              "description": "dict"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#mat-graph-cloth",
+      "migration": "OpenDCC reuse candidate",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.graph.attributes",
+      "name": "空间属性读取",
+      "domain": "Material",
+      "description": "空间属性读取，输出节点组",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "name": "str",
+        "fields": "dict[str, str]"
+      },
+      "outputs": "节点组",
+      "constraints": "组名和属性名到 Float 或 Vector 的映射",
+      "module": "hitchcock_blender_lab.dcc.blender.shader",
+      "entry": "attribute_group",
+      "source": "src/hitchcock_blender_lab/dcc/blender/shader.py",
+      "dependencies": [
+        "bpy",
+        "numpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_adapter"
+      ],
+      "case": "aged-sofa",
+      "phase": "3",
+      "limitations": "调用方保证属性存在",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          16
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "name",
+            "fields"
+          ],
+          "properties": {
+            "name": {
+              "description": "str"
+            },
+            "fields": {
+              "description": "dict[str, str]"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#mat-graph-attributes",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "render.job.configure",
+      "name": "Cycles 渲染设置",
+      "domain": "Rendering",
+      "description": "Cycles 渲染设置，输出就地设置",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "s": "bpy.types.Scene",
+        "p": "dict",
+        "quality": "str"
+      },
+      "outputs": "就地设置",
+      "constraints": "场景、含 seed 和质量键的配置、质量键，宽高采样正整数",
+      "module": "hitchcock_blender_lab.dcc.blender.cycles",
+      "entry": "configure",
+      "source": "src/hitchcock_blender_lab/dcc/blender/cycles.py",
+      "dependencies": [
+        "bpy",
+        "numpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_adapter"
+      ],
+      "case": "still-life + aged-sofa",
+      "phase": "0.1",
+      "limitations": "固定 AgX 和降噪",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          9
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "s",
+            "p",
+            "quality"
+          ],
+          "properties": {
+            "s": {
+              "description": "bpy.types.Scene"
+            },
+            "p": {
+              "description": "dict"
+            },
+            "quality": {
+              "description": "str"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#render-job-configure",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "scene.version.manifest",
+      "name": "资产来源记录",
+      "domain": "Scene & Asset Composition",
+      "description": "资产来源记录，输出版本和文件 SHA256",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "seed": "int",
+        "settings": "list",
+        "files": "list[Path]",
+        "schema": "str"
+      },
+      "outputs": "版本和文件 SHA256",
+      "constraints": "种子、设置、存在的输入文件、参数版本",
+      "module": "hitchcock_blender_lab.dcc.blender.provenance",
+      "entry": "manifest",
+      "source": "src/hitchcock_blender_lab/dcc/blender/provenance.py",
+      "dependencies": [
+        "bpy",
+        "numpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_sdk.py:test_adapter"
+      ],
+      "case": "aged-sofa",
+      "phase": "3.5",
+      "limitations": "需安装对应依赖",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          1
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "seed",
+            "settings",
+            "files",
+            "schema"
+          ],
+          "properties": {
+            "seed": {
+              "description": "int"
+            },
+            "settings": {
+              "description": "list"
+            },
+            "files": {
+              "description": "list[Path]"
+            },
+            "schema": {
+              "description": "str"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#scene-version-manifest",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "render.job.optix",
+      "name": "OptiX 单帧输出",
+      "domain": "Rendering",
+      "description": "OptiX 单帧输出，输出设备及秒数",
+      "interface_version": "0.1.0",
+      "inputs": {
+        "s": "bpy.types.Scene",
+        "path": "str"
+      },
+      "outputs": "设备及秒数",
+      "constraints": "已有摄影机的场景和可写路径",
+      "module": "hitchcock_blender_lab.dcc.blender.cycles",
+      "entry": "run",
+      "source": "src/hitchcock_blender_lab/dcc/blender/cycles.py",
+      "dependencies": [
+        "bpy",
+        "numpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "rendered",
+      "tests": [
+        "benchmarks/aged-sofa/phase35/images.py:run"
+      ],
+      "case": "still-life + aged-sofa",
+      "phase": "0.1",
+      "limitations": "需 NVIDIA GPU，写图并临时改变设备选择",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          9
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "s",
+            "path"
+          ],
+          "properties": {
+            "s": {
+              "description": "bpy.types.Scene"
+            },
+            "path": {
+              "description": "str"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#render-job-optix",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "scene.asset.assembly",
+      "name": "组件层级与装配",
+      "domain": "Scene & Asset Composition",
+      "description": "组件层级与装配生成场景与根节点",
+      "interface_version": "internal",
+      "inputs": "联动家具参数",
+      "outputs": "场景与根节点",
+      "constraints": "仅 Sofa",
+      "module": "sofa",
+      "entry": "assemble",
+      "source": "benchmarks/aged-sofa/scripts/sofa.py",
+      "dependencies": [
+        "numpy",
+        "bpy"
+      ],
+      "backend": "blender-recipe",
+      "implementation": "case",
+      "verification": "integration",
+      "tests": [
+        "benchmarks/aged-sofa/phase35/regress.py:main"
+      ],
+      "case": "aged-sofa",
+      "phase": "1",
+      "limitations": "仅 Sofa",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          1,
+          2
+        ]
+      },
+      "agent": {
+        "exposure": "internal",
+        "readiness": "not_exposed",
+        "schema": null
+      },
+      "docs": "docs/sdk/CODE_AUDIT.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "scene.layout.sofa",
+      "name": "靠背剪切及组件布局",
+      "domain": "Scene & Asset Composition",
+      "description": "靠背剪切及组件布局生成局部组件流",
+      "interface_version": "internal",
+      "inputs": "已校验尺寸",
+      "outputs": "局部组件流",
+      "constraints": "固定家具布局",
+      "module": "forms",
+      "entry": "parts",
+      "source": "benchmarks/aged-sofa/scripts/forms.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "backend": "recipe",
+      "implementation": "case",
+      "verification": "integration",
+      "tests": [
+        "benchmarks/aged-sofa/phase35/regress.py:main"
+      ],
+      "case": "aged-sofa",
+      "phase": "1",
+      "limitations": "固定家具布局",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          5
+        ]
+      },
+      "agent": {
+        "exposure": "internal",
+        "readiness": "not_exposed",
+        "schema": null
+      },
+      "docs": "docs/sdk/CODE_AUDIT.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.field.apply",
+      "name": "沿局部轴形变",
+      "domain": "Geometry",
+      "description": "沿局部轴形变生成坐标与四场",
+      "interface_version": "internal",
+      "inputs": "静止点、部件键、配置、设计",
+      "outputs": "坐标与四场",
+      "constraints": "依赖部件规则",
+      "module": "fields",
+      "entry": "field",
+      "source": "benchmarks/aged-sofa/phase2/fields.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "backend": "recipe",
+      "implementation": "case",
+      "verification": "integration",
+      "tests": [
+        "benchmarks/aged-sofa/phase35/regress.py:main"
+      ],
+      "case": "aged-sofa",
+      "phase": "2",
+      "limitations": "依赖部件规则",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          10,
+          11,
+          12,
+          18
+        ]
+      },
+      "agent": {
+        "exposure": "internal",
+        "readiness": "not_exposed",
+        "schema": null
+      },
+      "docs": "docs/sdk/CODE_AUDIT.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.curve.sweep",
+      "name": "滚边与缝线扫掠",
+      "domain": "Geometry",
+      "description": "滚边与缝线扫掠生成曲线子对象",
+      "interface_version": "internal",
+      "inputs": "有效环、点集和细节级别",
+      "outputs": "曲线子对象",
+      "constraints": "圆截面由 Blender 求值",
+      "module": "build",
+      "entry": "trim",
+      "source": "benchmarks/aged-sofa/phase2/build.py",
+      "dependencies": [
+        "numpy",
+        "bpy"
+      ],
+      "backend": "blender-recipe",
+      "implementation": "case",
+      "verification": "integration",
+      "tests": [
+        "benchmarks/aged-sofa/phase35/regress.py:main"
+      ],
+      "case": "aged-sofa",
+      "phase": "2",
+      "limitations": "圆截面由 Blender 求值",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          14,
+          15
+        ]
+      },
+      "agent": {
+        "exposure": "internal",
+        "readiness": "not_exposed",
+        "schema": null
+      },
+      "docs": "docs/sdk/CODE_AUDIT.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "qa.scene.explode",
+      "name": "分解诊断",
+      "domain": "Validation & Visual Feedback",
+      "description": "分解诊断生成修改变换",
+      "interface_version": "internal",
+      "inputs": "已组装资产",
+      "outputs": "修改变换",
+      "constraints": "家具视图",
+      "module": "sofa",
+      "entry": "explode",
+      "source": "benchmarks/aged-sofa/scripts/sofa.py",
+      "dependencies": [
+        "numpy",
+        "bpy"
+      ],
+      "backend": "blender-recipe",
+      "implementation": "case",
+      "verification": "historical",
+      "tests": [
+        "benchmarks/aged-sofa/scripts/verify.py:run"
+      ],
+      "case": "aged-sofa",
+      "phase": "1",
+      "limitations": "家具视图",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          8
+        ]
+      },
+      "agent": {
+        "exposure": "internal",
+        "readiness": "not_exposed",
+        "schema": null
+      },
+      "docs": "docs/sdk/CODE_AUDIT.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "camera.studio.pose",
+      "name": "摄影机与三灯棚",
+      "domain": "Camera & Lighting",
+      "description": "摄影机与三灯棚生成地面与摄影机",
+      "interface_version": "internal",
+      "inputs": "场景和灯光参数",
+      "outputs": "地面与摄影机",
+      "constraints": "需另行 pose",
+      "module": "sofa",
+      "entry": "studio",
+      "source": "benchmarks/aged-sofa/scripts/sofa.py",
+      "dependencies": [
+        "numpy",
+        "bpy"
+      ],
+      "backend": "blender-recipe",
+      "implementation": "case",
+      "verification": "integration",
+      "tests": [
+        "benchmarks/aged-sofa/phase35/regress.py:main"
+      ],
+      "case": "aged-sofa",
+      "phase": "1",
+      "limitations": "需另行 pose",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          9
+        ]
+      },
+      "agent": {
+        "exposure": "internal",
+        "readiness": "not_exposed",
+        "schema": null
+      },
+      "docs": "docs/sdk/CODE_AUDIT.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "env.studio.world",
+      "name": "灰度环境与区域光",
+      "domain": "Environment",
+      "description": "灰度环境与区域光生成环境光和灯",
+      "interface_version": "internal",
+      "inputs": "场景与光源字典",
+      "outputs": "环境光和灯",
+      "constraints": "非 HDRI",
+      "module": "lighting",
+      "entry": "build",
+      "source": "benchmarks/still-life/scripts/lighting.py",
+      "dependencies": [
+        "numpy",
+        "bpy"
+      ],
+      "backend": "blender-recipe",
+      "implementation": "case",
+      "verification": "integration",
+      "tests": [
+        "benchmarks/aged-sofa/phase35/regress.py:main"
+      ],
+      "case": "aged-sofa",
+      "phase": "0.1",
+      "limitations": "非 HDRI",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          9
+        ]
+      },
+      "agent": {
+        "exposure": "internal",
+        "readiness": "not_exposed",
+        "schema": null
+      },
+      "docs": "docs/sdk/CODE_AUDIT.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.binding.sofa",
+      "name": "属性与组件分派",
+      "domain": "Material",
+      "description": "属性与组件分派生成绑定清单",
+      "interface_version": "internal",
+      "inputs": "根节点和布料配方名",
+      "outputs": "绑定清单",
+      "constraints": "固定命名与环序",
+      "module": "upholstery",
+      "entry": "bind",
+      "source": "benchmarks/aged-sofa/phase3/upholstery.py",
+      "dependencies": [
+        "numpy",
+        "bpy"
+      ],
+      "backend": "blender-recipe",
+      "implementation": "case",
+      "verification": "integration",
+      "tests": [
+        "benchmarks/aged-sofa/phase35/regress.py:main"
+      ],
+      "case": "aged-sofa",
+      "phase": "3",
+      "limitations": "固定命名与环序",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          16,
+          26,
+          29
+        ]
+      },
+      "agent": {
+        "exposure": "internal",
+        "readiness": "not_exposed",
+        "schema": null
+      },
+      "docs": "docs/sdk/CODE_AUDIT.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.pattern.wood",
+      "name": "木纹与色带",
+      "domain": "Material",
+      "description": "木纹与色带生成木材",
+      "interface_version": "internal",
+      "inputs": "引用静物参数",
+      "outputs": "木材",
+      "constraints": "依赖节点后端",
+      "module": "upholstery",
+      "entry": "walnut",
+      "source": "benchmarks/aged-sofa/phase3/upholstery.py",
+      "dependencies": [
+        "numpy",
+        "bpy"
+      ],
+      "backend": "blender-recipe",
+      "implementation": "case",
+      "verification": "integration",
+      "tests": [
+        "benchmarks/aged-sofa/phase35/regress.py:main"
+      ],
+      "case": "aged-sofa",
+      "phase": "3",
+      "limitations": "依赖节点后端",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          24,
+          25
+        ]
+      },
+      "agent": {
+        "exposure": "internal",
+        "readiness": "not_exposed",
+        "schema": null
+      },
+      "docs": "docs/sdk/CODE_AUDIT.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.pattern.yarn",
+      "name": "显式纱线",
+      "domain": "Material",
+      "description": "显式纱线生成带端盖的纱线",
+      "interface_version": "internal",
+      "inputs": "台架、参数及半宽高",
+      "outputs": "带端盖的纱线",
+      "constraints": "未模拟纱线接触",
+      "module": "study",
+      "entry": "yarns",
+      "source": "benchmarks/aged-sofa/phase3/study.py",
+      "dependencies": [
+        "numpy",
+        "bpy"
+      ],
+      "backend": "blender-recipe",
+      "implementation": "case",
+      "verification": "historical",
+      "tests": [
+        "benchmarks/aged-sofa/phase3/audit.py:report"
+      ],
+      "case": "aged-sofa",
+      "phase": "3",
+      "limitations": "未模拟纱线接触",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          28
+        ]
+      },
+      "agent": {
+        "exposure": "internal",
+        "readiness": "not_exposed",
+        "schema": null
+      },
+      "docs": "docs/sdk/CODE_AUDIT.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "qa.image.render",
+      "name": "图像回归",
+      "domain": "Validation & Visual Feedback",
+      "description": "图像回归生成六图误差",
+      "interface_version": "internal",
+      "inputs": "三态重建文件",
+      "outputs": "六图误差",
+      "constraints": "静帧，需 Agent 另读图",
+      "module": "images",
+      "entry": "run",
+      "source": "benchmarks/aged-sofa/phase35/images.py",
+      "dependencies": [
+        "numpy",
+        "bpy"
+      ],
+      "backend": "blender-recipe",
+      "implementation": "case",
+      "verification": "integration",
+      "tests": [
+        "benchmarks/aged-sofa/phase35/images.py:run"
+      ],
+      "case": "aged-sofa",
+      "phase": "3.5",
+      "limitations": "静帧，需 Agent 另读图",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          9
+        ]
+      },
+      "agent": {
+        "exposure": "internal",
+        "readiness": "not_exposed",
+        "schema": null
+      },
+      "docs": "docs/sdk/SDK_TESTING_GUIDE.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.deform.lattice",
+      "name": "控制笼与自由形变",
+      "domain": "Geometry",
+      "description": "控制笼与自由形变待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "research",
+      "verification": "unverified",
+      "tests": [],
+      "case": "future",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": [
+          13
+        ]
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "OpenDCC reuse candidate",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.surface.subdiv",
+      "name": "Catmull-Clark 细分",
+      "domain": "Geometry",
+      "description": "Catmull-Clark 细分待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "research",
+      "verification": "unverified",
+      "tests": [],
+      "case": "future",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": [
+          17
+        ]
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "OpenDCC reuse candidate",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.curve.transport",
+      "name": "独立截面平行移动扫掠",
+      "domain": "Geometry",
+      "description": "独立截面平行移动扫掠待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "gap",
+      "verification": "unverified",
+      "tests": [],
+      "case": "aged-sofa migration",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": [
+          14
+        ]
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "independent compute",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.binding.remap",
+      "name": "任意拓扑表面跟随",
+      "domain": "Geometry",
+      "description": "任意拓扑表面跟随待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "gap",
+      "verification": "unverified",
+      "tests": [],
+      "case": "aged-sofa migration",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": [
+          15
+        ]
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "independent compute",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "sim.cloth.solve",
+      "name": "布料本构、碰撞与缓存",
+      "domain": "Physics & Simulation",
+      "description": "布料本构、碰撞与缓存待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "research",
+      "verification": "unverified",
+      "tests": [],
+      "case": "future",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": [
+          19
+        ]
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "independent compute",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "sim.rigid.contact",
+      "name": "刚体约束与碰撞响应",
+      "domain": "Physics & Simulation",
+      "description": "刚体约束与碰撞响应待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "research",
+      "verification": "unverified",
+      "tests": [],
+      "case": "future",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": []
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "OpenDCC reuse candidate",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "anim.keys.evaluate",
+      "name": "关键帧曲线与时间采样",
+      "domain": "Animation",
+      "description": "关键帧曲线与时间采样待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "research",
+      "verification": "unverified",
+      "tests": [],
+      "case": "future",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": []
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "anim.motion.retarget",
+      "name": "动作重定向与时间重映射",
+      "domain": "Animation",
+      "description": "动作重定向与时间重映射待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "research",
+      "verification": "unverified",
+      "tests": [],
+      "case": "future",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": []
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "char.rig.skeleton",
+      "name": "骨架、关节限制和 IK",
+      "domain": "Character & Rigging",
+      "description": "骨架、关节限制和 IK待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "research",
+      "verification": "unverified",
+      "tests": [],
+      "case": "future",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": []
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "char.skin.weights",
+      "name": "蒙皮权重与姿态修正",
+      "domain": "Character & Rigging",
+      "description": "蒙皮权重与姿态修正待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "research",
+      "verification": "unverified",
+      "tests": [],
+      "case": "future",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": []
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "env.layout.scatter",
+      "name": "地形与实例散布",
+      "domain": "Environment",
+      "description": "地形与实例散布待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "research",
+      "verification": "unverified",
+      "tests": [],
+      "case": "future",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": []
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "fx.volume.smoke",
+      "name": "体积场输运与缓存",
+      "domain": "VFX",
+      "description": "体积场输运与缓存待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "research",
+      "verification": "unverified",
+      "tests": [],
+      "case": "future",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": []
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "fx.particle.emit",
+      "name": "粒子发射与生命周期",
+      "domain": "VFX",
+      "description": "粒子发射与生命周期待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "research",
+      "verification": "unverified",
+      "tests": [],
+      "case": "future",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": []
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.surface.displace",
+      "name": "真实位移与细分预算",
+      "domain": "Material",
+      "description": "真实位移与细分预算待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "research",
+      "verification": "unverified",
+      "tests": [],
+      "case": "future",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": [
+          28
+        ]
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.graph.portable",
+      "name": "跨后端织物网络与 MaterialX",
+      "domain": "Material",
+      "description": "跨后端织物网络与 MaterialX待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "gap",
+      "verification": "unverified",
+      "tests": [],
+      "case": "aged-sofa migration",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ]
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "OpenDCC reuse candidate",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "io.usd.primvars",
+      "name": "UV、静止坐标和属性往返",
+      "domain": "Interoperability",
+      "description": "UV、静止坐标和属性往返待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "gap",
+      "verification": "unverified",
+      "tests": [],
+      "case": "aged-sofa migration",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": [
+          16
+        ]
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "io.usd.shade",
+      "name": "网络、作用域与材质绑定",
+      "domain": "Interoperability",
+      "description": "网络、作用域与材质绑定待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "gap",
+      "verification": "unverified",
+      "tests": [],
+      "case": "aged-sofa migration",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": [
+          26
+        ]
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "io.usd.mesh",
+      "name": "几何、层级、法线与相机交换",
+      "domain": "Interoperability",
+      "description": "几何、层级、法线与相机交换待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "gap",
+      "verification": "unverified",
+      "tests": [],
+      "case": "aged-sofa migration",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": [
+          1,
+          3,
+          6,
+          9
+        ]
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "qa.image.temporal",
+      "name": "动态闪烁评价",
+      "domain": "Validation & Visual Feedback",
+      "description": "动态闪烁评价待验证",
+      "interface_version": null,
+      "inputs": null,
+      "outputs": null,
+      "constraints": "未定义契约",
+      "module": null,
+      "entry": null,
+      "source": null,
+      "dependencies": [],
+      "backend": null,
+      "implementation": "gap",
+      "verification": "unverified",
+      "tests": [],
+      "case": "aged-sofa migration",
+      "phase": "planned",
+      "limitations": "无可调用实现",
+      "openusd": {
+        "status": "planned",
+        "references": []
+      },
+      "agent": {
+        "exposure": "none",
+        "readiness": "blocked",
+        "schema": null
+      },
+      "docs": "docs/sdk/CAPABILITY_MAP.md",
+      "migration": "independent compute",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.aging.state",
+      "name": "资产历史与局部覆盖",
+      "domain": "Material",
+      "implementation": "implemented",
+      "verification": "tested",
+      "phase": "4",
+      "docs": "docs/sdk/API_REFERENCE.md#mat-aging-state",
+      "backend": "portable",
+      "entry": "state",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          30
+        ]
+      },
+      "description": "资产历史与局部覆盖。可复用到具有静止坐标的独立网格。",
+      "interface_version": "0.2.0",
+      "inputs": {
+        "global_values": "dict",
+        "local": "dict | None"
+      },
+      "outputs": "新状态字典",
+      "constraints": "全局参数和局部覆盖，年数 0–150，七因素 0–1，uint32 种子",
+      "module": "hitchcock_blender_lab.dcc.aging",
+      "source": "src/hitchcock_blender_lab/dcc/aging.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "tests": [
+        "tests/test_aging.py:test_state"
+      ],
+      "case": "aged-sofa + independent strips",
+      "limitations": "经验性使用历史，无时间序列模拟",
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "global_values"
+          ],
+          "properties": {
+            "global_values": {
+              "description": "dict"
+            },
+            "local": {
+              "description": "dict | None"
+            }
+          }
+        }
+      },
+      "evidence": "benchmarks/aged-sofa/reports/PHASE_4_REPORT.md",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.aging.exposure",
+      "name": "侧向光照暴露估计",
+      "domain": "Material",
+      "implementation": "implemented",
+      "verification": "tested",
+      "phase": "4",
+      "docs": "docs/sdk/API_REFERENCE.md#mat-aging-exposure",
+      "backend": "portable",
+      "entry": "exposure",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          31,
+          32
+        ]
+      },
+      "description": "侧向光照暴露估计。可复用到具有静止坐标的独立网格。",
+      "interface_version": "0.2.0",
+      "inputs": {
+        "points": "np.ndarray",
+        "normals": "np.ndarray",
+        "direction": "tuple",
+        "span": "float"
+      },
+      "outputs": "N 个 0–1 权重",
+      "constraints": "同一资产空间 N×3 点和单位法线，非零窗向，正跨度 m",
+      "module": "hitchcock_blender_lab.dcc.aging",
+      "source": "src/hitchcock_blender_lab/dcc/aging.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "tests": [
+        "tests/test_aging.py:test_exposure"
+      ],
+      "case": "aged-sofa + independent strips",
+      "limitations": "无射线遮挡或光化学积分",
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "points",
+            "normals",
+            "direction",
+            "span"
+          ],
+          "properties": {
+            "points": {
+              "description": "np.ndarray"
+            },
+            "normals": {
+              "description": "np.ndarray"
+            },
+            "direction": {
+              "description": "tuple"
+            },
+            "span": {
+              "description": "float"
+            }
+          }
+        }
+      },
+      "evidence": "benchmarks/aged-sofa/reports/PHASE_4_REPORT.md",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.aging.spill",
+      "name": "不规则渗透斑",
+      "domain": "Material",
+      "implementation": "implemented",
+      "verification": "tested",
+      "phase": "4",
+      "docs": "docs/sdk/API_REFERENCE.md#mat-aging-spill",
+      "backend": "portable",
+      "entry": "spill",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          31,
+          33
+        ]
+      },
+      "description": "不规则渗透斑。可复用到具有静止坐标的独立网格。",
+      "interface_version": "0.2.0",
+      "inputs": {
+        "rest": "np.ndarray",
+        "events": "list",
+        "seed": "int"
+      },
+      "outputs": "N 个 0–1 权重",
+      "constraints": "N×3 静止点及事件列表，中心和正半轴各三维 m，强度 0–1，非负种子",
+      "module": "hitchcock_blender_lab.dcc.aging",
+      "source": "src/hitchcock_blender_lab/dcc/aging.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "tests": [
+        "tests/test_aging.py:test_spill"
+      ],
+      "case": "aged-sofa + independent strips",
+      "limitations": "叠加取最大，细节受顶点密度限制",
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "rest",
+            "events",
+            "seed"
+          ],
+          "properties": {
+            "rest": {
+              "description": "np.ndarray"
+            },
+            "events": {
+              "description": "list"
+            },
+            "seed": {
+              "description": "int"
+            }
+          }
+        }
+      },
+      "evidence": "benchmarks/aged-sofa/reports/PHASE_4_REPORT.md",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.aging.masks",
+      "name": "摩擦、褪色、污染、起球和边缘场",
+      "domain": "Material",
+      "implementation": "implemented",
+      "verification": "tested",
+      "phase": "4",
+      "docs": "docs/sdk/API_REFERENCE.md#mat-aging-masks",
+      "backend": "portable",
+      "entry": "masks",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          30,
+          31,
+          32,
+          33
+        ]
+      },
+      "description": "摩擦、褪色、污染、起球和边缘场。可复用到具有静止坐标的独立网格。",
+      "interface_version": "0.2.0",
+      "inputs": {
+        "source": "dict",
+        "config": "dict",
+        "light": "np.ndarray",
+        "events": "list",
+        "layers": "tuple"
+      },
+      "outputs": "五个 float32 数组字典",
+      "constraints": "七个同点序数组、历史、曝光、事件与启用层",
+      "module": "hitchcock_blender_lab.dcc.aging",
+      "source": "src/hitchcock_blender_lab/dcc/aging.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "tests": [
+        "tests/test_aging.py:test_masks"
+      ],
+      "case": "aged-sofa + independent strips",
+      "limitations": "缺失字段报错，输入需保持点序",
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "source",
+            "config",
+            "light",
+            "events"
+          ],
+          "properties": {
+            "source": {
+              "description": "dict"
+            },
+            "config": {
+              "description": "dict"
+            },
+            "light": {
+              "description": "np.ndarray"
+            },
+            "events": {
+              "description": "list"
+            },
+            "layers": {
+              "description": "tuple"
+            }
+          }
+        }
+      },
+      "evidence": "benchmarks/aged-sofa/reports/PHASE_4_REPORT.md",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.aging.surface",
+      "name": "分层光学响应",
+      "domain": "Material",
+      "implementation": "implemented",
+      "verification": "tested",
+      "phase": "4",
+      "docs": "docs/sdk/API_REFERENCE.md#mat-aging-surface",
+      "backend": "blender",
+      "entry": "surface",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          30,
+          33,
+          34
+        ]
+      },
+      "description": "分层光学响应。可复用到具有静止坐标的独立网格。",
+      "interface_version": "0.2.0",
+      "inputs": {
+        "material": "bpy.types.Material",
+        "response": "dict",
+        "pills": "bool",
+        "trim": "float | None"
+      },
+      "outputs": "私有材质副本",
+      "constraints": "Principled 或 SDK 平纹材质、颜色倍率和粗糙度等响应参数、着色起球开关、可选滚边强度",
+      "module": "hitchcock_blender_lab.dcc.blender.weather",
+      "source": "src/hitchcock_blender_lab/dcc/blender/weather.py",
+      "dependencies": [
+        "numpy",
+        "bpy"
+      ],
+      "tests": [
+        "tests/test_aging.py:test_weather"
+      ],
+      "case": "aged-sofa + independent strips",
+      "limitations": "Blender 节点，需已有同名点属性，曲线用强度与物体坐标近似",
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "material",
+            "response"
+          ],
+          "properties": {
+            "material": {
+              "description": "bpy.types.Material"
+            },
+            "response": {
+              "description": "dict"
+            },
+            "pills": {
+              "description": "bool"
+            },
+            "trim": {
+              "description": "float | None"
+            }
+          }
+        }
+      },
+      "evidence": "benchmarks/aged-sofa/reports/PHASE_4_REPORT.md",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.aging.fibers",
+      "name": "局部卷曲纤维",
+      "domain": "Geometry",
+      "implementation": "implemented",
+      "verification": "tested",
+      "phase": "4",
+      "docs": "docs/sdk/API_REFERENCE.md#geo-aging-fibers",
+      "backend": "blender",
+      "entry": "fibers",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          31,
+          35
+        ]
+      },
+      "description": "局部卷曲纤维。可复用到具有静止坐标的独立网格。",
+      "interface_version": "0.2.0",
+      "inputs": {
+        "obj": "bpy.types.Object",
+        "weight": "np.ndarray",
+        "material": "bpy.types.Material",
+        "density": "float",
+        "size_mm": "float",
+        "seed": "int",
+        "budget": "int"
+      },
+      "outputs": "曲线簇数，创建绑定父对象的曲线",
+      "constraints": "网格、逐点权重、材质、簇每平方米、毫米尺度、种子与整数预算",
+      "module": "hitchcock_blender_lab.dcc.blender.weather",
+      "source": "src/hitchcock_blender_lab/dcc/blender/weather.py",
+      "dependencies": [
+        "numpy",
+        "bpy"
+      ],
+      "tests": [
+        "tests/test_aging.py:test_weather"
+      ],
+      "case": "aged-sofa + single triangle",
+      "limitations": "按局部三角面积采样，需应用比例，非实时绑定",
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "obj",
+            "weight",
+            "material",
+            "density",
+            "size_mm",
+            "seed",
+            "budget"
+          ],
+          "properties": {
+            "obj": {
+              "description": "bpy.types.Object"
+            },
+            "weight": {
+              "description": "np.ndarray"
+            },
+            "material": {
+              "description": "bpy.types.Material"
+            },
+            "density": {
+              "description": "float"
+            },
+            "size_mm": {
+              "description": "float"
+            },
+            "seed": {
+              "description": "int"
+            },
+            "budget": {
+              "description": "int"
+            }
+          }
+        }
+      },
+      "evidence": "benchmarks/aged-sofa/reports/PHASE_4_REPORT.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.damage.seam",
+      "name": "接缝弧长磨损",
+      "domain": "Geometry",
+      "implementation": "implemented",
+      "verification": "tested",
+      "phase": "4.1",
+      "docs": "docs/sdk/API_REFERENCE.md#geo-damage-seam",
+      "backend": "portable",
+      "entry": "seam",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          36
+        ]
+      },
+      "description": "接缝弧长磨损。适用于具有有序接缝或局部面片的资产。",
+      "interface_version": "0.3.0",
+      "inputs": {
+        "points": "np.ndarray",
+        "center": "int",
+        "reach": "float",
+        "seed": "int"
+      },
+      "outputs": "0–1 顶点权重",
+      "constraints": "闭合有序 N×3 点、中心索引、正影响长度和种子",
+      "module": "hitchcock_blender_lab.dcc.damage",
+      "source": "src/hitchcock_blender_lab/dcc/damage.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "tests": [
+        "tests/test_damage.py:test_seam"
+      ],
+      "case": "aged-sofa + isolated test",
+      "limitations": "隐式闭环，点序变化影响随机数",
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "points",
+            "center",
+            "reach",
+            "seed"
+          ],
+          "properties": {
+            "points": {
+              "description": "np.ndarray"
+            },
+            "center": {
+              "description": "int"
+            },
+            "reach": {
+              "description": "float"
+            },
+            "seed": {
+              "description": "int"
+            }
+          }
+        }
+      },
+      "evidence": "benchmarks/aged-sofa/reports/PHASE_4_1_REPORT.md",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.damage.tear",
+      "name": "不规则裂口场",
+      "domain": "Geometry",
+      "implementation": "implemented",
+      "verification": "tested",
+      "phase": "4.1",
+      "docs": "docs/sdk/API_REFERENCE.md#geo-damage-tear",
+      "backend": "portable",
+      "entry": "tear",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          37
+        ]
+      },
+      "description": "不规则裂口场。适用于具有有序接缝或局部面片的资产。",
+      "interface_version": "0.3.0",
+      "inputs": {
+        "points": "np.ndarray",
+        "path": "np.ndarray",
+        "width": "float",
+        "seed": "int"
+      },
+      "outputs": "局部有符号距离近似，负值表示移除",
+      "constraints": "查询点、无零长段的折线、正半宽和种子",
+      "module": "hitchcock_blender_lab.dcc.damage",
+      "source": "src/hitchcock_blender_lab/dcc/damage.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "tests": [
+        "tests/test_damage.py:test_tear"
+      ],
+      "case": "aged-sofa + isolated test",
+      "limitations": "要求目标区曲面单层，非全局测地距离",
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "points",
+            "path",
+            "width",
+            "seed"
+          ],
+          "properties": {
+            "points": {
+              "description": "np.ndarray"
+            },
+            "path": {
+              "description": "np.ndarray"
+            },
+            "width": {
+              "description": "float"
+            },
+            "seed": {
+              "description": "int"
+            }
+          }
+        }
+      },
+      "evidence": "benchmarks/aged-sofa/reports/PHASE_4_1_REPORT.md",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.damage.stitch_break",
+      "name": "选择连续断针",
+      "domain": "Geometry",
+      "implementation": "implemented",
+      "verification": "tested",
+      "phase": "4.1",
+      "docs": "docs/sdk/API_REFERENCE.md#geo-damage-stitch_break",
+      "backend": "portable",
+      "entry": "stitch_break",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          36
+        ]
+      },
+      "description": "选择连续断针。适用于具有有序接缝或局部面片的资产。",
+      "interface_version": "0.3.0",
+      "inputs": {
+        "points": "np.ndarray",
+        "center": "int",
+        "length": "float"
+      },
+      "outputs": "要移除的针脚索引",
+      "constraints": "针脚中心 N×3、中心索引、非负缺口长度",
+      "module": "hitchcock_blender_lab.dcc.damage",
+      "source": "src/hitchcock_blender_lab/dcc/damage.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "tests": [
+        "tests/test_damage.py:test_seam"
+      ],
+      "case": "aged-sofa + isolated test",
+      "limitations": "传入同一条缝的有序中心",
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "points",
+            "center",
+            "length"
+          ],
+          "properties": {
+            "points": {
+              "description": "np.ndarray"
+            },
+            "center": {
+              "description": "int"
+            },
+            "length": {
+              "description": "float"
+            }
+          }
+        }
+      },
+      "evidence": "benchmarks/aged-sofa/reports/PHASE_4_1_REPORT.md",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.damage.loose_fiber",
+      "name": "单根松线",
+      "domain": "Geometry",
+      "implementation": "implemented",
+      "verification": "tested",
+      "phase": "4.1",
+      "docs": "docs/sdk/API_REFERENCE.md#geo-damage-loose_fiber",
+      "backend": "portable",
+      "entry": "loose_fiber",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          38
+        ]
+      },
+      "description": "单根松线。适用于具有有序接缝或局部面片的资产。",
+      "interface_version": "0.3.0",
+      "inputs": {
+        "anchor": "np.ndarray",
+        "tangent": "np.ndarray",
+        "normal": "np.ndarray",
+        "length": "float",
+        "seed": "int"
+      },
+      "outputs": "N×3 弯曲折线",
+      "constraints": "根点、非平行切向和法向、正名义长度和种子",
+      "module": "hitchcock_blender_lab.dcc.damage",
+      "source": "src/hitchcock_blender_lab/dcc/damage.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "tests": [
+        "tests/test_damage.py:test_fray"
+      ],
+      "case": "aged-sofa + isolated test",
+      "limitations": "长度为尺度，非物理弧长约束",
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "anchor",
+            "tangent",
+            "normal",
+            "length",
+            "seed"
+          ],
+          "properties": {
+            "anchor": {
+              "description": "np.ndarray"
+            },
+            "tangent": {
+              "description": "np.ndarray"
+            },
+            "normal": {
+              "description": "np.ndarray"
+            },
+            "length": {
+              "description": "float"
+            },
+            "seed": {
+              "description": "int"
+            }
+          }
+        }
+      },
+      "evidence": "benchmarks/aged-sofa/reports/PHASE_4_1_REPORT.md",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.damage.fray",
+      "name": "从边界抽出纱束",
+      "domain": "Geometry",
+      "implementation": "implemented",
+      "verification": "tested",
+      "phase": "4.1",
+      "docs": "docs/sdk/API_REFERENCE.md#geo-damage-fray",
+      "backend": "portable",
+      "entry": "fray",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          38
+        ]
+      },
+      "description": "从边界抽出纱束。适用于具有有序接缝或局部面片的资产。",
+      "interface_version": "0.3.0",
+      "inputs": {
+        "roots": "np.ndarray",
+        "tangent": "np.ndarray",
+        "normal": "np.ndarray",
+        "length": "float",
+        "count": "int",
+        "seed": "int"
+      },
+      "outputs": "K×N×3 路径",
+      "constraints": "锚点集、非平行切向和法向、正长度、1–20000 根和种子",
+      "module": "hitchcock_blender_lab.dcc.damage",
+      "source": "src/hitchcock_blender_lab/dcc/damage.py",
+      "dependencies": [
+        "numpy"
+      ],
+      "tests": [
+        "tests/test_damage.py:test_fray"
+      ],
+      "case": "aged-sofa + isolated test",
+      "limitations": "同一局部坐标架，不计算碰撞",
+      "agent": {
+        "exposure": "python",
+        "readiness": "coding",
+        "schema": {
+          "type": "object",
+          "required": [
+            "roots",
+            "tangent",
+            "normal",
+            "length",
+            "count",
+            "seed"
+          ],
+          "properties": {
+            "roots": {
+              "description": "np.ndarray"
+            },
+            "tangent": {
+              "description": "np.ndarray"
+            },
+            "normal": {
+              "description": "np.ndarray"
+            },
+            "length": {
+              "description": "float"
+            },
+            "count": {
+              "description": "int"
+            },
+            "seed": {
+              "description": "int"
+            }
+          }
+        }
+      },
+      "evidence": "benchmarks/aged-sofa/reports/PHASE_4_1_REPORT.md",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.damage.layer_exposure",
+      "name": "断面与独立衬层",
+      "domain": "Geometry",
+      "implementation": "implemented",
+      "verification": "tested",
+      "phase": "4.1",
+      "docs": "docs/sdk/API_REFERENCE.md#geo-damage-layer_exposure",
+      "backend": "blender",
+      "entry": "layer_exposure",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          37,
+          38
+        ]
+      },
+      "description": "断面与独立衬层。适用于具有有序接缝或局部面片的资产。",
+      "interface_version": "0.3.0",
+      "inputs": {
+        "obj": "bpy.types.Object",
+        "path": "np.ndarray",
+        "width": "float",
+        "depth": "float",
+        "normal": "np.ndarray",
+        "lining": "bpy.types.Material",
+        "seed": "int"
+      },
+      "outputs": "边缘坐标，原位开口并创建衬层子对象",
+      "constraints": "局部网格、路径、正半宽与深度、外法向、衬层材质、种子",
+      "module": "hitchcock_blender_lab.dcc.blender.damage",
+      "source": "src/hitchcock_blender_lab/dcc/blender/damage.py",
+      "dependencies": [
+        "bpy",
+        "numpy"
+      ],
+      "tests": [
+        "tests/test_damage.py:test_patch"
+      ],
+      "case": "aged-sofa + isolated test",
+      "limitations": "仅在工作副本操作。无修改器的局部规则网格，可能拒绝过小或夹点裂口",
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "obj",
+            "path",
+            "width",
+            "depth",
+            "normal",
+            "lining",
+            "seed"
+          ],
+          "properties": {
+            "obj": {
+              "description": "bpy.types.Object"
+            },
+            "path": {
+              "description": "np.ndarray"
+            },
+            "width": {
+              "description": "float"
+            },
+            "depth": {
+              "description": "float"
+            },
+            "normal": {
+              "description": "np.ndarray"
+            },
+            "lining": {
+              "description": "bpy.types.Material"
+            },
+            "seed": {
+              "description": "int"
+            }
+          }
+        }
+      },
+      "evidence": "benchmarks/aged-sofa/reports/PHASE_4_1_REPORT.md",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.damage.edge",
+      "name": "裂口周围颜色和粗糙度",
+      "domain": "Material",
+      "implementation": "implemented",
+      "verification": "tested",
+      "phase": "4.1",
+      "docs": "docs/sdk/API_REFERENCE.md#mat-damage-edge",
+      "backend": "blender",
+      "entry": "edge",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          37,
+          39
+        ]
+      },
+      "description": "裂口周围颜色和粗糙度。适用于具有有序接缝或局部面片的资产。",
+      "interface_version": "0.3.0",
+      "inputs": {
+        "material": "bpy.types.Material",
+        "strength": "float"
+      },
+      "outputs": "局部染暗的材质副本",
+      "constraints": "Principled 或平纹材质，0–1 响应强度",
+      "module": "hitchcock_blender_lab.dcc.blender.damage",
+      "source": "src/hitchcock_blender_lab/dcc/blender/damage.py",
+      "dependencies": [
+        "bpy",
+        "numpy"
+      ],
+      "tests": [
+        "tests/test_damage.py:test_patch"
+      ],
+      "case": "aged-sofa + isolated test",
+      "limitations": "需要 rim_damage 属性",
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "material",
+            "strength"
+          ],
+          "properties": {
+            "material": {
+              "description": "bpy.types.Material"
+            },
+            "strength": {
+              "description": "float"
+            }
+          }
+        }
+      },
+      "evidence": "benchmarks/aged-sofa/reports/PHASE_4_1_REPORT.md",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "scene.project.load",
+      "name": "项目与注册表校验",
+      "domain": "Scene & Asset Composition",
+      "description": "项目与注册表校验",
+      "interface_version": "0.4.0",
+      "inputs": {
+        "root": "Path"
+      },
+      "outputs": "Project",
+      "constraints": "项目根与schema1.0",
+      "module": "hitchcock_blender_lab.dcc.production",
+      "entry": "load_project",
+      "source": "src/hitchcock_blender_lab/dcc/production.py",
+      "dependencies": [
+        "pydantic"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_production.py:test_publication"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5",
+      "limitations": "单机目录",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          40
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "root"
+          ],
+          "properties": {
+            "root": {
+              "description": "Path"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#scene-project-load",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "scene.asset.publish",
+      "name": "不可覆盖的资产发布",
+      "domain": "Scene & Asset Composition",
+      "description": "不可覆盖的资产发布",
+      "interface_version": "0.4.0",
+      "inputs": {
+        "root": "Path",
+        "metadata": "dict",
+        "artifact": "Path"
+      },
+      "outputs": "Asset及登记",
+      "constraints": "经验证元数据和制品",
+      "module": "hitchcock_blender_lab.dcc.production",
+      "entry": "publish_asset",
+      "source": "src/hitchcock_blender_lab/dcc/production.py",
+      "dependencies": [
+        "pydantic"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_production.py:test_publication"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5",
+      "limitations": "单写者",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          41
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "root",
+            "metadata",
+            "artifact"
+          ],
+          "properties": {
+            "root": {
+              "description": "Path"
+            },
+            "metadata": {
+              "description": "dict"
+            },
+            "artifact": {
+              "description": "Path"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#scene-asset-publish",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "scene.asset.resolve",
+      "name": "发布版本解析",
+      "domain": "Scene & Asset Composition",
+      "description": "发布版本解析",
+      "interface_version": "0.4.0",
+      "inputs": {
+        "root": "Path",
+        "key": "str"
+      },
+      "outputs": "记录和验证路径",
+      "constraints": "ID@vNNN和项目根",
+      "module": "hitchcock_blender_lab.dcc.production",
+      "entry": "resolve_asset",
+      "source": "src/hitchcock_blender_lab/dcc/production.py",
+      "dependencies": [
+        "pydantic"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_production.py:test_publication"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5",
+      "limitations": "递归摘要检查",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          41
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "root",
+            "key"
+          ],
+          "properties": {
+            "root": {
+              "description": "Path"
+            },
+            "key": {
+              "description": "str"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#scene-asset-resolve",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "scene.graph.validate",
+      "name": "前置依赖排序",
+      "domain": "Scene & Asset Composition",
+      "description": "前置依赖排序",
+      "interface_version": "0.4.0",
+      "inputs": {
+        "graph": "dict[str, list[str]]"
+      },
+      "outputs": "无环执行序",
+      "constraints": "节点到前置键的映射",
+      "module": "hitchcock_blender_lab.dcc.production",
+      "entry": "validate_dependencies",
+      "source": "src/hitchcock_blender_lab/dcc/production.py",
+      "dependencies": [
+        "pydantic"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_production.py:test_graph"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5",
+      "limitations": "缺失或环报错",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          41
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "graph"
+          ],
+          "properties": {
+            "graph": {
+              "description": "dict[str, list[str]]"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#scene-graph-validate",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "scene.shot.compose",
+      "name": "部门所有权与镜头组装",
+      "domain": "Scene & Asset Composition",
+      "description": "部门所有权与镜头组装",
+      "interface_version": "0.4.0",
+      "inputs": {
+        "root": "Path",
+        "seq": "str",
+        "shot": "str"
+      },
+      "outputs": "实例计划与层指纹",
+      "constraints": "项目根及序列镜头键",
+      "module": "hitchcock_blender_lab.dcc.production",
+      "entry": "compose_shot",
+      "source": "src/hitchcock_blender_lab/dcc/production.py",
+      "dependencies": [
+        "pydantic"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_production.py:test_composition"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5",
+      "limitations": "动画模拟未实现",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          42
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "root",
+            "seq",
+            "shot"
+          ],
+          "properties": {
+            "root": {
+              "description": "Path"
+            },
+            "seq": {
+              "description": "str"
+            },
+            "shot": {
+              "description": "str"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#scene-shot-compose",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "scene.shot.publish",
+      "name": "不可覆盖的镜头发布",
+      "domain": "Scene & Asset Composition",
+      "description": "不可覆盖的镜头发布",
+      "interface_version": "0.4.0",
+      "inputs": {
+        "root": "Path",
+        "plan": "dict",
+        "artifact": "Path"
+      },
+      "outputs": "发布目录与快照",
+      "constraints": "当前计划及work制品",
+      "module": "hitchcock_blender_lab.dcc.production",
+      "entry": "publish_shot",
+      "source": "src/hitchcock_blender_lab/dcc/production.py",
+      "dependencies": [
+        "pydantic"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_production.py:test_shot_release"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5",
+      "limitations": "单写者",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          41
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "root",
+            "plan",
+            "artifact"
+          ],
+          "properties": {
+            "root": {
+              "description": "Path"
+            },
+            "plan": {
+              "description": "dict"
+            },
+            "artifact": {
+              "description": "Path"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#scene-shot-publish",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "scene.shot.lock",
+      "name": "发布快照校验",
+      "domain": "Scene & Asset Composition",
+      "description": "发布快照校验",
+      "interface_version": "0.4.0",
+      "inputs": {
+        "root": "Path",
+        "seq": "str",
+        "shot": "str",
+        "version": "str"
+      },
+      "outputs": "已锁定计划",
+      "constraints": "项目序列镜头与指定版本",
+      "module": "hitchcock_blender_lab.dcc.production",
+      "entry": "locked_shot",
+      "source": "src/hitchcock_blender_lab/dcc/production.py",
+      "dependencies": [
+        "pydantic"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_production.py:test_composition"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5",
+      "limitations": "依赖原注册表",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          41
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "root",
+            "seq",
+            "shot",
+            "version"
+          ],
+          "properties": {
+            "root": {
+              "description": "Path"
+            },
+            "seq": {
+              "description": "str"
+            },
+            "shot": {
+              "description": "str"
+            },
+            "version": {
+              "description": "str"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#scene-shot-lock",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "render.sequence.run",
+      "name": "按编辑范围调度",
+      "domain": "Rendering",
+      "description": "按编辑范围调度",
+      "interface_version": "0.4.0",
+      "inputs": {
+        "root": "Path",
+        "seq": "str",
+        "profile": "str",
+        "render": "object"
+      },
+      "outputs": "逐镜返回值",
+      "constraints": "序列及四参数渲染回调",
+      "module": "hitchcock_blender_lab.dcc.production",
+      "entry": "render_sequence",
+      "source": "src/hitchcock_blender_lab/dcc/production.py",
+      "dependencies": [
+        "pydantic"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_production.py:test_sequence"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5",
+      "limitations": "同步执行",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          40
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "root",
+            "seq",
+            "profile",
+            "render"
+          ],
+          "properties": {
+            "root": {
+              "description": "Path"
+            },
+            "seq": {
+              "description": "str"
+            },
+            "profile": {
+              "description": "str"
+            },
+            "render": {
+              "description": "object"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#render-sequence-run",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "qa.image.feedback",
+      "name": "图像证据和责任层记录",
+      "domain": "Validation & Visual Feedback",
+      "description": "图像证据和责任层记录",
+      "interface_version": "0.4.0",
+      "inputs": {
+        "files": "list[Path]",
+        "owner": "str",
+        "observation": "str",
+        "action": "str"
+      },
+      "outputs": "带摘要的记录",
+      "constraints": "文件列表及观察动作",
+      "module": "hitchcock_blender_lab.dcc.production",
+      "entry": "feedback",
+      "source": "src/hitchcock_blender_lab/dcc/production.py",
+      "dependencies": [
+        "pydantic"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_production.py:test_feedback"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5",
+      "limitations": "需外部实际读图",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          47
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "files",
+            "owner",
+            "observation",
+            "action"
+          ],
+          "properties": {
+            "files": {
+              "description": "list[Path]"
+            },
+            "owner": {
+              "description": "str"
+            },
+            "observation": {
+              "description": "str"
+            },
+            "action": {
+              "description": "str"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#qa-image-feedback",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "env.panel.build",
+      "name": "米制圆边板件",
+      "domain": "Environment",
+      "description": "米制圆边板件",
+      "interface_version": "0.4.0",
+      "inputs": {
+        "s": "bpy.types.Scene",
+        "name": "str",
+        "center": "tuple",
+        "size": "tuple",
+        "mat": "bpy.types.Material",
+        "radius": "float"
+      },
+      "outputs": "Mesh对象",
+      "constraints": "正尺寸和小于最短半边的半径",
+      "module": "hitchcock_blender_lab.dcc.blender.production",
+      "entry": "panel",
+      "source": "src/hitchcock_blender_lab/dcc/blender/production.py",
+      "dependencies": [
+        "pydantic",
+        "bpy",
+        "numpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_production.py:test_film_adapter"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5",
+      "limitations": "倒角修改器",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          43
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "s",
+            "name",
+            "center",
+            "size",
+            "mat",
+            "radius"
+          ],
+          "properties": {
+            "s": {
+              "description": "bpy.types.Scene"
+            },
+            "name": {
+              "description": "str"
+            },
+            "center": {
+              "description": "tuple"
+            },
+            "size": {
+              "description": "tuple"
+            },
+            "mat": {
+              "description": "bpy.types.Material"
+            },
+            "radius": {
+              "description": "float"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#env-panel-build",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "camera.lens.create",
+      "name": "摄影机和双点路径",
+      "domain": "Camera & Lighting",
+      "description": "摄影机和双点路径",
+      "interface_version": "0.4.0",
+      "inputs": {
+        "s": "bpy.types.Scene",
+        "config": "dict"
+      },
+      "outputs": "摄影机对象",
+      "constraints": "Camera配置及场景",
+      "module": "hitchcock_blender_lab.dcc.blender.production",
+      "entry": "camera",
+      "source": "src/hitchcock_blender_lab/dcc/blender/production.py",
+      "dependencies": [
+        "pydantic",
+        "bpy",
+        "numpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_production.py:test_film_adapter"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5",
+      "limitations": "Z向上",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          44
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "s",
+            "config"
+          ],
+          "properties": {
+            "s": {
+              "description": "bpy.types.Scene"
+            },
+            "config": {
+              "description": "dict"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#camera-lens-create",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "camera.light.group",
+      "name": "分组灯光与环境",
+      "domain": "Camera & Lighting",
+      "description": "分组灯光与环境",
+      "interface_version": "0.4.0",
+      "inputs": {
+        "s": "bpy.types.Scene",
+        "config": "dict"
+      },
+      "outputs": "灯光对象列表",
+      "constraints": "Lighting配置及场景",
+      "module": "hitchcock_blender_lab.dcc.blender.production",
+      "entry": "lighting",
+      "source": "src/hitchcock_blender_lab/dcc/blender/production.py",
+      "dependencies": [
+        "pydantic",
+        "bpy",
+        "numpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_production.py:test_film_adapter"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5",
+      "limitations": "线性色彩",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          45
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "s",
+            "config"
+          ],
+          "properties": {
+            "s": {
+              "description": "bpy.types.Scene"
+            },
+            "config": {
+              "description": "dict"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#camera-light-group",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "scene.link.build",
+      "name": "链接集合与场景构建",
+      "domain": "Scene & Asset Composition",
+      "description": "链接集合与场景构建",
+      "interface_version": "0.4.0",
+      "inputs": {
+        "root": "Path",
+        "plan": "dict",
+        "profile": "str"
+      },
+      "outputs": "Blender场景",
+      "constraints": "组合计划与质量档",
+      "module": "hitchcock_blender_lab.dcc.blender.production",
+      "entry": "build_scene",
+      "source": "src/hitchcock_blender_lab/dcc/blender/production.py",
+      "dependencies": [
+        "pydantic",
+        "bpy",
+        "numpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_production.py:test_film_adapter"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5",
+      "limitations": "清空当前会话",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          42
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "root",
+            "plan",
+            "profile"
+          ],
+          "properties": {
+            "root": {
+              "description": "Path"
+            },
+            "plan": {
+              "description": "dict"
+            },
+            "profile": {
+              "description": "str"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#scene-link-build",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "scene.shot.stage",
+      "name": "相对路径镜头暂存",
+      "domain": "Scene & Asset Composition",
+      "description": "相对路径镜头暂存",
+      "interface_version": "0.4.0",
+      "inputs": {
+        "root": "Path",
+        "plan": "dict",
+        "profile": "str"
+      },
+      "outputs": "暂存制品路径",
+      "constraints": "未发布计划和质量档",
+      "module": "hitchcock_blender_lab.dcc.blender.production",
+      "entry": "stage_shot",
+      "source": "src/hitchcock_blender_lab/dcc/blender/production.py",
+      "dependencies": [
+        "pydantic",
+        "bpy",
+        "numpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_production.py:test_film_adapter"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5",
+      "limitations": "work与publish同深度",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          42
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "root",
+            "plan",
+            "profile"
+          ],
+          "properties": {
+            "root": {
+              "description": "Path"
+            },
+            "plan": {
+              "description": "dict"
+            },
+            "profile": {
+              "description": "str"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#scene-shot-stage",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "render.shot.run",
+      "name": "单镜头与多层通道输出",
+      "domain": "Rendering",
+      "description": "单镜头与多层通道输出",
+      "interface_version": "0.4.0",
+      "inputs": {
+        "root": "Path",
+        "plan": "dict",
+        "profile": "str",
+        "frames": "range"
+      },
+      "outputs": "计时显存与PNG或EXR",
+      "constraints": "已解析计划与源帧范围",
+      "module": "hitchcock_blender_lab.dcc.blender.production",
+      "entry": "render_shot",
+      "source": "src/hitchcock_blender_lab/dcc/blender/production.py",
+      "dependencies": [
+        "pydantic",
+        "bpy",
+        "numpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_production.py:test_film_adapter"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5",
+      "limitations": "仅OptiX且Final写多层",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          46
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "root",
+            "plan",
+            "profile",
+            "frames"
+          ],
+          "properties": {
+            "root": {
+              "description": "Path"
+            },
+            "plan": {
+              "description": "dict"
+            },
+            "profile": {
+              "description": "str"
+            },
+            "frames": {
+              "description": "range"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#render-shot-run",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.history.fields",
+      "name": "接触与历史场",
+      "domain": "Material",
+      "description": "接触与历史场",
+      "interface_version": "0.1.0",
+      "extension": "quality",
+      "inputs": {
+        "ctx": "Context",
+        "key": "str",
+        "points": "np.ndarray",
+        "axes": "tuple",
+        "light": "np.ndarray"
+      },
+      "outputs": "八个同序浮点场",
+      "output_schema": {
+        "type": "dict",
+        "description": "八个同序浮点场"
+      },
+      "constraints": "模型及局部米制Nx3点和归一化入射",
+      "module": "hitchcock_blender_lab.dcc.history",
+      "entry": "history_fields",
+      "source": "src/hitchcock_blender_lab/dcc/history.py",
+      "dependencies": [
+        "pydantic",
+        "numpy"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_quality.py:test_fields"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5.1",
+      "limitations": "启发近似",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          48
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "ctx",
+            "key",
+            "points",
+            "axes",
+            "light"
+          ],
+          "properties": {
+            "ctx": {
+              "description": "Context"
+            },
+            "key": {
+              "description": "str"
+            },
+            "points": {
+              "description": "np.ndarray"
+            },
+            "axes": {
+              "description": "tuple"
+            },
+            "light": {
+              "description": "np.ndarray"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#mat-history-fields",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.history.settle",
+      "name": "载荷沉降",
+      "domain": "Geometry",
+      "description": "载荷沉降",
+      "interface_version": "0.1.0",
+      "extension": "quality",
+      "inputs": {
+        "ctx": "Context",
+        "key": "str",
+        "points": "np.ndarray",
+        "kind": "Literal['horizontal', 'vertical', 'rail']"
+      },
+      "outputs": "形变坐标",
+      "output_schema": {
+        "type": "np.ndarray",
+        "description": "形变坐标"
+      },
+      "constraints": "组件键和局部米制点",
+      "module": "hitchcock_blender_lab.dcc.history",
+      "entry": "settle",
+      "source": "src/hitchcock_blender_lab/dcc/history.py",
+      "dependencies": [
+        "pydantic",
+        "numpy"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_quality.py:test_settle"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5.1",
+      "limitations": "三种支撑方向",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          49
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "ctx",
+            "key",
+            "points",
+            "kind"
+          ],
+          "properties": {
+            "ctx": {
+              "description": "Context"
+            },
+            "key": {
+              "description": "str"
+            },
+            "points": {
+              "description": "np.ndarray"
+            },
+            "kind": {
+              "description": "Literal['horizontal', 'vertical', 'rail']"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#geo-history-settle",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.history.tree",
+      "name": "附件同步变形",
+      "domain": "Geometry",
+      "description": "附件同步变形",
+      "interface_version": "0.1.0",
+      "extension": "quality",
+      "inputs": {
+        "obj": "bpy.types.Object",
+        "context": "dict",
+        "key": "str",
+        "kind": "str"
+      },
+      "outputs": "原位几何与权重",
+      "output_schema": {
+        "type": "dict",
+        "description": "原位几何与权重"
+      },
+      "constraints": "同空间子曲线与网格",
+      "module": "hitchcock_blender_lab.dcc.blender.quality",
+      "entry": "settle_tree",
+      "source": "src/hitchcock_blender_lab/dcc/blender/quality.py",
+      "dependencies": [
+        "pydantic",
+        "numpy",
+        "bpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_quality.py:test_tree"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5.1",
+      "limitations": "仅对原始副本执行",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          49
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "obj",
+            "context",
+            "key",
+            "kind"
+          ],
+          "properties": {
+            "obj": {
+              "description": "bpy.types.Object"
+            },
+            "context": {
+              "description": "dict"
+            },
+            "key": {
+              "description": "str"
+            },
+            "kind": {
+              "description": "str"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#geo-history-tree",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.surface.patina",
+      "name": "局部着色调制",
+      "domain": "Material",
+      "description": "局部着色调制",
+      "interface_version": "0.1.0",
+      "extension": "quality",
+      "inputs": {
+        "source": "bpy.types.Material",
+        "scale": "float",
+        "contrast": "float",
+        "relief": "float",
+        "tint": "tuple",
+        "attribute": "str"
+      },
+      "outputs": "独立材质",
+      "output_schema": {
+        "type": "bpy.types.Material",
+        "description": "独立材质"
+      },
+      "constraints": "Principled源和米制细节参数",
+      "module": "hitchcock_blender_lab.dcc.blender.quality",
+      "entry": "patina",
+      "source": "src/hitchcock_blender_lab/dcc/blender/quality.py",
+      "dependencies": [
+        "pydantic",
+        "numpy",
+        "bpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_quality.py:test_surface"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5.1",
+      "limitations": "需兼容节点树",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          50
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "source",
+            "scale",
+            "contrast",
+            "relief",
+            "tint"
+          ],
+          "properties": {
+            "source": {
+              "description": "bpy.types.Material"
+            },
+            "scale": {
+              "description": "float"
+            },
+            "contrast": {
+              "description": "float"
+            },
+            "relief": {
+              "description": "float"
+            },
+            "tint": {
+              "description": "tuple"
+            },
+            "attribute": {
+              "description": "str"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#mat-surface-patina",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "render.mode.diagnostic",
+      "name": "诊断覆盖",
+      "domain": "Rendering",
+      "description": "诊断覆盖",
+      "interface_version": "0.1.0",
+      "extension": "quality",
+      "inputs": {
+        "s": "bpy.types.Scene",
+        "mode": "str"
+      },
+      "outputs": "原位视图层覆盖",
+      "output_schema": {
+        "type": "None",
+        "description": "原位视图层覆盖"
+      },
+      "constraints": "临时场景及模式",
+      "module": "hitchcock_blender_lab.dcc.blender.quality",
+      "entry": "diagnostic",
+      "source": "src/hitchcock_blender_lab/dcc/blender/quality.py",
+      "dependencies": [
+        "pydantic",
+        "numpy",
+        "bpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_quality.py:test_surface"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5.1",
+      "limitations": "改变灯光或材质",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          51
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "s",
+            "mode"
+          ],
+          "properties": {
+            "s": {
+              "description": "bpy.types.Scene"
+            },
+            "mode": {
+              "description": "str"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#render-mode-diagnostic",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "render.job.cpu",
+      "name": "CPU静帧",
+      "domain": "Rendering",
+      "description": "CPU静帧",
+      "interface_version": "0.1.0",
+      "extension": "quality",
+      "inputs": {
+        "s": "bpy.types.Scene",
+        "path": "str"
+      },
+      "outputs": "时间和设备",
+      "output_schema": {
+        "type": "dict",
+        "description": "时间和设备"
+      },
+      "constraints": "Cycles的CPU场景与路径",
+      "module": "hitchcock_blender_lab.dcc.blender.quality",
+      "entry": "cpu_frame",
+      "source": "src/hitchcock_blender_lab/dcc/blender/quality.py",
+      "dependencies": [
+        "pydantic",
+        "numpy",
+        "bpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_quality.py:test_surface"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5.1",
+      "limitations": "仅静帧",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          51
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "s",
+            "path"
+          ],
+          "properties": {
+            "s": {
+              "description": "bpy.types.Scene"
+            },
+            "path": {
+              "description": "str"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#render-job-cpu",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "qa.image.critique",
+      "name": "视觉评议回调",
+      "domain": "Validation & Visual Feedback",
+      "description": "视觉评议回调",
+      "interface_version": "0.1.0",
+      "extension": "quality",
+      "inputs": {
+        "images": "list[Path]",
+        "brief": "dict",
+        "observer": "VisualCritic"
+      },
+      "outputs": "Critique与证据摘要",
+      "output_schema": {
+        "type": "dict",
+        "description": "Critique与证据摘要"
+      },
+      "constraints": "对照图及观察回调",
+      "module": "hitchcock_blender_lab.dcc.critic",
+      "entry": "critique",
+      "source": "src/hitchcock_blender_lab/dcc/critic.py",
+      "dependencies": [
+        "pydantic",
+        "numpy"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_quality.py:test_critic"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5.1",
+      "limitations": "不自动推断分数",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          52
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "images",
+            "brief",
+            "observer"
+          ],
+          "properties": {
+            "images": {
+              "description": "list[Path]"
+            },
+            "brief": {
+              "description": "dict"
+            },
+            "observer": {
+              "description": "VisualCritic"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#qa-image-critique",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.core.form",
+      "name": "米制填充与疲劳",
+      "domain": "Geometry",
+      "description": "米制填充与疲劳",
+      "interface_version": "0.1.0",
+      "extension": "upholstery",
+      "inputs": {
+        "params": "dict",
+        "ctx": "history.Context",
+        "key": "str",
+        "used": "bool"
+      },
+      "outputs": "原始点和形变点、四边面、两环",
+      "output_schema": {
+        "type": "tuple",
+        "description": "原始点和形变点、四边面、两环"
+      },
+      "constraints": "参数及历史键、使用开关",
+      "module": "hitchcock_blender_lab.dcc.upholstery",
+      "entry": "core_form",
+      "source": "src/hitchcock_blender_lab/dcc/upholstery.py",
+      "dependencies": [
+        "numpy",
+        "pydantic"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_cushion.py:test_core"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5.2",
+      "limitations": "水平单垫经验模型",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          53
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "params",
+            "ctx",
+            "key",
+            "used"
+          ],
+          "properties": {
+            "params": {
+              "description": "dict"
+            },
+            "ctx": {
+              "description": "history.Context"
+            },
+            "key": {
+              "description": "str"
+            },
+            "used": {
+              "description": "bool"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#geo-core-form",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.panel.unwrap",
+      "name": "裁片展开",
+      "domain": "Material",
+      "description": "裁片展开",
+      "interface_version": "0.1.0",
+      "extension": "upholstery",
+      "inputs": {
+        "rest": "np.ndarray",
+        "ids": "np.ndarray",
+        "start": "np.ndarray",
+        "paths": "list"
+      },
+      "outputs": "面角UV与方向码",
+      "output_schema": {
+        "type": "tuple",
+        "description": "面角UV与方向码"
+      },
+      "constraints": "米制原始点与面角索引、两环",
+      "module": "hitchcock_blender_lab.dcc.upholstery",
+      "entry": "panel_uv",
+      "source": "src/hitchcock_blender_lab/dcc/upholstery.py",
+      "dependencies": [
+        "numpy",
+        "pydantic"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_cushion.py:test_uv"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5.2",
+      "limitations": "等点数连续环、单位缩放",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          54
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "rest",
+            "ids",
+            "start",
+            "paths"
+          ],
+          "properties": {
+            "rest": {
+              "description": "np.ndarray"
+            },
+            "ids": {
+              "description": "np.ndarray"
+            },
+            "start": {
+              "description": "np.ndarray"
+            },
+            "paths": {
+              "description": "list"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#mat-panel-unwrap",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "sim.cloth.relax",
+      "name": "有限帧松弛",
+      "domain": "Physics & Simulation",
+      "description": "有限帧松弛",
+      "interface_version": "0.1.0",
+      "extension": "upholstery",
+      "inputs": {
+        "shell": "bpy.types.Object",
+        "core": "bpy.types.Object",
+        "pins": "list",
+        "config": "dict"
+      },
+      "outputs": "帧数组及位移统计",
+      "output_schema": {
+        "type": "tuple",
+        "description": "帧数组及位移统计"
+      },
+      "constraints": "空白工作场景同空间壳芯、固定点、帧数与松量",
+      "module": "hitchcock_blender_lab.dcc.blender.upholstery",
+      "entry": "relax",
+      "source": "src/hitchcock_blender_lab/dcc/blender/upholstery.py",
+      "dependencies": [
+        "numpy",
+        "pydantic",
+        "bpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_cushion.py:test_cloth"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5.2",
+      "limitations": "改变时间轴、无平衡保证",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          55
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "shell",
+            "core",
+            "pins",
+            "config"
+          ],
+          "properties": {
+            "shell": {
+              "description": "bpy.types.Object"
+            },
+            "core": {
+              "description": "bpy.types.Object"
+            },
+            "pins": {
+              "description": "list"
+            },
+            "config": {
+              "description": "dict"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#sim-cloth-relax",
+      "migration": "independent compute",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.seam.bind",
+      "name": "求解后贴面滚边",
+      "domain": "Geometry",
+      "description": "求解后贴面滚边",
+      "interface_version": "0.1.0",
+      "extension": "upholstery",
+      "inputs": {
+        "obj": "bpy.types.Object",
+        "loop": "list",
+        "cord": "bpy.types.Material",
+        "thread": "bpy.types.Material",
+        "pitch": "float",
+        "skip": "list"
+      },
+      "outputs": "新子曲线与贴面统计",
+      "output_schema": {
+        "type": "dict",
+        "description": "新子曲线与贴面统计"
+      },
+      "constraints": "原点居中单垫、闭环索引、材质、米制针距和缺针号",
+      "module": "hitchcock_blender_lab.dcc.blender.upholstery",
+      "entry": "bind_seam",
+      "source": "src/hitchcock_blender_lab/dcc/blender/upholstery.py",
+      "dependencies": [
+        "numpy",
+        "pydantic",
+        "bpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_cushion.py:test_binding"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5.2",
+      "limitations": "静态生成、重新求解需从干净网格重算",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          56
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "obj",
+            "loop",
+            "cord",
+            "thread",
+            "pitch",
+            "skip"
+          ],
+          "properties": {
+            "obj": {
+              "description": "bpy.types.Object"
+            },
+            "loop": {
+              "description": "list"
+            },
+            "cord": {
+              "description": "bpy.types.Material"
+            },
+            "thread": {
+              "description": "bpy.types.Material"
+            },
+            "pitch": {
+              "description": "float"
+            },
+            "skip": {
+              "description": "list"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#geo-seam-bind",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.yarn.offset",
+      "name": "米制纱线路径变动",
+      "domain": "Material",
+      "description": "米制纱线路径变动",
+      "interface_version": "0.1.0",
+      "extension": "upholstery",
+      "inputs": {
+        "material": "bpy.types.Material",
+        "amplitude": "float",
+        "wavelength": "float"
+      },
+      "outputs": "原位材质",
+      "output_schema": {
+        "type": "bpy.types.Material",
+        "description": "原位材质"
+      },
+      "constraints": "新织物节点材质与米制振幅和波长",
+      "module": "hitchcock_blender_lab.dcc.blender.upholstery",
+      "entry": "yarn_path",
+      "source": "src/hitchcock_blender_lab/dcc/blender/upholstery.py",
+      "dependencies": [
+        "numpy",
+        "pydantic",
+        "bpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_cushion.py:test_yarn"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5.2",
+      "limitations": "仅PlainWeave、单位缩放",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          57
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "material",
+            "amplitude",
+            "wavelength"
+          ],
+          "properties": {
+            "material": {
+              "description": "bpy.types.Material"
+            },
+            "amplitude": {
+              "description": "float"
+            },
+            "wavelength": {
+              "description": "float"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#mat-yarn-offset",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "render.quality.capture",
+      "name": "受控静帧",
+      "domain": "Rendering",
+      "description": "受控静帧",
+      "interface_version": "0.1.0",
+      "extension": "upholstery",
+      "inputs": {
+        "scene": "bpy.types.Scene",
+        "path": "Path",
+        "spp": "int",
+        "mode": "str",
+        "roi": "tuple | None"
+      },
+      "outputs": "PNG与计时配置",
+      "output_schema": {
+        "type": "dict",
+        "description": "PNG与计时配置"
+      },
+      "constraints": "临时Cycles场景、路径、正整数采样、降噪及归一化裁区",
+      "module": "hitchcock_blender_lab.dcc.blender.benchmark",
+      "entry": "capture",
+      "source": "src/hitchcock_blender_lab/dcc/blender/benchmark.py",
+      "dependencies": [
+        "numpy",
+        "pydantic",
+        "bpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_cushion.py:test_capture"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5.2",
+      "limitations": "Linux、CPU或OptiX、保留场景变更",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          58
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "scene",
+            "path",
+            "spp",
+            "mode",
+            "roi"
+          ],
+          "properties": {
+            "scene": {
+              "description": "bpy.types.Scene"
+            },
+            "path": {
+              "description": "Path"
+            },
+            "spp": {
+              "description": "int"
+            },
+            "mode": {
+              "description": "str"
+            },
+            "roi": {
+              "description": "tuple | None"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#render-quality-capture",
+      "migration": "defer",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.source.verify",
+      "name": "验证一对PNG数据图",
+      "domain": "Material",
+      "description": "验证一对PNG数据图",
+      "interface_version": "0.1.0",
+      "extension": "ingestion",
+      "inputs": {
+        "root": "Path",
+        "pair": "SurfacePair"
+      },
+      "outputs": "受限目录内法线与粗糙度路径",
+      "output_schema": {
+        "type": "tuple[Path, Path]",
+        "description": "受限目录内法线与粗糙度路径"
+      },
+      "constraints": "目录与SurfacePair哈希和许可记录",
+      "module": "hitchcock_blender_lab.dcc.ingestion",
+      "entry": "verify_pair",
+      "source": "src/hitchcock_blender_lab/dcc/ingestion.py",
+      "dependencies": [
+        "pillow",
+        "numpy",
+        "pydantic"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_ingestion.py:test_pair"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5.3",
+      "limitations": "只验证文件及契约、不判断权利",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          59
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "root",
+            "pair"
+          ],
+          "properties": {
+            "root": {
+              "description": "Path"
+            },
+            "pair": {
+              "description": "SurfacePair"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#mat-source-verify",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "geo.uv.metrics",
+      "name": "面角UV尺度诊断",
+      "domain": "Geometry",
+      "description": "面角UV尺度诊断",
+      "interface_version": "0.1.0",
+      "extension": "ingestion",
+      "inputs": {
+        "xyz": "np.ndarray",
+        "uv": "np.ndarray"
+      },
+      "outputs": "面积和米每UV及方向伸缩分位",
+      "output_schema": {
+        "type": "dict",
+        "description": "面积和米每UV及方向伸缩分位"
+      },
+      "constraints": "三角角点米制Nx3x3与UV的Nx3x2",
+      "module": "hitchcock_blender_lab.dcc.ingestion",
+      "entry": "uv_metrics",
+      "source": "src/hitchcock_blender_lab/dcc/ingestion.py",
+      "dependencies": [
+        "pillow",
+        "numpy",
+        "pydantic"
+      ],
+      "backend": "portable",
+      "implementation": "implemented",
+      "verification": "tested",
+      "tests": [
+        "tests/test_ingestion.py:test_metrics",
+        "tests/test_ingestion.py:test_area_quantiles"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5.3",
+      "limitations": "按有效面积加权、无重叠检测",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          60
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "xyz",
+            "uv"
+          ],
+          "properties": {
+            "xyz": {
+              "description": "np.ndarray"
+            },
+            "uv": {
+              "description": "np.ndarray"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#geo-uv-metrics",
+      "migration": "portable reuse",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    },
+    {
+      "capability_id": "mat.surface.bind_pair",
+      "name": "复制材质并绑定双通道",
+      "domain": "Material",
+      "description": "复制材质并绑定双通道",
+      "interface_version": "0.1.0",
+      "extension": "ingestion",
+      "inputs": {
+        "obj": "bpy.types.Object",
+        "source": "bpy.types.Material",
+        "root": "Path",
+        "pair": "SurfacePair",
+        "uv_name": "str"
+      },
+      "outputs": "打包了两张数据图的独立材质",
+      "output_schema": {
+        "type": "bpy.types.Material",
+        "description": "打包了两张数据图的独立材质"
+      },
+      "constraints": "网格和独立Principled组、目录及SurfacePair、米制UV名称",
+      "module": "hitchcock_blender_lab.dcc.blender.ingestion",
+      "entry": "bind_pair",
+      "source": "src/hitchcock_blender_lab/dcc/blender/ingestion.py",
+      "dependencies": [
+        "pillow",
+        "numpy",
+        "pydantic",
+        "bpy"
+      ],
+      "backend": "blender",
+      "implementation": "implemented",
+      "verification": "rendered",
+      "tests": [
+        "tests/test_ingestion.py:test_bind"
+      ],
+      "case": "aged-sofa-film",
+      "phase": "5.3",
+      "limitations": "只测过单组切线OpenGL法线和灰度粗糙度",
+      "openusd": {
+        "status": "unverified",
+        "references": [
+          61
+        ]
+      },
+      "agent": {
+        "exposure": "workflow",
+        "readiness": "candidate",
+        "schema": {
+          "type": "object",
+          "required": [
+            "obj",
+            "source",
+            "root",
+            "pair",
+            "uv_name"
+          ],
+          "properties": {
+            "obj": {
+              "description": "bpy.types.Object"
+            },
+            "source": {
+              "description": "bpy.types.Material"
+            },
+            "root": {
+              "description": "Path"
+            },
+            "pair": {
+              "description": "SurfacePair"
+            },
+            "uv_name": {
+              "description": "str"
+            }
+          }
+        }
+      },
+      "docs": "docs/sdk/API_REFERENCE.md#mat-surface-bind_pair",
+      "migration": "USD adapter",
+      "usd_verification": "NOT_RUN",
+      "readiness": "closed",
+      "exposure": "catalog",
+      "open_for_agent": false
+    }
+  ],
+  "openusd_history": [
+    {
+      "id": 1,
+      "topic": "Sofa 层级、Object.parent、location、零旋转与独立 Mesh",
+      "representation": "[UsdGeomXformable](https://openusd.org/release/api/class_usd_geom_xformable.html) 表达局部变换和顺序。建议每个组件一个子 prim，用下划线替换名称中的点，保留原 part 字符串",
+      "gap": "统一米制、Z 轴与矩阵约定。变换用 NumPy / SDK 组件标识、单位和装配约定",
+      "status": "unverified"
+    },
+    {
+      "id": 2,
+      "topic": "三座基准、座数联动、间隙与非法输入",
+      "representation": "可保存自定义属性与预生成的不同配置。[UsdGeomPrimvarsAPI](https://openusd.org/release/api/class_usd_geom_primvars_a_p_i.html) 可传递插值到表面的属性",
+      "gap": "参数编辑后的重算、约束检查及错误解释由应用承担，Python 即可 / SDK 参数校验与依赖计算，家具比例留在资产配方",
+      "status": "unverified"
+    },
+    {
+      "id": 3,
+      "topic": "三次 Bézier 扶手、回转脚、软包轮廓",
+      "representation": "[UsdGeomBasisCurves](https://openusd.org/release/api/class_usd_geom_basis_curves.html) 可存曲线及宽度，[UsdGeomMesh](https://openusd.org/release/api/class_usd_geom_mesh.html) 可存最终截面间的面",
+      "gap": "NumPy 采样曲线、转动轮廓、环间连面及端盖。SciPy 可选用于弧长重采样 / SDK 放样、回转、截面采样",
+      "status": "unverified"
+    },
+    {
+      "id": 4,
+      "topic": "坐垫冠顶、双道包边、圆角与规则铺面",
+      "representation": "Mesh 的 points、faceVertexCounts 和 faceVertexIndices 保存采样结果。建议显式写 subdivisionScheme=none，维持原轮廓",
+      "gap": "NumPy 固定边界、邻点平均 240 轮，加双向多项式拱高和高斯包边。大网格可评估 SciPy 稀疏解法 / SDK 四边形填充和局部位移，具体包边参数属资产",
+      "status": "unverified"
+    },
+    {
+      "id": 5,
+      "topic": "靠垫剪切及靠架截面联动",
+      "representation": "可在 Mesh 烘焙坐标，或将统一仿射部分放入 Xform。靠架前后面变形不同",
+      "gap": "NumPy 根据高度计算前缘和后缘，不宜只传一个旋转角 / SDK 提供局部坐标工具，倾角约束属家具配方",
+      "status": "unverified"
+    },
+    {
+      "id": 6,
+      "topic": "Mesh.from_pydata、mesh.validate、BMesh 重算法线、封闭性和有向体积",
+      "representation": "[UsdGeomMesh](https://openusd.org/release/api/class_usd_geom_mesh.html) 可表达面序、朝向和法线，其拓扑校验只覆盖部分结构问题",
+      "gap": "Trimesh 可查闭合、绕序、体积。三角化应保留原始四边形索引映射 / SDK 独立几何检查器",
+      "status": "unverified"
+    },
+    {
+      "id": 7,
+      "topic": "BVHTree.overlap、尺寸、镜像与接触关系",
+      "representation": "[UsdGeomBBoxCache](https://openusd.org/release/api/class_usd_geom_b_box_cache.html) 支持包围盒计算。包围盒重合不能判定接触合法性",
+      "gap": "保留 BVH 窄相检测，候选可用 NumPy，精确碰撞可评估 Trimesh 与可选 FCL 后端。仍需业务允许的接触对 / SDK 提供检测和报告，接触白名单随配方",
+      "status": "unverified"
+    },
+    {
+      "id": 8,
+      "topic": "诊断曲线、分解位置、Clay",
+      "representation": "[UsdGeomBasisCurves](https://openusd.org/release/api/class_usd_geom_basis_curves.html) 可存真实边段，分解可另存变换层，[UsdShadeMaterialBindingAPI](https://openusd.org/release/api/class_usd_shade_material_binding_a_p_i.html) 绑定统一材质",
+      "gap": "边提取和避免视图遮挡的排布需自行计算 / 通用诊断工具",
+      "status": "unverified"
+    },
+    {
+      "id": 9,
+      "topic": "正交与透视相机、三面光、Cycles OptiX",
+      "representation": "[UsdGeomCamera](https://openusd.org/release/api/class_usd_geom_camera.html) 与 [UsdLuxRectLight](https://openusd.org/release/api/class_usd_lux_rect_light.html) 保存相机和面光属性",
+      "gap": "转换焦距、光度和曝光并做基准图测试。OptiX 选择、降噪与设备采样属运行端 / 渲染适配层，独立于几何 SDK",
+      "status": "unverified"
+    },
+    {
+      "id": 10,
+      "topic": "未来塌陷与褶皱接口",
+      "representation": "[UsdSkelBlendShape](https://openusd.org/release/api/class_usd_skel_blend_shape.html) 能承载指定点位移，需稳定索引",
+      "gap": "位移函数或物理算法尚未实施，拓扑变更需重映射 / 本阶段只保留参数，不固化算法",
+      "status": "unverified"
+    },
+    {
+      "id": 11,
+      "topic": "受压中心与局部位移场",
+      "representation": "[UsdGeomPointBased](https://openusd.org/release/api/class_usd_geom_point_based.html) 的 points 可承载结果，[UsdGeomPrimvar](https://openusd.org/release/api/class_usd_geom_primvar.html) 可存静止点及矢量偏移",
+      "gap": "NumPy 叠加椭圆核、边界衰减与厚度限幅。控制参数可另存自定义属性 / 从 Mesh 读取局部点，写回最终几何 / 提供不可变静止坐标、局部遮罩与可重复求值接口",
+      "status": "unverified"
+    },
+    {
+      "id": 12,
+      "topic": "Mesh Deformation",
+      "representation": "[UsdGeomMesh](https://openusd.org/release/api/class_usd_geom_mesh.html) 保存索引与顶点。相同拓扑可用 [UsdSkelBlendShape](https://openusd.org/release/api/class_usd_skel_blend_shape.html) 的 offsets 和 pointIndices 表示目标",
+      "gap": "点序或细节等级变化需要表面重映射。混合目标间直接线性插值不能保证体积或接触 / 本实验用 from_pydata 和 NumPy，不依赖修改器栈 / 明确细分等级、组件 ID、点 ID 与拓扑版本",
+      "status": "unverified"
+    },
+    {
+      "id": 13,
+      "topic": "Lattice",
+      "representation": "可用点阵加自定义属性记录控制笼，或直接写求值后的 Mesh。通用几何模式没有与 Blender Lattice 修改器等价的绑定求值约定",
+      "gap": "需定义笼空间、索引顺序、插值基和边界处理。可用 NumPy、SciPy 张量插值 / 未用 Lattice，若使用需核对修改器顺序、外部点与权重 / 待有第二个用例后评估自由形变算子",
+      "status": "unverified"
+    },
+    {
+      "id": 14,
+      "topic": "滚边与针脚扫掠",
+      "representation": "[UsdGeomBasisCurves](https://openusd.org/release/api/class_usd_geom_basis_curves.html) 可记录线性曲线、闭环和宽度。USD 宽度取本项目半径的两倍。跨端要求固定截面时烘焙 Mesh",
+      "gap": "独立实现弧长采样、端盖与平行移动标架 / 当前 Curve.bevel_depth / bevel_resolution / use_fill_caps 由 Blender 求值 / 曲线采样与截面扫掠分离",
+      "status": "unverified"
+    },
+    {
+      "id": 15,
+      "topic": "接缝跟随",
+      "representation": "可记录曲线及自定义来源路径、点索引和插值权重。USD 的父子变换不自动跟随蒙皮外的局部点变化",
+      "gap": "本次通过加密时保留边环并在变形后重采样。任意拓扑可研究三角形 ID 加重心权重 / KDTree 近似到滚边采样点的距离，BVHTree 核对贴合 / 优先实现表面绑定、重求值与偏离检测",
+      "status": "unverified"
+    },
+    {
+      "id": 16,
+      "topic": "Mesh Attributes",
+      "representation": "[UsdGeomPrimvar](https://openusd.org/release/api/class_usd_geom_primvar.html) 中以 vertex 插值的 float[] 对应 POINT/FLOAT，point3f[] 对应 rest_local，vector3f[] 对应 delta。保留单位与坐标空间",
+      "gap": "连续强度可插值，距离重算通常比直接迁移更可靠。FACE 对应 uniform，CORNER 对应 faceVarying / Mesh.attributes 和 foreach_set。颜色只是诊断显示 / 建立类型、域、默认值、范围和缺失策略",
+      "status": "unverified"
+    },
+    {
+      "id": 17,
+      "topic": "Subdivision Surface",
+      "representation": "[UsdGeomMesh](https://openusd.org/release/api/class_usd_geom_mesh.html) 支持细分方案、折痕和边界设置。已加密数据应明确写 none",
+      "gap": "当前四边形线性加密和扶手过点三次插值不等于 Catmull–Clark。若改用 OpenSubdiv，需固定求值级别与属性插值 / 本轮未用 Blender Subdivision Surface / 提供细分对应表，避免下游重复平滑包边",
+      "status": "unverified"
+    },
+    {
+      "id": 18,
+      "topic": "程序化褶皱",
+      "representation": "可写位移与 wrinkle_weight。曲面结果和生成规则应分别保存",
+      "gap": "局部有方向的脊谷对、包络、种子和禁用区由 NumPy 计算。记录随机数流约定 / 无 Geometry Nodes 或物理缓存依赖 / 抽出方向场、局部核、边界保护与多尺度采样测试",
+      "status": "unverified"
+    },
+    {
+      "id": 19,
+      "topic": "布料模拟",
+      "representation": "[UsdGeomPointBased](https://openusd.org/release/api/class_usd_geom_point_based.html) 支持时间采样的点和速度，长缓存可评估 [UsdClipsAPI](https://openusd.org/release/api/class_usd_clips_a_p_i.html)。静态压痕无需时间序列",
+      "gap": "碰撞、材料本构、时间积分、初始约束和缓存失效规则由求解器实现 / 本轮未用 Cloth，无求解参数或缓存。将来若用需烘焙评估后点位 / 优先标准化缓存元数据与回放验证，暂不开发求解器",
+      "status": "unverified"
+    },
+    {
+      "id": 20,
+      "topic": "Principled Base Color、Metallic",
+      "representation": "standard_surface.base_color、metalness，base 设 1",
+      "gap": "直接传场景线性 RGB 与金属度，约定色彩空间",
+      "status": "unverified"
+    },
+    {
+      "id": 21,
+      "topic": "Roughness、IOR",
+      "representation": "specular_roughness、specular_IOR",
+      "gap": "数值可直接作为初值，微表面分布、多重散射与高光能量需重新标定",
+      "status": "unverified"
+    },
+    {
+      "id": 22,
+      "topic": "Sheen Weight、Tint、Roughness",
+      "representation": "sheen、sheen_color、sheen_roughness",
+      "gap": "近似，掠射颜色和绒光瓣取决于着色实现。用侧光与掠射球面检查",
+      "status": "unverified"
+    },
+    {
+      "id": 23,
+      "topic": "Math、Vector Rotate、Mix",
+      "representation": "add、multiply、divide、cos、sin、floor、absval、power、mix、rotate2d",
+      "gap": "可拆为标准图。按目标定义转换角度和混合次序。tanh 缺失时可用指数展开，限制输入域",
+      "status": "unverified"
+    },
+    {
+      "id": 24,
+      "topic": "四维 Noise 的 W 种子、分股哈希",
+      "representation": "noise3d 或自定义噪声与哈希",
+      "gap": "近似。偏移坐标无法保证同一随机场，严格复现需要自定义实现或烘焙",
+      "status": "unverified"
+    },
+    {
+      "id": 25,
+      "topic": "木纹与诊断 Color Ramp",
+      "representation": "分段 clamp、mix 或查表",
+      "gap": "线性插值可分段表示，保留色标位置和工作空间",
+      "status": "unverified"
+    },
+    {
+      "id": 26,
+      "topic": "Plain Weave",
+      "representation": "封装 NodeDef 和 NodeGraph，输出颜色、粗糙度、高度",
+      "gap": "无单一等价织物节点。用自定义复合图重建冠形、交错、细捻线与方向，复用 SDK 的米制配方",
+      "status": "unverified"
+    },
+    {
+      "id": 27,
+      "topic": "Bump、Normal",
+      "representation": "bump、normalmap 接 normal",
+      "gap": "标量高度与切线法线需分开，统一切线手性与长度单位。微分、过滤和强度由后端决定",
+      "status": "unverified"
+    },
+    {
+      "id": 28,
+      "topic": "真实位移或曲线",
+      "representation": "displacement 接位移终端，或 UsdGeomBasisCurves 配 widths，也可烘焙 Mesh",
+      "gap": "真实位移需要细分、边界和包围盒预算。本实验 C 用曲线，端盖与倒角若需保形建议转网格",
+      "status": "unverified"
+    },
+    {
+      "id": 29,
+      "topic": "Camera Data 距离衰减、Object→World 轴长",
+      "representation": "着色上下文或预计算实例参数",
+      "gap": "依赖渲染器。优先使用屏幕导数过滤，明确实例变换与面片基向量的空间",
+      "status": "unverified"
+    },
+    {
+      "id": 30,
+      "topic": "老化参数与空间场",
+      "representation": "自定义属性及 vertex primvars 存标量场，材料状态可独立分层",
+      "gap": "状态组合与艺术化时间响应由应用计算，缺省规则需统一。",
+      "status": "unverified"
+    },
+    {
+      "id": 31,
+      "topic": "稳定坐标与形变",
+      "representation": "point3f[] 静止坐标、vector3f[] 位移、faceVarying UV、Mesh 点或 BlendShape",
+      "gap": "点序、局部坐标和单位必须一致。任意拓扑编辑需重绑定，当前仅程序重求值。",
+      "status": "unverified"
+    },
+    {
+      "id": 32,
+      "topic": "方向褪色与遮罩",
+      "representation": "按点烘焙曝光权，传入 MaterialX geompropvalue",
+      "gap": "方向与位置项由 NumPy 计算。无照度积分或射线遮挡，MaterialX 重算需要统一法线空间。",
+      "status": "unverified"
+    },
+    {
+      "id": 33,
+      "topic": "局部污渍和噪声",
+      "representation": "可烘焙 stain_mask，或用 MaterialX NodeGraph 组合距离与混色",
+      "gap": "种子生成的多尺度正弦场需自定义图或烘焙。Blender Noise 不能保证跨端一致。",
+      "status": "unverified"
+    },
+    {
+      "id": 34,
+      "topic": "材质叠加与织物光学",
+      "representation": "UsdShade Material、NodeGraph 与材质绑定保存图结构",
+      "gap": "图层组合需显式着色运算。Principled 绒光、Bump、噪声、导数及着色过滤依赖后端，MaterialX Standard Surface 只作初值。",
+      "status": "unverified"
+    },
+    {
+      "id": 35,
+      "topic": "纤维轨迹与实例化起球",
+      "representation": "BasisCurves 可存折线和直径，PointInstancer 可引用毛团原型",
+      "gap": "当前使用直接曲线，未实例化。根点按三角面积采样，需保存面和重心信息才能动态复算。端盖与极细曲线取决于渲染器。",
+      "status": "unverified"
+    },
+    {
+      "id": 36,
+      "topic": "接缝弧长与断针",
+      "representation": "BasisCurves 保存余下的针段与滚边宽度",
+      "gap": "有序采样、弧长权重和针迹选择需应用计算，变拓扑后重新配置来源。",
+      "status": "unverified"
+    },
+    {
+      "id": 37,
+      "topic": "破口、露底与边缘",
+      "representation": "两组 Mesh 和 rim_damage 顶点 primvar，独立材质绑定",
+      "gap": "局部加密、删面、翻边和内层缝合由 Blender 适配器生成。保留点序时需另写来源索引。",
+      "status": "unverified"
+    },
+    {
+      "id": 38,
+      "topic": "松散纱线与毛边",
+      "representation": "BasisCurves 可携带折线及逐点宽度",
+      "gap": "使用直径，需验证截面和发丝过滤。根点按当前局部边界生成，缺少任意表面编辑后实时绑定。",
+      "status": "unverified"
+    },
+    {
+      "id": 39,
+      "topic": "裂口光学响应",
+      "representation": "UsdShade 传递权重与网络，MaterialX 可近似颜色乘法和粗糙度变化",
+      "gap": "内层 Noise、Bump 与微结构的外观需后端实测。",
+      "status": "unverified"
+    },
+    {
+      "id": 40,
+      "topic": "项目与序列",
+      "representation": "JSON 与 customLayerData、timeCodesPerSecond",
+      "gap": "保留外部剪辑时间线和 Schema 校验",
+      "status": "unverified"
+    },
+    {
+      "id": 41,
+      "topic": "版本和依赖",
+      "representation": "ArResolver、版本文件及资产标识",
+      "gap": "自行发布、锁定与内容校验",
+      "status": "unverified"
+    },
+    {
+      "id": 42,
+      "topic": "镜头合成",
+      "representation": "Reference、Xform、Sublayers",
+      "gap": "适配层强度与授权、DAG 缓存计算",
+      "status": "unverified"
+    },
+    {
+      "id": 43,
+      "topic": "室内构件",
+      "representation": "Mesh、Xform、材质绑定",
+      "gap": "倒角和法线需烘焙",
+      "status": "unverified"
+    },
+    {
+      "id": 44,
+      "topic": "摄影机",
+      "representation": "UsdGeomCamera 和时间采样",
+      "gap": "镜头单位转换、插值与焦外验证",
+      "status": "unverified"
+    },
+    {
+      "id": 45,
+      "topic": "灯组",
+      "representation": "UsdLux 及 light linking",
+      "gap": "重标定能量、色彩和曝光",
+      "status": "unverified"
+    },
+    {
+      "id": 46,
+      "topic": "渲染与诊断",
+      "representation": "UsdRender Settings、Product、Var",
+      "gap": "通道语义、设备和色彩需实测",
+      "status": "unverified"
+    },
+    {
+      "id": 47,
+      "topic": "读图反馈",
+      "representation": "外部 JSON 与渲染路径",
+      "gap": "观察、归因与验收独立执行",
+      "status": "unverified"
+    },
+    {
+      "id": 48,
+      "topic": "共享使用历史场",
+      "representation": "JSON、FLOAT POINT 对应 vertex primvars",
+      "gap": "NumPy 压力与接触历史须计算后写入",
+      "status": "unverified"
+    },
+    {
+      "id": 49,
+      "topic": "压缩与接缝随动",
+      "representation": "Mesh points、BasisCurves 与静态样本",
+      "gap": "重算各点后烘焙，Blender 曲线半径和法线须复核",
+      "status": "unverified"
+    },
+    {
+      "id": 50,
+      "topic": "表面斑驳与接触调制",
+      "representation": "UsdShade 材质与 MaterialX 网络",
+      "gap": "纹理噪声、Bump 需近似或烘焙",
+      "status": "unverified"
+    },
+    {
+      "id": 51,
+      "topic": "诊断与静帧",
+      "representation": "RenderVar、材质替换层、产品路径",
+      "gap": "重建覆盖和 CPU 调度，色彩降噪需对照",
+      "status": "unverified"
+    },
+    {
+      "id": 52,
+      "topic": "视觉闭环",
+      "representation": "外部 JSON、证据摘要与发布路径",
+      "gap": "观察、评估、回退留在制作系统",
+      "status": "unverified"
+    },
+    {
+      "id": 53,
+      "topic": "内芯与载荷",
+      "representation": "Mesh points 和对应顶点 primvars",
+      "gap": "直接复用 NumPy 支撑场，USD 只存结果",
+      "status": "unverified"
+    },
+    {
+      "id": 54,
+      "topic": "裁片坐标",
+      "representation": "faceVarying texcoord2f st",
+      "gap": "累计带宽与跨界展开需要数值计算",
+      "status": "unverified"
+    },
+    {
+      "id": 55,
+      "topic": "布套短时松弛",
+      "representation": "Mesh points 时间采样、约束索引",
+      "gap": "Blender Cloth 参数和 BVH 需等效求解或缓存",
+      "status": "unverified"
+    },
+    {
+      "id": 56,
+      "topic": "滚边与针脚",
+      "representation": "BasisCurves widths 与闭环",
+      "gap": "最近点、针距和扫掠需重算或烘焙",
+      "status": "unverified"
+    },
+    {
+      "id": 57,
+      "topic": "纱线路径",
+      "representation": "UsdShade 输入与烘焙法线",
+      "gap": "Blender Noise 和滤波需 MaterialX 近似与视觉复验",
+      "status": "unverified"
+    },
+    {
+      "id": 58,
+      "topic": "画质采集",
+      "representation": "RenderProduct、相机和裁区",
+      "gap": "OptiX 选择、OIDN 与监测由外部驱动",
+      "status": "unverified"
+    },
+    {
+      "id": 59,
+      "topic": "扫描数据契约",
+      "representation": "显式源URI、哈希、许可、版本、坐标单位可转customData",
+      "gap": "校验逻辑可复用，引用与payload需Ar解析、访问和打包策略，不自动认定许可",
+      "status": "unverified"
+    },
+    {
+      "id": 60,
+      "topic": "UV尺度体检",
+      "representation": "面角st、points和metersPerUnit",
+      "gap": "NumPy量算可复用，需解索引、三角化、轴转换与单位适配。Draco及外来组件选择不由USD完成",
+      "status": "unverified"
+    },
+    {
+      "id": 61,
+      "topic": "双通道替换",
+      "representation": "UsdShade材质绑定及MaterialX图像与法线节点",
+      "gap": "需匹配非颜色空间、TBN、+Y、重复尺度、滤波，程序颜色与sheen需近似或烘焙",
+      "status": "unverified"
+    }
+  ],
+  "tool_result": {
+    "required": [
+      "capability_id",
+      "version",
+      "ok",
+      "artifacts",
+      "diagnostics"
+    ],
+    "optional": [
+      "metrics",
+      "error"
+    ]
+  },
+  "gap_index": {
+    "1": {
+      "label": "Sofa 层级、Object.parent、location、零旋转与独立 Mesh",
+      "ids": [
+        "scene.asset.assemble",
+        "scene.version.manifest",
+        "scene.asset.assembly",
+        "io.usd.mesh"
+      ]
+    },
+    "2": {
+      "label": "三座基准、座数联动、间隙与非法输入",
+      "ids": [
+        "scene.asset.assembly"
+      ]
+    },
+    "3": {
+      "label": "三次 Bézier 扶手、回转脚、软包轮廓",
+      "ids": [
+        "geo.contour.round",
+        "geo.curve.cubic",
+        "geo.surface.loft",
+        "geo.surface.revolve",
+        "io.usd.mesh"
+      ]
+    },
+    "4": {
+      "label": "坐垫冠顶、双道包边、圆角与规则铺面",
+      "ids": [
+        "geo.surface.padded"
+      ]
+    },
+    "5": {
+      "label": "靠垫剪切及靠架截面联动",
+      "ids": [
+        "scene.layout.sofa"
+      ]
+    },
+    "6": {
+      "label": "Mesh.from_pydata、mesh.validate、BMesh 重算法线、封闭性和有向体积",
+      "ids": [
+        "qa.data.compare",
+        "geo.mesh.create",
+        "qa.mesh.inspect",
+        "io.usd.mesh"
+      ]
+    },
+    "7": {
+      "label": "BVHTree.overlap、尺寸、镜像与接触关系",
+      "ids": [
+        "qa.mesh.inspect"
+      ]
+    },
+    "8": {
+      "label": "诊断曲线、分解位置、Clay",
+      "ids": [
+        "qa.scene.explode"
+      ]
+    },
+    "9": {
+      "label": "正交与透视相机、三面光、Cycles OptiX",
+      "ids": [
+        "render.job.configure",
+        "render.job.optix",
+        "camera.studio.pose",
+        "env.studio.world",
+        "qa.image.render",
+        "io.usd.mesh"
+      ]
+    },
+    "10": {
+      "label": "未来塌陷与褶皱接口",
+      "ids": [
+        "geo.field.pressure",
+        "geo.field.apply"
+      ]
+    },
+    "11": {
+      "label": "受压中心与局部位移场",
+      "ids": [
+        "geo.field.fade",
+        "geo.field.pressure",
+        "geo.field.apply"
+      ]
+    },
+    "12": {
+      "label": "Mesh Deformation",
+      "ids": [
+        "geo.mesh.refine",
+        "geo.field.apply"
+      ]
+    },
+    "13": {
+      "label": "Lattice",
+      "ids": [
+        "geo.deform.lattice"
+      ]
+    },
+    "14": {
+      "label": "滚边与针脚扫掠",
+      "ids": [
+        "geo.curve.stitch",
+        "geo.curve.sweep",
+        "geo.curve.transport"
+      ]
+    },
+    "15": {
+      "label": "接缝跟随",
+      "ids": [
+        "geo.curve.stitch",
+        "geo.curve.sweep",
+        "geo.binding.remap"
+      ]
+    },
+    "16": {
+      "label": "Mesh Attributes",
+      "ids": [
+        "mat.uv.project",
+        "mat.graph.attributes",
+        "mat.binding.sofa",
+        "io.usd.primvars"
+      ]
+    },
+    "17": {
+      "label": "Subdivision Surface",
+      "ids": [
+        "geo.mesh.refine",
+        "geo.surface.subdiv"
+      ]
+    },
+    "18": {
+      "label": "程序化褶皱",
+      "ids": [
+        "geo.field.fold",
+        "geo.field.apply"
+      ]
+    },
+    "19": {
+      "label": "布料模拟",
+      "ids": [
+        "sim.cloth.solve"
+      ]
+    },
+    "20": {
+      "label": "Principled Base Color、Metallic",
+      "ids": [
+        "mat.params.fabric",
+        "mat.graph.weave",
+        "mat.graph.portable"
+      ]
+    },
+    "21": {
+      "label": "Roughness、IOR",
+      "ids": [
+        "mat.params.fabric",
+        "mat.graph.weave",
+        "mat.graph.portable"
+      ]
+    },
+    "22": {
+      "label": "Sheen Weight、Tint、Roughness",
+      "ids": [
+        "mat.params.fabric",
+        "mat.graph.weave",
+        "mat.graph.portable"
+      ]
+    },
+    "23": {
+      "label": "Math、Vector Rotate、Mix",
+      "ids": [
+        "mat.uv.rotate",
+        "mat.graph.weave",
+        "mat.graph.portable"
+      ]
+    },
+    "24": {
+      "label": "四维 Noise 的 W 种子、分股哈希",
+      "ids": [
+        "mat.graph.weave",
+        "mat.pattern.wood",
+        "mat.graph.portable"
+      ]
+    },
+    "25": {
+      "label": "木纹与诊断 Color Ramp",
+      "ids": [
+        "mat.pattern.wood",
+        "mat.graph.portable"
+      ]
+    },
+    "26": {
+      "label": "Plain Weave",
+      "ids": [
+        "mat.graph.weave",
+        "mat.graph.cloth",
+        "mat.binding.sofa",
+        "mat.graph.portable",
+        "io.usd.shade"
+      ]
+    },
+    "27": {
+      "label": "Bump、Normal",
+      "ids": [
+        "mat.graph.weave",
+        "mat.graph.cloth",
+        "mat.graph.portable"
+      ]
+    },
+    "28": {
+      "label": "真实位移或曲线",
+      "ids": [
+        "mat.pattern.yarn",
+        "mat.surface.displace",
+        "mat.graph.portable"
+      ]
+    },
+    "29": {
+      "label": "Camera Data 距离衰减、Object→World 轴长",
+      "ids": [
+        "mat.uv.project",
+        "mat.graph.weave",
+        "mat.binding.sofa",
+        "mat.graph.portable"
+      ]
+    },
+    "30": {
+      "label": "老化参数与空间场",
+      "ids": [
+        "mat.aging.state",
+        "mat.aging.masks",
+        "mat.aging.surface"
+      ]
+    },
+    "31": {
+      "label": "稳定坐标与形变",
+      "ids": [
+        "mat.aging.exposure",
+        "mat.aging.spill",
+        "mat.aging.masks",
+        "geo.aging.fibers"
+      ]
+    },
+    "32": {
+      "label": "方向褪色与遮罩",
+      "ids": [
+        "mat.aging.exposure",
+        "mat.aging.masks"
+      ]
+    },
+    "33": {
+      "label": "局部污渍和噪声",
+      "ids": [
+        "mat.aging.spill",
+        "mat.aging.masks",
+        "mat.aging.surface"
+      ]
+    },
+    "34": {
+      "label": "材质叠加与织物光学",
+      "ids": [
+        "mat.aging.surface"
+      ]
+    },
+    "35": {
+      "label": "纤维轨迹与实例化起球",
+      "ids": [
+        "geo.aging.fibers"
+      ]
+    },
+    "36": {
+      "label": "接缝弧长与断针",
+      "ids": [
+        "geo.damage.seam",
+        "geo.damage.stitch_break"
+      ]
+    },
+    "37": {
+      "label": "破口、露底与边缘",
+      "ids": [
+        "geo.damage.tear",
+        "geo.damage.layer_exposure",
+        "mat.damage.edge"
+      ]
+    },
+    "38": {
+      "label": "松散纱线与毛边",
+      "ids": [
+        "geo.damage.loose_fiber",
+        "geo.damage.fray",
+        "geo.damage.layer_exposure"
+      ]
+    },
+    "39": {
+      "label": "裂口光学响应",
+      "ids": [
+        "mat.damage.edge"
+      ]
+    },
+    "40": {
+      "label": "项目与序列",
+      "ids": [
+        "scene.project.load",
+        "render.sequence.run"
+      ]
+    },
+    "41": {
+      "label": "版本和依赖",
+      "ids": [
+        "scene.asset.publish",
+        "scene.asset.resolve",
+        "scene.graph.validate",
+        "scene.shot.publish",
+        "scene.shot.lock"
+      ]
+    },
+    "42": {
+      "label": "镜头合成",
+      "ids": [
+        "scene.shot.compose",
+        "scene.link.build",
+        "scene.shot.stage"
+      ]
+    },
+    "43": {
+      "label": "室内构件",
+      "ids": [
+        "env.panel.build"
+      ]
+    },
+    "44": {
+      "label": "摄影机",
+      "ids": [
+        "camera.lens.create"
+      ]
+    },
+    "45": {
+      "label": "灯组",
+      "ids": [
+        "camera.light.group"
+      ]
+    },
+    "46": {
+      "label": "渲染与诊断",
+      "ids": [
+        "render.shot.run"
+      ]
+    },
+    "47": {
+      "label": "读图反馈",
+      "ids": [
+        "qa.image.feedback"
+      ]
+    },
+    "48": {
+      "label": "共享使用历史场",
+      "ids": [
+        "mat.history.fields"
+      ]
+    },
+    "49": {
+      "label": "压缩与接缝随动",
+      "ids": [
+        "geo.history.settle",
+        "geo.history.tree"
+      ]
+    },
+    "50": {
+      "label": "表面斑驳与接触调制",
+      "ids": [
+        "mat.surface.patina"
+      ]
+    },
+    "51": {
+      "label": "诊断与静帧",
+      "ids": [
+        "render.mode.diagnostic",
+        "render.job.cpu"
+      ]
+    },
+    "52": {
+      "label": "视觉闭环",
+      "ids": [
+        "qa.image.critique"
+      ]
+    },
+    "53": {
+      "label": "内芯与载荷",
+      "ids": [
+        "geo.core.form"
+      ]
+    },
+    "54": {
+      "label": "裁片坐标",
+      "ids": [
+        "mat.panel.unwrap"
+      ]
+    },
+    "55": {
+      "label": "布套短时松弛",
+      "ids": [
+        "sim.cloth.relax"
+      ]
+    },
+    "56": {
+      "label": "滚边与针脚",
+      "ids": [
+        "geo.seam.bind"
+      ]
+    },
+    "57": {
+      "label": "纱线路径",
+      "ids": [
+        "mat.yarn.offset"
+      ]
+    },
+    "58": {
+      "label": "画质采集",
+      "ids": [
+        "render.quality.capture"
+      ]
+    },
+    "59": {
+      "label": "扫描数据契约",
+      "ids": [
+        "mat.source.verify"
+      ]
+    },
+    "60": {
+      "label": "UV尺度体检",
+      "ids": [
+        "geo.uv.metrics"
+      ]
+    },
+    "61": {
+      "label": "双通道替换",
+      "ids": [
+        "mat.surface.bind_pair"
+      ]
+    }
+  },
+  "source_sha256": {
+    "CAPABILITY_REGISTRY.yaml": "a02eae1801c8828daa3bf00a8b2c4be799f903d650b2c51efc46dc99547566e2",
+    "OPENUSD_GAP_ANALYSIS.md": "241fb4956071e0af26a37ac9cc33aa29c943704b4b0adafe7c5e968055e2cf08"
+  }
+}

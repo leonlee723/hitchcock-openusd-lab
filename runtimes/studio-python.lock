@@ -1,0 +1,6 @@
+pybind11==3.0.1 \
+    --hash=sha256:9c0f40056a016da59bab516efb523089139fcc6f2ba7e4930854c61efb932051 \
+    --hash=sha256:aa8f0aa6e0a94d3b64adfc38f560f33f15e589be2175e103c0a33c6bce55ee89
+qt-py==2.0.5 \
+    --hash=sha256:aa5bc8cb0a11bc7b7babcb8e75dfc0ed1a1d84a56e951cd5584ee7a6591a348d \
+    --hash=sha256:c5b6255493a9c47e94527b07d8f58cdaa7764a7f4f9af88d7d020f673da747cc

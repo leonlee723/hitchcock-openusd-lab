@@ -1,0 +1,28 @@
++ cmake -S /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/opendcc-tree/third_party/opendcc -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/build/opendcc-ce03ebc77daa8d5ae17d8cdd6cdf217e776d5ce9 -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_COMPILER=/usr/bin/gcc-12 -DCMAKE_CXX_COMPILER=/usr/bin/g++-12 -DUSD_ROOT=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312 -DCMAKE_PREFIX_PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312 -DPYTHON_EXECUTABLE=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/bin/python -DCMAKE_INSTALL_PREFIX=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/opendcc-ce03ebc77daa8d5ae17d8cdd6cdf217e776d5ce9 -DDCC_BUILD_ARNOLD_SUPPORT=OFF -DDCC_USD_FALLBACK_PROXY_BUILD_ARNOLD_USD=OFF -DDCC_USD_FALLBACK_PROXY_BUILD_CYCLES=OFF -DDCC_BUILD_BULLET_PHYSICS=OFF -DDCC_BUILD_ANIM_ENGINE=OFF -DDCC_BUILD_EXPRESSIONS_ENGINE=OFF
+-- The C compiler identification is GNU 12.3.0
+-- The CXX compiler identification is GNU 12.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/gcc-12 - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/g++-12 - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+CMake Error at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/lib/python3.12/site-packages/cmake/data/share/cmake-3.31/Modules/FindPackageHandleStandardArgs.cmake:233 (message):
+  Could NOT find USD (missing: USD_LIBRARY_DIR) (found version "0.26.11")
+Call Stack (most recent call first):
+  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/lib/python3.12/site-packages/cmake/data/share/cmake-3.31/Modules/FindPackageHandleStandardArgs.cmake:603 (_FPHSA_FAILURE_MESSAGE)
+  cmake/modules/FindPxrUSD.cmake:114 (find_package_handle_standard_args)
+  cmake/modules/FindUSD.cmake:11 (include)
+  cmake/defaults/Packages.cmake:7 (find_package)
+  CMakeLists.txt:38 (include)
+
+
+-- Configuring incomplete, errors occurred!
+exit=1

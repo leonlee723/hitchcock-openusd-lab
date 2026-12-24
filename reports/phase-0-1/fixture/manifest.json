@@ -1,0 +1,39 @@
+{
+  "sdk": "0.1.0",
+  "usd": [
+    0,
+    26,
+    11
+  ],
+  "seed": null,
+  "fixture": {
+    "task_id": "unified-1798078594-1613189",
+    "artifact_id": "fixture.usda",
+    "path": "fixture.usda",
+    "media_type": "model/vnd.usda",
+    "size": 1892,
+    "sha256": "f016da75e27f5da865246a6ba2d82fdb41a3b27d9cd3fe8c63390d5295b4e8d7"
+  },
+  "initial": {
+    "prim": "/World/Props/Tile",
+    "marker": [
+      1.5,
+      0.0,
+      0.0
+    ],
+    "translation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "size_m": [
+      2,
+      1,
+      0
+    ],
+    "weight": 0.25,
+    "prim_count": 11,
+    "axis": "Z",
+    "layer": "work.usda"
+  }
+}

@@ -9,7 +9,9 @@ from .runtime import ROOT, RuntimeManager
 
 
 class Channel:
-    def __init__(self, manager: RuntimeManager, worker: str, service: str, contract: tuple[str, str, str]):
+    def __init__(self, manager: RuntimeManager, worker: str, service: str, contract: tuple[str, str, str],
+                 *, worker_env=None):
+        self.worker_env = worker_env
         self.manager = manager
         self.spec = manager.workers[worker]
         self.environment = self.spec["environment"]
@@ -102,6 +104,8 @@ class Channel:
         python = self.manager.python(self.environment)
         env = {"PATH": f"{python.parent}:/usr/bin:/bin", "HOME": str(directory),
                "VIRTUAL_ENV": str(python.parents[1]), "LANG": "C.UTF-8"}
+        if self.worker_env:
+            env.update(self.worker_env())
         async with asyncio.timeout(self.spec["startup_ms"] / 1000):
             self.proc = await asyncio.create_subprocess_exec(
                 python, "-I", "-B", ROOT / self.spec["entrypoint"], self.service, self.environment,

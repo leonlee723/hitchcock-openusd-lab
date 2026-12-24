@@ -1,0 +1,18 @@
+usd1
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/imaging/hd/sceneIndexPluginRegistry.cpp:1031:47: error: reference to local binding 'appName' declared in enclosing function 'pxrInternal_v0_26_11__pxrReserved__::HdSceneIndexPluginRegistry::_Impl::_GatherRegistrationEntries'
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/imaging/hd/sceneIndexPluginRegistry.cpp:1046:47: error: reference to local binding 'appName' declared in enclosing function 'pxrInternal_v0_26_11__pxrReserved__::HdSceneIndexPluginRegistry::_Impl::_GatherRegistrationEntries'
+host1
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/sdk/include/tbb/../oneapi/tbb/detail/../profiling.h:229:15: error: expected member name or ';' after declaration specifiers
+host2
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/sdk/include/tbb/../oneapi/tbb/profiling.h:229:15: error: expected member name or ';' after declaration specifiers
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/sdk/include/tbb/../oneapi/tbb/profiling.h:229:15: error: expected member name or ';' after declaration specifiers
+/usr/bin/ld: warning: libtbb.so.2, needed by /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/libembree3.so, may conflict with libtbb.so.12
+    digest = hashlib.file_digest(stream, "sha256").hexdigest()
+E       assert (1 and b'missing or foreign plugin/usd/hdStorm' in b'Traceback (most recent call last):\n  File "<string>", line 18, in <module>\n  File "/home/lile-3080/Project/Hitchco..., in check\n    raise RuntimeError(f"USD SDK: {reason}")\nRuntimeError: USD SDK: missing or foreign lib/libtbb.so.12\n')
+{"event": "surface", "color": [255, 108, 108, 255]}
+{"event": "failed", "reason": "Traceback (most recent call last):\n  File \"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/scripts/unified/gui/dcc_user_setup.py\", line 43, in checked\n    function()\n  File \"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/scripts/unified/gui/dcc_user_setup.py\", line 133, in pick\n    assert color[2] > color[0] + 20\nAssertionError\n", "panel": "Hitchcock SDK 0.1.0 \u2022 unified-1798078497-1605106\nWorker 1606177    Python 3.10.12    USD 0.26.11\nCurrent stage (11 prims)\n/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/dcc/unified-1798078497-1605106/work.usda\n/World/Props/Tile\nWorker translation [-0.5, 0.0, 0.0] m\nRevision e78173442e968832"}
+RuntimeError: USD SDK: absolute RUNPATH /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/prepack1/sdk/lib/python3.10/site-packages/pxr/Ar/_ar.so
+KeyError: '/lib/x86_64-linux-gnu/libblas.so.3'
+RuntimeError: USD SDK: host/packages/opendcc.ui.scene_outliner/python/opendcc/ui/scene_outliner/_scene_outliner.so: 	linux-vdso.so.1 (0x00007ffff8b7e000)
+KeyError: '/local/cuda-12.8/targets/x86_64-linux/lib/libOpenCL.so.1.0.0'
+FileExistsError: [Errno 17] File exists: '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/prepack6/lib'

@@ -1,0 +1,24 @@
+++ python -c 'import sys; print(sys.base_prefix)'
++ cmake -S /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/opendcc-tree/third_party/opendcc -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/build/opendcc-ce03ebc77daa8d5ae17d8cdd6cdf217e776d5ce9 -G Ninja -DCMAKE_BUILD_TYPE=Release -DPython3_ROOT_DIR=/home/lile-3080/.pyenv/versions/3.12.12 -DCMAKE_C_COMPILER=/usr/bin/gcc-12 -DCMAKE_CXX_COMPILER=/usr/bin/g++-12 -DUSD_ROOT=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312 -DUSD_LIBRARY_DIR=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib -DCMAKE_PREFIX_PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312 -DPYTHON_EXECUTABLE=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/bin/python -DCMAKE_INSTALL_PREFIX=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/opendcc-ce03ebc77daa8d5ae17d8cdd6cdf217e776d5ce9 -DDCC_BUILD_ARNOLD_SUPPORT=OFF -DDCC_USD_FALLBACK_PROXY_BUILD_ARNOLD_USD=OFF -DDCC_USD_FALLBACK_PROXY_BUILD_CYCLES=OFF -DDCC_BUILD_BULLET_PHYSICS=OFF -DDCC_BUILD_ANIM_ENGINE=OFF -DDCC_BUILD_EXPRESSIONS_ENGINE=OFF
+-- Found Python3: /home/lile-3080/.pyenv/versions/3.12.12/include/python3.12 (found suitable exact version "3.12.12") found components: Development Development.Module Development.Embed
+CMake Error at cmake/defaults/Packages.cmake:17 (find_package):
+  By not providing "Finddoctest.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "doctest", but
+  CMake did not find one.
+
+  Could not find a package configuration file provided by "doctest" with any
+  of the following names:
+
+    doctestConfig.cmake
+    doctest-config.cmake
+
+  Add the installation prefix of "doctest" to CMAKE_PREFIX_PATH or set
+  "doctest_DIR" to a directory containing one of the above files.  If
+  "doctest" provides a separate development package or SDK, be sure it has
+  been installed.
+Call Stack (most recent call first):
+  CMakeLists.txt:38 (include)
+
+
+-- Configuring incomplete, errors occurred!
+exit=1

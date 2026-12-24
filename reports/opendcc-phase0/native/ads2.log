@@ -1,0 +1,42 @@
+CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- The CXX compiler identification is GNU 12.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/g++-12 - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Deprecation Warning at src/CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/build/ads
+[1/24] Automatic MOC for target qtadvanceddocking
+[2/24] Automatic RCC for ads.qrc
+[3/24] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/ads_globals.cpp.o
+FAILED: [code=1] src/CMakeFiles/qtadvanceddocking.dir/ads_globals.cpp.o 
+/usr/bin/g++-12 -DADS_SHARED_EXPORT -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -Dqtadvanceddocking_EXPORTS -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/build/ads/src -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/ads/src -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/build/ads/src/qtadvanceddocking_autogen/include -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include/x86_64-linux-gnu/qt5/QtGui/5.15.3 -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include/x86_64-linux-gnu/qt5/QtGui/5.15.3/QtGui -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include/x86_64-linux-gnu/qt5/QtCore/5.15.3 -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include/x86_64-linux-gnu/qt5/QtCore/5.15.3/QtCore -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include/x86_64-linux-gnu/qt5 -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include/x86_64-linux-gnu/qt5/QtWidgets -O3 -DNDEBUG -std=c++14 -fPIC -fPIC -MD -MT src/CMakeFiles/qtadvanceddocking.dir/ads_globals.cpp.o -MF src/CMakeFiles/qtadvanceddocking.dir/ads_globals.cpp.o.d -o src/CMakeFiles/qtadvanceddocking.dir/ads_globals.cpp.o -c /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/ads/src/ads_globals.cpp
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/ads/src/ads_globals.cpp:45:10: fatal error: qpa/qplatformnativeinterface.h: 没有那个文件或目录
+   45 | #include <qpa/qplatformnativeinterface.h>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+[4/24] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/linux/FloatingWidgetTitleBar.cpp.o
+[5/24] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/DockAreaTabBar.cpp.o
+[6/24] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/DockAreaTitleBar.cpp.o
+[7/24] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/DockAreaWidget.cpp.o
+[8/24] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/qtadvanceddocking_autogen/mocs_compilation.cpp.o
+ninja: build stopped: subcommand failed.

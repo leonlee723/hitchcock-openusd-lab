@@ -1,0 +1,13 @@
+#!/bin/bash
+# Relocatable Linux test application. The installation itself stays read-only.
+set -euo pipefail
+root=$(cd "$(dirname "$0")" && pwd -P)
+export HITCHCOCK_DATA=${HITCHCOCK_DATA:-"$HOME/.local/share/Hitchcock"}
+[[ $HITCHCOCK_DATA == /* ]] || exit 2
+case ${1:-} in
+  dcc) exec bash "$root/scripts/unified/worker.sh" dcc "$HITCHCOCK_DATA" ;;
+  probe) exec bash "$root/scripts/unified/worker.sh" probe ;;
+  cpp) exec env -i PATH=/usr/bin:/bin LD_LIBRARY_PATH="$root/sdk/lib:$root/lib" "$root/bin/usd-probe" "$2" ;;
+  studio) shift; exec bash "$root/scripts/opendcc/studio.sh" "$@" ;;
+  *) echo "Usage: hitchcock {probe|dcc|cpp DIR|studio TASK}" >&2; exit 2 ;;
+esac

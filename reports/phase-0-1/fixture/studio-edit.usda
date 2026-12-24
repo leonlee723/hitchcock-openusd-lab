@@ -1,0 +1,28 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    framesPerSecond = 24
+    metersPerUnit = 1
+    subLayers = [
+        @fixture.usda@
+    ]
+    timeCodesPerSecond = 24
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    over "Props"
+    {
+        over "Marker"
+        {
+            double3 xformOp:translate = (1.5, 0, 0)
+        }
+
+        over "Tile"
+        {
+            double3 xformOp:translate = (-0.05785638280661737, 0, 0)
+        }
+    }
+}
+

@@ -1,0 +1,38 @@
+## master
+ M .gitignore
+ M AGENT_HARNESS.md
+ M ARCHITECTURE.md
+ M COMMUNICATION_PROTOCOL.md
+ M INTEGRATION_GUIDE.md
+ M README.md
+ M ROADMAP.md
+ M RUNTIME_MANAGEMENT.md
+ M VERSIONS.md
+ M configs/runtimes.toml
+ M hitchcock
+ M src/hitchcock/cli.py
+ M src/hitchcock/invocation.py
+ M src/hitchcock/protocol.py
+ M src/hitchcock/stdio.py
+ M src/hitchcock/worker.py
+?? .vscode/
+?? configs/agents.toml
+?? configs/models.example.toml
+?? docs/learning_notes/v03-phase4.md
+?? docs/learning_notes/v03-phase5.md
+?? experiments/agents/
+?? experiments/desk/
+?? prompts/
+?? reports/opendcc-phase0/
+?? reports/v0.3/phase4/
+?? reports/v0.3/phase5/
+?? src/hitchcock/agents.py
+?? src/hitchcock/coding.py
+?? src/hitchcock/desk.py
+?? src/hitchcock/desk_tools.py
+?? src/hitchcock/models.py
+?? src/hitchcock/openhands_worker.py
+?? src/hitchcock/usd_host.py
+?? src/hitchcock/usd_service.py
+?? tests/test_agents.py
+?? tests/test_desk.py

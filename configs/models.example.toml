@@ -1,0 +1,19 @@
+# Copy to configs/models.toml for local use. Never commit credentials.
+[director]
+model = ""
+base_url = ""  # https://api.deepseek.com or http://127.0.0.1:8000/v1
+api_key_env = "HITCHCOCK_DIRECTOR_API_KEY"
+api_key = ""
+
+[openhands]
+model = ""
+base_url = ""  # https://api.deepseek.com or http://127.0.0.1:8001/v1
+api_key_env = "HITCHCOCK_OPENHANDS_API_KEY"
+api_key = ""
+
+# Optional. Without [prop] the Prop Agent uses director settings in its own session.
+# [prop]
+# model = ""
+# base_url = ""
+# api_key_env = "HITCHCOCK_PROP_API_KEY"
+# api_key = ""

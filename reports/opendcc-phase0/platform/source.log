@@ -1,0 +1,18 @@
+opendcc-upstream	https://github.com/opendccplatform/OpenDCC.git (fetch)
+opendcc-upstream	disabled://readonly (push)
+ref: refs/heads/main	HEAD
+ce03ebc77daa8d5ae17d8cdd6cdf217e776d5ce9	HEAD
+ref: refs/heads/dev	HEAD
+270d2f69f8e74541662cb548473f9b0f62d7fdb0	HEAD
+270d2f69f8e74541662cb548473f9b0f62d7fdb0	refs/heads/dev
+ce03ebc77daa8d5ae17d8cdd6cdf217e776d5ce9	refs/heads/main
+ce03ebc77daa8d5ae17d8cdd6cdf217e776d5ce9 2025-12-08 Support installing pyopenvdb from OpenVDB
+270d2f69f8e74541662cb548473f9b0f62d7fdb0 2026-12-04 Add Python support for viewport tools and manipulators
+0	43
+ 835 files changed, 50651 insertions(+), 18091 deletions(-)
+7526c92325b9bd95f0a1a78c4c5876bbfd0757a9
+0c5685fd6dfaa937084b4925a460016e5919d0f1
+0c5685fd6dfaa937084b4925a460016e5919d0f1
+2550
+https://github.com/opendccplatform/OpenDCC.git refs/heads/dev
+pinned=270d2f69f8e74541662cb548473f9b0f62d7fdb0 upstream=270d2f69f8e74541662cb548473f9b0f62d7fdb0 pending=0

@@ -1,0 +1,39 @@
++ env -i HOME=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab PATH=/usr/bin:/bin .lab/p1/envs/core/bin/python -I -B -c 'import strands; print(strands.__file__)'
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/third_party/strands-agents/src/strands/__init__.py
++ echo exit=0
+exit=0
++ env -i HOME=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab PATH=/usr/bin:/bin .lab/p1/envs/openhands/bin/python -I -B -c 'import openhands.sdk,openhands.tools; print(openhands.sdk.__file__,openhands.tools.__file__)'
++----------------------------------------------------------------------+
+|  OpenHands SDK v1.73.1                                               |
+|                                                                      |
+|  Report a bug: github.com/OpenHands/software-agent-sdk/issues        |
+|  Get help: openhands.dev/joinslack                                   |
+|  Scale up: openhands.dev/product/sdk                                 |
+|                                                                      |
+|  Set OPENHANDS_SUPPRESS_BANNER=1 to hide this message                |
++----------------------------------------------------------------------+
+
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/third_party/openhands-sdk/openhands/sdk/__init__.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/third_party/openhands-tools/openhands/tools/__init__.py
++ echo exit=0
+exit=0
++ for e in core openhands
++ .lab/p1/uv pip check --offline --python .lab/p1/envs/core/bin/python
+Using Python 3.12.12 environment at: .lab/p1/envs/core
+Checked 48 packages in 54ms
+All installed packages are compatible
++ echo exit=0
+exit=0
++ for e in core openhands
++ .lab/p1/uv pip check --offline --python .lab/p1/envs/openhands/bin/python
+Using Python 3.12.12 environment at: .lab/p1/envs/openhands
+Checked 178 packages in 55ms
+All installed packages are compatible
++ echo exit=0
+exit=0
++ bash environments/core.sh python -c 'from pxr import Usd,UsdGeom,UsdImagingGL,Sdf; import PySide6,shiboken6; print(Usd.GetVersion(),Usd.__file__,PySide6.__version__,shiboken6.__version__,UsdImagingGL.Engine.GetRendererPlugins()); s=Usd.Stage.CreateInMemory(); m=UsdGeom.Mesh.Define(s,"/M");m.AddTranslateOp().Set((1,2,3)); print(m.GetLocalTransformation().ExtractTranslation(),UsdGeom.PrimvarsAPI(m).CreatePrimvar("smoke",Sdf.ValueTypeNames.Float,"constant").Set(.25))'
+(0, 26, 11) /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/python3.12/site-packages/pxr/Usd/__init__.py 6.8.3 6.8.3 ['HdStormRendererPlugin']
+(1, 2, 3) True
++ echo exit=0
+exit=0
++ find /opt /usr/local .lab/install -name Qt5Config.cmake -o -name doctestConfig.cmake -o -name libusd.so -o -name 'libpyside2*.so*'
+find: ‘/opt/containerd’: 权限不够

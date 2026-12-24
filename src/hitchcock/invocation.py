@@ -18,6 +18,8 @@ class Service:
     validate: Callable
     handler: Callable | None = None
     worker: str | None = None
+    timeout_ms: int = 5000
+    worker_env: Callable[[], dict[str, str]] | None = None
 
 
 class Invocation:
@@ -35,7 +37,8 @@ class Invocation:
             if not spec or not spec["enabled"]:
                 raise ValueError("Unavailable worker")
             self.channels[name] = Channel(self.manager, service.worker, name,
-                                          (service.method, service.input_schema, service.output_schema))
+                                          (service.method, service.input_schema, service.output_schema),
+                                          worker_env=service.worker_env)
         self.services[name] = service
 
     async def __aenter__(self):
@@ -65,7 +68,7 @@ class Invocation:
         try:
             require(service_id in self.services, "UNAVAILABLE")
             service = self.services[service_id]
-            maximum = channel.spec["request_ms"] if channel else 5000
+            maximum = channel.spec["request_ms"] if channel else service.timeout_ms
             budget = maximum if timeout_ms is None else timeout_ms
             require(identifier(task_id) and type(budget) is int and budget > 0, "INVALID_INPUT")
             request = dict(protocol_version=VERSION, request_id=rid, task_id=task_id,

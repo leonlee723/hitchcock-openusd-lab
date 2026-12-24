@@ -14,8 +14,8 @@
 | Phase 1 | [Linux x86_64，uv 0.13.15，CPython 3.12.12 和 3.13.13](reports/v0.3/phase1/README.md) | PASS |
 | Phase 2 | [协议 v1、stdio JSON-RPC 2.0、probe.input.v1 / probe.output.v1](reports/v0.3/phase2/README.md)，复用两套 3.12.12 环境 | PASS |
 | Phase 3 | [P3-05 源码构建与独立安装](reports/v0.3/phase3/README.md)和 [P3-07 Git Subtree 更新](reports/v0.3/phase3/subtrees.md)通过 | PASS |
-| Phase 4 | Registry、Adapter、真实模型及工具事件 | NOT_RUN |
-| Phase 5 | Prop 同进程、OpenHands 跨环境、USD ABI、参数化书桌与报告 | NOT_RUN |
+| Phase 4 | [Registry、Adapter 与工具事件](reports/v0.3/phase4/README.md)通过 deepseek-flash 和 deepseek-v4-pro 实测 | PASS |
+| Phase 5 | [Prop 同进程、OpenHands 跨环境、OpenUSD 26.11、书桌及独立校验](reports/v0.3/phase5/README.md) | PASS |
 | Phase 6 | 新组件和传输替换、接入文档与回归矩阵 | NOT_RUN |
 
 ### Phase 0 选定的源码基准
@@ -106,3 +106,11 @@ core、rtx、cycles、openexec 可隔离 Python 与 native runtime；Storm 与 C
 2026-12-17 实测补充：oneTBB、OpenSubdiv、OpenUSD 源码安装 PASS。pxr 实际版本 (0,26,11)，Storm/NVIDIA GL 三视角校准与 usdview 启动 PASS，详见 [构建与评测报告](reports/phase00/bootstrap.md)。主环境 Exec 显式关闭，独立 E0 NOT_RUN。DC-00 输入提交 a6dd6c0666be8d275a9c4e73e81841c2a6722bcb，评分器与环境见 [v1 清单](benchmarks/domain_coding/T01/freeze/manifest.sha256)，正式采样 3/3，用户盲评 NOT_RUN，模型 ID 与推理设置不可测。
 
 2026-12-17 · [提示词原型](reports/phase00/prompts/README.md) v0.1.1。NVIDIA usd-content-agents 0709377ed35fb066361a0d6735d21984b885fe36 仅 Joint Agent 提示模块离线验证 PASS，完整运行 NOT_RUN。
+
+## 2026-12-24 · OpenDCC 专项 Phase 0
+
+[OpenDCC 源码锁](upstream.lock.yaml)为 opendccplatform/OpenDCC 的 dev 分支 270d2f6，Qt.py 2.0.5，CMake project 0.4.0.0，Linux 最小宿主使用 Clang 14、Python 3.10.12、OpenUSD 24.05、Qt 5.15.3、PySide2/Shiboken2 5.15.2 和 pybind11 3.0.1。[宿主实测](reports/opendcc-phase0/platform/bridge/events.jsonl)与后台隔离。[ABI 探针](reports/opendcc-phase0/abi.log)验证现有 OpenUSD 26.11、Python 3.12.12、Storm 枚举与独立 SDK 导入。Qt6 预览环境不能证明 Studio 的 Qt5/PySide2 兼容。[验收状态](PHASE_0_REPORT.md)独立记分。
+
+## OpenDCC 专项 Phase 0.1
+
+Studio 与直接使用 USD 的 Worker 已切换到 [统一原生锁](runtimes/native-deps.lock.yaml)，配置 ID 为 usd-v26.11.1-7581aa85e3918720，CPython 3.10.12、Qt 5.15.3，原上游 pin 不变。24.05 与旧 3.12 绑定仅用于历史研究。[真实验收](PHASE_0_1_REPORT.md)按进程和平台分别判定。

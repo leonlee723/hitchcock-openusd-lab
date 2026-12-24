@@ -104,6 +104,13 @@ class RuntimeManager:
         self.provider = ManagedPythonProvider(home)
         self.home = home
 
+    def sdk_status(self) -> dict:
+        from .sdk_identity import REGISTRY, runtime
+        entries = [runtime(key) for key, spec in REGISTRY["runtimes"].items() if spec.get("requires_usd")]
+        for spec in entries:
+            spec["installed"] = Path(spec["executable"]).is_file()
+        return {"processes": entries}
+
     def select(self, target: str | None) -> list[str]:
         choices = self.runtimes | self.envs
         if target is None:

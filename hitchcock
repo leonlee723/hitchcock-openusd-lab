@@ -34,4 +34,8 @@ if [[ ${1:-} == bootstrap && ! -x $python ]]; then
     "$uv" --no-config python install --no-bin 3.12.12
 fi
 [[ -x $python ]] || { echo "missing $python (run bootstrap)" >&2; exit 1; }
+if [[ ${1:-} == agent || ${1:-} == chat ]]; then
+    python="$home/envs/core/bin/python"
+    [[ -x $python ]] || { echo "missing Core environment (run bootstrap)" >&2; exit 1; }
+fi
 exec "$python" -I -B "$root/src/hitchcock/cli.py" "$@"

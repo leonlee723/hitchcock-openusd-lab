@@ -16,7 +16,7 @@ Hitchcock 的长期目标是 AI-native DCC 和影视创作平台。一个主仓�
 
 ## 状态与使用
 
-v0.3 是架构与研发计划版本。[前置调查](reports/v0.3/phase0/README.md) PASS，[Phase 1 运行时](reports/v0.3/phase1/README.md) PASS。[Phase 2 进程隔离与调用](reports/v0.3/phase2/README.md) PASS。Phase 3 的[构建与独立安装](reports/v0.3/phase3/README.md)和[上游更新](reports/v0.3/phase3/subtrees.md)均 PASS。Phase 4–6 尚未运行。当前包版本仍为 0.2.0。现有开发机可用下列命令复核旧环境，依赖已准备的 .venv 和 .lab 本机构建。
+v0.3 是架构与研发计划版本。[前置调查](reports/v0.3/phase0/README.md) PASS，[Phase 1 运行时](reports/v0.3/phase1/README.md) PASS。[Phase 2 进程隔离与调用](reports/v0.3/phase2/README.md) PASS。Phase 3 的[构建与独立安装](reports/v0.3/phase3/README.md)和[上游更新](reports/v0.3/phase3/subtrees.md)均 PASS。[Phase 4](reports/v0.3/phase4/README.md) PASS，已验证真实 OpenHands 纠错和 Strands 跨进程委派。[Phase 5](reports/v0.3/phase5/README.md) PASS，已跑通真实书桌委派、重建和宽度变体。见 [Strands Loop 复核](reports/v0.3/phase5/loop/README.md)。Phase 6 尚未运行。当前包版本仍为 0.2.0。现有开发机可用下列命令复核旧环境，依赖已准备的 .venv 和 .lab 本机构建。
 
 ```bash
 bash environments/core.sh python -m pytest -q
@@ -45,17 +45,39 @@ Phase 2 提供三个测试服务。每次调用会在受管目录的 tasks/<任�
 ./hitchcock service invoke probe.openhands --task demo --text '镜头一' --timeout-ms 5000
 ```
 
-后续阶段规划的 Agent 命令尚未实现。
+Phase 4 的 [VS Code 工作区配置](.vscode/settings.json)使用 Core 解释器和三个上游源码路径。若已选择其他解释器，可通过 Python: Select Interpreter 切换到 `.lab/p1/envs/core/bin/python`。Pylance 搜索路径不改变运行时隔离。
+
+Phase 4 可查询 Agent，或离线验证 Strands 到 OpenHands 的工具调用。回放会在独立任务目录执行固定的 Python 用例。
 
 ```bash
-hitchcock agent list
-hitchcock agent info openhands
-hitchcock agent invoke openhands --task "在任务目录编写并测试一个求长方体体积的函数"
-hitchcock agent info prop
-hitchcock agent invoke prop --task "制作一张带四条桌腿和抽屉的参数化木质书桌"
-hitchcock chat
+./hitchcock agent list
+./hitchcock agent info openhands
+./hitchcock runtime run core experiments/agents/check.py
+```
+
+真实调用需要已授权的模型和可信任务。首次使用时从[模板](configs/models.example.toml)创建 Git 忽略的 configs/models.toml，分别设置 director 和 openhands 的模型、地址及 api_key 或 api_key_env。支持本地端点和 DeepSeek HTTPS。生成的 Python 以当前用户权限执行。详见[接入条件](AGENT_HARNESS.md)。
+
+```bash
+./hitchcock agent invoke openhands --task "实现 volume(a,b,c) 计算长方体体积并编写测试"
+```
+
+Phase 5 需要已构建的本机 OpenUSD 环境。以下前两行不调用模型。后两行分别直调 Prop、通过副导演单轮委派，会调用配置的服务并可能产生费用。省略 chat 的 --task 可从标准输入读取一行。输出在受管目录 tasks/<task_id>/ 下，默认根目录为 .lab/p1。
+
+```bash
+./hitchcock agent info prop
+./hitchcock runtime run core experiments/desk/recheck.py
+./hitchcock agent invoke prop --task "制作一张带四条桌腿和抽屉的参数化木质书桌"
+./hitchcock chat --task "制作一张宽 1.4 米、深 0.7 米、高 0.76 米的胡桃木书桌，四条桌腿，正面一个抽屉，黄铜拉手。"
 ```
 
 [旧 Phase 00](reports/phase00/bootstrap.md) 为 PARTIAL。OpenUSD 源码构建和 Storm 校准已有证据，[T01 书桌](reports/phase00/t01/README.md)已采样 3/3，用户盲评未完成。它与 v0.3 的真实 Agent 实验分别计分。RTX 成图、Cycles Hydra、OpenExec 均 NOT_RUN。
 
 六阶段跑通后再讨论 NVIDIA USD Content Agents 的位置。[用户项目版本与数据方案](DATA_AND_VERSIONING.md)、OpenHands 安全沙箱、图形界面和电影级资产作为后续工作保留。
+
+## OpenDCC 独立 Phase 0 · 核心验收通过，G0 资料待补
+
+[验收报告](PHASE_0_REPORT.md) · [SDK 命令](docs/sdk/API_REFERENCE.md) · [离线复验](docs/sdk/SDK_TESTING_GUIDE.md)。本项按 OpenUSD 专项提示执行，独立于 v0.3 书桌里程碑。使用 `./hitchcock dcc` 从标准输入读取单个 JSON。当前跟踪 [opendccplatform/OpenDCC dev](https://github.com/opendccplatform/OpenDCC/tree/dev)，运行 `bash scripts/opendcc/upgrade.sh --check` 检查更新。在 integration/opendcc-phase0 分支打开 [OpenDCC 源码](third_party/opendcc/src)。本机运行 `bash scripts/opendcc/gui-test.sh` 可复验原生 Studio、Storm 和工作层重载。详见[运行说明](docs/architecture/RUNTIME_ARCHITECTURE.md)。
+
+## Phase 0.1 · Linux 统一 SDK
+
+Studio、DCC Worker 与书桌服务使用同一份 OpenUSD v26.11.1。查看[专项报告](PHASE_0_1_REPORT.md)、[构建和测试包](docs/architecture/BUILD_AND_DISTRIBUTION.md)及[OpenDCC 迁移](docs/architecture/OPENDCC_USD_26_11_MIGRATION.md)。已有构建可运行 `bash scripts/unified/slice.sh headless`，在图形会话中去掉 headless 运行完整交互。

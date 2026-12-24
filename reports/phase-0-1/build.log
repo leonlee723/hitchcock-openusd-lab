@@ -1,0 +1,32 @@
+7526c92325b9bd95f0a1a78c4c5876bbfd0757a9
+0c5685fd6dfaa937084b4925a460016e5919d0f1
+c1f16a21e083b5d5634f82f013ab6699950a62b4a93ff9ce54cf648cbd4ccbb3  scripts/unified/studio.patch
+316b7ba5717f50d396f03fd37951b9de17c38006aacfe2134dca034348c0cbfe  scripts/unified/clang14.cmake
+e16eca7b13efadf414b814a59e7eb0b78180d83f13f957e483d09b5f8152c2f0  .lab/u/build-host/CMakeCache.txt
+74040f250d1520e4edddbdc230ecab4332f82595ce534b604ef1fb0c426a15bd  .lab/u/build-usd/CMakeCache.txt
+-- Found USD: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/sdk/include (found version "0.26.11")
+-- Found Python3: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include/python3.10 (found suitable exact version "3.10.12") found components: Development Development.Module Development.Embed
+-- Found Python3: /usr/bin/python3.10 (found version "3.10.12") found components: Development Interpreter Development.Module Development.Embed
+-- Found PythonInterp: /usr/bin/python3.10 (found suitable version "3.10.12", minimum required is "3.0")
+-- Found PythonLibs: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.0")
+-- USD uses internal pxr boost.python; skipping boost.python
+-- Building against Qt 5.15.3 (PySide2)
+-- Found PythonInterp: /usr/bin/python3.10 (found suitable version "3.10.12", minimum required is "3")
+-- Found PythonLibs: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3")
+-- Found OpenSubdiv: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/sdk/lib/libosdCPU.so;/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/sdk/lib/libosdGPU.so
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/sdk/lib/usd/plugInfo.json
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/sdk/plugin/usd/plugInfo.json
+usd-v26.11.1-7581aa85e3918720 2545 SDK files
+exit=0
+[9/14] Linking CXX shared library src/packages/opendcc.usd_editor.usd_layers/_usd_layers.so
+[14/14] Linking CXX shared library src/lib/opendcc/app/viewport/bind/_viewport.so
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/host/bin/dcc_base.bin
+exit=0
+ 0x0000000000000001 (NEEDED)             共享库：[libpython3.10.so.1.0]
+ 0x0000000000000001 (NEEDED)             共享库：[libembree3.so.3]
+ 0x0000000000000001 (NEEDED)             共享库：[libQt5Core.so.5]
+ 0x0000000000000001 (NEEDED)             共享库：[libusd_hd.so]
+ 0x0000000000000001 (NEEDED)             共享库：[libusd_usd.so]
+ 0x0000000000000001 (NEEDED)             共享库：[libtbb.so.12]
+                 U _ZN10OpenSubdiv6v3_6_13Far26TopologyRefinerFactoryBase30prepareComponentTopologySizingERNS1_15TopologyRefinerE
+     17     /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/sdk/include/opensubdiv/version.h

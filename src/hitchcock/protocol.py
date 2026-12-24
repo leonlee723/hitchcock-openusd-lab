@@ -64,8 +64,13 @@ def artifact(directory: Path, task: str, name: str) -> dict:
     path = directory / name
     require(path.is_file() and not path.is_symlink(), "BAD_ARTIFACT")
     with path.open("rb") as stream:
-        digest = hashlib.file_digest(stream, "sha256").hexdigest()
-    return dict(task_id=task, artifact_id=name, path=name, media_type="text/plain",
+        sha = hashlib.sha256()
+        for chunk in iter(lambda: stream.read(1048576), b""):
+            sha.update(chunk)
+        digest = sha.hexdigest()
+    return dict(task_id=task, artifact_id=name, path=name,
+                media_type={".py": "text/x-python", ".json": "application/json",
+                            ".usda": "model/vnd.usda"}.get(path.suffix, "text/plain"),
                 size=path.stat().st_size, sha256=digest)
 
 

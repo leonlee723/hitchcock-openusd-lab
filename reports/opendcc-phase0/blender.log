@@ -1,0 +1,27 @@
+2234597fb99301494d89aae0422e8ca9f4f4e6f8340d374336a50bb7ad3aeeb6  docs/sdk/API_CONVENTIONS.md
+d1fc1d433b58367cb442c99a23c91bc5dfd27cdecfbc9d61a2c323159dba0f7d  docs/sdk/API_REFERENCE.md
+4153c835117c779d7e89b6ce958976430e5378b7732f0dac1dfe7c55d6febfe8  docs/sdk/CAPABILITY_MAP.md
+a02eae1801c8828daa3bf00a8b2c4be799f903d650b2c51efc46dc99547566e2  docs/sdk/CAPABILITY_REGISTRY.yaml
+a74ab0ae3864aa4a9629dcba5737bb98383a3d891ac0473f50b80915b565f905  docs/sdk/CODE_AUDIT.md
+d43cf5ab5262b3faa065946e190fd78aaed195eb14cbf2de7e3522c9ca04bbfe  docs/sdk/SDK_ARCHITECTURE.md
+f9affa7a589315f29919d326cdbdb775b79d441a8e1e9eec15b1e8b67964901c  docs/sdk/SDK_TESTING_GUIDE.md
+241fb4956071e0af26a37ac9cc33aa29c943704b4b0adafe7c5e968055e2cf08  benchmarks/aged-sofa/reports/OPENUSD_GAP_ANALYSIS.md
+1e886ab57a9fa8ba0f2938ee6d5e19865621dc59cedfb87f8bb74f19fa5c4b24  film/aged-sofa-film/work/phase52/assets/C1v2_hero.blend
+4e4b93f6da3a777ec099fd101a7c77b2d926f0495af05e980bcee5e018cb8d8c  film/aged-sofa-film/work/phase52/renders/C1v2_detail.png
+1ec134a4f8050ea3b8bdd43650606c743a38d6fea9181ab053aaf00c6e42db42  film/aged-sofa-film/work/phase52/renders/C1v2_field.png
+57de3f3e250d7c26b454f8c5689ebe1587bb7f241fa331c8827e2a978d12a078  film/aged-sofa-film/work/phase52/renders/C1v2_front.png
+0d2be253c26056ea35804415c7868c7e193205fbbde95679db43442be2dbaeb2  film/aged-sofa-film/work/phase52/renders/C1v2_hero.png
+bf24a044af7e173c2e2a227bc5eaa7737eb24acf4a43602194acac38888f739d  film/aged-sofa-film/work/phase52/renders/C1v2_macro.png
+1bce3b2dbdd2751babefe2e9c550755dd7c4a380391069a3b39b4601c41d3f88  film/aged-sofa-film/work/phase52/renders/C1v2_side.png
+6a16dd56fd5a56e5ccdd783304287f5354c55f823f634187370eb4d749571a09  film/aged-sofa-film/phase52/params.json
+5c1cb02b7ebad384f2e598fc0c3569ef2821eb8c8e937ee4f00b0ec6b824f48c  film/aged-sofa-film/work/phase53/freeze/code.sha256
+4c574c15c87593b9ee0a5297f92959400a665d201e533c44745ecec6ac264ae7  uv.lock
+docs/sdk/API_REFERENCE.md: 失败
+docs/sdk/CAPABILITY_MAP.md: 失败
+docs/sdk/CAPABILITY_REGISTRY.yaml: 失败
+docs/sdk/SDK_TESTING_GUIDE.md: 失败
+scripts/sdk/catalog.py: 失败
+tests/test_catalog.py: 失败
+sha256sum: 警告：6 个校验和不匹配
+freeze_exit=1
+common-source.tar.gz 75 / 75 unmatched: set()

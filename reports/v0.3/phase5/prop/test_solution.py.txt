@@ -1,0 +1,105 @@
+import unittest
+
+from solution import layout
+
+
+class TestLayout(unittest.TestCase):
+    def setUp(self):
+        self.w, self.d, self.h = 1.2, 0.6, 0.75
+        self.parts = layout(self.w, self.d, self.h)
+
+    def test_top(self):
+        top = self.parts["top"]
+        self.assertEqual(top["center"], (0.0, self.h - 0.02, 0.0))
+        self.assertEqual(top["size"], (self.w, 0.04, self.d))
+
+    def test_legs_count_and_positions(self):
+        legs = self.parts["legs"]
+        self.assertEqual(set(legs.keys()), {"FL", "FR", "BL", "BR"})
+        leg_x = self.w / 2.0 - 0.065
+        leg_z = self.d / 2.0 - 0.065
+        leg_y = (self.h - 0.04) / 2.0
+        self.assertEqual(legs["FL"]["center"], (-leg_x, leg_y, leg_z))
+        self.assertEqual(legs["FR"]["center"], (leg_x, leg_y, leg_z))
+        self.assertEqual(legs["BL"]["center"], (-leg_x, leg_y, -leg_z))
+        self.assertEqual(legs["BR"]["center"], (leg_x, leg_y, -leg_z))
+        for leg in legs.values():
+            self.assertEqual(leg["size"], (0.055, self.h - 0.04, 0.055))
+
+    def test_frame(self):
+        frame = self.parts["frame"]
+        self.assertEqual(set(frame.keys()), {"Back", "Left", "Right"})
+        self.assertEqual(
+            frame["Back"]["center"], (0.0, self.h - 0.10, -self.d / 2.0 + 0.065)
+        )
+        self.assertEqual(frame["Back"]["size"], (self.w - 0.185, 0.12, 0.03))
+        self.assertEqual(
+            frame["Left"]["center"], (-(self.w / 2.0 - 0.065), self.h - 0.10, 0.0)
+        )
+        self.assertEqual(
+            frame["Right"]["center"], (self.w / 2.0 - 0.065, self.h - 0.10, 0.0)
+        )
+        self.assertEqual(frame["Left"]["size"], (0.03, 0.12, self.d - 0.185))
+        self.assertEqual(frame["Right"]["size"], (0.03, 0.12, self.d - 0.185))
+
+    def test_drawer(self):
+        drawer = self.parts["drawer"]
+        self.assertEqual(
+            set(drawer.keys()), {"Front", "Bottom", "Left", "Right", "Back", "Pull"}
+        )
+        self.assertEqual(
+            drawer["Front"]["center"], (0.0, self.h - 0.105, self.d / 2.0 - 0.045)
+        )
+        self.assertEqual(drawer["Front"]["size"], (self.w - 0.21, 0.11, 0.02))
+        self.assertEqual(
+            drawer["Bottom"]["center"], (0.0, self.h - 0.144, 0.045)
+        )
+        self.assertEqual(drawer["Bottom"]["size"], (self.w - 0.24, 0.012, self.d - 0.20))
+        self.assertEqual(
+            drawer["Left"]["center"], (-(self.w / 2.0 - 0.127), self.h - 0.098, 0.045)
+        )
+        self.assertEqual(
+            drawer["Right"]["center"], (self.w / 2.0 - 0.127, self.h - 0.098, 0.045)
+        )
+        self.assertEqual(drawer["Left"]["size"], (0.014, 0.08, self.d - 0.20))
+        self.assertEqual(drawer["Right"]["size"], (0.014, 0.08, self.d - 0.20))
+        self.assertEqual(
+            drawer["Back"]["center"], (0.0, self.h - 0.098, -self.d / 2.0 + 0.152)
+        )
+        self.assertEqual(drawer["Back"]["size"], (self.w - 0.268, 0.08, 0.014))
+        self.assertEqual(
+            drawer["Pull"]["center"], (0.0, self.h - 0.105, self.d / 2.0 - 0.0225)
+        )
+        self.assertEqual(drawer["Pull"]["size"], (0.15, 0.018, 0.025))
+
+    def test_looks(self):
+        looks = self.parts["looks"]
+        self.assertEqual(set(looks.keys()), {"Wood", "Brass"})
+        self.assertEqual(looks["Wood"]["diffuseColor"], (0.31, 0.115, 0.045))
+        self.assertEqual(looks["Wood"]["roughness"], 0.38)
+        self.assertEqual(looks["Brass"]["diffuseColor"], (0.65, 0.36, 0.10))
+        self.assertEqual(looks["Brass"]["roughness"], 0.26)
+        self.assertEqual(looks["Brass"]["metallic"], 0.85)
+
+    def test_width_change_affects_x_sizes(self):
+        w2 = 2.0
+        parts2 = layout(w2, self.d, self.h)
+        self.assertEqual(parts2["top"]["size"][0], w2)
+        self.assertEqual(parts2["frame"]["Back"]["size"][0], w2 - 0.185)
+        self.assertEqual(parts2["drawer"]["Front"]["size"][0], w2 - 0.21)
+        self.assertEqual(parts2["drawer"]["Bottom"]["size"][0], w2 - 0.24)
+        self.assertEqual(parts2["drawer"]["Back"]["size"][0], w2 - 0.268)
+        # Leg x positions shift with width
+        self.assertEqual(parts2["legs"]["FR"]["center"][0], w2 / 2.0 - 0.065)
+        self.assertEqual(parts2["legs"]["FL"]["center"][0], -(w2 / 2.0 - 0.065))
+
+    def test_total_component_count(self):
+        count = 1  # top
+        count += len(self.parts["legs"])
+        count += len(self.parts["frame"])
+        count += len(self.parts["drawer"])
+        self.assertEqual(count, 1 + 4 + 3 + 6)
+
+
+if __name__ == "__main__":
+    unittest.main()

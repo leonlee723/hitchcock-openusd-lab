@@ -7,3 +7,6 @@ outputs/
 
 # Editable SDK build metadata
 *.egg-info/
+
+# Local model credentials
+/configs/models.toml

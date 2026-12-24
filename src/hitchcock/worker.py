@@ -1,4 +1,4 @@
-"""Isolated test worker. Only its private pipe descriptor carries protocol bytes."""
+"""Isolated service worker. Only its private pipe descriptor carries protocol bytes."""
 import asyncio
 import os
 import platform
@@ -6,13 +6,18 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from hitchcock import probe
+from hitchcock import coding, probe
 from hitchcock.protocol import Failure, LIMIT, VERSION, encode, identifier, read, require
 
 
 async def serve(service: str, environment: str) -> None:
     wire = os.fdopen(os.dup(1), "wb")
     os.dup2(2, 1)
+    if service == coding.SERVICE:
+        require(environment == "openhands", "INVALID_BINDING")
+        from hitchcock import openhands_worker as handler
+    else:
+        handler = probe
     reader = asyncio.StreamReader(limit=LIMIT)
     pipe, _ = await asyncio.get_running_loop().connect_read_pipe(
         lambda: asyncio.StreamReaderProtocol(reader), sys.stdin.buffer)
@@ -34,14 +39,14 @@ async def serve(service: str, environment: str) -> None:
 
         try:
             print(f"invoke {service} {rid}", file=sys.stderr, flush=True)
-            result = await probe.run(dict(params, request_id=rid), Path.cwd(), emit, environment)
+            result = await handler.run(dict(params, request_id=rid), Path.cwd(), emit, environment)
             send(id=rid, result=result)
         except asyncio.CancelledError:
             error(rid, Failure("CANCELLED", "Worker stopped request"))
         except Failure as exc:
             error(rid, exc)
         except Exception:
-            error(rid, Failure("EXECUTION_FAILED", "Probe execution failed"))
+            error(rid, Failure("EXECUTION_FAILED", "Service execution failed"))
 
     active = None
     current = None
@@ -71,7 +76,7 @@ async def serve(service: str, environment: str) -> None:
                 send(id=rid, result=dict(protocol_version=VERSION, service_id=service,
                                          pid=os.getpid(), python_version=platform.python_version(),
                                          prefix=sys.prefix, environment=environment,
-                                         method="run", input_schema=probe.INPUT, output_schema=probe.OUTPUT))
+                                         method="run", input_schema=handler.INPUT, output_schema=handler.OUTPUT))
             elif not initialized or method != "invoke" or params.get("service_id") != service:
                 error(rid, Failure("UNAVAILABLE", "Unknown service or method"), -32601)
             elif active and not active.done():

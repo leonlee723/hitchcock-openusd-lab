@@ -1,0 +1,61 @@
+Traceback (most recent call last):
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/python3/dist-packages/shiboken2/files.dir/shibokensupport/signature/loader.py", line 97, in pyside_type_init
+    return parser.pyside_type_init(type_key, sig_strings)
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/python3/dist-packages/shiboken2/files.dir/shibokensupport/signature/parser.py", line 443, in pyside_type_init
+    update_mapping()
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/python3/dist-packages/shiboken2/files.dir/shibokensupport/signature/mapping.py", line 210, in update
+    g.update(g.pop(proc_name)())
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/python3/dist-packages/shiboken2/files.dir/shibokensupport/signature/mapping.py", line 578, in init_PySide2_QtMultimedia
+    import PySide2.QtMultimediaWidgets
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/python3/dist-packages/shiboken2/files.dir/shibokensupport/__feature__.py", line 142, in _import
+    return original_import(name, *args, **kwargs)
+ModuleNotFoundError: No module named 'PySide2.QtMultimediaWidgets'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/python3/dist-packages/shiboken2/files.dir/shibokensupport/signature/loader.py", line 109, in make_helptext
+    return errorhandler.make_helptext(func)
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/python3/dist-packages/shiboken2/files.dir/shibokensupport/signature/errorhandler.py", line 140, in make_helptext
+    sigs = get_signature(func)
+SystemError: <built-in function get_signature> returned a result with an exception set
+Fatal Python error: handle_doc: handle_doc did not receive a result
+Python runtime state: initialized
+
+Current thread 0x00007e897a414740 (most recent call first):
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/modules/Qt.py", line 1327 in _fromStringQt5
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/modules/Qt.py", line 2044 in _build_compatibility_members
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/modules/Qt.py", line 2171 in _pyside2
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/modules/Qt.py", line 2460 in _install
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/modules/Qt.py", line 2524 in <module>
+  File "<frozen importlib._bootstrap>", line 241 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 883 in exec_module
+  File "<frozen importlib._bootstrap>", line 688 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1006 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1027 in _find_and_load
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/python3/dist-packages/shiboken2/files.dir/shibokensupport/__feature__.py", line 142 in _import
+  File "<stdin>", line 4 in <module>
+
+Extension modules: shiboken2.shiboken2, PySide2.QtCore, PySide2.QtGui, PySide2.QtWidgets, PySide2.QtNetwork, PySide2.QtMultimedia, PySide2.QtOpenGL, PySide2.QtPrintSupport, PySide2.QtSvg, PySide2.QtTest, PySide2.QtXml, PySide2.QtUiTools, apt_pkg (total: 13)
+../../scripts/opendcc/native-probe.sh: line 31: 380925 Aborted                 (core dumped) /usr/bin/python3.10 -B - <<'PY'
+from PySide2 import QtWidgets, QtCore, QtGui
+import PySide2
+import shiboken2
+import Qt
+from OpenGL import GL
+import sys
+print(sys.version, sys.executable)
+print(PySide2.__file__, PySide2.__version__, shiboken2.__version__, Qt.__binding__, Qt.__version__)
+app = QtWidgets.QApplication([])
+print(QtCore.qVersion(), app.platformName(), app.primaryScreen().size())
+context = QtGui.QOpenGLContext()
+assert context.create()
+surface = QtGui.QOffscreenSurface()
+surface.setFormat(context.format())
+surface.create()
+assert context.makeCurrent(surface)
+print(GL.glGetString(GL.GL_RENDERER), GL.glGetString(GL.GL_VERSION))
+context.doneCurrent()
+PY
+
+exit=134

@@ -1,0 +1,18 @@
+来自 https://github.com/opendccplatform/OpenDCC
+ * [新分支]          dev        -> opendcc-upstream/dev
+https://github.com/opendccplatform/OpenDCC.git refs/heads/dev
+pinned=ce03ebc77daa8d5ae17d8cdd6cdf217e776d5ce9 upstream=270d2f69f8e74541662cb548473f9b0f62d7fdb0 pending=43
+ 835 files changed, 50651 insertions(+), 18091 deletions(-)
+M	THIRD_PARTY_LICENSES.txt
+M	requirements.txt
+Merge made by the 'ort' strategy.
+ third_party/opendcc/CMakeLists.txt                 |   10 +-
+ third_party/opendcc/README.md                      |   14 +
+Merged ab762daa9c436d61bd2ddd400b82fa65f9f1d21c. Review overlay, rebuild and verify GUI before integrating.
+https://github.com/opendccplatform/OpenDCC.git refs/heads/dev
+pinned=270d2f69f8e74541662cb548473f9b0f62d7fdb0 upstream=270d2f69f8e74541662cb548473f9b0f62d7fdb0 pending=0
+https://github.com/opendccplatform/OpenDCC.git refs/heads/dev
+pinned=270d2f69f8e74541662cb548473f9b0f62d7fdb0 upstream=270d2f69f8e74541662cb548473f9b0f62d7fdb0 pending=0
+Pass the reviewed full dev SHA or --check
+old revision rejected
+0c5685fd6dfaa937084b4925a460016e5919d0f1

@@ -49,3 +49,14 @@ idle_ms = 30000
 stop_ms = 500
 reuse = true
 enabled = true
+
+[workers.openhands-coding]
+environment = "openhands"
+entrypoint = "src/hitchcock/worker.py"
+transport = "stdio-jsonrpc"
+startup_ms = 10000
+request_ms = 300000
+idle_ms = 30000
+stop_ms = 1500
+reuse = false
+enabled = true

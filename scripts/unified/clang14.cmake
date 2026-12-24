@@ -1,0 +1,15 @@
+# Clang 14 cannot capture a C++17 structured binding in these lambdas.
+include_guard(GLOBAL)
+function(hitchcock_overlay)
+    set(src "${CMAKE_SOURCE_DIR}/pxr/imaging/hd/sceneIndexPluginRegistry.cpp")
+    set(copy "${CMAKE_BINARY_DIR}/sceneIndexPluginRegistry.cpp")
+    file(READ "${src}" text)
+    string(REPLACE "const auto &[rendererDisplayName, appName] = rendererAndApp;"
+        "const auto &rendererDisplayName = rendererAndApp.first; const auto &appName = rendererAndApp.second;" text "${text}")
+    file(CONFIGURE OUTPUT "${copy}" CONTENT "@text@" @ONLY)
+    set(vfs "${CMAKE_BINARY_DIR}/clang14.json")
+    file(WRITE "${vfs}" "{\"version\":0,\"roots\":[{\"type\":\"file\",\"name\":\"${src}\",\"external-contents\":\"${copy}\"}]}")
+    set_property(SOURCE "${src}" TARGET_DIRECTORY hd APPEND PROPERTY COMPILE_OPTIONS -ivfsoverlay "${vfs}")
+    set_property(SOURCE "${src}" TARGET_DIRECTORY hd APPEND PROPERTY OBJECT_DEPENDS "${copy}")
+endfunction()
+cmake_language(DEFER CALL hitchcock_overlay)

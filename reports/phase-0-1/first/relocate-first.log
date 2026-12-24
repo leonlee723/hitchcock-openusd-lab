@@ -1,0 +1,21 @@
+hitchcock-0.1.0-linux-amd64.tar.gz: 成功
+hitchcock-0.1.0-linux-amd64.deb: 成功
+tgz /tmp/hitchcock.DwwOwjVr
+5029 hashes verified
+usd-v26.11.1-7581aa85e3918720 PXR_VERSION=2611 ABI=1
+C++ reopen OK, Python fixture OK, Tile x=0 -> -0.5, Marker x=1.5
+Studio run /tmp/hitchcock.DwwOwjVr/tasks/studio.gko83tup
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Marker type=mesh
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Tile type=mesh
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Marker type=mesh
+Slice /tmp/hitchcock.DwwOwjVr/tasks/dcc/unified-1798078730-1623447
+tgz OK
+deb /tmp/hitchcock.bUUaEXgM
+5029 hashes verified
+[10:19:43.513] [info][opendcc.base.packaging]: Importing module 'hitchcock_panel'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/source/src/lib/opendcc/base/packaging/package_loader.cpp:394)
+defaultServiceProvider::requestService(): no service found for - "org.qt-project.qt.audiodecode"
+defaultServiceProvider::requestService(): no service found for - "org.qt-project.qt.mediaplayer"
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Marker type=mesh
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Tile type=mesh
+[10:19:58.989] [info][opendcc.app]: Executing: "opendcc.cmds.move(Gf.Vec3d(0.18232607317188831, -1.0182956684749288e-06, -0.008038054675001405))"  (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/source/src/lib/opendcc/app/core/undo/stack.cpp:41)
+exit=1

@@ -1,0 +1,150 @@
+=== .lab/studio-deps/usd.log
+CMake Error at cmake/macros/Private.cmake:1256 (add_library):
+  Cannot find source file:
+
+    /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/usd/pxr/usd/ar/testenv/TestArURIResolver_plugin.h
+
+--
+CMake Error at cmake/macros/Private.cmake:1256 (add_library):
+  Cannot find source file:
+
+    /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/usd/pxr/usd/usd/testenv/TestUsdResolverChangedResolver.h
+
+--
+CMake Error at cmake/macros/Private.cmake:1256 (add_library):
+  No SOURCES given to target: ar
+
+CMake Generate step failed.  Build files cannot be regenerated correctly.
+=== .lab/studio-deps/usd2.log
+FAILED: [code=1] pxr/base/tf/testenv/__init__.pyc /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/build/usd/pxr/base/tf/testenv/__init__.pyc 
+cd /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/build/usd/pxr/base/tf && /usr/bin/python3.10 /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/usd/cmake/macros/compilePython.py /home/li
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/usd/pxr/base/tf/testenv/__init__.py: Unhandled exception: [Errno 2] No such file or directory: '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio
+[2607/3365] Building CXX object pxr/usdImaging/usdImaging/CMakeFiles/usdImaging.dir/textureUtils.cpp.o
+[2608/3365] Building CXX object pxr/usdImaging/usdImagingGL/CMakeFiles/usdImagingGL.dir/renderParams.cpp.o
+[2619/3365] Building CXX object pxr/usdImaging/usdImagingGL/CMakeFiles/usdImagingGL.dir/engine.cpp.o
+ninja: build stopped: subcommand failed.
+=== .lab/studio-deps/usd3.log
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/lib/usd/plugInfo.json
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/plugin/usd/plugInfo.json
+=== .lab/studio-deps/host1.log
+fatal: current working directory is untracked
+tar: This does not look like a tar archive
+tar: Exiting with failure status due to previous errors
+exit=2
+tar: Exiting with failure status due to previous errors
+exit=2
+=== .lab/studio-deps/host2.log
+CMake Error at src/lib/opendcc/usd/usd_live_share/CMakeLists.txt:15 (target_link_libraries):
+  Target "usd_live_share" links to:
+
+    Threads::Threads
+
+CMake Generate step failed.  Build files cannot be regenerated correctly.
+exit=1
+=== .lab/studio-deps/host3.log
+CMake Error at cmake/defaults/Packages.cmake:204 (find_package):
+  By not providing "FindImath.cmake" in CMAKE_MODULE_PATH this project has
+  asked CMake to find a package configuration file provided by "Imath", but
+  CMake did not find one.
+
+-- Configuring incomplete, errors occurred!
+exit=1
+=== .lab/studio-deps/host4.log
+FAILED: [code=1] src/lib/opendcc/ui/timeline_widget/python/CMakeFiles/timeline_widget_py.dir/wrap/opendcc/timeline_widget/opendcc_timelinewidget_wrapper.cpp.o 
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 -DPYSIDE_QML_SUPPORT=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NOT_GEN -DQT_NO_DEBUG -DQT_NO_SIGNALS_SLOTS_KEYWORD
+In file included from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/build/host/src/lib/opendcc/ui/timeline_widget/python/wrap/opendcc/timeline_widget/opendcc_timelinewidget_wrapper.cpp:10:
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/../include/PySide2/pyside.h:48:12: fatal error: 'QtQml/qqml.h' file not found
+#  include <QtQml/qqml.h>
+           ^~~~~~~~~~~~~~
+1 error generated.
+[149/364] Building CXX object src/lib/opendcc/base/app_config/python_bindings/CMakeFiles/py_app_config.dir/wrap_config.cpp.o
+--
+FAILED: [code=1] src/lib/opendcc/ui/timeline_widget/python/CMakeFiles/timeline_widget_py.dir/wrap/opendcc/timeline_widget/opendcc_timebarwidget_wrapper.cpp.o 
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 -DPYSIDE_QML_SUPPORT=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NOT_GEN -DQT_NO_DEBUG -DQT_NO_SIGNALS_SLOTS_KEYWORD
+In file included from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/build/host/src/lib/opendcc/ui/timeline_widget/python/wrap/opendcc/timeline_widget/opendcc_timebarwidget_wrapper.cpp:10:
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/../include/PySide2/pyside.h:48:12: fatal error: 'QtQml/qqml.h' file not found
+#  include <QtQml/qqml.h>
+ninja: build stopped: subcommand failed.
+exit=1
+=== .lab/studio-deps/host5.log
+FAILED: [code=1] src/lib/opendcc/app/i18n/i18n.en.qm /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/build/host/src/lib/opendcc/app/i18n/i18n.en.qm 
+cd /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/build/host/src/lib/opendcc/app && /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/lib/python3.12/site-packages/cmake/data/bin/cmake -E env LD_LIBRARY_
+Executing lrelease: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/lrelease /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/host/i18n/i18n.en.ts /home/lile-3080/Project/Hit
+Traceback (most recent call last):
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/host/cmake/macros/make_i18n.py", line 104, in <module>
+--
+FileNotFoundError: [Errno 2] No such file or directory: '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/lrelease'
+[4/209] Building CXX object src/lib/opendcc/ui/common_widgets/bind/CMakeFiles/common_widgets_shiboken.dir/wrap/opendcc/common_widgets/opendcc_colorbutton_wrapper.cpp.o
+[5/209] Building CXX object src/lib/opendcc/ui/common_widgets/bind/CMakeFiles/common_widgets_shiboken.dir/wrap/opendcc/common_widgets/opendcc_markingmenu_wrapper.cpp.o
+[6/209] Building CXX object src/lib/opendcc/ui/common_widgets/bind/CMakeFiles/common_widgets_shiboken.dir/wrap/opendcc/common_widgets/opendcc_floatvaluewidget_wrapper.cpp.o
+[7/209] Building CXX object src/lib/opendcc/ui/common_widgets/bind/CMakeFiles/common_widgets_shiboken.dir/wrap/opendcc/common_widgets/opendcc_roundmarkingmenu_wrapper.cpp.o
+ninja: build stopped: subcommand failed.
+exit=1
+=== .lab/studio-deps/host6.log
+FAILED: [code=1] src/lib/opendcc/app/CMakeFiles/opendcc_lib_python_core.dir/core/wrap_selection_list.cpp.o 
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 -DPYSIDE_QML_SUPPORT=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_NO_SIGNALS_SLOTS_KEYWORDS -DQT_OPENGL
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/host/src/lib/opendcc/app/core/wrap_selection_list.cpp:70:23: error: no matching function for call to 'cast_error_unable_to_convert_call_arg'
+                throw cast_error_unable_to_convert_call_arg(repr(iterable[i]));
+                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include/pybind11/cast.h:986:19: note: candidate function not viable: requires 0 arguments, but 1 was provided
+inline cast_error cast_error_unable_to_convert_call_arg() {
+--
+FAILED: [code=1] src/lib/opendcc/app/CMakeFiles/opendcc_lib_python_core.dir/viewport/wrap_dnd_callback.cpp.o 
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 -DPYSIDE_QML_SUPPORT=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_NO_DEBUG -DQT_NO_SIGNALS_SLOTS_KEYWORDS -DQT_OPENGL
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/host/src/lib/opendcc/app/viewport/wrap_dnd_callback.cpp:49:58: error: use of undeclared identifier 'smart_holder'
+    class_<ViewportDndCallback, ViewportDndCallbackWrap, smart_holder>(m, "ViewportDndCallback")
+                                                         ^
+1 error generated.
+ninja: build stopped: subcommand failed.
+exit=1
+=== .lab/studio-deps/host7.log
+[223/223] Linking CXX shared library src/packages/opendcc.usd_editor.common_tools/libopendcc.usd_editor.common_tools.so
+-- Install configuration: "Release"
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/opendcc-ce03ebc77daa8d5ae17d8cdd6cdf217e776d5ce9/include/opendcc/opendcc.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/opendcc-ce03ebc77daa8d5ae17d8cdd6cdf217e776d5ce9/lib/cmake/opendcc/opendccConfig.cmake
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/opendcc-ce03ebc77daa8d5ae17d8cdd6cdf217e776d5ce9/lib/cmake/opendcc/opendccConfigVersion.cmake
+--
+CMake Error at build/host/src/lib/opendcc/app/cmake_install.cmake:50 (file):
+  file INSTALL cannot find
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/translations/qt_en.qm":
+  No such file or directory.
+Call Stack (most recent call first):
+
+exit=1
+=== .lab/studio-deps/host8.log
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/opendcc-ce03ebc77daa8d5ae17d8cdd6cdf217e776d5ce9/configs/default.toml
+exit=0
+=== .lab/studio-deps/host9.log
+[8/8] Linking CXX shared library src/lib/opendcc/app/_core.so
+-- Install configuration: "Release"
+-- Up-to-date: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/opendcc-ce03ebc77daa8d5ae17d8cdd6cdf217e776d5ce9/include/opendcc/opendcc.h
+-- Up-to-date: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/opendcc-ce03ebc77daa8d5ae17d8cdd6cdf217e776d5ce9/lib/cmake/opendcc/opendccConfig.cmake
+-- Up-to-date: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/opendcc-ce03ebc77daa8d5ae17d8cdd6cdf217e776d5ce9/lib/cmake/opendcc/opendccConfigVersion.cmake
+-- Up-to-date: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/opendcc-ce03ebc77daa8d5ae17d8cdd6cdf217e776d5ce9/configs/default.toml
+exit=0
+=== .lab/studio-deps/gui1.log
+host .lab/gui-1798046103-347559-host.log /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio.lLdX9pcZ exit=135
+exit=1
+host .lab/gui-1798046103-347559-host.log /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio.lLdX9pcZ exit=135
+exit=1
+=== .lab/studio-deps/gui2.log
+host .lab/gui-1798046111-348130-host.log /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio.R6NS7U7U exit=139
+exit=1
+host .lab/gui-1798046111-348130-host.log /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio.R6NS7U7U exit=139
+exit=1
+=== .lab/studio-deps/gui3.log
+host .lab/gui-1798046144-349678-host.log /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio.7I9HzUrP exit=134
+exit=1
+host .lab/gui-1798046144-349678-host.log /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio.7I9HzUrP exit=134
+exit=1
+=== .lab/studio-deps/gui4.log
+host .lab/gui-1798046169-350932-host.log /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio.Z1HcoyBc exit=1
+{"event": "host", "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]", "usd": [0, 24, 5], "pxr": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/lib/python/pxr/Usd/__init__.py", "qt": "5.15.3", "p
+{"event": "failed", "message": "Traceback (most recent call last):\n  File \"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/scripts/opendcc/gui/dcc_user_setup.py\", line 46, in checked\n    callback()\n  File \"/home/lile-3080/Proj
+exit=1
+{"event": "failed", "message": "Traceback (most recent call last):\n  File \"/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/scripts/opendcc/gui/dcc_user_setup.py\", line 46, in checked\n    callback()\n  File \"/home/lile-3080/Project/H
+exit=1
+Thread 1 "dcc_base.bin" received signal SIGSEGV, Segmentation fault.
+#1  0x00007fffd0ba66d7 in pxrInternal_v0_24__pxrReserved__::(anonymous namespace)::_GetAvailablePrimaryResolvers(std::vector<pxrInternal_v0_24__pxrReserved__::(anonymous namespace)::_ResolverInfo, std::allocator<pxrInternal_v0_24__pxrReserved__::(ano
+  what():  DisplayTransform error. InputColorSpaceName is unspecified.
+0(26) : error C3002: call to undefined function "vec4 OCIODisplay(vec4);"

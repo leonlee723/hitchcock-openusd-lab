@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "managed_registry": "configs/runtimes.toml",
+  "sdk_lock": "runtimes/native-deps.lock.yaml",
+  "runtimes": {
+    "studio-native": {
+      "kind": "native_application", "requires_usd": true, "sdk": "sdk",
+      "upstream": "upstream.lock.yaml", "launcher": "scripts/opendcc/studio.sh",
+      "executable": ".lab/u/host/bin/dcc_base.bin", "package_executable": "host/bin/dcc_base.bin"
+    },
+    "dcc-worker": {
+      "kind": "python", "requires_usd": true, "sdk": "sdk",
+      "executable": ".lab/u/worker/bin/python", "package_executable": "runtimes/python/bin/python3.10",
+      "launcher": "scripts/unified/worker.sh", "entrypoint": "src/hitchcock/dcc/smoke.py",
+      "transport": "stdio-jsonrpc", "timeout_ms": 15000
+    },
+    "harness": {"kind": "managed-python", "environment": "core", "requires_usd": false, "gateway": "dcc-worker"},
+    "openhands": {"kind": "managed-python", "environment": "openhands", "requires_usd": false, "gateway": "dcc-worker"},
+    "renderer-worker": {"kind": "external_job", "status": "NOT_RUN"},
+    "simulation": {"kind": "external_job", "status": "NOT_RUN"}
+  }
+}

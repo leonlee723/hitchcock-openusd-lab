@@ -1,0 +1,27 @@
+ocio_profile_version: 1
+
+roles:
+  default: linear
+  scene_linear: linear
+  color_picking: display22
+  data: raw
+
+displays:
+  Monitor:
+    - !<View> {name: Gamma22, colorspace: display22}
+    - !<View> {name: Linear, colorspace: linear}
+
+colorspaces:
+  - !<ColorSpace>
+    name: linear
+    bitdepth: 32f
+    isdata: false
+  - !<ColorSpace>
+    name: display22
+    bitdepth: 32f
+    isdata: false
+    to_reference: !<ExponentTransform> {value: [2.2, 2.2, 2.2, 1]}
+  - !<ColorSpace>
+    name: raw
+    bitdepth: 32f
+    isdata: true

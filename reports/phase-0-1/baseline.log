@@ -1,0 +1,68 @@
+## integration/opendcc-phase0
+ M .gitignore
+ M AGENT_HARNESS.md
+ M ARCHITECTURE.md
+ M COMMUNICATION_PROTOCOL.md
+ M INTEGRATION_GUIDE.md
+ M README.md
+ M ROADMAP.md
+ M RUNTIME_MANAGEMENT.md
+ M VERSIONS.md
+ M configs/runtimes.toml
+ M hitchcock
+ M src/hitchcock/cli.py
+ M src/hitchcock/invocation.py
+ M src/hitchcock/protocol.py
+ M src/hitchcock/stdio.py
+ M src/hitchcock/worker.py
+?? .vscode/
+?? PHASE_0_REPORT.md
+?? PHASE_1_BACKLOG.md
+?? configs/agents.toml
+?? configs/models.example.toml
+?? docs/architecture/
+?? docs/learning_notes/opendcc-phase0.md
+?? docs/learning_notes/v03-phase4.md
+?? docs/learning_notes/v03-phase5.md
+?? docs/sdk/
+?? experiments/agents/
+?? experiments/desk/
+?? prompts/
+?? reports/opendcc-phase0/
+?? reports/phase-0-1/
+?? reports/v0.3/phase4/
+?? reports/v0.3/phase5/
+?? runtimes/
+?? scripts/opendcc/
+?? src/hitchcock/agents.py
+?? src/hitchcock/coding.py
+?? src/hitchcock/dcc/
+?? src/hitchcock/desk.py
+?? src/hitchcock/desk_tools.py
+?? src/hitchcock/gateway.py
+?? src/hitchcock/models.py
+?? src/hitchcock/openhands_worker.py
+?? src/hitchcock/usd_host.py
+?? src/hitchcock/usd_service.py
+?? studio/
+?? tests/test_agents.py
+?? tests/test_dcc.py
+?? tests/test_desk.py
+?? upstream.lock.yaml
+url: https://github.com/opendccplatform/OpenDCC.git
+ref: refs/heads/dev
+remote: opendcc-upstream
+sha: 270d2f69f8e74541662cb548473f9b0f62d7fdb0
+tree: 0c5685fd6dfaa937084b4925a460016e5919d0f1
+prefix: third_party/opendcc
+method: git subtree --squash
+branch: integration/opendcc-phase0
+merge: 7526c92325b9bd95f0a1a78c4c5876bbfd0757a9
+license: Apache-2.0
+notices: [LICENSE.txt, NOTICE.txt, THIRD_PARTY_LICENSES.txt]
+patches: []
+build_overlay: scripts/opendcc/studio.patch
+build_adr: docs/architecture/ADR/0003-opendcc-platform.md
+adr: docs/architecture/ADR/0001-opendcc.md
+compatibility: runtimes/native-deps.lock.yaml
+evidence: reports/opendcc-phase0

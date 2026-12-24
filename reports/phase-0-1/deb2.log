@@ -1,0 +1,13 @@
+hitchcock-0.1.0-linux-amd64.tar.gz: 成功
+hitchcock-0.1.0-linux-amd64.deb: 成功
+deb /tmp/hitchcock.awLeZXdX
+5029 hashes verified
+usd-v26.11.1-7581aa85e3918720 PXR_VERSION=2611 ABI=1
+C++ reopen OK, Python fixture OK, Tile x=0 -> -0.5, Marker x=1.5
+Studio run /tmp/hitchcock.awLeZXdX/tasks/studio.lmx3VaWZ
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Marker type=mesh
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Tile type=mesh
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Marker type=mesh
+Slice /tmp/hitchcock.awLeZXdX/tasks/dcc/unified-1798078967-1639456
+deb OK
+exit=0

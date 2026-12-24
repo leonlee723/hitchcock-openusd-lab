@@ -1,0 +1,12 @@
+## integration/opendcc-phase0
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab                    645167d [integration/opendcc-phase0]
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/opendcc-tree  645167d (detached HEAD)
+2248
+OpenDCC 8e5941be34aa5edfd873b9edd838b1a65e929efe
+studio-jammy.sha256 122 verified
+studio-sources.lock 6 verified
+exit=0
+strands-agents 129e3e8399c8fad175df18ab2a0ab24af1c3bc8d pristine
+openhands-sdk 9007c1381fdf00392a738015eded933eced93e7e pristine
+openhands-tools 655b158a033c9050d44d6d6218d7d4f67d903de8 pristine
+exit=0

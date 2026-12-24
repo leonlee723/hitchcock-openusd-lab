@@ -7,7 +7,7 @@ Runtime 是带版本和平台信息的解释器及运行时。Environment 是基
 | 运行单元 | 环境与进程 | 验证 |
 |---|---|---|
 | Core、Strands、副导演、Prop | 同一 Runtime、Environment 和进程 | PID、解释器、环境前缀和导入来源 |
-| OpenHands | 独立项目、锁、环境及按需 Worker。与 Core 共享 py312，Worker 待实现 | PID 不同、环境前缀不同、依赖互不污染 |
+| OpenHands | 独立项目、锁、环境及按需 Worker。与 Core 共享 py312，按请求启动 openhands-coding | PID 不同、环境前缀不同、依赖互不污染 |
 | OpenUSD | 优先验证已有构建与目标环境的兼容性，必要时独立 Worker | pxr 路径、原生库、ABI、实际创建与打开 Stage |
 | 第二个受管 Runtime | 用轻量探针覆盖第二种解释器配置，即使两套 SDK 版本兼容 | 执行实际代码，核对解释器真实路径与版本，不能只改配置别名 |
 
@@ -45,3 +45,11 @@ runtime list 与 status 输出启用项的路径和安装状态。doctor 实测�
 注册定义 → 按需定位环境 → 启动 → 握手检查版本与能力 → 就绪 → 执行或复用 → 空闲回收或停止。复用时匹配环境指纹和任务归属，清除上一任务上下文。禁用条目不启动，失效环境不复用。
 
 Manager 观测 PID、退出码、超时和 stderr。退出时结束受影响请求并失效对应实例，下一次调用可重新启动。取消先通知 Worker，宽限期后停止未响应进程并通知受影响任务。产生文件副作用的调用不可盲目重放。由 [CLI](README.md) 暴露状态、同步、诊断及指定环境的探针执行。
+
+Phase 4 的 [openhands-coding](configs/runtimes.toml) 复用 openhands 环境，每次请求新建进程，预算上限 300 秒。任务目录必须为空，启动后通过独占创建 .hitchcock-request 标记占用。失败保留现场。查询注册信息不会创建会话或启动进程。
+
+## Phase 5 · 本机 OpenUSD
+
+受管 Core 通过 Worker 使用 USD。Phase 0.1 起，usd.build、usd.validate 和 dcc-worker 使用[统一 SDK](docs/architecture/UNIFIED_OPENUSD_SDK.md)和受控 CPython 3.10.12。每次服务启动独立解释器。旧 environments/core.sh 和 .venv 保留为研究、测试驱动和构建工具环境。运行 `./hitchcock runtime sdk` 查看合同，运行 `bash scripts/opendcc/probe.sh` 核验实际加载。
+
+编码 Worker 仍为 300 秒上限。内部 Agent 上限为 900 秒，单次 USD 服务上限为 30 秒，父请求超时会中止子调用。执行生成代码仍需可信任务，子进程与用户拥有相同的本机文件权限。

@@ -1,0 +1,36 @@
+Linux 6.8.0-149-generic x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+uv 0.13.15 (x86_64-unknown-linux-gnu)
+Python 3.12.12
+cmake version 3.31.10
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+1.13.2.git.kitware.jobserver-pipe-1
+gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04.5) 12.3.0
+g++-12 (Ubuntu 12.3.0-1ubuntu1~22.04.5) 12.3.0
+name, driver_version
+NVIDIA GeForce RTX 3080 Laptop GPU, 580.196.07
+fe8929b98047e21ff65c89935871988e4f67ce1d497eefe89e6e75227ddcdb9d  uv.lock
+2bcebb22b57fa35d20f5ef90755635675ebc4f79c701f43e9929e4db5f524f5c  integrations/openhands/uv.lock
+3ae818a929b045a98e956abf0ab2faa0317cd5fa14e93b1035cd3f3e340eb021  integrations/strands/uv.lock
+dpkg-query: 没有找到与 qtbase5-dev 相匹配的软件包
+dpkg-query: 没有找到与 libtbb-dev 相匹配的软件包
+dpkg-query: 没有找到与 libopenimageio-dev 相匹配的软件包
+dpkg-query: 没有找到与 libopencolorio-dev 相匹配的软件包
+dpkg-query: 没有找到与 libembree* 相匹配的软件包
+dpkg-query: 没有找到与 libpyside2* 相匹配的软件包
+dpkg-query: 没有找到与 libmaterialx* 相匹配的软件包
+dpkg-query: 没有找到与 libboost-dev 相匹配的软件包
+dpkg-query: 没有找到与 libzmq3-dev 相匹配的软件包
+dpkg-query: 没有找到与 libeigen3-dev 相匹配的软件包
+dpkg-query: 没有找到与 libglew-dev 相匹配的软件包
+.lab/install/usd-96c1989-gcc12-py312/lib/libtbb.so
+.lab/install/usd-96c1989-gcc12-py312/lib/libtbbmalloc.so
+.lab/install/usd-96c1989-gcc12-py312/lib/libtbbmalloc_proxy.so
+.lab/install/usd-96c1989-gcc12-py312/lib/libusd_hd.so
+.lab/install/usd-96c1989-gcc12-py312/lib/libusd_hdGp.so
+.lab/install/usd-96c1989-gcc12-py312/lib/libusd_hdSt.so
+.lab/install/usd-96c1989-gcc12-py312/lib/libusd_hdar.so
+.lab/install/usd-96c1989-gcc12-py312/lib/libusd_hdsi.so
+.lab/install/usd-96c1989-gcc12-py312/lib/libusd_hdx.so
+.lab/install/usd-96c1989-gcc12-py312/lib/libusd_usd.so

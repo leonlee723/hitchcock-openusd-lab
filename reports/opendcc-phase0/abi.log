@@ -1,0 +1,20 @@
+3.12.12 (main, Nov  8 2025, 14:15:35) [GCC 11.4.0] /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/bin/python cpython-312-x86_64-linux-gnu
+(0, 26, 11) /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/python3.12/site-packages/pxr/Usd/__init__.py ['HdStormRendererPlugin']
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/lib/python3.12/site-packages/PySide6/__init__.py 6.8.3
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/lib/python3.12/site-packages/shiboken6/__init__.py 6.8.3
+/home/lile-3080/.pyenv/versions/3.12.12/lib/libpython3.12.so.1.0
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libtbb.so.12.12
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libusd_hd.so
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/install/usd-96c1989-gcc12-py312/lib/libusd_usd.so
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/lib/python3.12/site-packages/shiboken6/libshiboken6.abi3.so.6.8
+/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35
+Using Python 3.12.12 environment at: .lab/p1/envs/core
+Checked 48 packages in 0.76ms
+All installed packages are compatible
+1.70.0 /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/third_party/strands-agents/src/strands/__init__.py
+Using Python 3.12.12 environment at: .lab/p1/envs/openhands
+Checked 178 packages in 2ms
+All installed packages are compatible
+1.73.1 /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/third_party/openhands-sdk/openhands/sdk/__init__.py
+1.73.1 /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/third_party/openhands-tools/openhands/tools/__init__.py
+exit=0

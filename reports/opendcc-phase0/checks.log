@@ -1,0 +1,13 @@
+upstream.lock.yaml ['url', 'ref', 'sha', 'tree', 'prefix', 'method', 'branch', 'merge', 'license', 'notices', 'patches', 'adr', 'compatibility', 'evidence']
+runtimes/native-deps.lock.yaml ['schema_version', 'platform', 'compiler', 'cxx_standard', 'cmake', 'cuda', 'usd_prefix', 'usd_source', 'usd_runtime', 'delegate', 'python', 'tbb', 'opensubdiv', 'existing_preview_only', 'studio']
+runtimes/runtime_manifest.yaml ['schema_version', 'managed_registry', 'runtimes']
+docs/sdk/CAPABILITY_REGISTRY.yaml ['schema_version', 'domains', 'capabilities', 'openusd_history', 'tool_result', 'gap_index', 'source_sha256']
+Checked links in 14 documents
+cc68d4d488cdbc97d4e0fb91b508c24ec0892957db797cb7c01b918d8d92ad3e  reports/opendcc-phase0/smoke/before/fixture.usda
+3dba8caf2cf14a2f25a082e486dbda2765749f2967dff611a36878e1a62e34ef  reports/opendcc-phase0/smoke/before/manifest.json
+43ed5b8a7ad6cf614d0b3a19d716b09e8ace7a5973b28e2a7b510cb12ceb7ca1  reports/opendcc-phase0/smoke/before/work.usda
+cc68d4d488cdbc97d4e0fb91b508c24ec0892957db797cb7c01b918d8d92ad3e  reports/opendcc-phase0/smoke/after/fixture.usda
+3dba8caf2cf14a2f25a082e486dbda2765749f2967dff611a36878e1a62e34ef  reports/opendcc-phase0/smoke/after/manifest.json
+f02640bf0596aba4aec03d605488faef24616939faa5d62c3be73c49315952fc  reports/opendcc-phase0/smoke/after/work.usda
+124 passed in 43.30s
+exit=0

@@ -1,0 +1,114 @@
+-- The C compiler identification is Clang 14.0.0
+-- The CXX compiler identification is Clang 14.0.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang-14 - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found TBB: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include (found version "2020.3")
+-- Found GLEW: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include
+-- Found ZMQ: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/libzmq.so
+-- Found IGL: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/igl/include
+-- Found Embree: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include (Required is at least version "3")
+-- Found Python3: /usr/bin/python3.10 (found version "3.10.12") found components: Development Interpreter Development.Module Development.Embed
+CMake Warning (dev) at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/host/cmake/defaults/Checks.cmake:53 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+
+Call Stack (most recent call first):
+  CMakeLists.txt:6 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Found PythonInterp: /usr/bin/python3.10 (found suitable version "3.10.12", minimum required is "3.0")
+CMake Warning (dev) at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/host/cmake/defaults/Checks.cmake:54 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+
+Call Stack (most recent call first):
+  CMakeLists.txt:6 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Found PythonLibs: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.0")
+-- Performing Test HAS_FLTO
+-- Performing Test HAS_FLTO - Failed
+-- Performing Test HAS_FLTO_THIN
+-- Performing Test HAS_FLTO_THIN - Failed
+-- Found pybind11: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include (found version "2.9.1")
+CMake Warning (dev) at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/host/cmake/defaults/Checks.cmake:92 (find_package):
+  Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+  variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+  cmake_policy command to set the policy and suppress this warning.
+
+  CMake variable BOOST_ROOT is set to:
+
+    /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr
+
+  For compatibility, find_package is ignoring the variable, but code in a
+  .cmake module might still use it.
+Call Stack (most recent call first):
+  CMakeLists.txt:6 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Found Boost: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")
+-- Disabling boost-provided cmake config
+-- Found Boost: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include (found version "1.74.0")
+-- Found Boost: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include (found version "1.74.0") found components: python310
+-- Found Boost: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include (found version "1.74.0") found components: python
+-- Found Boost: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include (found version "1.74.0") found components: python310
+-- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so
+-- Found OpenMesh: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/lib/libOpenMeshCore.so
+-- Shiboken2Config: Using default python: .cpython-310-x86_64-linux-gnu
+CMake Warning (dev) at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/cmake/Shiboken2-5.15.2/shiboken_helpers.cmake:318 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+
+Call Stack (most recent call first):
+  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/cmake/Shiboken2-5.15.2/Shiboken2Config.cpython-310-x86_64-linux-gnu.cmake:44 (shiboken_find_required_python)
+  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/cmake/Shiboken2-5.15.2/Shiboken2Config.cmake:5 (include)
+  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/host/cmake/defaults/Checks.cmake:209 (find_package)
+  CMakeLists.txt:6 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Found PythonInterp: /usr/bin/python3.10 (found suitable version "3.10.12", minimum required is "3")
+CMake Warning (dev) at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/cmake/Shiboken2-5.15.2/shiboken_helpers.cmake:319 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+
+Call Stack (most recent call first):
+  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/cmake/Shiboken2-5.15.2/Shiboken2Config.cpython-310-x86_64-linux-gnu.cmake:44 (shiboken_find_required_python)
+  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/cmake/Shiboken2-5.15.2/Shiboken2Config.cmake:5 (include)
+  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/host/cmake/defaults/Checks.cmake:209 (find_package)
+  CMakeLists.txt:6 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Found PythonLibs: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3")
+-- SHIBOKEN_PYTHON_INCLUDE_DIRS computed to value: '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include/python3.10'
+-- SHIBOKEN_PYTHON_LIBRARIES computed to value: ''
+-- libshiboken built for RelWithDebInfo
+-- Found OpenSubdiv: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/libosdCPU.so;/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/libosdGPU.so
+-- Found OpenColorIO: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/libOpenColorIO.so (found version "1.1.1")
+-- Found OpenImageIO: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/libOpenImageIO.so;/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/libOpenImageIO_Util.so (found version "2.2.18")
+-- Configuring done (2.2s)
+-- Generating done (0.0s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    DCC_INSTALL_ADS
+    DCC_INSTALL_SENTRY
+    ILMBASE_INCLUDE_DIR
+    SHIBOKEN_CLANG_INSTALL_DIR
+    USD_LIBRARY_DIR
+    USD_ROOT
+    WITH_LINKER_GOLD
+
+
+-- Build files have been written to: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/build/check

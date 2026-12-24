@@ -1,0 +1,9 @@
+QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-lile-3080'
+3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0] /usr/bin/python3.10
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/python3/dist-packages/PySide2/__init__.py 5.15.2 5.15.2 PySide2 2.0.5
+5.15.3 xcb PySide2.QtCore.QSize(2560, 1600)
+b'NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2' b'4.6.0 NVIDIA 580.196.07'
+(0, 24, 5) /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/lib/python/pxr/Usd/__init__.py ['HdStormRendererPlugin']
+before (0, 0, 0) [('work.usda', '/World/Props/Tile.xformOp:translate'), ('fixture.usda', '/World/Props/Tile.xformOp:translate')]
+after (0.55, 0, 0) [('work.usda', '/World/Props/Tile.xformOp:translate'), ('fixture.usda', '/World/Props/Tile.xformOp:translate')]
+exit=0

@@ -1,0 +1,11 @@
+stage /tmp/hitchcock.Y2ga1U5L
+5029 hashes verified
+usd-v26.11.1-7581aa85e3918720 PXR_VERSION=2611 ABI=1
+C++ reopen OK, Python fixture OK, Tile x=0 -> -0.5, Marker x=1.5
+Studio run /tmp/hitchcock.Y2ga1U5L/tasks/studio.eZZq1ZzM
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Marker type=mesh
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Tile type=mesh
+HITCHCOCK_PICK renderer=HdStormRendererPlugin direct=0 terminal=1 prim=/OpenDCC__ViewportUsdDelegate/World/Props/Marker type=mesh
+Slice /tmp/hitchcock.Y2ga1U5L/tasks/dcc/unified-1798078618-1617891
+stage OK
+exit=0

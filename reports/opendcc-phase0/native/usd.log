@@ -1,0 +1,113 @@
+-- The C compiler identification is Clang 14.0.0
+-- The CXX compiler identification is Clang 14.0.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang-14 - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+CMake Warning (dev) at cmake/defaults/Packages.cmake:42 (find_package):
+  Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+  variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+  cmake_policy command to set the policy and suppress this warning.
+
+  CMake variable BOOST_ROOT is set to:
+
+    /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr
+
+  For compatibility, find_package is ignoring the variable, but code in a
+  .cmake module might still use it.
+Call Stack (most recent call first):
+  CMakeLists.txt:23 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Found Boost: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")
+-- Disabling boost-provided cmake config
+-- Found Python3: /usr/bin/python3.10 (found version "3.10.12") found components: Interpreter Development Development.Module Development.Embed
+-- Found Boost: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include (found version "1.74.0") found components: python310
+-- Found Jinja2
+-- Found TBB: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include (found version "2020.3") found components: tbb
+-- Using default system allocator because PXR_MALLOC_LIBRARY is unspecified
+CMake Deprecation Warning at cmake/defaults/Packages.cmake:232 (cmake_policy):
+  The OLD behavior for policy CMP0072 will be removed from a future version
+  of CMake.
+
+  The cmake-policies(7) manual explains that the OLD behaviors of all
+  policies are deprecated and that a policy should be set to OLD only under
+  specific short-term circumstances.  Projects should be ported to the NEW
+  behavior and not rely on setting a policy to OLD.
+Call Stack (most recent call first):
+  CMakeLists.txt:23 (include)
+
+
+-- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so
+-- Found OpenSubdiv: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include (found suitable version "3.4.4", minimum required is "3")
+-- Found X11: /usr/include
+-- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+-- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+-- Looking for gethostbyname
+-- Looking for gethostbyname - found
+-- Looking for connect
+-- Looking for connect - found
+-- Looking for remove
+-- Looking for remove - found
+-- Looking for shmat
+-- Looking for shmat - found
+-- Looking for IceConnectionNumber in ICE
+-- Looking for IceConnectionNumber in ICE - found
+-- C++ namespace configured to (external) pxr, (internal) pxrInternal_v0_24
+-- Skipping validation of gf generated code because PXR_VALIDATE_GENERATED_CODE=OFF
+-- Skipping validation of sdf generated code because PXR_VALIDATE_GENERATED_CODE=OFF
+-- Skipping alembic-based usddiff tests because PXR_BUILD_ALEMBIC_PLUGIN=OFF
+-- Skipping Draco-based usddiff tests because PXR_BUILD_DRACO_PLUGIN=OFF
+-- Skipping hgiMetal because PXR_BUILD_GPU_SUPPORT or PXR_ENABLE_METAL_SUPPORT is OFF
+-- Skipping hgiVulkan because PXR_BUILD_GPU_SUPPORT or PXR_ENABLE_VULKAN_SUPPORT is OFF
+-- Configuring done (1.4s)
+CMake Error at cmake/macros/Private.cmake:1256 (add_library):
+  Cannot find source file:
+
+    /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/usd/pxr/usd/ar/testenv/TestArURIResolver_plugin.h
+
+  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm
+  .ccm .cxxm .c++m .h .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90
+  .f95 .f03 .hip .ispc
+Call Stack (most recent call first):
+  cmake/macros/Public.cmake:338 (_pxr_library)
+  pxr/usd/ar/CMakeLists.txt:4 (pxr_library)
+
+
+CMake Error at cmake/macros/Private.cmake:1256 (add_library):
+  Cannot find source file:
+
+    /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/usd/pxr/usd/usd/testenv/TestUsdResolverChangedResolver.h
+
+  Tried extensions .c .C .c++ .cc .cpp .cxx .cu .mpp .m .M .mm .ixx .cppm
+  .ccm .cxxm .c++m .h .hh .h++ .hm .hpp .hxx .in .txx .f .F .for .f77 .f90
+  .f95 .f03 .hip .ispc
+Call Stack (most recent call first):
+  cmake/macros/Public.cmake:338 (_pxr_library)
+  pxr/usd/usd/CMakeLists.txt:4 (pxr_library)
+
+
+CMake Error at cmake/macros/Private.cmake:1256 (add_library):
+  No SOURCES given to target: ar
+Call Stack (most recent call first):
+  cmake/macros/Public.cmake:338 (_pxr_library)
+  pxr/usd/ar/CMakeLists.txt:4 (pxr_library)
+
+
+CMake Error at cmake/macros/Private.cmake:1256 (add_library):
+  No SOURCES given to target: usd
+Call Stack (most recent call first):
+  cmake/macros/Public.cmake:338 (_pxr_library)
+  pxr/usd/usd/CMakeLists.txt:4 (pxr_library)
+
+
+CMake Generate step failed.  Build files cannot be regenerated correctly.

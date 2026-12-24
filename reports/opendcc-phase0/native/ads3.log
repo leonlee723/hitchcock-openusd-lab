@@ -1,0 +1,45 @@
+[1/17] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/DockSplitter.cpp.o
+[2/17] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/ads_globals.cpp.o
+[3/17] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/DockWidget.cpp.o
+[4/17] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/DockOverlay.cpp.o
+[5/17] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/DockingStateReader.cpp.o
+[6/17] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/DockContainerWidget.cpp.o
+[7/17] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/DockWidgetTab.cpp.o
+[8/17] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/DockManager.cpp.o
+[9/17] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/DockFocusController.cpp.o
+[10/17] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/qtadvanceddocking_autogen/EWIEGA46WW/qrc_ads.cpp.o
+[11/17] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/ElidingLabel.cpp.o
+[12/17] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/FloatingDragPreview.cpp.o
+[13/17] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/FloatingDockContainer.cpp.o
+[14/17] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/DockComponentsFactory.cpp.o
+[15/17] Building CXX object src/CMakeFiles/qtadvanceddocking.dir/IconProvider.cpp.o
+[16/17] Linking CXX shared library x64/lib/libqtadvanceddocking.so.3.8.3
+[17/17] Creating library symlink x64/lib/libqtadvanceddocking.so
+-- Install configuration: "Release"
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/FloatingWidgetTitleBar.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/ads_globals.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/DockAreaTabBar.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/DockAreaTitleBar.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/DockAreaTitleBar_p.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/DockAreaWidget.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/DockContainerWidget.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/DockManager.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/DockOverlay.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/DockSplitter.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/DockWidget.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/DockWidgetTab.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/DockingStateReader.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/DockFocusController.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/ElidingLabel.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/FloatingDockContainer.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/FloatingDragPreview.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/IconProvider.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/include/DockComponentsFactory.h
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/license/ads/LICENSE
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/license/ads/gnu-lgpl-v2.1.md
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/lib/libqtadvanceddocking.so.3.8.3
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/lib/libqtadvanceddocking.so
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/lib/cmake/qtadvanceddocking/adsTargets.cmake
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/lib/cmake/qtadvanceddocking/adsTargets-release.cmake
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/lib/cmake/qtadvanceddocking/qtadvanceddockingConfig.cmake
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/prefix/lib/cmake/qtadvanceddocking/qtadvanceddockingConfigVersion.cmake

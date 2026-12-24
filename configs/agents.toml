@@ -1,0 +1,31 @@
+schema_version = 1
+
+[agents.openhands]
+kind = "external"
+capabilities = ["python.coding", "python.unittest"]
+input_schema = "coding.task.v1"
+output_schema = "coding.result.v1"
+service = "coding.openhands"
+callers = ["cli", "strands", "prop"]
+tools = ["file_editor", "terminal"]
+enabled = true
+
+[agents.prop]
+kind = "internal"
+capabilities = ["desk.authoring"]
+input_schema = "prop.task.v1"
+output_schema = "desk.result.v1"
+factory = "prop"
+callers = ["cli", "director"]
+tools = ["plan_desk", "openhands", "usd.build", "usd.validate"]
+enabled = true
+
+[agents.director]
+kind = "internal"
+capabilities = ["desk.direction"]
+input_schema = "director.task.v1"
+output_schema = "desk.result.v1"
+factory = "director"
+callers = ["cli"]
+tools = ["prop"]
+enabled = true

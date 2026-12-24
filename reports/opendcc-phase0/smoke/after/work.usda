@@ -1,0 +1,26 @@
+#usda 1.0
+(
+    customLayerData = {
+        string translation = "[0.55, 0, 0]"
+    }
+    defaultPrim = "World"
+    framesPerSecond = 24
+    metersPerUnit = 1
+    subLayers = [
+        @fixture.usda@
+    ]
+    timeCodesPerSecond = 24
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    over "Props"
+    {
+        over "Tile"
+        {
+            double3 xformOp:translate = (0.55, 0, 0)
+        }
+    }
+}
+

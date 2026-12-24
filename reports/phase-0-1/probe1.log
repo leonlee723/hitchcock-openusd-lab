@@ -1,0 +1,16 @@
+-- The CXX compiler identification is Clang 14.0.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found Python3: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include/python3.10 (found suitable exact version "3.10.12") found components: Development Development.Module Development.Embed
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/build-probe
+[1/2] Building CXX object CMakeFiles/usd-probe.dir/main.cpp.o
+[2/2] Linking CXX executable usd-probe
+-- Install configuration: ""
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/bin/usd-probe
+-- Set non-toolchain portion of runtime path of "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/u/bin/usd-probe" to "$ORIGIN/../sdk/lib"
+exit=0

@@ -1,0 +1,9 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/.lab/p1/envs/core/bin/python",
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/src",
+        "${workspaceFolder}/third_party/strands-agents/src",
+        "${workspaceFolder}/third_party/openhands-sdk",
+        "${workspaceFolder}/third_party/openhands-tools"
+    ]
+}

@@ -1,0 +1,16 @@
++ .lab/p1/envs/core/bin/python scripts/opendcc/catalog.py ../hitchcock-blender-lab --check
+97 capabilities 61 gaps
+Counter({('implemented', 'portable'): 39, ('implemented', 'blender'): 28, ('research', None): 12, ('case', 'blender-recipe'): 9, ('gap', None): 7, ('case', 'recipe'): 2})
+Counter({('portable reuse',): 39, ('defer',): 26, ('USD adapter',): 21, ('OpenDCC reuse candidate',): 6, ('independent compute',): 5})
++ echo exit=0
+exit=0
++ git rev-parse integration/opendcc-phase0:third_party/opendcc
+8e5941be34aa5edfd873b9edd838b1a65e929efe
++ git log -1 --format=%B 'integration/opendcc-phase0^2'
+Squashed 'third_party/opendcc/' content from commit ce03ebc
+
+git-subtree-dir: third_party/opendcc
+git-subtree-split: ce03ebc77daa8d5ae17d8cdd6cdf217e776d5ce9
+
++ git show --no-patch '--format=%H %T %s' ce03ebc
+ce03ebc77daa8d5ae17d8cdd6cdf217e776d5ce9 8e5941be34aa5edfd873b9edd838b1a65e929efe Support installing pyopenvdb from OpenVDB

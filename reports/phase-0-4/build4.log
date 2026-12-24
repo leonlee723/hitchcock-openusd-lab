@@ -1,0 +1,17 @@
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/build
+Change Dir: '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/build'
+
+Run Build Command(s): /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/bin/ninja -v -j 2
+[1/2] /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 -DEIGEN_MPL2_ONLY -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/src/igl/include -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/include -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/include/eigen3 -O2 -fno-strict-aliasing -DNDEBUG -std=c++17 -MD -MT CMakeFiles/geometry.dir/geometry.cpp.o -MF CMakeFiles/geometry.dir/geometry.cpp.o.d -o CMakeFiles/geometry.dir/geometry.cpp.o -c /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute04/geometry.cpp
+[2/2] : && /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 -O2 -fno-strict-aliasing -DNDEBUG  CMakeFiles/geometry.dir/geometry.cpp.o -o geometry  -Wl,-rpath,/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib:  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libosdCPU.so && :
+
+-- Install configuration: "Release"
+-- Up-to-date: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/install/bin/host-query
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/install/bin/geometry
+-- Set non-toolchain portion of runtime path of "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/install/bin/geometry" to ""
+TopologyCache edges=4 reverse lookup=0 cache hit
+MeshBvh 100 hit/miss pairs, hit (0.25, 0, 1.1920929e-7) normal (0, -0, 1) elapsed_us 85.155
+quad 9/4 corner -0.75 -0.375 cube 26/24 smooth_z -0.555556 crease_z -1
+boundary=4/0 planar normals +Z; rejected=4 ABI=1 first_us=18793.2 next100_us=1.1618e+06 maxrss_KiB=4480

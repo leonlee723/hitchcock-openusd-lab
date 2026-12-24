@@ -9,3 +9,13 @@
 ```
 
 去掉 --check 可在确认源哈希后刷新两份生成物。原项目的生成器和权威清单均不改写。
+
+## OpenUSD 专项 0.4 的实测证据
+
+用迁移矩阵第一列的 ID 查询[逐项证据](COMPUTE_EVIDENCE.json)的 `evidence`，再按 `decision` 查[来源选择与验收条件](COMPUTE_DECISIONS.md)。ID、接口、用途、输入输出、依赖和历史验证仍取自原登记表。组件探针与历史接口等价性分开记录。原项目没有可确认的 HEAD，复查时先运行上面的 catalog，再执行以下只读检查。
+
+```bash
+.lab/p1/envs/core/bin/python -B experiments/compute04/audit.py --check
+```
+
+[验收记录](../../reports/PHASE_0_4_REPORT.md)列出实测范围和失败。所有建议都不改变 Agent 权限。

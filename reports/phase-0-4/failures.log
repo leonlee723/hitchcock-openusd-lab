@@ -1,0 +1,75 @@
+=== read ===
+    print(json.dumps(history(sys.argv[1], int(sys.argv[2]))[0]))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute04/usd.py", line 52, in history
+    check(mesh.ComputeExtent(Usd.TimeCode.Default()) == extent and weight.Get() == .25, "metadata")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pxr.Tf.ErrorException: 
+	Error in 'namespace)::_ComputeExtent' at line 166 in file /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usd/usdGeom/wrapPointBased.cpp : 'Improper value for 'points''
+=== candidate ===
+Call Stack (most recent call first):
+  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/lib/python3.12/site-packages/cmake/data/share/cmake-3.31/Modules/FindPackageHandleStandardArgs.cmake:603 (_FPHSA_FAILURE_MESSAGE)
+  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/lib/python3.12/site-packages/cmake/data/share/cmake-3.31/Modules/FindX11.cmake:676 (find_package_handle_standard_args)
+  source/MaterialXRenderGlsl/CMakeLists.txt:12 (find_package)
+
+
+-- Configuring incomplete, errors occurred!
+=== candidate2 ===
+        .def(self |= self)
+             ~~~~ ^  ~~~~
+3 warnings generated.
+[2661/4590] Building CXX object pxr/base/gf/CMakeFiles/_gf.dir/wrapLineSeg.cpp.o
+[2662/4590] Building CXX object pxr/base/tf/CMakeFiles/_tf.dir/wrapTestTfPython.cpp.o
+[2663/4590] Building CXX object pxr/base/gf/CMakeFiles/_gf.dir/wrapFrustum.cpp.o
+[2664/4590] Building CXX object pxr/base/gf/CMakeFiles/_gf.dir/wrapMath.cpp.o
+=== discovery ===
+##################################################################
+pid 2362710 sdk /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk api (0, 26, 11)
+format None
+Sdr None
+
+	Error in 'pxrInternal_v0_26_11__pxrReserved__::SdfLayer::_OpenLayerAndUnlockRegistry' at line 3565 in file /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usd/sdf/layer.cpp : 'Cannot determine file format for @/hom
+	Error in 'pxrInternal_v0_26_11__pxrReserved__::UsdStage::Open' at line 1287 in file /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usd/usd/stage.cpp : 'Failed to open layer @/home/lile-3080/Project/Hitchcock/hitch
+=== pilot1 ===
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute04/usd.py", line 70, in <module>
+    verify(Path(sys.argv[2]))
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute04/pilot.py", line 111, in verify
+    check(UsdGeom.PointBased.ComputeExtent(p)==ext and
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute04/usd.py", line 21, in check
+    raise ValueError(why)
+ValueError: extent
+=== viewport1 ===
+Traceback (most recent call last):
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute04/gui/dcc_user_setup.py", line 21, in invoke
+    fn()
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute04/gui/dcc_user_setup.py", line 98, in command
+    assert binding.ComputeBoundMaterial()[0]==mat
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+=== index ===
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/p1/python/cpython-3.12.12-linux-x86_64-gnu/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/lile-3080/Project/Hitchcock/hitchcock-blender-lab/docs/sdk/OPENUSD_GAP_ANALYSIS.md'
+=== tests04 ===
+E         - BAD_PROJECT
+E         + BAD_PATH
+
+tests/test_compute04.py:60: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_compute04.py::test_foreign_build_refused - AssertionError: ...
+1 failed, 2 passed in 5.27s
+=== maps ===
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute04/native.py", line 80, in audit
+    mapped = {k:inspect(p,k.split("-")[0]) for k,p in modes.items()}
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute04/native.py", line 35, in inspect
+    assert p.is_relative_to(sdk),p
+           ^^^^^^^^^^^^^^^^^^^^^
+AssertionError: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/host/lib/libusd_ipc_serialization.so
+CMake Error at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/lib/python3.12/site-packages/cmake/data/share/cmake-3.31/Modules/FindPackageHandleStandardArgs.cmake:233 (message):
+  Could NOT find X11 (missing: Xt)
+E       AssertionError: assert 'BAD_PATH' == 'BAD_PROJECT'

@@ -1,0 +1,148 @@
+{
+  "input": {
+    "project": "job.snZrT0B7",
+    "revision": 1,
+    "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+    "root": "rev-b1405ccbb97e483db0606b973f67bbf5.usda",
+    "closure": {
+      "base.usda": "b154a3e0f94dabc56ea9bdf716fc99e1849066f15ec912d1ab69cd5d5b8fddcb",
+      "rev-b1405ccbb97e483db0606b973f67bbf5.usda": "ce60e9a6122c4de5c51a1931bf9a5f43c25321425c846b1f853ea45bea98d89a"
+    },
+    "prim": "/World/Props/Tile",
+    "vertices": 4,
+    "counts": [
+      4
+    ],
+    "indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "normals_authored": false,
+    "weight": 0.25,
+    "interpolation": "constant",
+    "extent": [
+      [
+        -1.0,
+        -0.5,
+        0.0
+      ],
+      [
+        1.0,
+        0.5,
+        0.0
+      ]
+    ],
+    "scheme": "none",
+    "transform": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "units": "m",
+    "up": "Y"
+  },
+  "project_hashes": {
+    "base.usda": "b154a3e0f94dabc56ea9bdf716fc99e1849066f15ec912d1ab69cd5d5b8fddcb",
+    "work-7ea4afd09cae49fbb666cb5947ccd90f.usda": "e32cb727c2cb8d78358da7fc48ec03863d9c5c2e01668eea0c5b6a319d5f81f2",
+    "work-aba3422b877d4895bb1ed9559ba8baf5.usda": "ba1eaae89b7297bd260a682faef79e5faa0607d713f644eaa004be83b8f20d49",
+    "rev-b1405ccbb97e483db0606b973f67bbf5.usda": "ce60e9a6122c4de5c51a1931bf9a5f43c25321425c846b1f853ea45bea98d89a",
+    "view-113df8cc46fd46cc87e6c91541d2dc2c.usda": "4f2bb772154ea9e6afb0c3405f239ef4db2a2719d9d4af52384f6ebb77e4767b",
+    "current.json": "f1d7c0e3c8efd762711859b94222c8409703fe4694d27ac68605aa12a7422790",
+    "view-e5a7332d34654484b0ffa9ad5c45e641.usda": "e0af03e495c4b15b00dc9a87812ff5d7f50d1d4c7f5e895aa215bb44104aa36c",
+    "rev-6fadcba2c99f42afb2a2051b06f8eb33.usda": "a298a16806a66ee8698370fb6062a28505e2031540f3a081c5d9d250f7b62f4e"
+  },
+  "task": "job.snZrT0B7",
+  "compute_id": "5683162a0ee30af68cf04ddac18205eacdb0aac1edb029589bdb7bd2677af9e8",
+  "components": {
+    "geometry": "e844f6ed0bc2a3a308bcc064308d76864f50b11232ff38b65e28eb9f2c52d95b",
+    "libosdCPU": "79e42a120155c9dcb3fcedf3791e022ee565f93ced56e007c4161d3e98dd131c",
+    "source": "f9bca2852e9d765d868ac2f3518a07edc6e3252082b52e5bf103e731607d6f58",
+    "compile": "df5dbb1936e8c38a033fbd5c780a7cbee71b53876c6028020d08772196d3d0b1"
+  },
+  "algorithm": "OpenSubdiv 3.6.1 Catmark + libigl 2.5.0 per_face_normals",
+  "parameters": {
+    "level": 6,
+    "boundary": "EDGE_ONLY",
+    "split": "012,023",
+    "seed": null
+  },
+  "format": "UsdGeomMesh USDC, world space, linear quads, uniform normals, vertex st",
+  "process_wall_s": 0.17242911000357708,
+  "peak_child_kib": 159340,
+  "pid": 2392000,
+  "artifacts": [
+    {
+      "task_id": "job.snZrT0B7",
+      "artifact_id": "baked.usdc",
+      "path": "baked.usdc",
+      "media_type": "application/octet-stream",
+      "size": 163167,
+      "sha256": "8c2bdbabc986da0a140bc6c3b01ac400b7fb430dad84a8d6bc70399209a8751d"
+    },
+    {
+      "task_id": "job.snZrT0B7",
+      "artifact_id": "control.usda",
+      "path": "control.usda",
+      "media_type": "model/vnd.usda",
+      "size": 1829,
+      "sha256": "45117eccff09774a58e1d5bf68c71c500ea561a13903feb81a8469be54fd9935"
+    },
+    {
+      "task_id": "job.snZrT0B7",
+      "artifact_id": "mesh.txt",
+      "path": "mesh.txt",
+      "media_type": "text/plain",
+      "size": 264036,
+      "sha256": "5feb0f702e3501d22c9622dce370546dd861e3f2a93a9248c3ffb4bbe53c2deb"
+    }
+  ],
+  "published": false,
+  "verification": {
+    "pid": 2392307,
+    "points": 4225,
+    "faces": 4096,
+    "corner": [
+      -0.416748046875,
+      -0.3333740234375,
+      0.0
+    ],
+    "corner_error": 0.0,
+    "area": 1.3556911945343022,
+    "extent": [
+      [
+        -0.666748046875,
+        -0.4583740234375,
+        0.0
+      ],
+      [
+        1.166748046875,
+        0.4583740234375,
+        0.0
+      ]
+    ],
+    "status": "PASS"
+  }
+}

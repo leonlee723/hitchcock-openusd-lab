@@ -1,0 +1,69 @@
+{
+  "build_id": "research-v26.11.1-ea7dd9cb753878bc",
+  "configuration": {
+    "platform": "linux-x86_64-jammy",
+    "url": "https://github.com/PixarAnimationStudios/OpenUSD",
+    "tag": "v26.11.1",
+    "commit": "96c1989167d2aaab5bd34627f32a321a6b79866b",
+    "archive_sha256": "6fce26e0d4a985d5e58847fc7fbeb65be89535a5ab97288f2dec5e4850cfcfa6",
+    "source_lock": "environments/sources.sha256",
+    "patches": {
+      "scripts/unified/clang14.cmake": "316b7ba5717f50d396f03fd37951b9de17c38006aacfe2134dca034348c0cbfe",
+      "scripts/unified/sdf-identity.cmake": "0dc243afe8f3d9201cc4f41c62d8c33a9c093f1d32b8a53111aff1eaea04381c"
+    },
+    "api": [
+      0,
+      26,
+      11
+    ],
+    "prefix": ".lab/compute04/feature/sdk",
+    "compiler": "clang-14.0.0",
+    "cxx_standard": 17,
+    "stdlib": "libstdc++ CXX11 ABI=1",
+    "type": "Release",
+    "flags": "-O2 -fno-strict-aliasing -DNDEBUG",
+    "cmake": "3.31.10",
+    "ninja": "1.13.2.git.kitware.jobserver-pipe-1",
+    "python": "3.12.16",
+    "soabi": "cpython-312-x86_64-linux-gnu",
+    "python_path": "lib/python3.12/site-packages",
+    "binding": "pxr internal Boost.Python",
+    "tbb": "2021.12.0",
+    "opensubdiv": "3.6.1",
+    "delegate": "HdStormRendererPlugin",
+    "on": [
+      "BUILD_IMAGING",
+      "BUILD_USD_IMAGING",
+      "BUILD_USD_TOOLS",
+      "BUILD_USD_VALIDATION",
+      "ENABLE_PYTHON_SUPPORT",
+      "ENABLE_GL_SUPPORT",
+      "ENABLE_MATERIALX_SUPPORT"
+    ],
+    "off": [
+      "BUILD_TESTS",
+      "BUILD_USDVIEW",
+      "BUILD_EXEC",
+      "BUILD_EXAMPLES",
+      "BUILD_TUTORIALS",
+      "BUILD_MONOLITHIC",
+      "BUILD_OPENIMAGEIO_PLUGIN",
+      "BUILD_OPENCOLORIO_PLUGIN"
+    ],
+    "interpreter": ".lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12",
+    "materialx": "1.39.5",
+    "dependencies": "a40214846bb357d7f600240cc49bb647fd6de372dddd5848e0535e1b8cade324",
+    "recipe": "b8a6ab97521db21c049ce22292ae82b7e723725e928af47b7f0cf73e01fcd65d"
+  },
+  "files": 3324,
+  "inventory": "be33fab5a0f9de521bf576fabb1d722a4f51abb5546c39f027a823a73cce49ca",
+  "evidence": {
+    "usd/identity.cpp": "fb974b5076ef1e7501c95e11b49a6236ab84cd1fe7e2712b8c2a4e7657f2b1dd",
+    "usd/sceneIndexPluginRegistry.cpp": "87d3a6e25a044384eb58eb6a7d5454571f13b94854bbc6e66fafe894fce0809a",
+    "usd/compile_commands.json": "39ad4416f9943d83c3836f89a1461ee2135cf0f5c839f8ca48f60d2b84061fa0",
+    "usd/CMakeCache.txt": "e8fec36da414227aea083166afc38a0c1dbec977c6c9dd0672f967d88bc867d5",
+    "mx/CMakeCache.txt": "5ff8ae01ea69e115ef76081ca3b389a267acb190bf8ac1653f9cba7406286c2d",
+    "mx/compile_commands.json": "b8aaff0dff4c9b92a3047071fa2b850989d4a691d9f171edbcebe540541f318a",
+    "deps": "ca884e994ddfe24e3c841be525591a2f7e4d51e82481f50dd3bab3b6c65ff54d"
+  }
+}

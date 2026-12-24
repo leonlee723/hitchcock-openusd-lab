@@ -1,0 +1,27 @@
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+pid 2470884 sdk /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/feature/sdk api (0, 26, 11)
+Sdr ND_standard_surface_surfaceshader ND_standard_surface_surfaceshader (context: 'surface', version: '<invalid version>', function: 'standard_surface'); definition URI: '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/feature/sdk/libraries/bxdf/standard_surface.mtlx'; implementation URI: '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/feature/sdk/libraries/bxdf/standard_surface.mtlx'
+Sdr ND_noise3d_float ND_noise3d_float (context: 'pattern', version: '<invalid version>', function: 'noise3d'); definition URI: '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/feature/sdk/libraries/stdlib/stdlib_defs.mtlx'; implementation URI: '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/feature/sdk/libraries/stdlib/stdlib_defs.mtlx'
+Sdr ND_mix_color3 ND_mix_color3 (context: 'pattern', version: '<invalid version>', function: 'mix'); definition URI: '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/feature/sdk/libraries/stdlib/stdlib_defs.mtlx'; implementation URI: '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/feature/sdk/libraries/stdlib/stdlib_defs.mtlx'
+GL NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2 4.6.0 NVIDIA 580.196.07
+imported [('/MaterialX', ''), ('/MaterialX/Materials', ''), ('/MaterialX/Materials/Cloth', 'Material'), ('/MaterialX/Materials/Cloth/Surface', 'Shader'), ('/MaterialX/Materials/Cloth/NodeGraphs', 'NodeGraph'), ('/MaterialX/Materials/Cloth/NodeGraphs/Grain', 'Shader'), ('/MaterialX/Materials/Cloth/NodeGraphs/Tint', 'Shader'), ('/MaterialX/Shaders', ''), ('/MaterialX/Shaders/Surface', 'Shader'), ('/MaterialX/NodeGraphs', 'NodeGraph'), ('/MaterialX/NodeGraphs/Grain', 'Shader'), ('/MaterialX/NodeGraphs/Tint', 'Shader')]
+binding /World/Looks/Surface shader ND_standard_surface_surfaceshader
+mtlx graph /World/Looks/Surface/NodeGraphs/Grain /World/Looks/Surface/NodeGraphs/Tint (0.95, 0.025, 0.01)
+renderer HdStormRendererPlugin
+red 840 480 [183.54, 78.77, 75.41] distinct 180
+primary stddev 18.791222929112347
+imported [('/MaterialX', ''), ('/MaterialX/Materials', ''), ('/MaterialX/Materials/Cloth', 'Material'), ('/MaterialX/Materials/Cloth/Surface', 'Shader'), ('/MaterialX/Materials/Cloth/NodeGraphs', 'NodeGraph'), ('/MaterialX/Materials/Cloth/NodeGraphs/Grain', 'Shader'), ('/MaterialX/Materials/Cloth/NodeGraphs/Tint', 'Shader'), ('/MaterialX/Shaders', ''), ('/MaterialX/Shaders/Surface', 'Shader'), ('/MaterialX/NodeGraphs', 'NodeGraph'), ('/MaterialX/NodeGraphs/Grain', 'Shader'), ('/MaterialX/NodeGraphs/Tint', 'Shader')]
+binding /World/Looks/Surface shader ND_standard_surface_surfaceshader
+mtlx graph /World/Looks/Surface/NodeGraphs/Grain /World/Looks/Surface/NodeGraphs/Tint (0.01, 0.06, 0.95)
+renderer HdStormRendererPlugin
+blue 840 480 [75.41, 85.99, 183.54] distinct 176
+primary stddev 18.791222929112347
+imported [('/MaterialX', ''), ('/MaterialX/Materials', ''), ('/MaterialX/Materials/Cloth', 'Material'), ('/MaterialX/Materials/Cloth/Surface', 'Shader'), ('/MaterialX/Materials/Cloth/NodeGraphs', 'NodeGraph'), ('/MaterialX/Materials/Cloth/NodeGraphs/Grain', 'Shader'), ('/MaterialX/Materials/Cloth/NodeGraphs/Tint', 'Shader'), ('/MaterialX/Shaders', ''), ('/MaterialX/Shaders/Surface', 'Shader'), ('/MaterialX/NodeGraphs', 'NodeGraph'), ('/MaterialX/NodeGraphs/Grain', 'Shader'), ('/MaterialX/NodeGraphs/Tint', 'Shader')]
+binding /World/Looks/Surface shader ND_standard_surface_surfaceshader
+mtlx graph /World/Looks/Surface/NodeGraphs/Grain /World/Looks/Surface/NodeGraphs/Tint (0.95, 0.025, 0.01)
+renderer HdStormRendererPlugin
+flat 840 480 [191.46, 78.77, 75.08] distinct 12
+primary stddev 0.6095880848048908
+amplitude control mean absolute difference 15.669230769230769

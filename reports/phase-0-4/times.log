@@ -1,0 +1,42 @@
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/timing.LZzHwSCE
+geometry
+quad 9/4 corner -0.75 -0.375 cube 26/24 smooth_z -0.555556 crease_z -1
+boundary=4/0 planar normals +Z; rejected=4 ABI=1 first_us=13096.3 next100_us=992958 maxrss_KiB=4608
+   2420809:	  total startup time in dynamic loader: 533550 cycles
+   2420809:	           time needed to load objects: 203892 cycles (38.2%)
+wall_s=1.01 peak_KiB=4608
+quad 9/4 corner -0.75 -0.375 cube 26/24 smooth_z -0.555556 crease_z -1
+boundary=4/0 planar normals +Z; rejected=4 ABI=1 first_us=7264.59 next100_us=680778 maxrss_KiB=4608
+   2425101:	  total startup time in dynamic loader: 542162 cycles
+   2425101:	           time needed to load objects: 195400 cycles (36.0%)
+wall_s=0.69 peak_KiB=4608
+quad 9/4 corner -0.75 -0.375 cube 26/24 smooth_z -0.555556 crease_z -1
+boundary=4/0 planar normals +Z; rejected=4 ABI=1 first_us=6770.82 next100_us=840858 maxrss_KiB=4608
+   2429388:	  total startup time in dynamic loader: 571819 cycles
+   2429388:	           time needed to load objects: 158477 cycles (27.7%)
+wall_s=0.85 peak_KiB=4608
+host-query
+TopologyCache edges=4 reverse lookup=0 cache hit
+MeshBvh 100 hit/miss pairs, hit (0.25, 0, 1.1920929e-7) normal (0, -0, 1) elapsed_us 80.418
+   2433691:	  total startup time in dynamic loader: 61633533 cycles
+   2433691:	           time needed to load objects: 7532928 cycles (12.2%)
+wall_s=0.42 peak_KiB=130176
+TopologyCache edges=4 reverse lookup=0 cache hit
+MeshBvh 100 hit/miss pairs, hit (0.25, 0, 1.1920929e-7) normal (0, -0, 1) elapsed_us 78.77
+   2433721:	  total startup time in dynamic loader: 58063009 cycles
+   2433721:	           time needed to load objects: 7440495 cycles (12.8%)
+wall_s=0.39 peak_KiB=130008
+TopologyCache edges=4 reverse lookup=0 cache hit
+MeshBvh 100 hit/miss pairs, hit (0.25, 0, 1.1920929e-7) normal (0, -0, 1) elapsed_us 220.113
+   2433735:	  total startup time in dynamic loader: 58007484 cycles
+   2433735:	           time needed to load objects: 7937969 cycles (13.6%)
+wall_s=0.41 peak_KiB=129920
+1.39.5 56 library files 807 definitions
+red valid [('Grain', 'ND_noise3d_float'), ('Tint', 'ND_mix_color3'), ('Surface', 'ND_standard_surface_surfaceshader'), ('Cloth', 'ND_surfacematerial')]
+broken False Invalid port connection: <input name="base_color" type="color3" nodename="Missing">
+blue valid [('Grain', 'ND_noise3d_float'), ('Tint', 'ND_mix_color3'), ('Surface', 'ND_standard_surface_surfaceshader'), ('Cloth', 'ND_surfacematerial')]
+broken False Invalid port connection: <input name="base_color" type="color3" nodename="Missing">
+flat valid [('Grain', 'ND_noise3d_float'), ('Tint', 'ND_mix_color3'), ('Surface', 'ND_standard_surface_surfaceshader'), ('Cloth', 'ND_surfacematerial')]
+broken False Invalid port connection: <input name="base_color" type="color3" nodename="Missing">
+elapsed_s 0.15974600100162206 maxrss_kib 33088
+wall_s=0.31 peak_KiB=33088

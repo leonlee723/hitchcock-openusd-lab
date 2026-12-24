@@ -1,0 +1,180 @@
+Viewport /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/job.snZrT0B7/view.SCzksZfU
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+[16:11:16.502] [warning][opendcc.app.settings]: Failed to open application settings file. The settings file will be recreated. (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/app/core/settings.cpp:107)
+Hitchcock Qt compiled=6.8.3 loaded=6.8.3
+[16:11:19.682] [info][opendcc.base.packaging]: Fetching packages from the following directories: ["/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/job.snZrT0B7/view.SCzksZfU/app/packages/*/package.toml", ] (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/filesystem_package_provider.cpp:48)
+[16:11:19.694] [info][opendcc.base.packaging]: Loading package 'opendcc.usd_editor.layer_cmds' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[16:11:19.694] [info][opendcc.base.packaging]: Loading library '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/job.snZrT0B7/view.SCzksZfU/app/packages/opendcc.usd_editor.layer_cmds/lib/libopendcc.usd_editor.layer_cmds.so'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:533)
+[16:11:19.712] [info][opendcc.base.packaging]: Loading package 'opendcc.ui.code_editor' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[16:11:19.713] [info][opendcc.base.packaging]: Loading package 'opendcc.usd_editor.usd_layer_text' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[16:11:19.713] [info][opendcc.base.packaging]: Importing module 'opendcc.usd_editor.usd_layer_text'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:394)
+[16:11:20.839] [info][opendcc.base.packaging]: Loading package 'opendcc.usd_editor.usd_layers' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[16:11:20.839] [info][opendcc.base.packaging]: Loading library '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/job.snZrT0B7/view.SCzksZfU/app/packages/opendcc.usd_editor.usd_layers/lib/libopendcc.usd_editor.usd_layers.so'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:533)
+[16:11:20.855] [info][opendcc.base.packaging]: Importing module 'opendcc.usd_editor.usd_layers'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:394)
+[16:11:20.894] [info][opendcc.base.packaging]: Loading package 'opendcc.usd_editor.usd_details_view' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[16:11:20.894] [info][opendcc.base.packaging]: Importing module 'opendcc.usd_editor.usd_details_view'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:394)
+[16:11:20.967] [info][opendcc.base.packaging]: Loading package 'opendcc.ui.scene_outliner' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[16:11:20.967] [info][opendcc.base.packaging]: Loading library '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/job.snZrT0B7/view.SCzksZfU/app/packages/opendcc.ui.scene_outliner/lib/libopendcc.ui.scene_outliner.so'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:533)
+[16:11:20.974] [info][opendcc.base.packaging]: Loading package 'opendcc.usd_editor.common_cmds' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[16:11:20.974] [info][opendcc.base.packaging]: Loading library '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/job.snZrT0B7/view.SCzksZfU/app/packages/opendcc.usd_editor.common_cmds/lib/libopendcc.usd_editor.common_cmds.so'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:533)
+[16:11:20.997] [info][opendcc.base.packaging]: Loading package 'opendcc.usd_editor.usd_outliner' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[16:11:20.998] [info][opendcc.base.packaging]: Loading library '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/job.snZrT0B7/view.SCzksZfU/app/packages/opendcc.usd_editor.usd_outliner/lib/libopendcc.usd_editor.usd_outliner.so'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:533)
+[16:11:21.013] [info][opendcc.base.packaging]: Importing module 'opendcc.usd_editor.usd_outliner'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:394)
+[16:11:21.056] [info][opendcc.base.packaging]: Loading package 'opendcc.usd_editor.scene_indices' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[16:11:21.056] [info][opendcc.base.packaging]: Loading library '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/job.snZrT0B7/view.SCzksZfU/app/lib/libopendcc.usd_editor.scene_indices.so'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:533)
+[16:11:21.060] [info][opendcc.base.packaging]: Loading package 'opendcc.usd_editor.expression_variables_toolbar' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[16:11:21.061] [info][opendcc.base.packaging]: Importing module 'opendcc.usd_editor.expression_variables_toolbar'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:394)
+[16:11:21.066] [info][opendcc.base.packaging]: Loading package 'opendcc.ui.script_editor' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[16:11:21.066] [info][opendcc.base.packaging]: Importing module 'opendcc.ui.script_editor'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:394)
+[16:11:21.100] [info][opendcc.base.packaging]: Loading package 'opendcc.usd_editor.common_tools' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[16:11:21.100] [info][opendcc.base.packaging]: Loading library '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/job.snZrT0B7/view.SCzksZfU/app/packages/opendcc.usd_editor.common_tools/lib/libopendcc.usd_editor.common_tools.so'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:533)
+qt.multimedia.ffmpeg: Using Qt multimedia with FFmpeg version 7.1 LGPL version 2.1 or later
+PulseAudioService: pa_context_connect() failed
+[16:11:45.255] [info][opendcc.app]: Executing: "opendcc.cmds.create_mesh('Grid','plane',depth=1.0,width=2.0,v_segments=2,change_selection=False,u_segments=3,parent=Sdf.Path('/World'))" Result: Sdf.Path('/World/Grid') (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/app/core/undo/stack.cpp:41)
+[16:11:45.258] [info][opendcc.app]: Executing: "opendcc.cmds.assign_material(prims=[Usd.Prim(</World/Grid>)],material=Sdf.Path('/World/Test'))"  (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/app/core/undo/stack.cpp:41)
+[16:11:45.261] [info][opendcc.app]: Undo: "opendcc.cmds.assign_material(prims=[Usd.Prim(</World/Grid>)],material=Sdf.Path('/World/Test'))" (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/app/core/undo/stack.cpp:128)
+[16:11:45.262] [info][opendcc.app]: Redo: "opendcc.cmds.assign_material(prims=[Usd.Prim(</World/Grid>)],material=Sdf.Path('/World/Test'))" (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/app/core/undo/stack.cpp:144)
+{
+  "pid": 2393211,
+  "control.usda": {
+    "blue_samples": 17577,
+    "points": 4,
+    "width": 960,
+    "height": 540
+  },
+  "baked.usdc": {
+    "blue_samples": 11916,
+    "points": 4225,
+    "width": 960,
+    "height": 540
+  },
+  "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+  "identity": {
+    "tbb": "2021.12.0",
+    "interface": 12120,
+    "executable": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/job.snZrT0B7/view.SCzksZfU/app/bin/dcc_base.bin",
+    "build_id": "usd-v26.11.1-ec284aa60e6c60ce",
+    "python": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/job.snZrT0B7/view.SCzksZfU/app/bin/dcc_base.bin",
+    "python_version": "3.12.16 (main, Dec 11 2026, 14:14:00) [Clang 23.1.3 ]",
+    "soabi": "cpython-312-x86_64-linux-gnu",
+    "version": [
+      0,
+      26,
+      11
+    ],
+    "paths": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/python3.12/site-packages/pxr",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/python3.12/site-packages/pxr/Usd/__init__.py",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/python3.12/site-packages/pxr/Usd/_usd.so"
+    ],
+    "plugins": {
+      "ar": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_ar.so",
+      "sdf": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_sdf.so",
+      "usd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usd.so",
+      "usdGeom": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdGeom.so",
+      "hdStorm": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/plugin/usd/hdStorm.so"
+    },
+    "maps": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/lib/libopendcc_core.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/lib/libusd_ipc_serialization.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/lib/libusd_live_share.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/plugin/usd/libusd_fallback_proxy.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/plugin/usd/libusd_fallback_proxy_utils.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libOpenImageIO.so.2.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libOpenImageIO_Util.so.2.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Core.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6DBus.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-crypto.so.3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-ssl.so.3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-va-drm.so.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-va-x11.so.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-va.so.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Gui.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Help.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Multimedia.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6MultimediaWidgets.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Network.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6OpenGL.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6OpenGLWidgets.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6PrintSupport.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Qml.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6QmlMeta.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6QmlModels.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6QmlWorkerScript.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Quick.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Sql.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Svg.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6SvgWidgets.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Test.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6UiTools.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Widgets.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6XcbQpa.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Xml.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libembree3.so.3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libpython3.12.so.1.0",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/packages/PySide6/libpyside6.abi3.so.6.8",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/packages/shiboken6/Shiboken.abi3.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/packages/shiboken6/libshiboken6.abi3.so.6.8",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/plugins/qt/platforms/libqxcb.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libosdCPU.so.3.6.1",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libosdGPU.so.3.6.1",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libtbb.so.12",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_ar.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_arch.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_boost.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_cameraUtil.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_garch.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_geomUtil.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_gf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_glf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hd.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdGp.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdSt.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdar.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdsi.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdx.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hgi.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hgiGL.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hgiInterop.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hio.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_js.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_kind.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_pcp.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_pegtl.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_plug.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_pxOsd.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_python.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_sdf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_sdr.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_tf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_trace.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_ts.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usd.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdGeom.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdHydra.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdImaging.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdImagingGL.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdLux.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdRender.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdShade.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdSkel.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdUI.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdUtils.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdVol.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_vt.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_work.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/plugin/usd/hdStorm.so",
+      "/usr/lib/x86_64-linux-gnu/libGLX_nvidia.so.580.196.07",
+      "/usr/lib/x86_64-linux-gnu/libnvidia-glcore.so.580.196.07"
+    ]
+  },
+  "commands": {
+    "points": 12,
+    "quads": 6,
+    "binding": "/World/Test",
+    "undo_redo": true
+  }
+}

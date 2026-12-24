@@ -1,0 +1,3 @@
+97 capabilities 61 gaps
+Counter({('implemented', 'portable'): 39, ('implemented', 'blender'): 28, ('research', None): 12, ('case', 'blender-recipe'): 9, ('gap', None): 7, ('case', 'recipe'): 2})
+Counter({('portable reuse',): 39, ('defer',): 26, ('USD adapter',): 21, ('OpenDCC reuse candidate',): 6, ('independent compute',): 5})

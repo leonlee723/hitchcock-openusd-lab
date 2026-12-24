@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.13, pytest-9.2.0, pluggy-1.7.0 -- /home/lile-3080/Project/Hitchcock/hitchcock-blender-lab/.venv/bin/python
+rootdir: /home/lile-3080/Project/Hitchcock/hitchcock-blender-lab
+configfile: pyproject.toml
+collecting ... collected 9 items
+
+tests/test_sdk.py::test_sections PASSED                                  [ 11%]
+tests/test_sdk.py::test_properties[0.01] PASSED                          [ 22%]
+tests/test_sdk.py::test_properties[0.05] PASSED                          [ 33%]
+tests/test_sdk.py::test_properties[0.1] PASSED                           [ 44%]
+tests/test_sdk.py::test_properties[0.2] PASSED                           [ 55%]
+tests/test_sdk.py::test_seam PASSED                                      [ 66%]
+tests/test_sdk.py::test_fields PASSED                                    [ 77%]
+tests/test_sdk.py::test_material PASSED                                  [ 88%]
+tests/test_sdk.py::test_compare PASSED                                   [100%]
+
+============================== 9 passed in 0.59s ===============================

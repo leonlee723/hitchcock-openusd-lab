@@ -1,0 +1,67 @@
+hashes 0 sha256sum -c reports/phase-0-3/source.sha256 reports/phase-0-3/packages.sha256 reports/phase-0-3/hashes
+verify 0 .venv/bin/python scripts/opendcc/verify-native.py
+identity 0 bash scripts/unified/worker.sh probe
+old 0 stage/hitchcock dcc author.history R2
+regression 0 bash environments/core.sh python -B -m pytest -q -p no:cacheprovider tests/test_authoring.py tests/test_unified_sdk.py
+basegui 0 bash scripts/unified/authoring-slice.sh gui
+base 0 bash scripts/unified/authoring-slice.sh headless
+catalog 0 .lab/p1/envs/core/bin/python -B scripts/opendcc/catalog.py ../hitchcock-blender-lab --check
+build1 0 bash experiments/compute04/build.sh
+read 1 bash experiments/compute04/python.sh author.2okgbZBY 2
+read2 0 bash experiments/compute04/python.sh author.2okgbZBY 2
+build2 0 bash experiments/compute04/build.sh
+prepare 0 bash experiments/compute04/prepare.sh
+mx1 0 bash experiments/compute04/material.sh .lab/compute04/mat.SVtJMCxF
+candidate 1 bash experiments/compute04/candidate.sh
+preview 0 bash experiments/compute04/shade.sh preview .lab/compute04/mat.SVtJMCxF
+discovery 2 bash experiments/compute04/shade.sh discovery .lab/compute04/mat.SVtJMCxF
+candidate2 143 bash experiments/compute04/candidate.sh (interrupted)
+pilot1 1 bash experiments/compute04/run.sh
+pilot2 0 bash experiments/compute04/run.sh
+viewport1 2 bash experiments/compute04/viewport.sh job.LxxOjJxQ
+blender 0 env -i PATH=/usr/bin:/bin HOME=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/c40.oiBmiFLD/home PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 bash -c cd ../hitchcock-blender-lab && .venv/bin/python -B -m pytest -vv -p no:cacheprovider tests/test_sdk.py::test_{sections,properties,seam,fields,material,compare}
+build3 0 bash experiments/compute04/build.sh
+viewport2 0 bash experiments/compute04/viewport.sh job.LxxOjJxQ
+build4 0 bash experiments/compute04/build.sh
+pilot3 0 bash experiments/compute04/run.sh
+negative 0 bash experiments/compute04/python.sh negative /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/job.snZrT0B7
+stress 0 bash scripts/unified/stress.sh 0
+native 0 .venv/bin/python -B scripts/unified/native_audit.py .lab/h/release.T2sEL9k6/stage
+viewport3 0 bash experiments/compute04/viewport.sh job.snZrT0B7
+release 0 .venv/bin/python -B scripts/unified/audit.py .lab/h/release.T2sEL9k6
+replay 0 .venv/bin/python -B scripts/opendcc/replay.py .lab/c40.oiBmiFLD/replay
+index 1 .lab/p1/envs/core/bin/python -B experiments/compute04/audit.py
+index2 0 .lab/p1/envs/core/bin/python -B experiments/compute04/audit.py
+smoke 0 bash scripts/unified/slice.sh headless
+tests04 1 bash environments/core.sh python -B -m pytest -q -p no:cacheprovider tests/test_compute04.py
+tests04b 0 bash environments/core.sh python -B -m pytest -q -p no:cacheprovider tests/test_compute04.py
+smokeGUI 0 bash scripts/unified/slice.sh
+maps 1 .lab/p1/envs/core/bin/python -B experiments/compute04/native.py .lab/compute04/mat.SVtJMCxF
+maps2 0 .lab/p1/envs/core/bin/python -B experiments/compute04/native.py .lab/compute04/mat.SVtJMCxF
+author 0 bash scripts/unified/authoring-slice.sh headless
+full 0 bash environments/core.sh python -B -m pytest -q -p no:cacheprovider
+authorGUI 1 bash scripts/unified/authoring-slice.sh gui
+mx2 0 bash experiments/compute04/material.sh .lab/compute04/mat.oMlzSpO9
+preview2 0 bash experiments/compute04/shade.sh preview .lab/compute04/mat.oMlzSpO9
+times 0 bash experiments/compute04/timing.sh
+repeat 0 .lab/p1/envs/core/bin/python -B experiments/compute04/repeat.py job.snZrT0B7
+freeze 0 .lab/p1/envs/core/bin/python -B .lab/c40.oiBmiFLD/freeze.py
+hashes2 0 sha256sum -c .lab/c40.oiBmiFLD/native.sha256 reports/phase-0-3/source.sha256 reports/phase-0-3/packages.sha256 reports/phase-0-3/hashes
+layers 0 bash -c r=$PWD;cd .lab/dcc/author.2okgbZBY && sha256sum -c "$r/reports/phase-0-3/layers.sha256"
+indexCheck 0 .lab/p1/envs/core/bin/python -B experiments/compute04/audit.py --check
+preNative 0 .lab/p1/envs/core/bin/python -B experiments/compute04/native.py .lab/compute04/mat.oMlzSpO9
+checkAudit 0 .lab/p1/envs/core/bin/python -B experiments/compute04/audit.py --check
+check 0 .lab/p1/envs/core/bin/python -B .lab/c40.oiBmiFLD/check.py
+mx3 0 bash experiments/compute04/material.sh .lab/compute04/mat.uBRnucUM
+preview3 0 bash experiments/compute04/shade.sh preview .lab/compute04/mat.uBRnucUM
+compare0 0 bash -c for f in red.mtlx blue.mtlx flat.mtlx preview-{red,blue}.{png,usda};do cmp "$1/$f" "$2/$f" || exit 1;done _ .lab/compute04/mat.oMlzSpO9 .lab/compute04/mat.uBRnucUM
+resume 0 env -i HOME=/home/lile-3080 PATH=/usr/bin:/bin LANG=C.UTF-8 bash .lab/c40.oiBmiFLD/resume.sh
+featureID 0 .lab/p1/envs/core/bin/python -B experiments/compute04/identity.py
+compat 0 .lab/p1/envs/core/bin/python -B experiments/compute04/compat.py job.snZrT0B7
+render 0 bash experiments/compute04/shade.sh candidate .lab/compute04/mat.uBRnucUM
+featureMaps 0 .lab/p1/envs/core/bin/python -B experiments/compute04/native.py .lab/compute04/mat.uBRnucUM --feature
+compat2 0 .lab/p1/envs/core/bin/python -B experiments/compute04/compat.py job.snZrT0B7
+finalCheck 0 .lab/p1/envs/core/bin/python -B .lab/c40.oiBmiFLD/check.py
+authorGUI2 0 bash scripts/unified/authoring-slice.sh gui
+locked 0 bash -c sha256sum -c .lab/c40.oiBmiFLD/native.sha256 reports/phase-0-3/{source.sha256,packages.sha256,hashes} && .venv/bin/python -B scripts/unified/audit.py .lab/h/release.T2sEL9k6
+endTest 0 bash environments/core.sh python -B -m pytest -q -p no:cacheprovider tests/test_compute04.py

@@ -1,0 +1,8 @@
+1.39.5 56 library files 807 definitions
+red valid [('Grain', 'ND_noise3d_float'), ('Tint', 'ND_mix_color3'), ('Surface', 'ND_standard_surface_surfaceshader'), ('Cloth', 'ND_surfacematerial')]
+broken False Invalid port connection: <input name="base_color" type="color3" nodename="Missing">
+blue valid [('Grain', 'ND_noise3d_float'), ('Tint', 'ND_mix_color3'), ('Surface', 'ND_standard_surface_surfaceshader'), ('Cloth', 'ND_surfacematerial')]
+broken False Invalid port connection: <input name="base_color" type="color3" nodename="Missing">
+flat valid [('Grain', 'ND_noise3d_float'), ('Tint', 'ND_mix_color3'), ('Surface', 'ND_standard_surface_surfaceshader'), ('Cloth', 'ND_surfacematerial')]
+broken False Invalid port connection: <input name="base_color" type="color3" nodename="Missing">
+elapsed_s 0.17424934200244024 maxrss_kib 33092

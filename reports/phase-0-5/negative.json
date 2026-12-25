@@ -1,0 +1,72 @@
+{
+  "failures": {
+    "negative": {
+      "exit": 2,
+      "reason": "input budget or value"
+    },
+    "zero": {
+      "exit": 2,
+      "reason": "input budget or value"
+    },
+    "nan": {
+      "exit": 2,
+      "reason": "input budget or value"
+    },
+    "inf": {
+      "exit": 2,
+      "reason": "input budget or value"
+    },
+    "type": {
+      "exit": 2,
+      "reason": "lab:width"
+    },
+    "missing": {
+      "exit": 2,
+      "reason": "lab:width"
+    },
+    "range": {
+      "exit": 2,
+      "reason": "input budget or value"
+    },
+    "repeat": {
+      "exit": 2,
+      "reason": "input budget or value"
+    },
+    "short": {
+      "exit": 2,
+      "reason": "input budget or value"
+    },
+    "budget": {
+      "exit": 2,
+      "reason": "input budget or value"
+    },
+    "bad-edit": {
+      "exit": 2,
+      "reason": [
+        "callback errors 4 node deltas 1 1 1 1 0 0 0 0 0",
+        "callback failed"
+      ]
+    },
+    "cancel": {
+      "exit": -15,
+      "wall_s": 0.1444349119992694,
+      "progress": {
+        "iterations": 100,
+        "far": 101
+      },
+      "published": false
+    },
+    "timeout": {
+      "exit": -9,
+      "wall_s": 0.19483574699552264,
+      "progress": {
+        "iterations": 100,
+        "far": 101
+      },
+      "published": false
+    }
+  },
+  "restarted": true,
+  "source_unchanged": true,
+  "paths": "absolute/traversal/symlink/hardlink/changed/empty/oversize/schema/digest/size/repeat rejected"
+}

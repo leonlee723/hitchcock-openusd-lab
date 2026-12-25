@@ -1,0 +1,143 @@
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab
+Change Dir: '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab'
+
+Run Build Command(s): /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/bin/ninja -v -j 6
+[1/6] /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 -DPXR_BOOST_PYTHON_NO_PY_SIGNATURES -Dpatch05_EXPORTS -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/include -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/include/python3.12 -O2 -fno-strict-aliasing -DNDEBUG -std=c++17 -fPIC -MD -MT CMakeFiles/patch05.dir/plugin.cpp.o -MF CMakeFiles/patch05.dir/plugin.cpp.o.d -o CMakeFiles/patch05.dir/plugin.cpp.o -c /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute05/plugin.cpp
+[2/6] : && /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 -fPIC -O2 -fno-strict-aliasing -DNDEBUG   -shared -Wl,-soname,libpatch05.so -o libpatch05.so CMakeFiles/patch05.dir/plugin.cpp.o  -Wl,-rpath,/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:  libkernel05.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_execUsd.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libosdCPU.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_esfUsd.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_exec.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_esf.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_ef.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_vdf.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_usd.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_kind.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_pcp.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_sdf.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_ts.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_pegtl.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_ar.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_vt.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_gf.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_plug.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_work.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_trace.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_js.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_tf.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_arch.so  -ldl  -lm  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libtbb.so.12.12  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_python.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_boost.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so && :
+[3/6] /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 -DOPENSUBDIV_HAS_GLSL_COMPUTE -DOPENSUBDIV_HAS_GLSL_TRANSFORM_FEEDBACK -DOPENSUBDIV_HAS_OPENGL -DOPENSUBDIV_HAS_PATCH_SHADER_SOURCE_GLSL -DPXR_BOOST_PYTHON_NO_PY_SIGNATURES -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/include -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/include/python3.12 -O2 -fno-strict-aliasing -DNDEBUG -std=c++17 -MD -MT CMakeFiles/direct.dir/direct.cpp.o -MF CMakeFiles/direct.dir/direct.cpp.o.d -o CMakeFiles/direct.dir/direct.cpp.o -c /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute05/direct.cpp
+[4/6] /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 -DPXR_BOOST_PYTHON_NO_PY_SIGNATURES -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/include -isystem /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/include/python3.12 -O2 -fno-strict-aliasing -DNDEBUG -std=c++17 -MD -MT CMakeFiles/graph.dir/graph.cpp.o -MF CMakeFiles/graph.dir/graph.cpp.o.d -o CMakeFiles/graph.dir/graph.cpp.o -c /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute05/graph.cpp
+[5/6] : && /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 -O2 -fno-strict-aliasing -DNDEBUG  CMakeFiles/direct.dir/direct.cpp.o -o direct  -Wl,-rpath,/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:  libkernel05.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_usdImaging.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libosdCPU.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_hdar.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_hdsi.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_hd.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_geomUtil.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_cameraUtil.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_hio.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_hf.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_pxOsd.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libosdCPU.so.3.6.1  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_usdHydra.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_usdLux.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_usdRender.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_usdShade.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_sdr.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_usdSkel.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_usdVol.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_usdGeom.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_usd.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_kind.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_pcp.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_sdf.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_pegtl.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_ts.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_ar.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_vt.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_gf.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_plug.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_work.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_trace.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_js.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_tf.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_arch.so  -ldl  -lm  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_python.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_boost.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libtbb.so.12.12 && :
+[6/6] : && /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps/root/usr/bin/clang++-14 -O2 -fno-strict-aliasing -DNDEBUG  CMakeFiles/graph.dir/graph.cpp.o -o graph  -Wl,-rpath,/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:  libkernel05.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_execUsd.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_usdGeom.so  -ldl  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libosdCPU.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_esfUsd.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_exec.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_esf.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_ef.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_vdf.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_usd.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_kind.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_pcp.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_sdf.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_ts.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_pegtl.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_ar.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_vt.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_gf.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_plug.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_work.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_trace.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_js.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_tf.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_arch.so  -ldl  -lm  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libtbb.so.12.12  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_python.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/lib/libusd_boost.so  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so && :
+
+-- Install configuration: "Release"
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph
+-- Set non-toolchain portion of runtime path of "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph" to ""
+-- Up-to-date: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/plain
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/direct
+-- Set non-toolchain portion of runtime path of "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/direct" to ""
+-- Up-to-date: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/libkernel05.so
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/libpatch05.so
+-- Set non-toolchain portion of runtime path of "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/libpatch05.so" to ""
+-- Up-to-date: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema
+-- Up-to-date: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema/generatedSchema.usda
+-- Installing: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema/plugInfo.json
+Internal ctest changing into directory: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab
+UpdateCTestConfiguration  from :/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab/DartConfiguration.tcl
+UpdateCTestConfiguration  from :/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab/DartConfiguration.tcl
+Test project /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: testExecUsdRequest
+
+1: Test command: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab/testExecUsdRequest
+1: Working Directory: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab/tests/testExecUsdRequest
+1: Test timeout computed to be: 10000000
+1: ##################################################################
+1: #  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+1: ##################################################################
+1/7 Test #1: testExecUsdRequest ...............   Passed    0.09 sec
+test 2
+    Start 2: testExecUsdInvalidation
+
+2: Test command: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab/testExecUsdInvalidation
+2: Working Directory: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab/tests/testExecUsdInvalidation
+2: Test timeout computed to be: 10000000
+2: ##################################################################
+2: #  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+2: ##################################################################
+2/7 Test #2: testExecUsdInvalidation ..........   Passed    0.08 sec
+test 3
+    Start 3: testExecUsdRequestInvalidation
+
+3: Test command: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab/testExecUsdRequestInvalidation
+3: Working Directory: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab/tests/testExecUsdRequestInvalidation
+3: Test timeout computed to be: 10000000
+3: ##################################################################
+3: #  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+3: ##################################################################
+3/7 Test #3: testExecUsdRequestInvalidation ...   Passed    0.07 sec
+test 4
+    Start 4: testExecUsdCallbacks
+
+4: Test command: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab/testExecUsdCallbacks
+4: Working Directory: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab/tests/testExecUsdCallbacks
+4: Test timeout computed to be: 10000000
+4: ##################################################################
+4: #  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+4: ##################################################################
+4/7 Test #4: testExecUsdCallbacks .............   Passed    0.06 sec
+test 5
+    Start 5: testExecUsdRecompilation
+
+5: Test command: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab/testExecUsdRecompilation
+5: Working Directory: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab/tests/testExecUsdRecompilation
+5: Test timeout computed to be: 10000000
+5: ##################################################################
+5: #  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+5: ##################################################################
+5: Coding Error: in operator() at line 24 of /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usd/usd/primFlags.cpp -- Applying predicate to invalid prim.
+5/7 Test #5: testExecUsdRecompilation .........   Passed    0.07 sec
+test 6
+    Start 6: testExecUsdRequestExpiration
+
+6: Test command: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab/testExecUsdRequestExpiration
+6: Working Directory: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab/tests/testExecUsdRequestExpiration
+6: Test timeout computed to be: 10000000
+6: ##################################################################
+6: #  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+6: ##################################################################
+6: Coding Error: in operator() at line 24 of /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usd/usd/primFlags.cpp -- Applying predicate to invalid prim.
+6: Coding Error: in operator() at line 24 of /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usd/usd/primFlags.cpp -- Applying predicate to invalid prim.
+6: Coding Error: in operator() at line 24 of /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usd/usd/primFlags.cpp -- Applying predicate to invalid prim.
+6: Coding Error: in operator() at line 24 of /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usd/usd/primFlags.cpp -- Applying predicate to invalid prim.
+6: Coding Error: in operator() at line 24 of /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usd/usd/primFlags.cpp -- Applying predicate to invalid prim.
+6: Coding Error: in operator() at line 24 of /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usd/usd/primFlags.cpp -- Applying predicate to invalid prim.
+6: Coding Error: in operator() at line 24 of /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usd/usd/primFlags.cpp -- Applying predicate to invalid prim.
+6: Coding Error: in operator() at line 24 of /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usd/usd/primFlags.cpp -- Applying predicate to invalid prim.
+6: Coding Error: in operator() at line 24 of /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usd/usd/primFlags.cpp -- Applying predicate to invalid prim.
+6/7 Test #6: testExecUsdRequestExpiration .....   Passed    0.06 sec
+test 7
+    Start 7: testExecUsdCycleDetection
+
+7: Test command: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab/testExecUsdCycleDetection
+7: Working Directory: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/lab/tests/testExecUsdCycleDetection
+7: Test timeout computed to be: 10000000
+7: ##################################################################
+7: #  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+7: ##################################################################
+7/7 Test #7: testExecUsdCycleDetection ........   Passed    0.07 sec
+
+100% tests passed, 0 tests failed out of 7
+
+Total Test time (real) =   0.48 sec
+baseline match baseline/TestRecompileAfterChangingOldRelationshipTarget-1.out
+baseline match baseline/TestRecompileAfterChangingOldRelationshipTarget-2.out
+baseline match baseline/TestRecompileAfterChangingOldRelationshipTarget-3.out
+baseline match baseline/TestRecompileAfterChangingOldRelationshipTarget-4.out
+baseline match baseline/TestRecompileChangedRelationshipTargets-1.out
+baseline match baseline/TestRecompileChangedRelationshipTargets-2.out
+baseline match baseline/TestRecompileChangedRelationshipTargets-3.out
+baseline match baseline/TestRecompileChangedRelationshipTargets-4.out
+baseline match baseline/TestRecompileChangedRelationshipTargets-5.out
+baseline match baseline/TestRecompileDeletedPrim-1.out
+baseline match baseline/TestRecompileDeletedPrim-2.out
+baseline match baseline/TestRecompileDeletedPrim-3.out
+baseline match baseline/TestRecompileDisconnectedAttributeInput-1.out
+baseline match baseline/TestRecompileDisconnectedAttributeInput-2.out
+baseline match baseline/TestRecompileDisconnectedAttributeInput-3.out
+baseline match baseline/TestRecompileDuplicateInputNames-1.out
+baseline match baseline/TestRecompileDuplicateInputNames-2.out
+baseline match baseline/TestRecompileDuplicateInputNames-3.out
+baseline match baseline/TestRecompileMultipleRequests-1.out
+baseline match baseline/TestRecompileMultipleRequests-2.out
+baseline match baseline/TestRecompileMultipleRequests-3.out
+baseline match baseline/TestRecompileResyncedPrim-1.out
+baseline match baseline/TestRecompileResyncedPrim-2.out
+baseline match baseline/TestRecompileResyncedPrim-3.out

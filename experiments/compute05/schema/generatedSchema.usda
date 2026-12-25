@@ -1,0 +1,13 @@
+#usda 1.0
+
+class "LabPatchAPI"
+{
+    double lab:width
+    double lab:height
+    int lab:levels
+}
+
+class "LabMarkerAPI"
+{
+    double lab:weight
+}

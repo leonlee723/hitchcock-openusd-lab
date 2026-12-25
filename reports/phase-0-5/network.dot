@@ -1,0 +1,245 @@
+digraph network {
+	rankdir=TB;
+	page="8.5, 11";
+
+	node [shape=plaintext];
+		"0x5a2570016a80" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD COLSPAN="1"> EfTimeInputNode / [__computeTime] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8b804da80" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD COLSPAN="1"> VdfInputVector&lt;SdfPath&gt; /World/A [__computePath] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8c0039db0" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD COLSPAN="1"> VdfInputVector&lt;SdfPath&gt; /World/B [__computePath] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8b8054360" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8b804d7f0" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">time</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> Exec_AttributeInputNode /World/A.lab:height [__computeResolvedValue] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8c80032c0" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8c00318a0" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">time</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> Exec_AttributeInputNode /World/B.lab:width [__computeResolvedValue] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8c0037800" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8c8014d80" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">time</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> Exec_AttributeInputNode /World/A.lab:levels [__computeResolvedValue] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8b8029440" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8b804e990" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">time</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> Exec_AttributeInputNode /World/B.lab:height [__computeResolvedValue] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8b804c3f0" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8b804fab0" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">lab:width</FONT></TD><TD PORT="0x7ab8b804fae0" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">lab:height</FONT></TD><TD PORT="0x7ab8b804fb10" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">__computePath</FONT></TD></TR>
+			<TR><TD COLSPAN="3"> Exec_CallbackNode /World/B [labPoints] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8c8026fe0" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8c805e1d0" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">time</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> Exec_AttributeInputNode /World/A.faceVertexIndices [__computeResolvedValue] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8b804fc00" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8b804c240" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">in</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> EfLeafNode /World/B [labPoints] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8c003bad0" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8c00346f0" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">time</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> Exec_AttributeInputNode /World/B.xformOp:transform [__computeResolvedValue] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8b804fd30" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8b804fe80" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">labPoints</FONT></TD><TD PORT="0x7ab8b804feb0" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">__computePath</FONT></TD></TR>
+			<TR><TD COLSPAN="2"> Exec_CallbackNode /World/B [labBounds] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8c805bf00" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD COLSPAN="1"> VdfInputVector&lt;SdfPath&gt; /World/Marker [__computePath] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8b804ff80" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8b804f840" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">in</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> EfLeafNode /World/B [labBounds] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8c003d290" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8c0034620" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">time</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> Exec_AttributeInputNode /World/B.lab:levels [__computeResolvedValue] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8c0040ab0" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8c003e400" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">time</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> Exec_AttributeInputNode /World/Marker.lab:weight [__computeResolvedValue] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8b8050140" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8b80502b0" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">labBounds</FONT></TD><TD PORT="0x7ab8b80502e0" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">xformOp:transform</FONT></TD><TD PORT="0x7ab8b8050310" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">__computePath</FONT></TD></TR>
+			<TR><TD COLSPAN="3"> Exec_CallbackNode /World/B [labWorld] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8c8059020" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8c805fd80" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">lab:weight</FONT></TD><TD PORT="0x7ab8c805fdb0" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">__computePath</FONT></TD></TR>
+			<TR><TD COLSPAN="2"> Exec_CallbackNode /World/Marker [labWeight] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8c003d4e0" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8c003a940" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">time</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> Exec_AttributeInputNode /World/B.faceVertexIndices [__computeResolvedValue] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8b8050400" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8b804f8e0" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">in</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> EfLeafNode /World/B [labWorld] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8c805fe60" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8c805fc60" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">in</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> EfLeafNode /World/Marker [labWeight] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8c0037cf0" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8c003d750" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">labPoints</FONT></TD><TD PORT="0x7ab8c003d780" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">faceVertexIndices</FONT></TD><TD PORT="0x7ab8c003d7b0" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">lab:levels</FONT></TD><TD PORT="0x7ab8c003d7e0" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">__computePath</FONT></TD></TR>
+			<TR><TD COLSPAN="4"> Exec_CallbackNode /World/B [labFar] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8b8050500" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8b80518b0" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">time</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> Exec_AttributeInputNode /World/A.xformOp:transform [__computeResolvedValue] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8c003d8f0" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8c003b780" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">in</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> EfLeafNode /World/B [labFar] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8c00406c0" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8c003e000" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">time</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> Exec_AttributeInputNode /World/A.lab:width [__computeResolvedValue] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8b8051a40" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8b8051b80" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">lab:width</FONT></TD><TD PORT="0x7ab8b8051b50" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">lab:height</FONT></TD><TD PORT="0x7ab8b8051b20" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">__computePath</FONT></TD></TR>
+			<TR><TD COLSPAN="3"> Exec_CallbackNode /World/A [labPoints] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8b8051c90" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8b8051910" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">in</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> EfLeafNode /World/A [labPoints] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8c003db50" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8c003dbd0" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">labPoints</FONT></TD><TD PORT="0x7ab8c003dc90" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">faceVertexIndices</FONT></TD><TD PORT="0x7ab8c003dc60" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">lab:levels</FONT></TD><TD PORT="0x7ab8c003dc30" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">__computePath</FONT></TD></TR>
+			<TR><TD COLSPAN="4"> Exec_CallbackNode /World/A [labFar] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8b804d410" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8b804bd40" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">labPoints</FONT></TD><TD PORT="0x7ab8b804d750" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">__computePath</FONT></TD></TR>
+			<TR><TD COLSPAN="2"> Exec_CallbackNode /World/A [labBounds] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8c003dde0" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8c003da60" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">in</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> EfLeafNode /World/A [labFar] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8b804c0e0" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8b8051e30" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">labBounds</FONT></TD><TD PORT="0x7ab8b8051e00" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">xformOp:transform</FONT></TD><TD PORT="0x7ab8b8051dd0" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">__computePath</FONT></TD></TR>
+			<TR><TD COLSPAN="3"> Exec_CallbackNode /World/A [labWorld] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8c804d1a0" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8c805fc30" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">in</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> EfLeafNode /World/A [labBounds] </TD></TR>
+		</TABLE>>];
+	node [shape=plaintext];
+		"0x7ab8b8051f40" [label=<
+		<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0">
+			<TR><TD PORT="0x7ab8b80519c0" COLSPAN="1"><FONT POINT-SIZE="10" FACE="Arial" COLOR="#9999cc">in</FONT></TD></TR>
+			<TR><TD COLSPAN="1"> EfLeafNode /World/A [labWorld] </TD></TR>
+		</TABLE>>];
+		"0x5a2570016a80" -> "0x7ab8b8054360":"0x7ab8b804d7f0":n;
+		"0x5a2570016a80" -> "0x7ab8c80032c0":"0x7ab8c00318a0":n;
+		"0x5a2570016a80" -> "0x7ab8c0037800":"0x7ab8c8014d80":n;
+		"0x5a2570016a80" -> "0x7ab8b8029440":"0x7ab8b804e990":n;
+		"0x7ab8c80032c0" -> "0x7ab8b804c3f0":"0x7ab8b804fab0":n;
+		"0x7ab8b8029440" -> "0x7ab8b804c3f0":"0x7ab8b804fae0":n;
+		"0x7ab8c0039db0" -> "0x7ab8b804c3f0":"0x7ab8b804fb10":n;
+		"0x5a2570016a80" -> "0x7ab8c8026fe0":"0x7ab8c805e1d0":n;
+		"0x7ab8b804c3f0" -> "0x7ab8b804fc00":"0x7ab8b804c240":n;
+		"0x5a2570016a80" -> "0x7ab8c003bad0":"0x7ab8c00346f0":n;
+		"0x7ab8b804c3f0" -> "0x7ab8b804fd30":"0x7ab8b804fe80":n;
+		"0x7ab8c0039db0" -> "0x7ab8b804fd30":"0x7ab8b804feb0":n;
+		"0x7ab8b804fd30" -> "0x7ab8b804ff80":"0x7ab8b804f840":n;
+		"0x5a2570016a80" -> "0x7ab8c003d290":"0x7ab8c0034620":n;
+		"0x5a2570016a80" -> "0x7ab8c0040ab0":"0x7ab8c003e400":n;
+		"0x7ab8b804fd30" -> "0x7ab8b8050140":"0x7ab8b80502b0":n;
+		"0x7ab8c003bad0" -> "0x7ab8b8050140":"0x7ab8b80502e0":n;
+		"0x7ab8c0039db0" -> "0x7ab8b8050140":"0x7ab8b8050310":n;
+		"0x7ab8c0040ab0" -> "0x7ab8c8059020":"0x7ab8c805fd80":n;
+		"0x7ab8c805bf00" -> "0x7ab8c8059020":"0x7ab8c805fdb0":n;
+		"0x5a2570016a80" -> "0x7ab8c003d4e0":"0x7ab8c003a940":n;
+		"0x7ab8b8050140" -> "0x7ab8b8050400":"0x7ab8b804f8e0":n;
+		"0x7ab8c8059020" -> "0x7ab8c805fe60":"0x7ab8c805fc60":n;
+		"0x7ab8b804c3f0" -> "0x7ab8c0037cf0":"0x7ab8c003d750":n;
+		"0x7ab8c003d4e0" -> "0x7ab8c0037cf0":"0x7ab8c003d780":n;
+		"0x7ab8c003d290" -> "0x7ab8c0037cf0":"0x7ab8c003d7b0":n;
+		"0x7ab8c0039db0" -> "0x7ab8c0037cf0":"0x7ab8c003d7e0":n;
+		"0x5a2570016a80" -> "0x7ab8b8050500":"0x7ab8b80518b0":n;
+		"0x7ab8c0037cf0" -> "0x7ab8c003d8f0":"0x7ab8c003b780":n;
+		"0x5a2570016a80" -> "0x7ab8c00406c0":"0x7ab8c003e000":n;
+		"0x7ab8c00406c0" -> "0x7ab8b8051a40":"0x7ab8b8051b80":n;
+		"0x7ab8b8054360" -> "0x7ab8b8051a40":"0x7ab8b8051b50":n;
+		"0x7ab8b804da80" -> "0x7ab8b8051a40":"0x7ab8b8051b20":n;
+		"0x7ab8b8051a40" -> "0x7ab8b8051c90":"0x7ab8b8051910":n;
+		"0x7ab8b8051a40" -> "0x7ab8c003db50":"0x7ab8c003dbd0":n;
+		"0x7ab8c8026fe0" -> "0x7ab8c003db50":"0x7ab8c003dc90":n;
+		"0x7ab8c0037800" -> "0x7ab8c003db50":"0x7ab8c003dc60":n;
+		"0x7ab8b804da80" -> "0x7ab8c003db50":"0x7ab8c003dc30":n;
+		"0x7ab8b8051a40" -> "0x7ab8b804d410":"0x7ab8b804bd40":n;
+		"0x7ab8b804da80" -> "0x7ab8b804d410":"0x7ab8b804d750":n;
+		"0x7ab8c003db50" -> "0x7ab8c003dde0":"0x7ab8c003da60":n;
+		"0x7ab8b804d410" -> "0x7ab8b804c0e0":"0x7ab8b8051e30":n;
+		"0x7ab8b8050500" -> "0x7ab8b804c0e0":"0x7ab8b8051e00":n;
+		"0x7ab8b804da80" -> "0x7ab8b804c0e0":"0x7ab8b8051dd0":n;
+		"0x7ab8b804d410" -> "0x7ab8c804d1a0":"0x7ab8c805fc30":n;
+		"0x7ab8b804c0e0" -> "0x7ab8b8051f40":"0x7ab8b80519c0":n;
+}

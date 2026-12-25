@@ -1,0 +1,16 @@
+2026-12-25T02:00:38+08:00
+Linux 6.8.0-149-generic x86_64
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+Architecture:                            x86_64
+CPU(s):                                  16
+Model name:                              11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      8
+Socket(s):                               1
+               total        used        free      shared  buff/cache   available
+内存：       62Gi        25Gi       1.6Gi       3.6Gi        35Gi        32Gi
+交换：      127Gi        12Mi       127Gi
+文件系统        大小  已用  可用 已用% 挂载点
+/dev/sda2       916G  659G  210G   76% /
+name, driver_version, memory.total [MiB]
+NVIDIA GeForce RTX 3080 Laptop GPU, 580.196.07, 16384 MiB

@@ -1,0 +1,39 @@
+prior 0 sha256sum -c reports/phase-0-4/checksums.sha256 reports/phase-0-4/native.sha256 reports/phase-0-3/source.sha256 reports/phase-0-3/packages.sha256 reports/phase-0-3/hashes environments/sources.sha256 
+priorlocal 0 .lab/p1/envs/core/bin/python -B -c $'import json,hashlib,pathlib\nd=json.load(open("reports/phase-0-4/local-files.json"));print(len(d))\nfor k,v in d.items():\n p=pathlib.Path(k)\n if not p.is_file() or p.stat().st_size!=v["bytes"] or hashlib.file_digest(p.open("rb"),"sha256").hexdigest()!=v["sha256"]:print("mismatch",p)' 
+source 0 .lab/p1/envs/core/bin/python -B scripts/unified/verify-source.py 
+release 0 .venv/bin/python -B scripts/unified/audit.py .lab/h/release.T2sEL9k6 
+identity 0 bash scripts/unified/worker.sh probe 
+verify 0 .venv/bin/python -B scripts/opendcc/verify-native.py 
+geometry 0 env -i PATH=/usr/bin:/bin LD_LIBRARY_PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib .lab/compute04/install/bin/geometry 
+targeted 0 bash environments/core.sh python -B -m pytest -q -p no:cacheprovider tests/test_compute04.py tests/test_authoring.py tests/test_unified_sdk.py 
+base 0 bash scripts/unified/authoring-slice.sh headless 
+gui0 0 bash scripts/unified/authoring-slice.sh gui 
+syntax 1 env -i PATH=/usr/bin:/bin HOME=/home/lile-3080 bash .lab/compute05/syntax.sh kernel plugin 
+syntax2 0 env -i PATH=/usr/bin:/bin HOME=/home/lile-3080 bash .lab/compute05/syntax.sh kernel plugin 
+syntaxPlain 1 env -i PATH=/usr/bin:/bin HOME=/home/lile-3080 bash .lab/compute05/syntax.sh plain 
+syntaxGraph 0 env -i PATH=/usr/bin:/bin HOME=/home/lile-3080 bash .lab/compute05/syntax.sh graph plain 
+syntaxDirect 0 env -i PATH=/usr/bin:/bin HOME=/home/lile-3080 bash .lab/compute05/syntax.sh direct 
+fixture 0 env PYTHONPATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute05 .lab/p1/envs/core/bin/python -B .lab/compute05/fixturecheck.py 
+current 0 env PYTHONPATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute05 .lab/p1/envs/core/bin/python -B -c from\ run\ import\ current\;print\(current\(\)\) 
+unit 0 bash environments/core.sh python -B -m pytest -q -p no:cacheprovider tests/test_compute05.py 
+preflight 0 env -i PATH=/usr/bin:/bin HOME=/home/lile-3080 bash .lab/compute05/check.sh experiments/compute05/plain experiments/compute05/kernel experiments/compute05/graph .lab/src/usd/pxr/exec/execUsd/testenv/testExecUsdRequest .lab/src/usd/pxr/exec/execUsd/testenv/testExecUsdInvalidation .lab/src/usd/pxr/exec/execUsd/testenv/testExecUsdRequestInvalidation .lab/src/usd/pxr/exec/execUsd/testenv/testExecUsdCallbacks .lab/src/usd/pxr/exec/execUsd/testenv/testExecUsdRecompilation .lab/src/usd/pxr/exec/execUsd/testenv/testExecUsdRequestExpiration .lab/src/usd/pxr/exec/execUsd/testenv/testExecUsdCycleDetection 
+build 1 bash experiments/compute05/build.sh 
+build2 0 bash experiments/compute05/build.sh 
+probes 1 bash experiments/compute05/probes.sh 
+build3 0 bash experiments/compute05/build.sh 
+probes2 0 bash experiments/compute05/probes.sh 
+buildid 0 .lab/p1/envs/core/bin/python -B experiments/compute05/identity.py 
+vertical 0 .lab/p1/envs/core/bin/python -B experiments/compute05/run.py 
+probes3 0 bash experiments/compute05/probes.sh 
+id3 0 .lab/p1/envs/core/bin/python -B experiments/compute05/identity.py 
+vertical2 0 .lab/p1/envs/core/bin/python -B experiments/compute05/run.py 
+bench 0 .lab/p1/envs/core/bin/python -B experiments/compute05/bench.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu 
+viewport 0 bash experiments/compute05/viewport.sh run.vhcwc2lu 
+trace 0 .lab/p1/envs/core/bin/python -B experiments/compute05/trace_report.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu 
+idle1 0 .lab/p1/envs/core/bin/python -B experiments/compute05/coexist.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu 0 1 
+link 0 bash experiments/compute05/link.sh 
+idle2 0 .lab/p1/envs/core/bin/python -B experiments/compute05/coexist.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu 0 2 
+idle3 0 .lab/p1/envs/core/bin/python -B experiments/compute05/coexist.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu 0 3 
+load1 0 .lab/p1/envs/core/bin/python -B experiments/compute05/coexist.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu 1 1 
+load2 0 .lab/p1/envs/core/bin/python -B experiments/compute05/coexist.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu 2 1 
+recheck 0 bash experiments/compute05/recheck.sh 

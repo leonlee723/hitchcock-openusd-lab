@@ -1,0 +1,79 @@
+{
+  "source": {
+    "project": "job.snZrT0B7",
+    "revision": 0,
+    "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+    "root": "rev-6fadcba2c99f42afb2a2051b06f8eb33.usda",
+    "closure": {
+      "base.usda": "b154a3e0f94dabc56ea9bdf716fc99e1849066f15ec912d1ab69cd5d5b8fddcb",
+      "rev-6fadcba2c99f42afb2a2051b06f8eb33.usda": "a298a16806a66ee8698370fb6062a28505e2031540f3a081c5d9d250f7b62f4e"
+    },
+    "prim": "/World/Props/Tile",
+    "vertices": 4,
+    "counts": [
+      4
+    ],
+    "indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "normals_authored": false,
+    "weight": 0.25,
+    "interpolation": "constant",
+    "extent": [
+      [
+        -1.0,
+        -0.5,
+        0.0
+      ],
+      [
+        1.0,
+        0.5,
+        0.0
+      ]
+    ],
+    "scheme": "none",
+    "transform": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "units": "m",
+    "up": "Y"
+  },
+  "fixture": "acbade72981262999bbb21ebb92be07d7ca1fc4f9b485a4bd6ef74567ba7b0bf",
+  "lock_available": true,
+  "project_hashes": {
+    "base.usda": "b154a3e0f94dabc56ea9bdf716fc99e1849066f15ec912d1ab69cd5d5b8fddcb",
+    "current.json": "f1d7c0e3c8efd762711859b94222c8409703fe4694d27ac68605aa12a7422790",
+    "rev-6fadcba2c99f42afb2a2051b06f8eb33.usda": "a298a16806a66ee8698370fb6062a28505e2031540f3a081c5d9d250f7b62f4e",
+    "rev-b1405ccbb97e483db0606b973f67bbf5.usda": "ce60e9a6122c4de5c51a1931bf9a5f43c25321425c846b1f853ea45bea98d89a",
+    "view-113df8cc46fd46cc87e6c91541d2dc2c.usda": "4f2bb772154ea9e6afb0c3405f239ef4db2a2719d9d4af52384f6ebb77e4767b",
+    "view-e5a7332d34654484b0ffa9ad5c45e641.usda": "e0af03e495c4b15b00dc9a87812ff5d7f50d1d4c7f5e895aa215bb44104aa36c",
+    "work-7ea4afd09cae49fbb666cb5947ccd90f.usda": "e32cb727c2cb8d78358da7fc48ec03863d9c5c2e01668eea0c5b6a319d5f81f2",
+    "work-aba3422b877d4895bb1ed9559ba8baf5.usda": "ba1eaae89b7297bd260a682faef79e5faa0607d713f644eaa004be83b8f20d49"
+  }
+}

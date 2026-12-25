@@ -1,0 +1,104 @@
+hitchcock-0.3.0-linux-amd64.tar.gz: 成功
+hitchcock-0.3.0-linux-amd64.deb: 成功
+control fields verified 80 packages
+manifest sha256 51674cd96a4b27750393342b385db4e07599c7be545a0a4160311efaadca55b4
+108 RPATH changes
+licenses 144
+system libraries 91
+/lib/x86_64-linux-gnu/libEGL.so.1
+/lib/x86_64-linux-gnu/libFLAC.so.8
+/lib/x86_64-linux-gnu/libGL.so.1
+/lib/x86_64-linux-gnu/libGLX.so.0
+/lib/x86_64-linux-gnu/libGLdispatch.so.0
+/lib/x86_64-linux-gnu/libHalf-2_5.so.25
+/lib/x86_64-linux-gnu/libICE.so.6
+/lib/x86_64-linux-gnu/libIex-2_5.so.25
+/lib/x86_64-linux-gnu/libIlmImf-2_5.so.25
+/lib/x86_64-linux-gnu/libIlmThread-2_5.so.25
+/lib/x86_64-linux-gnu/libImath-2_5.so.25
+/lib/x86_64-linux-gnu/libOpenGL.so.0
+/lib/x86_64-linux-gnu/libSM.so.6
+/lib/x86_64-linux-gnu/libX11-xcb.so.1
+/lib/x86_64-linux-gnu/libX11.so.6
+/lib/x86_64-linux-gnu/libXau.so.6
+/lib/x86_64-linux-gnu/libXdmcp.so.6
+/lib/x86_64-linux-gnu/libXext.so.6
+/lib/x86_64-linux-gnu/libXrandr.so.2
+/lib/x86_64-linux-gnu/libXrender.so.1
+/lib/x86_64-linux-gnu/libapparmor.so.1
+/lib/x86_64-linux-gnu/libasyncns.so.0
+/lib/x86_64-linux-gnu/libboost_filesystem.so.1.74.0
+/lib/x86_64-linux-gnu/libbrotlicommon.so.1
+/lib/x86_64-linux-gnu/libbrotlidec.so.1
+/lib/x86_64-linux-gnu/libbsd.so.0
+/lib/x86_64-linux-gnu/libbz2.so.1
+/lib/x86_64-linux-gnu/libbz2.so.1.0
+/lib/x86_64-linux-gnu/libc.so.6
+/lib/x86_64-linux-gnu/libcap.so.2
+/lib/x86_64-linux-gnu/libcom_err.so.2
+/lib/x86_64-linux-gnu/libcrypt.so.1
+/lib/x86_64-linux-gnu/libdbus-1.so.3
+/lib/x86_64-linux-gnu/libdl.so.2
+/lib/x86_64-linux-gnu/libdrm.so.2
+/lib/x86_64-linux-gnu/libexpat.so.1
+/lib/x86_64-linux-gnu/libfontconfig.so.1
+/lib/x86_64-linux-gnu/libfreetype.so.6
+/lib/x86_64-linux-gnu/libgcc_s.so.1
+/lib/x86_64-linux-gnu/libgcrypt.so.20
+/lib/x86_64-linux-gnu/libglib-2.0.so.0
+/lib/x86_64-linux-gnu/libgpg-error.so.0
+/lib/x86_64-linux-gnu/libgssapi_krb5.so.2
+/lib/x86_64-linux-gnu/libgthread-2.0.so.0
+/lib/x86_64-linux-gnu/libk5crypto.so.3
+/lib/x86_64-linux-gnu/libkeyutils.so.1
+/lib/x86_64-linux-gnu/libkrb5.so.3
+/lib/x86_64-linux-gnu/libkrb5support.so.0
+/lib/x86_64-linux-gnu/liblz4.so.1
+/lib/x86_64-linux-gnu/liblzma.so.5
+/lib/x86_64-linux-gnu/libm.so.6
+/lib/x86_64-linux-gnu/libmd.so.0
+/lib/x86_64-linux-gnu/libnorm.so.1
+/lib/x86_64-linux-gnu/libogg.so.0
+/lib/x86_64-linux-gnu/libopus.so.0
+/lib/x86_64-linux-gnu/libpcre.so.3
+/lib/x86_64-linux-gnu/libpgm-5.3.so.0
+/lib/x86_64-linux-gnu/libpng16.so.16
+/lib/x86_64-linux-gnu/libpthread.so.0
+/lib/x86_64-linux-gnu/libpulse.so.0
+/lib/x86_64-linux-gnu/libresolv.so.2
+/lib/x86_64-linux-gnu/librt.so.1
+/lib/x86_64-linux-gnu/libsndfile.so.1
+/lib/x86_64-linux-gnu/libsodium.so.23
+/lib/x86_64-linux-gnu/libstdc++.so.6
+/lib/x86_64-linux-gnu/libsystemd.so.0
+/lib/x86_64-linux-gnu/libtinyxml.so.2.6.2
+/lib/x86_64-linux-gnu/libutil.so.1
+/lib/x86_64-linux-gnu/libuuid.so.1
+/lib/x86_64-linux-gnu/libvorbis.so.0
+/lib/x86_64-linux-gnu/libvorbisenc.so.2
+/lib/x86_64-linux-gnu/libxcb-cursor.so.0
+/lib/x86_64-linux-gnu/libxcb-glx.so.0
+/lib/x86_64-linux-gnu/libxcb-icccm.so.4
+/lib/x86_64-linux-gnu/libxcb-image.so.0
+/lib/x86_64-linux-gnu/libxcb-keysyms.so.1
+/lib/x86_64-linux-gnu/libxcb-randr.so.0
+/lib/x86_64-linux-gnu/libxcb-render-util.so.0
+/lib/x86_64-linux-gnu/libxcb-render.so.0
+/lib/x86_64-linux-gnu/libxcb-shape.so.0
+/lib/x86_64-linux-gnu/libxcb-shm.so.0
+/lib/x86_64-linux-gnu/libxcb-sync.so.1
+/lib/x86_64-linux-gnu/libxcb-util.so.1
+/lib/x86_64-linux-gnu/libxcb-xfixes.so.0
+/lib/x86_64-linux-gnu/libxcb-xkb.so.1
+/lib/x86_64-linux-gnu/libxcb.so.1
+/lib/x86_64-linux-gnu/libxkbcommon.so.0
+/lib/x86_64-linux-gnu/libyaml-cpp.so.0.7
+/lib/x86_64-linux-gnu/libz.so.1
+/lib/x86_64-linux-gnu/libzstd.so.1
+/usr/lib/x86_64-linux-gnu/pulseaudio/libpulsecommon-15.99.so
+stage /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage verified after smoke 5283 files 608985797 bytes
+{'event': 'after', 'dpr': 1.25, 'size': [1558, 655], 'selection': [], 'tile': [-0.16383586356854657, 0.0, 0.0], 'marker': [1.5, 0.65, 0.0], 'fixture': 'f016da75e27f5da865246a6ba2d82fdb41a3b27d9cd3fe8c63390d5295b4e8d7'}
+tgz /tmp/hitchcock.0jELmPp4/hitchcock-0.3.0-linux-amd64/opt/hitchcock-test verified after smoke 5283 files 608985797 bytes
+{'event': 'after', 'dpr': 1.25, 'size': [2458, 1159], 'selection': [], 'tile': [-0.30985534887247557, 0.0, 0.0], 'marker': [1.5, 0.65, 0.0], 'fixture': 'f016da75e27f5da865246a6ba2d82fdb41a3b27d9cd3fe8c63390d5295b4e8d7'}
+deb /tmp/hitchcock.3mVsZep8/opt/hitchcock-test verified after smoke 5283 files 608985797 bytes
+{'event': 'after', 'dpr': 1.25, 'size': [2458, 1159], 'selection': [], 'tile': [-0.30985534887247557, 0.0, 0.0], 'marker': [1.5, 0.65, 0.0], 'fixture': 'f016da75e27f5da865246a6ba2d82fdb41a3b27d9cd3fe8c63390d5295b4e8d7'}

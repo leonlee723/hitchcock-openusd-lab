@@ -1,0 +1,58 @@
+{
+  "platform": "linux-x86_64-jammy",
+  "url": "https://github.com/PixarAnimationStudios/OpenUSD",
+  "tag": "v26.11.1",
+  "commit": "96c1989167d2aaab5bd34627f32a321a6b79866b",
+  "archive_sha256": "6fce26e0d4a985d5e58847fc7fbeb65be89535a5ab97288f2dec5e4850cfcfa6",
+  "source_lock": "environments/sources.sha256",
+  "patches": {
+    "scripts/unified/clang14.cmake": "316b7ba5717f50d396f03fd37951b9de17c38006aacfe2134dca034348c0cbfe",
+    "scripts/unified/sdf-identity.cmake": "0dc243afe8f3d9201cc4f41c62d8c33a9c093f1d32b8a53111aff1eaea04381c"
+  },
+  "api": [
+    0,
+    26,
+    11
+  ],
+  "prefix": ".lab/compute05/sdk",
+  "compiler": "clang-14.0.0",
+  "cxx_standard": 17,
+  "stdlib": "libstdc++ CXX11 ABI=1",
+  "type": "Release",
+  "flags": "-O2 -fno-strict-aliasing -DNDEBUG",
+  "cmake": "3.31.10",
+  "ninja": "1.13.2.git.kitware.jobserver-pipe-1",
+  "python": "3.12.16",
+  "soabi": "cpython-312-x86_64-linux-gnu",
+  "python_path": "lib/python3.12/site-packages",
+  "binding": "pxr internal Boost.Python",
+  "tbb": "2021.12.0",
+  "opensubdiv": "3.6.1",
+  "delegate": "HdStormRendererPlugin",
+  "on": [
+    "BUILD_IMAGING",
+    "BUILD_USD_IMAGING",
+    "BUILD_USD_TOOLS",
+    "BUILD_USD_VALIDATION",
+    "ENABLE_PYTHON_SUPPORT",
+    "ENABLE_GL_SUPPORT",
+    "BUILD_EXEC"
+  ],
+  "off": [
+    "BUILD_TESTS",
+    "BUILD_USDVIEW",
+    "BUILD_EXAMPLES",
+    "BUILD_TUTORIALS",
+    "BUILD_MONOLITHIC",
+    "ENABLE_MATERIALX_SUPPORT",
+    "BUILD_OPENIMAGEIO_PLUGIN",
+    "BUILD_OPENCOLORIO_PLUGIN"
+  ],
+  "interpreter": ".lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12",
+  "baseline_sha256": "dd3b47fb38d18bed82dfc4b2f11afed451b8f9e204a14cc81c746aa025d8771c",
+  "overlay": {
+    "experiments/compute05/cache-view.cmake": "20896dcc7410b6a54f48d98afba03de3a2b311025d8dced6d29115f652821c84",
+    ".lab/src/usd/pxr/exec/exec/cacheView.h": "47150c4e2fd815fa2053fd2ca103ab9ce5e81a39ad86b1213dec67a2d5008a22"
+  },
+  "patched_header": "3e150a19935743e089fc4df62f95dc2d22de2f406451be2fddfb4dfa8f9562bd"
+}

@@ -1,0 +1,9 @@
+{
+  "commit": "6eb427b2fbcf0ccdcffcd41194fea6b8be64419f",
+  "tree": "b5aced86a14bca7dd7b75f00fe621299dd6521f0",
+  "tag_object": "1b570ce76694506a9c7f7cbbe5527eef7b424ece",
+  "parent": "fe905c865604aa75e00caf66b7fc770806de498e",
+  "tag": "phase-0.4",
+  "delivery": 111,
+  "byte_match": true
+}

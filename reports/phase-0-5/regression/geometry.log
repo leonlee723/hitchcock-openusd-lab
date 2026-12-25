@@ -1,0 +1,2 @@
+quad 9/4 corner -0.75 -0.375 cube 26/24 smooth_z -0.555556 crease_z -1
+boundary=4/0 planar normals +Z; rejected=4 ABI=1 first_us=942.193 next100_us=81093.1 maxrss_KiB=4608

@@ -1,0 +1,27 @@
+# Clang 14 C++17 deletes Exec_CacheView() with uninitialized const spans.
+include_guard(GLOBAL)
+function(cache_view_overlay)
+    set(rel "pxr/exec/exec/cacheView.h")
+    set(src "${CMAKE_SOURCE_DIR}/${rel}")
+    file(SHA256 "${src}" pin)
+    if(NOT pin STREQUAL "47150c4e2fd815fa2053fd2ca103ab9ce5e81a39ad86b1213dec67a2d5008a22")
+        message(FATAL_ERROR "Reassess Exec_CacheView workaround")
+    endif()
+    file(READ "${src}" text)
+    string(REPLACE " _outputs;" " _outputs{};" text "${text}")
+    string(REPLACE " _extractors;" " _extractors{};" text "${text}")
+    set(copy "${CMAKE_BINARY_DIR}/cacheView.h")
+    file(CONFIGURE OUTPUT "${copy}" CONTENT "@text@" @ONLY)
+    set(vfs "${CMAKE_BINARY_DIR}/cache-view.json")
+    file(WRITE "${vfs}" "{\"version\":0,\"roots\":[{\"type\":\"file\",\"name\":\"${CMAKE_BINARY_DIR}/include/${rel}\",\"external-contents\":\"${copy}\"}]}")
+    # ARCH_EXPORT_TYPE only exports RTTI under Clang. Export methods from the
+    # two explicit vector instantiation units referenced by libusd_exec{,Usd}.
+    foreach(kind Boxed Contiguous)
+        set_property(SOURCE "${CMAKE_SOURCE_DIR}/pxr/exec/vdf/vectorImpl_${kind}.cpp"
+            TARGET_DIRECTORY vdf APPEND PROPERTY COMPILE_OPTIONS -fvisibility=default)
+    endforeach()
+    foreach(t exec execUsd usdExecImaging)
+        target_compile_options(${t} PRIVATE -ivfsoverlay "${vfs}")
+    endforeach()
+endfunction()
+cmake_language(DEFER CALL cache_view_overlay)

@@ -1,0 +1,93 @@
+{
+  "run_id": "run.vhcwc2lu",
+  "source": {
+    "project": "job.snZrT0B7",
+    "revision": 1,
+    "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+    "root": "rev-b1405ccbb97e483db0606b973f67bbf5.usda",
+    "closure": {
+      "base.usda": "b154a3e0f94dabc56ea9bdf716fc99e1849066f15ec912d1ab69cd5d5b8fddcb",
+      "rev-b1405ccbb97e483db0606b973f67bbf5.usda": "ce60e9a6122c4de5c51a1931bf9a5f43c25321425c846b1f853ea45bea98d89a"
+    },
+    "prim": "/World/Props/Tile",
+    "vertices": 4,
+    "counts": [
+      4
+    ],
+    "indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "normals_authored": false,
+    "weight": 0.25,
+    "interpolation": "constant",
+    "extent": [
+      [
+        -1.0,
+        -0.5,
+        0.0
+      ],
+      [
+        1.0,
+        0.5,
+        0.0
+      ]
+    ],
+    "scheme": "none",
+    "transform": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.25,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "units": "m",
+    "up": "Y"
+  },
+  "output": {
+    "path": "S9-A.bin",
+    "size": 116244,
+    "sha256": "26795ad61da08c2406cec8c94cfeee7cf9a6635c90d86b28b111008db508a683",
+    "schema": "quad-f32x3-i32-le/v1",
+    "media_type": "application/octet-stream"
+  },
+  "status": "current",
+  "world": [
+    [
+      -0.75,
+      -0.5,
+      0
+    ],
+    [
+      1.25,
+      0.5,
+      0
+    ]
+  ],
+  "snapshot": "5804f7fd1737fcf03861b236690b4a961087c34bd67a12bf425e0e660cacfc6e",
+  "published": false,
+  "runtime": "research-exec-v26.11.1-9923c78fa0f0d7af",
+  "algorithm": "dee7795a0af7523607f1730f3a32998d6b3598d514417f01029a0597e0c43b14",
+  "folder": "graph-cold"
+}

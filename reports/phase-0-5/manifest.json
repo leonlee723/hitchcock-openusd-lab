@@ -1,0 +1,372 @@
+{
+  "run_id": "run.vhcwc2lu",
+  "source": {
+    "source": {
+      "project": "job.snZrT0B7",
+      "revision": 1,
+      "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+      "root": "rev-b1405ccbb97e483db0606b973f67bbf5.usda",
+      "closure": {
+        "base.usda": "b154a3e0f94dabc56ea9bdf716fc99e1849066f15ec912d1ab69cd5d5b8fddcb",
+        "rev-b1405ccbb97e483db0606b973f67bbf5.usda": "ce60e9a6122c4de5c51a1931bf9a5f43c25321425c846b1f853ea45bea98d89a"
+      },
+      "prim": "/World/Props/Tile",
+      "vertices": 4,
+      "counts": [
+        4
+      ],
+      "indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "normals_authored": false,
+      "weight": 0.25,
+      "interpolation": "constant",
+      "extent": [
+        [
+          -1.0,
+          -0.5,
+          0.0
+        ],
+        [
+          1.0,
+          0.5,
+          0.0
+        ]
+      ],
+      "scheme": "none",
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.25,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "units": "m",
+      "up": "Y"
+    },
+    "fixture": "5804f7fd1737fcf03861b236690b4a961087c34bd67a12bf425e0e660cacfc6e",
+    "lock_available": true,
+    "project_hashes": {
+      "base.usda": "b154a3e0f94dabc56ea9bdf716fc99e1849066f15ec912d1ab69cd5d5b8fddcb",
+      "current.json": "f1d7c0e3c8efd762711859b94222c8409703fe4694d27ac68605aa12a7422790",
+      "rev-6fadcba2c99f42afb2a2051b06f8eb33.usda": "a298a16806a66ee8698370fb6062a28505e2031540f3a081c5d9d250f7b62f4e",
+      "rev-b1405ccbb97e483db0606b973f67bbf5.usda": "ce60e9a6122c4de5c51a1931bf9a5f43c25321425c846b1f853ea45bea98d89a",
+      "view-113df8cc46fd46cc87e6c91541d2dc2c.usda": "4f2bb772154ea9e6afb0c3405f239ef4db2a2719d9d4af52384f6ebb77e4767b",
+      "view-e5a7332d34654484b0ffa9ad5c45e641.usda": "e0af03e495c4b15b00dc9a87812ff5d7f50d1d4c7f5e895aa215bb44104aa36c",
+      "work-7ea4afd09cae49fbb666cb5947ccd90f.usda": "e32cb727c2cb8d78358da7fc48ec03863d9c5c2e01668eea0c5b6a319d5f81f2",
+      "work-aba3422b877d4895bb1ed9559ba8baf5.usda": "ba1eaae89b7297bd260a682faef79e5faa0607d713f644eaa004be83b8f20d49"
+    }
+  },
+  "runtime": "research-exec-v26.11.1-9923c78fa0f0d7af",
+  "algorithm": "dee7795a0af7523607f1730f3a32998d6b3598d514417f01029a0597e0c43b14",
+  "status": "dual read and checker PASS",
+  "published": false,
+  "frames": {
+    "S0": {
+      "inputs": [
+        2.0,
+        1.0,
+        0.25,
+        0.25
+      ],
+      "geometry": {
+        "area": 1.3556911945343018,
+        "boundary": 256,
+        "points": 4225,
+        "quads": 4096,
+        "first": [
+          -0.666748046875,
+          -0.3333740234375,
+          0.0
+        ]
+      },
+      "file": {
+        "path": "S0-A.bin",
+        "size": 116244,
+        "sha256": "26795ad61da08c2406cec8c94cfeee7cf9a6635c90d86b28b111008db508a683",
+        "schema": "quad-f32x3-i32-le/v1",
+        "media_type": "application/octet-stream"
+      }
+    },
+    "S1": {
+      "inputs": [
+        2.0,
+        1.0,
+        0.25,
+        0.25
+      ],
+      "geometry": {
+        "area": 1.3556911945343018,
+        "boundary": 256,
+        "points": 4225,
+        "quads": 4096,
+        "first": [
+          -0.666748046875,
+          -0.3333740234375,
+          0.0
+        ]
+      },
+      "file": {
+        "path": "S1-A.bin",
+        "size": 116244,
+        "sha256": "26795ad61da08c2406cec8c94cfeee7cf9a6635c90d86b28b111008db508a683",
+        "schema": "quad-f32x3-i32-le/v1",
+        "media_type": "application/octet-stream"
+      }
+    },
+    "S2": {
+      "inputs": [
+        3.0,
+        1.0,
+        0.25,
+        0.25
+      ],
+      "geometry": {
+        "area": 2.033536791801451,
+        "boundary": 256,
+        "points": 4225,
+        "quads": 4096,
+        "first": [
+          -1.0001220703125,
+          -0.3333740234375,
+          0.0
+        ]
+      },
+      "file": {
+        "path": "S2-A.bin",
+        "size": 116244,
+        "sha256": "f98562fa59a861c64cdbd47b255bd5bb29619afdbb63bc44bf215e7d1efecc0e",
+        "schema": "quad-f32x3-i32-le/v1",
+        "media_type": "application/octet-stream"
+      }
+    },
+    "S3": {
+      "inputs": [
+        3.0,
+        1.0,
+        0.75,
+        0.25
+      ],
+      "geometry": {
+        "area": 2.033536791801451,
+        "boundary": 256,
+        "points": 4225,
+        "quads": 4096,
+        "first": [
+          -1.0001220703125,
+          -0.3333740234375,
+          0.0
+        ]
+      },
+      "file": {
+        "path": "S3-A.bin",
+        "size": 116244,
+        "sha256": "f98562fa59a861c64cdbd47b255bd5bb29619afdbb63bc44bf215e7d1efecc0e",
+        "schema": "quad-f32x3-i32-le/v1",
+        "media_type": "application/octet-stream"
+      }
+    },
+    "S4": {
+      "inputs": [
+        3.0,
+        1.0,
+        0.75,
+        0.75
+      ],
+      "geometry": {
+        "area": 2.033536791801451,
+        "boundary": 256,
+        "points": 4225,
+        "quads": 4096,
+        "first": [
+          -1.0001220703125,
+          -0.3333740234375,
+          0.0
+        ]
+      },
+      "file": {
+        "path": "S4-A.bin",
+        "size": 116244,
+        "sha256": "f98562fa59a861c64cdbd47b255bd5bb29619afdbb63bc44bf215e7d1efecc0e",
+        "schema": "quad-f32x3-i32-le/v1",
+        "media_type": "application/octet-stream"
+      }
+    },
+    "S5": {
+      "inputs": [
+        3.0,
+        1.0,
+        0.75,
+        0.75
+      ],
+      "geometry": {
+        "area": 2.033536791801451,
+        "boundary": 256,
+        "points": 4225,
+        "quads": 4096,
+        "first": [
+          -1.0001220703125,
+          -0.3333740234375,
+          0.0
+        ]
+      },
+      "file": {
+        "path": "S5-A.bin",
+        "size": 116244,
+        "sha256": "f98562fa59a861c64cdbd47b255bd5bb29619afdbb63bc44bf215e7d1efecc0e",
+        "schema": "quad-f32x3-i32-le/v1",
+        "media_type": "application/octet-stream"
+      }
+    },
+    "S6": {
+      "inputs": [
+        3.0,
+        2.0,
+        0.75,
+        0.75
+      ],
+      "geometry": {
+        "area": 4.067073583602902,
+        "boundary": 256,
+        "points": 4225,
+        "quads": 4096,
+        "first": [
+          -1.0001220703125,
+          -0.666748046875,
+          0.0
+        ]
+      },
+      "file": {
+        "path": "S6-A.bin",
+        "size": 116244,
+        "sha256": "a76758904a79d029f003db62e7285db1f45e5f7e9dd99a59ead2ccb76cb7617c",
+        "schema": "quad-f32x3-i32-le/v1",
+        "media_type": "application/octet-stream"
+      }
+    },
+    "S7": {
+      "inputs": [
+        2.0,
+        1.0,
+        0.25,
+        0.25
+      ],
+      "geometry": {
+        "area": 1.3556911945343018,
+        "boundary": 256,
+        "points": 4225,
+        "quads": 4096,
+        "first": [
+          -0.666748046875,
+          -0.3333740234375,
+          0.0
+        ]
+      },
+      "file": {
+        "path": "S7-A.bin",
+        "size": 116244,
+        "sha256": "26795ad61da08c2406cec8c94cfeee7cf9a6635c90d86b28b111008db508a683",
+        "schema": "quad-f32x3-i32-le/v1",
+        "media_type": "application/octet-stream"
+      }
+    },
+    "S8": {
+      "inputs": [
+        2.0,
+        1.0,
+        0.25,
+        0.25
+      ],
+      "geometry": {
+        "area": 1.3556911945343018,
+        "boundary": 256,
+        "points": 4225,
+        "quads": 4096,
+        "first": [
+          -0.666748046875,
+          -0.3333740234375,
+          0.0
+        ]
+      },
+      "file": {
+        "path": "S8-A.bin",
+        "size": 116244,
+        "sha256": "26795ad61da08c2406cec8c94cfeee7cf9a6635c90d86b28b111008db508a683",
+        "schema": "quad-f32x3-i32-le/v1",
+        "media_type": "application/octet-stream"
+      }
+    }
+  },
+  "review_status": "UNPUBLISHED",
+  "parameters": {
+    "level": 6,
+    "boundary": "EDGE_ONLY",
+    "units": "m",
+    "up": "Y",
+    "precision": "float32",
+    "algorithm": "OpenSubdiv 3.6.1 Catmark",
+    "seed": null
+  },
+  "assets": {
+    "S0": {
+      "path": "S0.usdc",
+      "size": 163445,
+      "sha256": "1bea867aa52644797ae512ce4d4c52aca200b9c1de34dee0931670eed89138b1",
+      "schema": "UsdGeomMesh/v1",
+      "media_type": "model/vnd.usdc"
+    },
+    "S2": {
+      "path": "S2.usdc",
+      "size": 163445,
+      "sha256": "0894f9d4ef86a89d0359b4f29cf070e92b745000d9b5366c72e2ed01306381ee",
+      "schema": "UsdGeomMesh/v1",
+      "media_type": "model/vnd.usdc"
+    },
+    "S3": {
+      "path": "S3.usdc",
+      "size": 163445,
+      "sha256": "3367e58c4889897cbccba4c37cc2d05f00b244768dcdabea576373eaf2918461",
+      "schema": "UsdGeomMesh/v1",
+      "media_type": "model/vnd.usdc"
+    }
+  },
+  "components": {
+    ".lab/compute05/install/bin/graph": "b259704e40f426b0ad9ae6dcc56481680004bb746ecdccb78b5cb0e0afdbf669",
+    ".lab/compute05/install/bin/plain": "e39a2b77e6568117a6cfbb80b5abed87162433b474160fb82353241ab34a0e53",
+    ".lab/compute05/install/bin/direct": "95acd559ef1e04d171a57f5935d3cc30750a78b93cf1ad1a6dd96aa9598eef41",
+    ".lab/compute05/install/lib/libpatch05.so": "772cd4edcece7247527b53e0ec3286bd03bdcf8cfa69d5413d237325a98d5dab",
+    ".lab/compute05/install/lib/libkernel05.so": "165b848643e2e5d04952d82c08845b9eb7f19d0fdab1d35467dc51c711f0e860",
+    ".lab/compute05/install/lib/schema/generatedSchema.usda": "d993e3df61cb1e6eb076048346fbf360e835836b747103e47592394480d7de7c",
+    ".lab/compute05/install/lib/schema/plugInfo.json": "b24ed50d012991190b5dfb75a2f6591c6a44a753e149fcdb81243edee3fc1d17",
+    ".lab/compute05/sdk/lib/libosdCPU.so": "79e42a120155c9dcb3fcedf3791e022ee565f93ced56e007c4161d3e98dd131c",
+    ".lab/compute05/sdk/lib/libusd_execUsd.so": "a94f048f13eb1b59597beb15c9e40cad6f8371cf74dc6a346fd15abb00917b1a",
+    ".lab/compute05/sdk/lib/libusd_exec.so": "5873ef18734412e6e525a3874d70dbc48d02efc17b608db8fd432bcba369d8a6",
+    "experiments/compute05/plugin.cpp": "b436d0492b01987952a7660f5dcb8f70dea8ba2f831fd789bf7dff80832f63a0",
+    "experiments/compute05/kernel.cpp": "1e33fa1eb8b15245cf3036b3e367bb57dc08425d76e77e499e8d58a27b7adfd6",
+    "experiments/compute05/kernel.h": "dfaefb1816a0443f738bb45eff546c5e41169174c0463c379214bd525711ade0",
+    "experiments/compute04/geometry.cpp": "f9bca2852e9d765d868ac2f3518a07edc6e3252082b52e5bf103e731607d6f58",
+    ".lab/compute05/lab/compile_commands.json": "dcc82c4483e8b07f75c92ab704bdcaa4c34961ac91ee61a9f21967862b29e4d1"
+  }
+}

@@ -1,0 +1,522 @@
+{
+  "bad-budget/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "cold",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/budget.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359499,
+    "wall_s": 0.05072864000976551,
+    "cpu_s": 0.061095,
+    "peak_kib": 41104,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 2
+  },
+  "bad-inf/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "cold",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/inf.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359444,
+    "wall_s": 0.05094572200323455,
+    "cpu_s": 0.060499,
+    "peak_kib": 41104,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 2
+  },
+  "bad-missing/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "cold",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/missing.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359459,
+    "wall_s": 0.04873190000944305,
+    "cpu_s": 0.059514,
+    "peak_kib": 41160,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 2
+  },
+  "bad-nan/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "cold",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/nan.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359439,
+    "wall_s": 0.050797992007574067,
+    "cpu_s": 0.062549,
+    "peak_kib": 40992,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 2
+  },
+  "bad-negative/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "cold",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/negative.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359429,
+    "wall_s": 0.05188511699088849,
+    "cpu_s": 0.06283899999999999,
+    "peak_kib": 41132,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 2
+  },
+  "bad-range/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "cold",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/range.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359464,
+    "wall_s": 0.0487492529937299,
+    "cpu_s": 0.059067999999999996,
+    "peak_kib": 41100,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 2
+  },
+  "bad-repeat/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "cold",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/repeat.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359469,
+    "wall_s": 0.0487259229994379,
+    "cpu_s": 0.059642,
+    "peak_kib": 41104,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 2
+  },
+  "bad-short/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "cold",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/short.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359492,
+    "wall_s": 0.050858899994636886,
+    "cpu_s": 0.061954999999999996,
+    "peak_kib": 41100,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 2
+  },
+  "bad-type/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "cold",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/type.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359454,
+    "wall_s": 0.0508949780050898,
+    "cpu_s": 0.061763,
+    "peak_kib": 41148,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 2
+  },
+  "bad-zero/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "cold",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/zero.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359434,
+    "wall_s": 0.050681712993537076,
+    "cpu_s": 0.061517,
+    "peak_kib": 40976,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 2
+  },
+  "base-S0.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/bin/usdchecker",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/S0.usdc"
+    ],
+    "sdk": ".lab/h/sdk",
+    "pid": 3359574,
+    "wall_s": 0.0683493870019447,
+    "cpu_s": 0.109041,
+    "peak_kib": 45944,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "base-S2.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/bin/usdchecker",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/S2.usdc"
+    ],
+    "sdk": ".lab/h/sdk",
+    "pid": 3359598,
+    "wall_s": 0.07108868600334972,
+    "cpu_s": 0.109397,
+    "peak_kib": 45936,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "base-S3.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/bin/usdchecker",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/S3.usdc"
+    ],
+    "sdk": ".lab/h/sdk",
+    "pid": 3359605,
+    "wall_s": 0.0682137830008287,
+    "cpu_s": 0.107334,
+    "peak_kib": 45948,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "base.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/usd-worker/bin/python",
+      "-IBS",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute05/stage.py",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk",
+      "base"
+    ],
+    "sdk": ".lab/h/sdk",
+    "pid": 3359551,
+    "wall_s": 0.5890426669939188,
+    "cpu_s": 0.616763,
+    "peak_kib": 123948,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "candidate-S0.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/bin/usdchecker",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/S0.usdc"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359616,
+    "wall_s": 0.06592137200641446,
+    "cpu_s": 0.10456499999999999,
+    "peak_kib": 46108,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "candidate-S2.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/bin/usdchecker",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/S2.usdc"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359636,
+    "wall_s": 0.06789260799996555,
+    "cpu_s": 0.106982,
+    "peak_kib": 46088,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "candidate-S3.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk/bin/usdchecker",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/S3.usdc"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359641,
+    "wall_s": 0.0656543020013487,
+    "cpu_s": 0.10419199999999999,
+    "peak_kib": 45968,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "candidate.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/usd-worker/bin/python",
+      "-IBS",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute05/stage.py",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/sdk",
+      "candidate"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359610,
+    "wall_s": 0.5614239130081842,
+    "cpu_s": 0.586394,
+    "peak_kib": 125148,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "direct-test/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/direct",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/r1.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359319,
+    "wall_s": 0.08832735000760294,
+    "cpu_s": 0.107455,
+    "peak_kib": 65620,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "graph-bad-edit/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "bad-edit",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/r1.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359504,
+    "wall_s": 0.052944365990697406,
+    "cpu_s": 0.070341,
+    "peak_kib": 44844,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 2
+  },
+  "graph-cold/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "cold",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/r1.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359270,
+    "wall_s": 0.05754747800529003,
+    "cpu_s": 0.075551,
+    "peak_kib": 44688,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "graph-stable/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "stable",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/r1.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359265,
+    "wall_s": 0.06397920100425836,
+    "cpu_s": 0.08524699999999999,
+    "peak_kib": 45596,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "graph-steps/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "steps",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/r1.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359254,
+    "wall_s": 0.0634591460111551,
+    "cpu_s": 0.087723,
+    "peak_kib": 45684,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "graph-structure/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "structure",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/r1.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359280,
+    "wall_s": 0.06014663400128484,
+    "cpu_s": 0.080901,
+    "peak_kib": 44816,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "graph-time/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "time",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/r1.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359275,
+    "wall_s": 0.05958140600705519,
+    "cpu_s": 0.079454,
+    "peak_kib": 45584,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "graph-trace/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "trace",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/r1.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359260,
+    "wall_s": 0.06359844301186968,
+    "cpu_s": 0.086971,
+    "peak_kib": 45200,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "oracle.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/usd-worker/bin/python",
+      "-IBS",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute05/stage.py",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk",
+      "oracle"
+    ],
+    "sdk": ".lab/h/sdk",
+    "pid": 3359244,
+    "wall_s": 0.2617329519998748,
+    "cpu_s": 0.272762,
+    "peak_kib": 115160,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "plain-invalid/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/plain",
+      "invalid",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/r1.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359509,
+    "wall_s": 0.04672173800645396,
+    "cpu_s": 0.059743000000000004,
+    "peak_kib": 37904,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "plain-steps/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/plain",
+      "steps",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/r1.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359249,
+    "wall_s": 0.0595699080004124,
+    "cpu_s": 0.07181,
+    "peak_kib": 39084,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "prior/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "cold",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/r0.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359314,
+    "wall_s": 0.059299122003722005,
+    "cpu_s": 0.077579,
+    "peak_kib": 44684,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "recovered/call.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+      "cold",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/r1.usda",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+    ],
+    "sdk": ".lab/compute05/sdk",
+    "pid": 3359540,
+    "wall_s": 0.055125408005551435,
+    "cpu_s": 0.07181,
+    "peak_kib": 44556,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "source.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/usd-worker/bin/python",
+      "-IBS",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute05/stage.py",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk",
+      "source"
+    ],
+    "sdk": ".lab/h/sdk",
+    "pid": 3359133,
+    "wall_s": 2.1190483450045576,
+    "cpu_s": 2.269692,
+    "peak_kib": 162552,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  },
+  "writer.process.json": {
+    "command": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/usd-worker/bin/python",
+      "-IBS",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/compute05/stage.py",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk",
+      "write"
+    ],
+    "sdk": ".lab/h/sdk",
+    "pid": 3359546,
+    "wall_s": 0.44502751099935267,
+    "cpu_s": 0.479653,
+    "peak_kib": 122452,
+    "threads": "4",
+    "sampled_peak": 5,
+    "exit": 0
+  }
+}

@@ -1,0 +1,9 @@
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+pid 3388907 sdk /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk api (0, 26, 11)
+format None
+Sdr None
+
+	Error in 'pxrInternal_v0_26_11__pxrReserved__::SdfLayer::_OpenLayerAndUnlockRegistry' at line 3565 in file /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usd/sdf/layer.cpp : 'Cannot determine file format for @/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/mat.G4L5hEQt/red.mtlx@'
+	Error in 'pxrInternal_v0_26_11__pxrReserved__::UsdStage::Open' at line 1287 in file /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/src/usd/pxr/usd/usd/stage.cpp : 'Failed to open layer @/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/mat.G4L5hEQt/red.mtlx@'

@@ -1,0 +1,40 @@
+{
+  "Plugins": [
+    {
+      "Name": "Hitchcock05Schemas",
+      "Type": "resource",
+      "ResourcePath": ".",
+      "Info": {
+        "Types": {
+          "HitchcockLabPatchAPI": {
+            "alias": {"UsdSchemaBase": "LabPatchAPI"},
+            "bases": ["UsdAPISchemaBase"],
+            "schemaIdentifier": "LabPatchAPI",
+            "schemaKind": "singleApplyAPI"
+          },
+          "HitchcockLabMarkerAPI": {
+            "alias": {"UsdSchemaBase": "LabMarkerAPI"},
+            "bases": ["UsdAPISchemaBase"],
+            "schemaIdentifier": "LabMarkerAPI",
+            "schemaKind": "singleApplyAPI"
+          }
+        }
+      }
+    },
+    {
+      "Name": "Hitchcock05Computations",
+      "Type": "library",
+      "Root": ".",
+      "ResourcePath": ".",
+      "LibraryPath": "../libpatch05.so",
+      "Info": {
+        "Exec": {
+          "Schemas": {
+            "HitchcockLabPatchAPI": {"allowsPluginComputations": true},
+            "HitchcockLabMarkerAPI": {"allowsPluginComputations": true}
+          }
+        }
+      }
+    }
+  ]
+}

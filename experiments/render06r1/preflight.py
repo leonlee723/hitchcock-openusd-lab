@@ -19,6 +19,10 @@ for group in ('fixtures2','extra','scenes0/*','settings/exec','regression/mat.00
             typ=prim.GetTypeName()
             name=str(prim.GetPath())
             row['paths'][name]=typ
+            imageable=G.Imageable(prim)
+            if typ=="PhysicsScene" or (imageable and imageable.ComputePurpose() in ("guide","proxy")):
+                row.setdefault("excluded",[]).append(name)
+                continue
             if typ not in ('','Xform','Scope','Mesh','PointInstancer','Camera','Material','Shader','DistantLight','SphereLight'):
                 row['issues'][name]='UNSUPPORTED_PRIM'
             if prim.IsA(S.Shader):

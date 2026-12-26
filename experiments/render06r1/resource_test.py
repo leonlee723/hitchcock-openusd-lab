@@ -31,7 +31,7 @@ with ThreadPoolExecutor(max_workers=2) as pool:
             time.sleep(.05)
         else:raise RuntimeError('queue not observed')
     for task in futures:task.result()
-for mode,reason in [('cancel','CANCELLED'),('lost','BACKEND_LOST'),('timeout','DEADLINE_EXCEEDED'),('wrong','BACKEND_LOST')]:
+for mode,reason in [('hidden','BACKEND_LOST'),('cancel','CANCELLED'),('lost','BACKEND_LOST'),('timeout','DEADLINE_EXCEEDED'),('wrong','BACKEND_LOST')]:
     expect(reason,lambda:render('gpuFail'+mode,'CUDA',mode))
     assert not (w/'runs'/('gpuFail'+mode)/'complete.json').exists()
 render('gpuRecovery','CUDA')

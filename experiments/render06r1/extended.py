@@ -16,3 +16,9 @@ for dev in ('CUDA','OPTIX'):
     for case in ('adapt','q-exec2'):
         render(dev+'_'+case,'fixtures2/'+case+'.usda',device=dev)
 render('gpu4','scenes0/SOURCE_PRISTINE/lit.usda',8,(960,540),'CUDA')
+for src in sorted((w/'fixtures2').glob('patch*.usda')):
+    if src.stem not in ('patchbadport','patchbadshader','patchabsent'):
+        render(src.stem,'fixtures2/'+src.name)
+for part in ('cloth','softstiffdrag'):
+    for t in (0,12,24):
+        render('close'+part+str(t),'scenes0/Newton/litclose'+part+'.usda',t,(960,540))

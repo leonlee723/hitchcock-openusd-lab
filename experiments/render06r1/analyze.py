@@ -50,7 +50,7 @@ for i,z in enumerate((10,14)):
 res['dynamic']={}
 for t in (0,8,24,48):
     name='aligned'+str(t)
-    a=np.load(w.parent/f'jobs/dynamic2/dynamic2/{10*t}.npz')
+    a=np.load(w.parent/f'jobs/dynamic3/dynamic3/{10*t}.npz')
     for j,i in enumerate((0,2,4),1):
         x=a['ids']==j
         y=raw(name)==i
@@ -88,7 +88,7 @@ def sheet(names,name):
         if key.startswith('storm'):
             _,v,t=key.split()
             p=next((w/'scenes0'/v).glob('view.*/f'+t+'.png'))
-        elif key.startswith('sensor'):p=w.parent/f"jobs/dynamic2/dynamic2/{key.split()[1]}.png"
+        elif key.startswith('sensor'):p=w.parent/f"jobs/dynamic3/dynamic3/{key.split()[1]}.png"
         else:p=runs/key/'preview.png'
         frame=Image.open(p)
         frame.thumbnail((320,180))

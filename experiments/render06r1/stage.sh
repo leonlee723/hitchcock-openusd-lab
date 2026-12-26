@@ -12,4 +12,6 @@ if [[ -d $w/regression ]];then
  cp -r "$w/regression/mat.00000001" "$n/regression/"
  for color in red blue;do sed '/float inputs:intensity/a\            bool inputs:normalize = 1' "$n/regression/mat.00000001/preview-$color.usda" >"$n/regression/mat.00000001/lit-$color.usda"; done
 fi
+bash "$x/../render06r/sdk.sh" "$w" "$x/uv.py" "$n/fixtures2"
+bash "$x/../render06r/sdk.sh" "$w" "$x/close.py" "$n"
 bash "$x/../render06r/sdk.sh" "$w" "$x/preflight.py" "$n" >"$n/preflight.log" 2>&1

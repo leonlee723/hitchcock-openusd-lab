@@ -61,7 +61,7 @@ index 391806c,c04c23e..0000000
 ++>>>>>>> 8c0d9474d231a2bc400bcd01a1305160ece1a4d0
   Cycles Renderer
   ===============
-  
+
 ++ git ls-files -u -- third_party/cycles/README.md
 + test -n '100644 1176b29305afa3434da4e2892f616e43a2525980 1	third_party/cycles/README.md
 100644 391806ca135c404427437ef8c3194ca53bbbb5bc 2	third_party/cycles/README.md

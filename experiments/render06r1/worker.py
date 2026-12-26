@@ -91,6 +91,15 @@ def environment(w,out,device):
         PXR_WORK_THREAD_LIMIT='4',OMP_NUM_THREADS='4',XDG_CACHE_HOME=str(out/'xdg'),
         CUDA_CACHE_PATH=str(out/'cuda'),CUDA_VISIBLE_DEVICES='0',CYCLES_LOGGING='1',
         CYCLES_LOGGING_LEVEL='info',CYCLES_DEVICE=device)
+def verify_kernel(w,device,pin):
+    suffix='.cubin.zst' if device=='CUDA' else '.ptx.zst'
+    targets=[k for k in pin if k.endswith(suffix)]
+    check(targets,'MISSING_KERNEL')
+    check(device!='CUDA' or all('sm_86' in k for k in targets),'ARCH_MISMATCH')
+    check(all(read(w/'identity.json')['artifacts'].get(str(w/k))==pin[k] for k in targets),'WRONG_KERNEL')
+    check(all((w/k).is_file() and digest(w/k)==pin[k] for k in targets),'WRONG_KERNEL')
+    return targets
+
 def execute(w,name,q,pinned,mode='normal'):
     check(w.parent.parent==R/'.lab' and w.resolve()==w and w.parent.name.startswith('phase06r1.') and w.name in ('first','second','repeat') and
           re.fullmatch('[A-Za-z0-9_-]+',name),'SCOPE')
@@ -102,14 +111,11 @@ def execute(w,name,q,pinned,mode='normal'):
     env=environment(w,out,device)
     if device!='CPU':
         pin=read(w/'kernels.json')
-        suffix='.cubin.zst' if device=='CUDA' else '.ptx.zst'
-        targets=[k for k in pin if k.endswith(suffix)]
-        check(targets and (device!='CUDA' or any('sm_86' in k for k in targets)),'MISSING_KERNEL')
-        check(all(read(w/'identity.json')['artifacts'].get(str(w/k))==pin[k] for k in targets),'WRONG_KERNEL')
-        check(all((w/k).is_file() and digest(w/k)==pin[k] for k in targets),'WRONG_KERNEL')
+        targets=verify_kernel(w,device,pin)
         save(out/'kernel.json',{k:pin[k] for k in targets})
         env['OPTIX_CACHE_PATH']=str(w/'optixcache')
         env['CUDA_CACHE_PATH']=str(w/'cudacache')
+    if mode=='hidden':env['CUDA_VISIBLE_DEVICES']=''
     if mode=='wrong':env['CYCLES_DEVICE']='CPU'
     if q['exe']=='hostRefine':env['REFINE_TEST']='1'
     if mode=='missing':env.pop('PXR_PLUGINPATH_NAME')

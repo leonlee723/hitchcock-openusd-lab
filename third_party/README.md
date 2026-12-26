@@ -63,3 +63,7 @@ git commit -m "Restore previous SDK pins"
 python3 scripts/subtrees.py sync
 python3 scripts/subtrees.py verify
 ```
+
+## Physical source candidates
+
+Genesis World and Quadrants use the dedicated locks under experiments/physical06a1/locks. The original SDK registry remains unchanged. Each component JSON records upstream SHA, tag version, original and filtered trees, split and every retained or excluded object. Gitlinks are handled separately through deps.py. No asset submodule is checked out. See experiments/physical06a1/README.md before building or updating.

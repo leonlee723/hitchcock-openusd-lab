@@ -1,0 +1,8 @@
+cython>=3.0.0
+setuptools>=77
+wheel
+scikit-build-core>=0.10
+nanobind>=2.12.0,<2.14.0
+numpy==2.3.5
+setuptools_scm>=6
+build

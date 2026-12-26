@@ -1,0 +1,10 @@
+!! .lab
+!! .pytest_cache
+!! .venv
+!! benchmarks
+!! configs
+!! experiments
+!! scripts
+!! src
+!! tests
+!! third_party

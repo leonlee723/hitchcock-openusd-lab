@@ -1,0 +1,6 @@
+rc=1
+* Building wheel...
+-- The CXX compiler identification is Clang 22.1.8
+-- Compiling LLVM byte code file for arch x64
+-- Compiling LLVM byte code file for arch cuda
+ninja: error: '/usr/lib/x86_64-linux-gnu/libz3.so', needed by 'quadrants_python.cpython-312-x86_64-linux-gnu.so', missing and no known rule to make it

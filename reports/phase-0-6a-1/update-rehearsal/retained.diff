@@ -1,0 +1,26 @@
+diff --git a/third_party/genesis-world/REHEARSAL.md b/third_party/genesis-world/REHEARSAL.md
+new file mode 100644
+index 0000000..069b235
+--- /dev/null
++++ b/third_party/genesis-world/REHEARSAL.md
+@@ -0,0 +1 @@
++SYNTHETIC non-conflict
+diff --git a/third_party/genesis-world/genesis/engine/scene.py b/third_party/genesis-world/genesis/engine/scene.py
+index 31c0d6f..6b8497e 100644
+--- a/third_party/genesis-world/genesis/engine/scene.py
++++ b/third_party/genesis-world/genesis/engine/scene.py
+@@ -2173,0 +2174 @@ class Scene(BuildableMixin, RBC):
++    # SYNTHETIC upstream annotation.
+diff --git a/third_party/quadrants/REHEARSAL.md b/third_party/quadrants/REHEARSAL.md
+new file mode 100644
+index 0000000..069b235
+--- /dev/null
++++ b/third_party/quadrants/REHEARSAL.md
+@@ -0,0 +1 @@
++SYNTHETIC non-conflict
+diff --git a/third_party/quadrants/quadrants/python/export_lang.cpp b/third_party/quadrants/quadrants/python/export_lang.cpp
+index ed0bb0a..d0adff2 100644
+--- a/third_party/quadrants/quadrants/python/export_lang.cpp
++++ b/third_party/quadrants/quadrants/python/export_lang.cpp
+@@ -1054,0 +1055 @@ void export_lang(nb::module_ &m) {
++  // SYNTHETIC upstream annotation.

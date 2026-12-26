@@ -1,0 +1,68 @@
+{
+ "clang-22": {
+  "Filename": "pool/main/l/llvm-toolchain-22/clang-22_22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81_amd64.deb",
+  "SHA256": "0153d60799f66344f4b1d13e0de28edaf25aed384453b3ac2e5dd15e06ba70e7",
+  "Size": "209164",
+  "Version": "1:22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81"
+ },
+ "libclang-common-22-dev": {
+  "Filename": "pool/main/l/llvm-toolchain-22/libclang-common-22-dev_22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81_amd64.deb",
+  "SHA256": "d3a8cd0089d4756f045aea2f320c35dd372ca88c774e3e90c9645b6a404110f7",
+  "Size": "834414",
+  "Version": "1:22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81"
+ },
+ "libclang-cpp22": {
+  "Filename": "pool/main/l/llvm-toolchain-22/libclang-cpp22_22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81_amd64.deb",
+  "SHA256": "819cccae27885e70ecb23c4a42065ce50bba8c62740b6728f637698de76faa3d",
+  "Size": "14435522",
+  "Version": "1:22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81"
+ },
+ "libclang-rt-22-dev": {
+  "Filename": "pool/main/l/llvm-toolchain-22/libclang-rt-22-dev_22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81_amd64.deb",
+  "SHA256": "d409b94c94b01a3a701965527470345d276657032132c70444e061b52269bee4",
+  "Size": "4425100",
+  "Version": "1:22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81"
+ },
+ "libllvm22": {
+  "Filename": "pool/main/l/llvm-toolchain-22/libllvm22_22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81_amd64.deb",
+  "SHA256": "4bd592cab11e90e5b8625b5e3a1ceb5936e843c63bf7394f6f6506aa41302164",
+  "Size": "32365972",
+  "Version": "1:22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81"
+ },
+ "lld-22": {
+  "Filename": "pool/main/l/llvm-toolchain-22/lld-22_22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81_amd64.deb",
+  "SHA256": "7d04467abbfa07c704fa245adc31203fe960b6480f9996690997f7774e116d94",
+  "Size": "1640536",
+  "Version": "1:22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81"
+ },
+ "llvm-22": {
+  "Filename": "pool/main/l/llvm-toolchain-22/llvm-22_22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81_amd64.deb",
+  "SHA256": "867511067985ba99704fb55a6517111f51f75a2006d80f927271d6fce434ecbf",
+  "Size": "20879218",
+  "Version": "1:22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81"
+ },
+ "llvm-22-dev": {
+  "Filename": "pool/main/l/llvm-toolchain-22/llvm-22-dev_22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81_amd64.deb",
+  "SHA256": "d3aa93146a17065a12428a0db4f94eaf77475e25030784235396dc67b841cd01",
+  "Size": "55734210",
+  "Version": "1:22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81"
+ },
+ "llvm-22-linker-tools": {
+  "Filename": "pool/main/l/llvm-toolchain-22/llvm-22-linker-tools_22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81_amd64.deb",
+  "SHA256": "458f1f12623e9b529e56cc1937909a5bf6ba01eb035a7cfc3f38004d8e86e165",
+  "Size": "1384468",
+  "Version": "1:22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81"
+ },
+ "llvm-22-runtime": {
+  "Filename": "pool/main/l/llvm-toolchain-22/llvm-22-runtime_22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81_amd64.deb",
+  "SHA256": "705c26bf6518f209558dd8eada84a87c90adc827c1f906c1eecbcdf1e472c7da",
+  "Size": "681626",
+  "Version": "1:22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81"
+ },
+ "llvm-22-tools": {
+  "Filename": "pool/main/l/llvm-toolchain-22/llvm-22-tools_22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81_amd64.deb",
+  "SHA256": "5cb83fa958970200d7952004f9471e4e314056cf8a11f188bb03f8a48d14dd56",
+  "Size": "563732",
+  "Version": "1:22.1.8~++20260613092327+e80beda6e255-1~exp1~20260613092437.81"
+ }
+}

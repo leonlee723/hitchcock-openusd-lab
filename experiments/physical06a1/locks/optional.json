@@ -1,0 +1,1 @@
+{"scope":"linux-x86_64 CPython 3.12.16 CUDA 12.8.1","genesis-world":["usd","Rasterizer"],"disabled":["Nyx","LuisaRender","external/assets","Vulkan","Metal","ROCm","AOT","OpenExec direct"],"native_runtime":{"z3":"4.8.12-1"},"build_only":{"glslang":"15.4.0-202610051822","llvm":"22.1.8","cmake":"3.31.10","ninja":"1.13.2"}}

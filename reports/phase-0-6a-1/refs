@@ -1,0 +1,9 @@
+1e58d86e5f50cec210f833bd7e25ade30bac49e6 refs/heads/integration/opendcc-phase0
+44dcf69a6e54d018efc8eefe20caf2a506d4f431 refs/heads/master
+7526c92325b9bd95f0a1a78c4c5876bbfd0757a9 refs/heads/upgrade/opendcc-platform
+34a6e459fa14efd79be5365118f5a41a78bb5c07 refs/tags/baseline/pre-v0.3
+9aff9c661837c59f4f7b015a0ab94c0b87f7afeb refs/tags/phase-0.1
+8bd89bb2b575b23c718d4499321612339387af7f refs/tags/phase-0.2
+70d9b78834f468cb5f396653e1819af63f6f8c4c refs/tags/phase-0.3
+1b570ce76694506a9c7f7cbbe5527eef7b424ece refs/tags/phase-0.4
+3197fa0aa5bde6c1f76d24de61d55eb6bfd192d1 refs/tags/phase-0.5

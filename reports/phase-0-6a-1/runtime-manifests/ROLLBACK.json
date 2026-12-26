@@ -1,0 +1,130 @@
+{
+ "restore-cpu": {
+  "rc": 0,
+  "gpu_mib": 0,
+  "cache": [
+   {
+    "files": 0,
+    "bytes": 0
+   },
+   {
+    "files": 4,
+    "bytes": 55932
+   }
+  ],
+  "preflight_s": 0.24236935802036896,
+  "build": "5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f",
+  "variant": "SOURCE_PRISTINE",
+  "device": "cpu",
+  "task": "kernels",
+  "manifest": "0a06857376e101d897535fce50a72a7253c80a21fcd0abc530488dbe6de38f37",
+  "probe": [],
+  "marker": null,
+  "native": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/lib/python3.12/site-packages/quadrants/_lib/core/quadrants_python.cpython-312-x86_64-linux-gnu.so",
+  "sha256": "a4cf4858fa5d9631f763d16677785cdc2c41cc14b10be23ea1258efd746c857d",
+  "qd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/lib/python3.12/site-packages/quadrants/__init__.py",
+  "genesis": null,
+  "native_commit": "aada5c770ce2efe6f83c3cbcceaf71545ad006a8",
+  "elapsed_worker": 5.9341267840063665,
+  "elapsed": 7.1247872870007996,
+  "evidence": ".lab/physical061/jobs/ROLLBACK/restore-cpu",
+  "peak_kib": 776204
+ },
+ "restore-cuda": {
+  "rc": 0,
+  "gpu_mib": 282,
+  "cache": [
+   {
+    "files": 0,
+    "bytes": 0
+   },
+   {
+    "files": 14,
+    "bytes": 532349
+   }
+  ],
+  "preflight_s": 0.22374911300721578,
+  "build": "5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f",
+  "variant": "SOURCE_PRISTINE",
+  "device": "cuda",
+  "task": "kernels",
+  "manifest": "0a06857376e101d897535fce50a72a7253c80a21fcd0abc530488dbe6de38f37",
+  "probe": [],
+  "marker": null,
+  "native": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/lib/python3.12/site-packages/quadrants/_lib/core/quadrants_python.cpython-312-x86_64-linux-gnu.so",
+  "sha256": "a4cf4858fa5d9631f763d16677785cdc2c41cc14b10be23ea1258efd746c857d",
+  "qd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/lib/python3.12/site-packages/quadrants/__init__.py",
+  "genesis": null,
+  "native_commit": "aada5c770ce2efe6f83c3cbcceaf71545ad006a8",
+  "elapsed_worker": 6.271869115997106,
+  "elapsed": 7.15878903598059,
+  "evidence": ".lab/physical061/jobs/ROLLBACK/restore-cuda",
+  "peak_kib": 914376
+ },
+ "solve-cpu": {
+  "rc": 0,
+  "gpu_mib": 0,
+  "cache": [
+   {
+    "files": 4,
+    "bytes": 55932
+   },
+   {
+    "files": 111,
+    "bytes": 10828149
+   }
+  ],
+  "preflight_s": 0.23371534299803898,
+  "build": "5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f",
+  "variant": "SOURCE_PRISTINE",
+  "device": "cpu",
+  "task": "sim",
+  "manifest": "0a06857376e101d897535fce50a72a7253c80a21fcd0abc530488dbe6de38f37",
+  "probe": [
+   480
+  ],
+  "marker": null,
+  "native": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/lib/python3.12/site-packages/quadrants/_lib/core/quadrants_python.cpython-312-x86_64-linux-gnu.so",
+  "sha256": "a4cf4858fa5d9631f763d16677785cdc2c41cc14b10be23ea1258efd746c857d",
+  "qd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/lib/python3.12/site-packages/quadrants/__init__.py",
+  "genesis": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/lib/python3.12/site-packages/genesis/__init__.py",
+  "native_commit": "aada5c770ce2efe6f83c3cbcceaf71545ad006a8",
+  "elapsed_worker": 97.4391001650074,
+  "elapsed": 100.32582045500749,
+  "evidence": ".lab/physical061/jobs/ROLLBACK/solve-cpu",
+  "peak_kib": 1615048
+ },
+ "solve-cuda": {
+  "rc": 0,
+  "gpu_mib": 471,
+  "cache": [
+   {
+    "files": 14,
+    "bytes": 532349
+   },
+   {
+    "files": 183,
+    "bytes": 38013874
+   }
+  ],
+  "preflight_s": 0.2460371470078826,
+  "build": "5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f",
+  "variant": "SOURCE_PRISTINE",
+  "device": "cuda",
+  "task": "sim",
+  "manifest": "0a06857376e101d897535fce50a72a7253c80a21fcd0abc530488dbe6de38f37",
+  "probe": [
+   480
+  ],
+  "marker": null,
+  "native": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/lib/python3.12/site-packages/quadrants/_lib/core/quadrants_python.cpython-312-x86_64-linux-gnu.so",
+  "sha256": "a4cf4858fa5d9631f763d16677785cdc2c41cc14b10be23ea1258efd746c857d",
+  "qd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/lib/python3.12/site-packages/quadrants/__init__.py",
+  "genesis": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/lib/python3.12/site-packages/genesis/__init__.py",
+  "native_commit": "aada5c770ce2efe6f83c3cbcceaf71545ad006a8",
+  "elapsed_worker": 124.54512905899901,
+  "elapsed": 128.40414011201938,
+  "evidence": ".lab/physical061/jobs/ROLLBACK/solve-cuda",
+  "peak_kib": 2397188
+ }
+}

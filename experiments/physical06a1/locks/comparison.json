@@ -1,0 +1,7 @@
+{
+ "thresholds":"../limits.json",
+ "trajectory":"F06 max per-axis position <=0.015 m at all steps, velocity <=0.003 m/s to 0.375 s, compare same device/time step/case to reference",
+ "timing":"Serial on idle project. Rotate order of three isolated processes per device. No background builder. Report p50/p95 of 36 launch+sync samples per size, medians by process, one first kernel per process. Review median ratios above 1.2 and repeat sustained regressions. No blanket equivalence claim.",
+ "camera":"Original center and off-axis optical Z within 0.02 m, different segmentation IDs. Evaluate edge mismatch separately and compare across variants. Preserve strict edge failures.",
+ "screen":"Profiles collected during build are functional only. Fresh home for formal measure. No kernel/solver settings changed."
+}

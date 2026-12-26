@@ -1,0 +1,21 @@
+quadrants 1349 fbf1db63b12f6e25b5e8dd16d911b907c1ceebcc 23fb923092da854d05938be480aba39d721a2b2f d8e70db689ececc0f3c6b375d3f649a29f956ae8 d8e70db689ececc0f3c6b375d3f649a29f956ae8 c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+genesis-world 424 1b0fa6340ec76f0b711b880cb9fc2cf4925807a6 0175f1841b1d8d16bc2664bc02a614119a351875 ddeac3b5e3f459f3dd3b53b7a5610ce5f8ab2e93 ddeac3b5e3f459f3dd3b53b7a5610ce5f8ab2e93 43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1
+FP16 0a92994d729ff76a58f692d3028ca1b64b145d91 3d289db2b43a36298c30c3e0d981338cc041f178
+PicoSHA2 1677374f23352716fc52183255a40c1b8e1d53eb 31821f180986407f4d1d4871270a552d862c99e7
+SPIRV-Headers 2a611a970fdbc41ac2e3e328802aed9985352dca 7e31ca89da878e2d309cd74c687fd1866f2580a6
+SPIRV-Tools 33e02568181e3312f49a3cf33df470bf96ef293a 2f1f5b8db87d40ded489ae4056917bc32c0fe0c2
+Vulkan-Headers 409c16be502e39fe70dd6fe2d9ad4842ef2c9a53 01f7a20b73ab06e6fab6047d67a9060965ae7ef7
+VulkanMemoryAllocator 539c0a8d8e3733c9f25ea9a184c85c77504f1653 21a7e2537f1f379984a40ab5adf1d9c560dee1aa
+dlpack 93c8f2a3c774b84af6f652b1992c48164fae60fc c1f027d001d1a2b0046882c4271be0f545c1ce68
+eigen 70d8d99d0df9fd967b135efd8d12ed20fc48d007 abe714485671f70826a968794a618cd73da7a811
+spdlog c3aed4b68373955e1cc94307683d44dca1515d2b 8f243f0d411475e6fc809312dcd5381f02b38ed8
+volk a8da8ef3368482b0ee9b0ec0c6079a16a89c6924 bd50ec6fef111db7bf22cf5a12b5efeabc7880f5
+Using Python 3.12.16 environment at: .lab/physical061/envs/ROLLBACK
+Resolved 2 packages in 2ms
+Prepared 2 packages in 0.54ms
+Installed 2 packages in 331ms
+ + genesis-world==1.7.0 (from file:///home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/G0/dist/genesis_world-1.7.0-py3-none-any.whl)
+ + quadrants==1.6.0 (from file:///home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/Q0d/dist/quadrants-1.6.0-cp312-cp312-linux_x86_64.whl)
+Using Python 3.12.16 environment at: .lab/physical061/envs/ROLLBACK
+Checked 92 packages in 16ms
+All installed packages are compatible

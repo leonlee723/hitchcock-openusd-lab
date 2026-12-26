@@ -1,0 +1,99 @@
++ set -euo pipefail
++ d=$ROOT/.lab/physical061
++ name=drill2
++ c=$ROOT/.lab/physical061/candidate
++ g=$ROOT/.lab/physical061/genesis-world
++ q=$ROOT/.lab/physical061/quadrants
+++ cat $ROOT/.lab/physical061/pristine
++ base=1816ff6e11d1ae09da854d452439160d150baab6
+++ git -C $ROOT/.lab/physical061/genesis-world rev-parse 'HEAD^'
++ prev=e3d79d0143ec8c9727832ba2f3b26b53dfff4886
+++ git -C $ROOT/.lab/physical061/genesis-world rev-parse 'filtered^{tree}'
++ old=ddeac3b5e3f459f3dd3b53b7a5610ce5f8ab2e93
++ export GIT_INDEX_FILE=$ROOT/.lab/physical061/index-drill2
++ GIT_INDEX_FILE=$ROOT/.lab/physical061/index-drill2
++ git -C $ROOT/.lab/physical061/genesis-world read-tree ddeac3b5e3f459f3dd3b53b7a5610ce5f8ab2e93
++ git -C $ROOT/.lab/physical061/genesis-world diff --name-only e3d79d0143ec8c9727832ba2f3b26b53dfff4886 HEAD
++ diff -u /dev/fd/63 $ROOT/.lab/physical061/delta-drill2
+++ printf '%s\n' RELEASE.md genesis/version.py pyproject.toml
++ git -C $ROOT/.lab/physical061/genesis-world ls-tree e3d79d0143ec8c9727832ba2f3b26b53dfff4886 RELEASE.md genesis/version.py pyproject.toml
++ git -C $ROOT/.lab/physical061/genesis-world update-index --index-info
+++ git -C $ROOT/.lab/physical061/genesis-world write-tree
++ tree=b473e0af13f672c74f5171fc231e40d7db745daa
++ unset GIT_INDEX_FILE
+++ git -C $ROOT/.lab/physical061/genesis-world commit-tree b473e0af13f672c74f5171fc231e40d7db745daa -m 'Filtered parent e3d79d0143ec8c9727832ba2f3b26b53dfff4886'
++ prior=d32207b496dea9e8db686dd9800fdbcdc8f92131
++++ git -C $ROOT/.lab/physical061/genesis-world rev-parse HEAD
+++ git -C $ROOT/.lab/physical061/genesis-world commit-tree ddeac3b5e3f459f3dd3b53b7a5610ce5f8ab2e93 -p d32207b496dea9e8db686dd9800fdbcdc8f92131 -m 'Filtered release 1b0fa6340ec76f0b711b880cb9fc2cf4925807a6'
++ release=60affbd79d6aa970212081f8112c3d25f0e26a7f
++ git -C $ROOT/.lab/physical061/genesis-world update-ref refs/heads/release-drill2 60affbd79d6aa970212081f8112c3d25f0e26a7f
++ git -C $ROOT/.lab/physical061/candidate worktree add -b rehearse-drill2 $ROOT/.lab/physical061/drill2 1816ff6e11d1ae09da854d452439160d150baab6~2
+准备工作区（新分支 'rehearse-drill2'）
+HEAD 现在位于 802acab chore: freeze reviewed Phase 0.6A physical backend assessment
++ cd $ROOT/.lab/physical061/drill2
++ git fetch --no-tags $ROOT/.lab/physical061/genesis-world release-drill2
+来自 $ROOT/.lab/physical061/genesis-world
+ * branch            release-drill2 -> FETCH_HEAD
++ git subtree add --prefix=third_party/genesis-world --squash d32207b496dea9e8db686dd9800fdbcdc8f92131
+Added dir 'third_party/genesis-world'
+++ cat $ROOT/.lab/physical061/custom
++ git cherry-pick c2fb93fca5234540373baba56e34421079a42c79
+[rehearse-drill2 7247482] genesis: expose the batch step as an explicit read-only integration diagnostic
+ Date: Sat Dec 26 20:56:10 2026 +0800
+ 1 file changed, 4 insertions(+)
++ git subtree merge --prefix=third_party/genesis-world --squash 60affbd79d6aa970212081f8112c3d25f0e26a7f
+Merge made by the 'ort' strategy.
+ third_party/genesis-world/RELEASE.md         | 33 ++++++++++++++++++++++++++++
+ third_party/genesis-world/genesis/version.py |  2 +-
+ third_party/genesis-world/pyproject.toml     |  2 +-
+ 3 files changed, 35 insertions(+), 2 deletions(-)
+++ git rev-parse HEAD:third_party/genesis-world
++++ cat $ROOT/.lab/physical061/custom
+++ git rev-parse c2fb93fca5234540373baba56e34421079a42c79:third_party/genesis-world
++ test 1e6126864a0d06ed0226f51d1443e54c5bf94a3a = 1e6126864a0d06ed0226f51d1443e54c5bf94a3a
++ echo 'REAL filtered e3d79d0143ec8c9727832ba2f3b26b53dfff4886 b473e0af13f672c74f5171fc231e40d7db745daa d32207b496dea9e8db686dd9800fdbcdc8f92131 -> 60affbd79d6aa970212081f8112c3d25f0e26a7f ddeac3b5e3f459f3dd3b53b7a5610ce5f8ab2e93'
+REAL filtered e3d79d0143ec8c9727832ba2f3b26b53dfff4886 b473e0af13f672c74f5171fc231e40d7db745daa d32207b496dea9e8db686dd9800fdbcdc8f92131 -> 60affbd79d6aa970212081f8112c3d25f0e26a7f ddeac3b5e3f459f3dd3b53b7a5610ce5f8ab2e93
++ git subtree add --prefix=third_party/quadrants --squash $ROOT/.lab/physical061/quadrants filtered
+git fetch $ROOT/.lab/physical061/quadrants filtered
+来自 $ROOT/.lab/physical061/quadrants
+ * branch            filtered   -> FETCH_HEAD
+Added dir 'third_party/quadrants'
+++ cat $ROOT/.lab/physical061/qpatch
++ git cherry-pick 50d198e44b0ffe4c5ffe7950da0a05e77b7a60e4
+[rehearse-drill2 6045186] quadrants: expose a read-only native diagnostic for local integration tests
+ Date: Sat Dec 26 20:56:10 2026 +0800
+ 1 file changed, 2 insertions(+)
++ for r in genesis-world quadrants
++ prefix=third_party/genesis-world
++ source=$ROOT/.lab/physical061/source-drill2-genesis-world
++ upstream=60affbd79d6aa970212081f8112c3d25f0e26a7f
++ [[ genesis-world = quadrants ]]
++ git worktree add --detach $ROOT/.lab/physical061/source-drill2-genesis-world 60affbd79d6aa970212081f8112c3d25f0e26a7f
+准备工作区（分离头指针 60affbd）
+HEAD 现在位于 60affbd Filtered release 1b0fa6340ec76f0b711b880cb9fc2cf4925807a6
++ echo 'SYNTHETIC non-conflict'
++ git -C $ROOT/.lab/physical061/source-drill2-genesis-world add REHEARSAL.md
++ git -C $ROOT/.lab/physical061/source-drill2-genesis-world commit -qm 'SYNTHETIC: documentation addition'
+++ git -C $ROOT/.lab/physical061/source-drill2-genesis-world rev-parse HEAD
++ git subtree merge --prefix=third_party/genesis-world --squash e7a4a297a9f3212bfb541118a4a428049ba0aa95
+Merge made by the 'ort' strategy.
+ third_party/genesis-world/REHEARSAL.md | 1 +
+ 1 file changed, 1 insertion(+)
+ create mode 100644 third_party/genesis-world/REHEARSAL.md
++ [[ genesis-world = quadrants ]]
++ file=genesis/engine/scene.py
++ sed -i '/^    def sim(self):/,+3{ /^$/a\    # SYNTHETIC upstream annotation.
+}' $ROOT/.lab/physical061/source-drill2-genesis-world/genesis/engine/scene.py
++ git -C $ROOT/.lab/physical061/source-drill2-genesis-world commit -qam 'SYNTHETIC: adjacent change to require review'
+++ git -C $ROOT/.lab/physical061/source-drill2-genesis-world rev-parse HEAD
++ git subtree merge --prefix=third_party/genesis-world --squash b725ea158ee8595e46a52892055d60023f0b0392
+自动合并 third_party/genesis-world/genesis/engine/scene.py
+冲突（内容）：合并冲突于 third_party/genesis-world/genesis/engine/scene.py
+自动合并失败，修正冲突然后提交修正的结果。
+++ git diff --name-only --diff-filter=U
++ test third_party/genesis-world/genesis/engine/scene.py = third_party/genesis-world/genesis/engine/scene.py
++ git diff --cc
++ echo 'REVIEW third_party/genesis-world/genesis/engine/scene.py'
+REVIEW third_party/genesis-world/genesis/engine/scene.py
++ test -f $ROOT/.lab/physical061/drill2-genesis-world.approved
++ exit 42

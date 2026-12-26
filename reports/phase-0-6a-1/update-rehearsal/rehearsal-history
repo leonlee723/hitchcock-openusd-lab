@@ -1,0 +1,35 @@
+*   15786b3 SYNTHETIC: preserve both annotations and quadrants diagnostic
+|\
+| * b2ab639 Squashed 'third_party/quadrants/' changes from 3ff0249..ed021a4
+* | c1458c9 Merge commit 'bcb8b0be9043a43d4f7c6a74f81cfbea77cfc394' into rehearse-drill2
+|\|
+| * bcb8b0b Squashed 'third_party/quadrants/' changes from 23fb923..3ff0249
+* |   fdb2010 SYNTHETIC: preserve both annotations and genesis-world diagnostic
+|\ \
+| * | 3af1b43 Squashed 'third_party/genesis-world/' changes from e7a4a29..b725ea1
+* | | 3a97595 Merge commit '46ae707514429deab021b619d2958512288d83b8' into rehearse-drill2
+|\| |
+| * | 46ae707 Squashed 'third_party/genesis-world/' changes from 60affbd..e7a4a29
+* | | 6045186 quadrants: expose a read-only native diagnostic for local integration tests
+* | |   9ede942 Merge commit '2d54999274b3a4f9bc076fabb685d8df15367293' as 'third_party/quadrants'
+|\ \ \
+| | |/
+| |/|
+| * | 2d54999 Squashed 'third_party/quadrants/' content from commit 23fb923
+|  /
+* | d3bcb20 Merge commit 'fc7c320045fae5a06e6ebbc8f4c7e3a87a3b2abf' into rehearse-drill2
+|\|
+| * fc7c320 Squashed 'third_party/genesis-world/' changes from d32207b..60affbd
+* | 7247482 genesis: expose the batch step as an explicit read-only integration diagnostic
+* | 7308f49 Merge commit '1d852238215959e19e9297b498c6c806c48715f6' as 'third_party/genesis-world'
+|\|
+| * 1d85223 Squashed 'third_party/genesis-world/' content from commit d32207b
+* 802acab chore: freeze reviewed Phase 0.6A physical backend assessment
+* 1e58d86 chore: freeze reviewed Phase 0.5 OpenExec experiments and evidence
+* 6eb427b chore: freeze verified Phase 0.4 compute probes and capability audit
+* fe905c8 chore: freeze verified Phase 0.3 managed USD authoring baseline
+* ba12aab chore: freeze verified Phase 0.2 Qt6 native runtime baseline
+* 6ddc3d0 chore: freeze verified Phase 0.1 unified OpenUSD baseline
+*   7526c92 Merge commit '0f2bc1696d3d7cc0e2806f18dd5527bc650c259a' into upgrade/opendcc-platform
+|\
+| * 0f2bc16 Squashed 'third_party/opendcc/' changes from ce03ebc..270d2f6

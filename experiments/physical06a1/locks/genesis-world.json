@@ -1,0 +1,6406 @@
+{
+ "url": "https://github.com/Genesis-Embodied-AI/genesis-world.git",
+ "version": "1.7.0",
+ "commit": "1b0fa6340ec76f0b711b880cb9fc2cf4925807a6",
+ "upstream_tree": "11056c2280fdec0df1ff86f09ea7eb2ee492fd8f",
+ "selected_tree": "ddeac3b5e3f459f3dd3b53b7a5610ce5f8ab2e93",
+ "split": "0175f1841b1d8d16bc2664bc02a614119a351875",
+ "paths": [
+  {
+   "path": ".gitattributes",
+   "mode": "100644",
+   "oid": "7b2723768b9b6b54e005193dc6d51ed466da66fd",
+   "excluded": ""
+  },
+  {
+   "path": ".github/CODEOWNERS",
+   "mode": "100644",
+   "oid": "dce30f19d82c0b032eb6c00820b06b89785cf44e",
+   "excluded": ""
+  },
+  {
+   "path": ".github/ISSUE_TEMPLATE/1-bug-report.yml",
+   "mode": "100644",
+   "oid": "c59036824ff7b3d11eb9b895ae8b1164786c6de9",
+   "excluded": ""
+  },
+  {
+   "path": ".github/ISSUE_TEMPLATE/2-feature-request.yml",
+   "mode": "100644",
+   "oid": "9e3992ffecea3735d5dbdaf235eadce67fafe67c",
+   "excluded": ""
+  },
+  {
+   "path": ".github/ISSUE_TEMPLATE/3-documentation.yml",
+   "mode": "100644",
+   "oid": "25b23f5a47f6c24eb219b7218486947925fac44f",
+   "excluded": ""
+  },
+  {
+   "path": ".github/ISSUE_TEMPLATE/config.yml",
+   "mode": "100644",
+   "oid": "f0eaa9d3a7afa13bfd966c5b5468958b8ddc3a48",
+   "excluded": ""
+  },
+  {
+   "path": ".github/contributing/ARCHITECTURE.md",
+   "mode": "100644",
+   "oid": "72362eb7b1d76bc68bb811c3375dd3eab80f7354",
+   "excluded": ""
+  },
+  {
+   "path": ".github/contributing/CODING_CONVENTIONS.md",
+   "mode": "100644",
+   "oid": "cf39d995508cc526966597b4ead221f9fab5b690",
+   "excluded": ""
+  },
+  {
+   "path": ".github/contributing/EXAMPLES.md",
+   "mode": "100644",
+   "oid": "c025f5e1c6159ceef6c9353907d23d60cf21a06e",
+   "excluded": ""
+  },
+  {
+   "path": ".github/contributing/TESTING.md",
+   "mode": "100644",
+   "oid": "7b80c19f709adf09efda130ddc48aeaa50fa60b7",
+   "excluded": ""
+  },
+  {
+   "path": ".github/contributing/USD_PARSER.md",
+   "mode": "100644",
+   "oid": "d1de82b65343de058e2d06248dd787478e4c5860",
+   "excluded": ""
+  },
+  {
+   "path": ".github/genesis_image_ver",
+   "mode": "100644",
+   "oid": "0678f6effd1cc675b51ceb5ada48e0a31947cdbe",
+   "excluded": ""
+  },
+  {
+   "path": ".github/nyx_plugin_commit",
+   "mode": "100644",
+   "oid": "b7285dddc9b7068310b513775b460f1e8c74db80",
+   "excluded": ""
+  },
+  {
+   "path": ".github/pull_request_template.md",
+   "mode": "100644",
+   "oid": "79b6696f0ce08bece46ac8554846af18bd4863ea",
+   "excluded": ""
+  },
+  {
+   "path": ".github/workflows/alarm.yml",
+   "mode": "100644",
+   "oid": "4ad5ea75112089e5bb0d2bf2c4294155d05bb160",
+   "excluded": ""
+  },
+  {
+   "path": ".github/workflows/ci_command.yml",
+   "mode": "100644",
+   "oid": "fe428ade2f55ae50279f2ca1746d354b2f86eb00",
+   "excluded": ""
+  },
+  {
+   "path": ".github/workflows/examples.yml",
+   "mode": "100644",
+   "oid": "3d32da860725cef05047627a366ca63fae396d48",
+   "excluded": ""
+  },
+  {
+   "path": ".github/workflows/gate.yml",
+   "mode": "100644",
+   "oid": "ae101f194683db670a0457d8c90e5c84b9ac052f",
+   "excluded": ""
+  },
+  {
+   "path": ".github/workflows/generic.yml",
+   "mode": "100644",
+   "oid": "0742d1dd3ebc62b5a6699719fe2062676e9603c4",
+   "excluded": ""
+  },
+  {
+   "path": ".github/workflows/guidelines_bot.yml",
+   "mode": "100644",
+   "oid": "e723f9bf41317d5d9dfed45333c58664894b5820",
+   "excluded": ""
+  },
+  {
+   "path": ".github/workflows/nyx_plugin.yml",
+   "mode": "100644",
+   "oid": "9baedf403a294e5a20d1b8da632ba8be1076787d",
+   "excluded": ""
+  },
+  {
+   "path": ".github/workflows/production.yml",
+   "mode": "100644",
+   "oid": "4d454c5be6cbb30ca59ba0afee47c16235b874c2",
+   "excluded": ""
+  },
+  {
+   "path": ".github/workflows/scripts/alarm.py",
+   "mode": "100644",
+   "oid": "3ed4868b4c470063e9f39817057353f7c6b249c5",
+   "excluded": ""
+  },
+  {
+   "path": ".github/workflows/scripts/guidelines_bot.py",
+   "mode": "100644",
+   "oid": "5df128fc0f541eaf89648b82b000d074311cbb33",
+   "excluded": ""
+  },
+  {
+   "path": ".github/workflows/scripts/guidelines_bot_prompt.md",
+   "mode": "100644",
+   "oid": "64219ff8490a3336e0e1da800ca8b74c129e16fc",
+   "excluded": ""
+  },
+  {
+   "path": ".github/workflows/scripts/plot_benchmarks.py",
+   "mode": "100644",
+   "oid": "d895eb53c8681c9a5333506fc0b0f2d7356381dd",
+   "excluded": ""
+  },
+  {
+   "path": ".github/workflows/scripts/production_build.sh",
+   "mode": "100644",
+   "oid": "e2328393502155b1f2d0331b0805bc9277ebe255",
+   "excluded": ""
+  },
+  {
+   "path": ".gitignore",
+   "mode": "100644",
+   "oid": "f10c900c966fbef6f4dbf053b8bb348f0559dcae",
+   "excluded": ""
+  },
+  {
+   "path": ".gitmodules",
+   "mode": "100644",
+   "oid": "b3fe4ae5698f01a5e82a92f1e145088e0f38c174",
+   "excluded": "stored separately to avoid nested gitlinks"
+  },
+  {
+   "path": ".pre-commit-config.yaml",
+   "mode": "100644",
+   "oid": "df69555c1d698118403f440c9028ec79c4374100",
+   "excluded": ""
+  },
+  {
+   "path": "AGENTS.md",
+   "mode": "100644",
+   "oid": "de7611b5b09051dd3632ee7d9db0efba5fccda8e",
+   "excluded": ""
+  },
+  {
+   "path": "CLAUDE.md",
+   "mode": "100644",
+   "oid": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+   "excluded": ""
+  },
+  {
+   "path": "CODING_GUIDELINES.md",
+   "mode": "100644",
+   "oid": "56be64a5c66d5ac5f64ba81f6d08866bdb857e90",
+   "excluded": ""
+  },
+  {
+   "path": "CONTRIBUTING.md",
+   "mode": "100644",
+   "oid": "790e818797b59fcba3b0c2bc78f5b5ceb3def912",
+   "excluded": ""
+  },
+  {
+   "path": "LICENSE",
+   "mode": "100644",
+   "oid": "f49a4e16e68b128803cc2dcea614603632b04eac",
+   "excluded": ""
+  },
+  {
+   "path": "MANIFEST.in",
+   "mode": "100644",
+   "oid": "445bbd3bca49a6f267d495a083fa102209f1c57a",
+   "excluded": ""
+  },
+  {
+   "path": "README.md",
+   "mode": "100644",
+   "oid": "c1903997b8f01f94ec5d5bb6797c9ec3f6d0fee5",
+   "excluded": ""
+  },
+  {
+   "path": "RELEASE.md",
+   "mode": "100644",
+   "oid": "9c3aa3acfc7e7516e3b5c626f5b7fc243e4a8d05",
+   "excluded": ""
+  },
+  {
+   "path": "examples/collision/contact_manifold.py",
+   "mode": "100644",
+   "oid": "e951014a86548e6484777349d725300cd069f26b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/collision/contype.py",
+   "mode": "100644",
+   "oid": "205a4ef0286bc87c86f999728c50f5ed3a386bd1",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/collision/pyramid.py",
+   "mode": "100644",
+   "oid": "4abee4e9d7377a050ceef9f9d81d116420efedf2",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/collision/tower.py",
+   "mode": "100644",
+   "oid": "fb0da0b1938c69b98cae7f042442d3a9cccbaf14",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/coupling/cloth_attached_to_rigid.py",
+   "mode": "100644",
+   "oid": "8109385175cc147c86b2c1cbf94b5db818a32ca9",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/coupling/cloth_on_rigid.py",
+   "mode": "100644",
+   "oid": "6ff38b033a62cec4cc25a2dec76bd9084f178881",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/coupling/cut_dragon.py",
+   "mode": "100644",
+   "oid": "3ca3e8b0dee48e7049a70003714418e1672fddaa",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/coupling/fem_cube_linked_with_arm.py",
+   "mode": "100644",
+   "oid": "ddfe0bb19caddbfb1fcf83cd27ae2d93fd22cfc1",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/coupling/flush_cubes.py",
+   "mode": "100644",
+   "oid": "c3759e07ed5eb8c37541eb5cdc8bef7b3fea670e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/coupling/grasp_soft_cube.py",
+   "mode": "100644",
+   "oid": "905728f341aa3f03f2c49d9761e7a92be75b8f61",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/coupling/rigid_mpm_attachment.py",
+   "mode": "100644",
+   "oid": "89bd4de5b9a45ed5afe40fda085b7bbc3ca469fb",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/coupling/sand_wheel.py",
+   "mode": "100644",
+   "oid": "96c2c8e092c90764d93c840b219b2b7ccb03e939",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/coupling/sph_mpm.py",
+   "mode": "100644",
+   "oid": "079a409da945352ee54fd8c35fada9838876e6c0",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/coupling/sph_rigid.py",
+   "mode": "100644",
+   "oid": "69a28400d5e8998cecce16f85e0ab44bed58360d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/coupling/water_wheel.py",
+   "mode": "100644",
+   "oid": "eab38da0916f780a6c6b2259eace7c2eda555af4",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/deformable/differentiable_push.py",
+   "mode": "100644",
+   "oid": "230c9cb74346e02b5ccdb0ca3e68712ae08b76b4",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/deformable/elastic_dragon.py",
+   "mode": "100644",
+   "oid": "0ad04bbebe4fa9832e8798ff4c43945dd5031475",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/deformable/fem_hard_and_soft_constraint.py",
+   "mode": "100644",
+   "oid": "8fde8f7337e296de4fd3ba759267e3fab7614b86",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/deformable/pbd_liquid.py",
+   "mode": "100644",
+   "oid": "5ca7c3b62d55312afca3f0ded5c4682584fc7c3b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/drone/README.md",
+   "mode": "100644",
+   "oid": "b4632ed57759dfca6ce07c0eaa9978f5d28e8808",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/drone/fly.py",
+   "mode": "100644",
+   "oid": "d670dbdeae08b63ad40385a7f3eb590928cb2b10",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/drone/fly_route.py",
+   "mode": "100644",
+   "oid": "2ea8b5d3ac0d9ab714adba97c7ce36d11fa0bbf3",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/drone/hover_env.py",
+   "mode": "100644",
+   "oid": "0e0e9ff91e00d82c4b42680013f480d4135e2b9c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/drone/hover_eval.py",
+   "mode": "100644",
+   "oid": "7a3e462ee8e437cdbf549f8bfc18f4123f72ef99",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/drone/hover_train.py",
+   "mode": "100644",
+   "oid": "3cddaf34b9ae5c7386cca598549daaf23fc61872",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/drone/interactive_drone.py",
+   "mode": "100644",
+   "oid": "695b6d7c0b7a93b9f9abc1fb660a2088753ce9ff",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/drone/quadcopter_controller.py",
+   "mode": "100644",
+   "oid": "7d1b6919d3ec212d3a28ef451ad7ac6a3112958d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/gui/imgui_joint_control.py",
+   "mode": "100644",
+   "oid": "988f675e55b34858ee95ad3f355ac63d0f5c7a7b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/ipc/README.md",
+   "mode": "100644",
+   "oid": "e0637db5d6ff1dc6d1f16fae0902c5c0a4292ab7",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/ipc/ipc_momentum.py",
+   "mode": "100644",
+   "oid": "6d802c7f0c8c4ae2279f124ab6dd4494c5924aec",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/ipc/ipc_objects_falling.py",
+   "mode": "100644",
+   "oid": "0914d871aef963f5b1ab1f08805604a5e68248f0",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/ipc/ipc_robot_cloth_teleop.py",
+   "mode": "100644",
+   "oid": "85845a979625cec1d357e15bef1c71bb5797b2e9",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/ipc/ipc_robot_grasp_cube.py",
+   "mode": "100644",
+   "oid": "7507a89b5e7fcc1a59dae917e02d08045132dcd8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/kinematic/go2_kinematic.py",
+   "mode": "100644",
+   "oid": "ca458d8e6cbc096e82e5ae44082bbaa1afe4e792",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/locomotion/backflip/double.pt",
+   "mode": "100644",
+   "oid": "43b6c714696c5a1e74f4b3d18e5a1de1b5c83d50",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/locomotion/backflip/readme.md",
+   "mode": "100644",
+   "oid": "bda8ca068428d51e4b1c80135005b9136367ae67",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/locomotion/backflip/single.pt",
+   "mode": "100644",
+   "oid": "67b7eee8b69cf882144dcec583061892de1a827d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/locomotion/go2_backflip.py",
+   "mode": "100644",
+   "oid": "16c8dd2e45af32e0104ea85cd22fb921fe67c55c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/locomotion/go2_env.py",
+   "mode": "100644",
+   "oid": "caef3131ab20032b690eb1a61506ceb9fa0e7137",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/locomotion/go2_eval.py",
+   "mode": "100644",
+   "oid": "f4ff84a0232035d3eb093caef4ce61f1d15e7fe8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/locomotion/go2_train.py",
+   "mode": "100644",
+   "oid": "1dc6d95a5bdc7ecb7aedb469bf5d3f996093a8da",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/manipulation/behavior_cloning.py",
+   "mode": "100644",
+   "oid": "989586611a92d8c969b54e3f136082b1f907e6f9",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/manipulation/grasp_env.py",
+   "mode": "100644",
+   "oid": "471f68c42c21bc93e32daab44715bb91b1d590e3",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/manipulation/grasp_eval.py",
+   "mode": "100644",
+   "oid": "46235eb4382490f1cc23e2fa95c604a8ddae91bd",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/manipulation/grasp_train.py",
+   "mode": "100644",
+   "oid": "0612198e5dfce991f14f522aea963a56f4295851",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rendering/demo.py",
+   "mode": "100644",
+   "oid": "4ba80f524af38d48d067f6f08546e977678b756d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rendering/dynamic_texture.py",
+   "mode": "100644",
+   "oid": "32af770964d2e2e32212c6d9430cb5fdf64247de",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rendering/follow_entity.py",
+   "mode": "100644",
+   "oid": "8d94e8ead365b3a3100f4194844a6b141bc91f57",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rendering/moving_camera.py",
+   "mode": "100644",
+   "oid": "df32aeeb8f2e6b78edafc76dc2bd57b4686156dd",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rendering/render_async.py",
+   "mode": "100644",
+   "oid": "15ab0152c3406dffb1392ad58c6c43405f6a6847",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rendering/speed_test.py",
+   "mode": "100644",
+   "oid": "6ff139d186869546fabd237b4b9509ba6aafb385",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/accelerometer_duck.py",
+   "mode": "100644",
+   "oid": "a5589abadc3a72910dfee454cd648e4eae464c44",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/accelerometer_franka.py",
+   "mode": "100644",
+   "oid": "0fa442427a4eb4859b50b4bf86a9648b2a71b938",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/apply_external_wrench.py",
+   "mode": "100644",
+   "oid": "521ed783167f52aa9487556205a2e6228d12f5e9",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/authored_decomp.py",
+   "mode": "100644",
+   "oid": "dd8958f1e50891fc0920a44c1e2866be975c2510",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/bolt_nut_self_screw.py",
+   "mode": "100644",
+   "oid": "eda8476f3f966728dd8fae405ff4dd44082df645",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/closed_loop.py",
+   "mode": "100644",
+   "oid": "f19ef9d415ee8290a847021d83ac0b2a1b431d36",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/control_franka.py",
+   "mode": "100644",
+   "oid": "6bf665b9af4fb1d4b88d66821b19c333eb5a1c3e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/control_mesh.py",
+   "mode": "100644",
+   "oid": "664a0e596320396ab5700bfa8a07bd1b9fdbaefa",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/convex_decomposition.py",
+   "mode": "100644",
+   "oid": "2125287b7e4e4f442306d2663a1b649e8a120a6e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/ddp_multi_gpu.py",
+   "mode": "100644",
+   "oid": "a7b93d2f2946229e25d0c4aca2f6f66c8d9b4b94",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/diffik_controller.py",
+   "mode": "100644",
+   "oid": "b91a4fe9a57005c6eceb5b0809ce0d8a584baa54",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/domain_randomization.py",
+   "mode": "100644",
+   "oid": "35f1d5deb78576205fc0a638639b49707aa2e5a4",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/franka_cube.py",
+   "mode": "100644",
+   "oid": "36e7b9228915eddc02864d829a0bbc11e7d06a3b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/friction_breakaway.py",
+   "mode": "100644",
+   "oid": "163d5253c2b8943238c8491428512466fa4ee853",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/grasp_bottle.py",
+   "mode": "100644",
+   "oid": "ddef27e1395263919c0fde3de1fcf647fddfdf49",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/gravity_compensation.py",
+   "mode": "100644",
+   "oid": "f4dd07b45f6e37fa1e0e856c59f8669799a06559",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/heterogeneous_simulation.py",
+   "mode": "100644",
+   "oid": "bee95f218b6038902ec3f583e1b97b6637414c28",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/hibernation.py",
+   "mode": "100644",
+   "oid": "1e691d3a817848291c2e907faecb523a2f1ada78",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/ik_custom_chain.py",
+   "mode": "100644",
+   "oid": "0f08e80d191365a2a90f28e28eaa7fa0ca5d63a0",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/ik_duck.py",
+   "mode": "100644",
+   "oid": "d2c23ae73f10a947deaae9edfdec9b4daaa69c21",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/ik_franka.py",
+   "mode": "100644",
+   "oid": "fc5e0d722922611616583eeb6308ae36a1d7a635",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/ik_franka_batched.py",
+   "mode": "100644",
+   "oid": "de0174297ee958dbe940249b7b54f474a647391c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/ik_shadow_hand.py",
+   "mode": "100644",
+   "oid": "b8fc5a5267e8fd77fd6be3be426ae539642b3efa",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/merge_entities.py",
+   "mode": "100644",
+   "oid": "bb389ec063e8a3ab76b7d250399a595db1c4db83",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/motion_planning_clutter.py",
+   "mode": "100644",
+   "oid": "e0cc840917f9d1dc642a3ac7e95bf5310bb8f683",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/multi_gpu.py",
+   "mode": "100644",
+   "oid": "0204d12338cf538ede49444808fde45bcb2f3916",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/nonconvex_mesh.py",
+   "mode": "100644",
+   "oid": "0a08644d6eaf61ece9673878636df6db9a98b89a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/rolling_coast.py",
+   "mode": "100644",
+   "oid": "949e4c9a18bf0139a5300d18c63d81404277c988",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/screw_constraint.py",
+   "mode": "100644",
+   "oid": "669d7b3323a6643bcf45f75222ffd226b291549d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/set_phys_attr.py",
+   "mode": "100644",
+   "oid": "18ec16ceaec3665a2b90bdb62aa062ab6ac68fb7",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/single_franka.py",
+   "mode": "100644",
+   "oid": "0839603a1fbcf948f9c395377c07696607418ffe",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/single_franka_batch_render.py",
+   "mode": "100644",
+   "oid": "22156b5a77cf9f7294cd608561359e800add618d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/single_franka_envs.py",
+   "mode": "100644",
+   "oid": "80a0fde8ebdc6fba20decd05edd3afc237130dab",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/suction_cup.py",
+   "mode": "100644",
+   "oid": "dcae5848364df2a153d5c02e4703f4a7ad8c21e1",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/terrain_from_mesh.py",
+   "mode": "100644",
+   "oid": "7be65d651844184f0d880a6337ab001350c525c4",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/terrain_height_field.py",
+   "mode": "100644",
+   "oid": "4b90b875b078adbb52553aaa17a90253d2b6c957",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/terrain_subterrain.py",
+   "mode": "100644",
+   "oid": "cbf7797bda8c6be24aa58fdb24f9d86dee698394",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/torsional_grasp.py",
+   "mode": "100644",
+   "oid": "daf02baed38a5c90a0d0733df3d029aa7e3e2300",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/rigid/wrecking_ball.py",
+   "mode": "100644",
+   "oid": "605d8d9791cd1b0225307354f563bebe8ab75817",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/sap_coupling/fem_fixed_constraint.py",
+   "mode": "100644",
+   "oid": "8df84d37ae6133b2fbcfcff67f150f396245b55d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/sap_coupling/fem_sphere_and_cube.py",
+   "mode": "100644",
+   "oid": "a533b9f80858bcefcce406856b522b69631a3de8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/sap_coupling/franka_grasp_fem_sphere.py",
+   "mode": "100644",
+   "oid": "e081ad51def03cff889a264b13554fcf87f16a3d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/sap_coupling/franka_grasp_rigid_cube.py",
+   "mode": "100644",
+   "oid": "25b90af897ee2a88e55b6286e2db940c4252f220",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/sensors/camera_as_sensor.py",
+   "mode": "100644",
+   "oid": "774b61d407843b1c9e25cee9c90f37e1b6f9768b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/sensors/contact_force_go2.py",
+   "mode": "100644",
+   "oid": "131ba0804a32a3a8ffc68bc5c1b03c1ac66f9781",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/sensors/depth_camera_custom_vverts.py",
+   "mode": "100644",
+   "oid": "9844a5b1aa4230efc3559ff67b881c51ae1200af",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/sensors/fisheye_camera_franka.py",
+   "mode": "100644",
+   "oid": "81688520723b9f402b989cea25e493aa0e336b2b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/sensors/imu_franka.py",
+   "mode": "100644",
+   "oid": "bc37cc8aa7b8f71a0f3903864331a45071c14115",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/sensors/joint_torque_franka.py",
+   "mode": "100644",
+   "oid": "d31bfcc9c30a7c6b4283e3a2399653934d0d3179",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/sensors/lidar_teleop.py",
+   "mode": "100644",
+   "oid": "a88f295661d3cc2fecdc3b8563ce044502cc1465",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/sensors/surface_distance_shadowhand.py",
+   "mode": "100644",
+   "oid": "0e1a740f9bd284d053749842ac6e869397c0563a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/sensors/tactile_franka.py",
+   "mode": "100644",
+   "oid": "72d458e4c8125dc696008f14e7bbd4e0fc1bdde3",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/sensors/tactile_sandbox.py",
+   "mode": "100644",
+   "oid": "11282e6b3eccc0f3fedba971d60946a426ea9456",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/sensors/temperature_grid.py",
+   "mode": "100644",
+   "oid": "f4f692e09838df84f0cf3d4516444a841cdcbf99",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/speed_benchmark/anymal_c.py",
+   "mode": "100644",
+   "oid": "b43a8991de5b87c5fd60bfd11781bf50f308fdf4",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/speed_benchmark/franka.py",
+   "mode": "100644",
+   "oid": "c0a7ef710f7121f7d048f05cce24272173d0faef",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/tutorials/IK_motion_planning_grasp.py",
+   "mode": "100644",
+   "oid": "eb6b53f4966bb34460d9e6d8b5ba8637b5c3d25b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/tutorials/advanced_IK_multilink.py",
+   "mode": "100644",
+   "oid": "3ecf5945624151628955463fcf087e41c4be2600",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/tutorials/advanced_hybrid_robot.py",
+   "mode": "100644",
+   "oid": "c3ee9de6b327bea5487e0456c74b613f90b805b9",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/tutorials/advanced_muscle.py",
+   "mode": "100644",
+   "oid": "c11e202607adde9c8e27ec64e1e6db6f2d3f31b6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/tutorials/advanced_worm.py",
+   "mode": "100644",
+   "oid": "dea91c5397c6865483ae37e3d53db4d1a59025cc",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/tutorials/batched_IK.py",
+   "mode": "100644",
+   "oid": "7c8e745e61b60d5dee5455b3a875e51f2f5673fe",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/tutorials/control_your_robot.py",
+   "mode": "100644",
+   "oid": "5c707032ff81d05de96c0a3cbd1ce53114ed5878",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/tutorials/draw_debug.py",
+   "mode": "100644",
+   "oid": "072e6a6c4a18032d6bda540213856e86842d6d0a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/tutorials/entity_name.py",
+   "mode": "100644",
+   "oid": "c0c88389aa0df92ceec5fde5daeb55b609e9ce89",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/tutorials/hello_genesis.py",
+   "mode": "100644",
+   "oid": "0596dccbd34bf12c22aa13ff9d5a5293fd466e0d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/tutorials/interactive_debugging.py",
+   "mode": "100644",
+   "oid": "8be1840b3ccd62bf52e0c5843e6ef7adf3b3ff6f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/tutorials/mpm.py",
+   "mode": "100644",
+   "oid": "7934bfd6319effdeadb5fc8ea6f299177e9390de",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/tutorials/parallel_simulation.py",
+   "mode": "100644",
+   "oid": "17c17b600dd1175b8e451fc44e2ae95a191297df",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/tutorials/pbd_cloth.py",
+   "mode": "100644",
+   "oid": "42cd5fde6d11fac2a600506d0111fd46da89b1a4",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/tutorials/position_control_comparison.py",
+   "mode": "100644",
+   "oid": "21f6b281abe125442014be69ac62d12072348e73",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/tutorials/selecting_rendered_envs.py",
+   "mode": "100644",
+   "oid": "92fcacefbd547c3e3d13660176b4a6f0adc20482",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/tutorials/sph_liquid.py",
+   "mode": "100644",
+   "oid": "41cea6c0d91c0072c5241d160fa2b3a85aae943b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/tutorials/visualization.py",
+   "mode": "100644",
+   "oid": "6aa20c2e2be14b3bfba3338f8d795e6fabb2bd82",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/usd/import_stage.py",
+   "mode": "100644",
+   "oid": "4f5b423b5a8489c8b6742e8794ec10f4575937fe",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/usd/kitchen.py",
+   "mode": "100644",
+   "oid": "ec1d61ba8ae05d27644bbd765f0508dba4f7cc7d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/viewer_plugin/keyboard_teleop.py",
+   "mode": "100644",
+   "oid": "cc5d8d0928e38bc503f86cd04df1e4e7f89e20c5",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/viewer_plugin/mesh_point_selector.py",
+   "mode": "100644",
+   "oid": "593eb5466b3d029ad8382d435b6db1571dda0451",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "examples/viewer_plugin/mouse_interaction.py",
+   "mode": "100644",
+   "oid": "5e8e35d9140d874a3bbda30a4190bc52bf3615e7",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/__init__.py",
+   "mode": "100644",
+   "oid": "61a176c6bd8ece574248254d594a06bb27141c7d",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/_main.py",
+   "mode": "100644",
+   "oid": "edf43e4a55c822d723e7a996a0fe48fce29c2af0",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/assets/meshes/Airplane/airplane.mtl",
+   "mode": "100644",
+   "oid": "b2fa3e34451fa48adca7d117d8c07af5131042a5",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/Airplane/airplane.obj",
+   "mode": "100644",
+   "oid": "915a2ce930921a124adf9d56e4c41e3abbc4cb90",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/Airplane/textures/diffuse.dds",
+   "mode": "100644",
+   "oid": "6c8bdb35619f48d46277ea8ad76a0baa4fdc3186",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/Airplane/textures/normal.png",
+   "mode": "100644",
+   "oid": "917babb76d1683fccb8496aff325e4893194d946",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/axis.obj",
+   "mode": "100644",
+   "oid": "be2d8b2754a54a81cafdee06441d0459967ae720",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/bathtub/bathtub.obj",
+   "mode": "100644",
+   "oid": "d5b1ad7902b0e0cd3005170fef175dc401dcd0dc",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/bathtub/material.mtl",
+   "mode": "100644",
+   "oid": "1759bbc74182f8041f46f1b32a5e72af8f1dc00b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/boat/boat.obj",
+   "mode": "100644",
+   "oid": "cf79a41947db9795a659191bb8b5d6768881b3ae",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/boat/material.mtl",
+   "mode": "100644",
+   "oid": "bc4713ddb48a4e58ab16af5aed415db7dc785776",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/boat/material_0.png",
+   "mode": "100644",
+   "oid": "8d60281dff61060030abf7abb4b4e0b9944a793c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/boat/material_1.png",
+   "mode": "100644",
+   "oid": "d3184d50099382044eb9b93116e933653f18281b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/boat/material_10.png",
+   "mode": "100644",
+   "oid": "d85fc277f4675343120b9b9fd923b1068ebd2303",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/boat/material_11.png",
+   "mode": "100644",
+   "oid": "be522fbae1772e29cb4ed646bc8b0b1c59b4758f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/boat/material_12.png",
+   "mode": "100644",
+   "oid": "a9fab8828f76a730114428a05bdeabf93f5e8d4a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/boat/material_13.png",
+   "mode": "100644",
+   "oid": "517c868a260f216d2a76edbfbccf42081059d68c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/boat/material_14.png",
+   "mode": "100644",
+   "oid": "3eba255a17769b73b3dcf512eccd7d43c407c8b4",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/boat/material_15.png",
+   "mode": "100644",
+   "oid": "41eba2f7e78eb6a36ab41ac2d4d4b56a8cf7c148",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/boat/material_2.png",
+   "mode": "100644",
+   "oid": "e473a2e784c0fe4026892276a6f5b44f6de3efe1",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/boat/material_3.png",
+   "mode": "100644",
+   "oid": "f09612655ecb5d9d5f7667b1e2b6c0fb53adbfcf",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/boat/material_4.png",
+   "mode": "100644",
+   "oid": "ed255618183b1999de7c00763b78026cae168a61",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/boat/material_5.png",
+   "mode": "100644",
+   "oid": "ecc581f793955f25e3e80d332c10b7ed3a258a47",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/boat/material_6.png",
+   "mode": "100644",
+   "oid": "bcdda0fcf755c07b5c2ee161127d0cda50d5c0a8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/boat/material_7.png",
+   "mode": "100644",
+   "oid": "03beeb2b7117050ef4b7b901c691242f780baf56",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/boat/material_8.png",
+   "mode": "100644",
+   "oid": "acd62ce9728e39d7273a3dc63bd40327223314da",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/boat/material_9.png",
+   "mode": "100644",
+   "oid": "7b4f1f79b3b70fad3c6f795e7be838f16224a03b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/bolt_nut/bolt.stl",
+   "mode": "100644",
+   "oid": "bab8ac2948af3b6db858d6e5368e6fcd55706817",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/bolt_nut/generate_bolt_nut.py",
+   "mode": "100644",
+   "oid": "a9566881ab3981da5366bd7455e92c3c836b4901",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/bolt_nut/nut.stl",
+   "mode": "100644",
+   "oid": "66e7aaeb57904eb605e18de952cf0158b7fec7d8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/bunny.obj",
+   "mode": "100644",
+   "oid": "56bffca3288081ff6887a665be18a963338e7e0c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/camera/camera.glb",
+   "mode": "100644",
+   "oid": "a813b600139c31b6461a8a99379ff14f3ef4b5b7",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/chopping-board/source/chopping_board.glb",
+   "mode": "100644",
+   "oid": "8ca23c8bf135138651dc1bcc02cceb048c65016e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/chopping-board/textures/chopping_board_tx_0.png",
+   "mode": "100644",
+   "oid": "4221c1f80522324a9e2cadf1f4f21c27bfae4f22",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/cloth.obj",
+   "mode": "100644",
+   "oid": "345fb57d76d34964abd2f0ff622ac0e3034d7f1f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/cross_cutter.obj",
+   "mode": "100644",
+   "oid": "f3a0519ad7ac10df3773607a9577cf0f15e2cec2",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/dragon.obj",
+   "mode": "100644",
+   "oid": "d92593e03e71f309f8ac63d49dca9f6bccb2fa78",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/dragon/dragon.obj",
+   "mode": "100644",
+   "oid": "78ae87e2352b263331ec8363be48b3459975b334",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/dragon/material.mtl",
+   "mode": "100644",
+   "oid": "7d4f044bca1d7733b1c98d579c7cc04933a0f7a5",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/dragon/material_0.png",
+   "mode": "100644",
+   "oid": "01f5f08d507a70b6285a9e599ee4e93eeadc01d6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/duck.obj",
+   "mode": "100644",
+   "oid": "d003ad6b4eb7183d73cf59e1dceed3bf6e1b43a6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/duck/duck.obj",
+   "mode": "100644",
+   "oid": "4e81ad0537ff132587657dedb6b71d3065942657",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/duck/material.mtl",
+   "mode": "100644",
+   "oid": "7d4f044bca1d7733b1c98d579c7cc04933a0f7a5",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/duck/material_0.png",
+   "mode": "100644",
+   "oid": "3a62eac1064477d7c3e438583dc905e3be3cda0e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/env_sphere/env_sphere.obj",
+   "mode": "100644",
+   "oid": "1fa8cc7ec8ba330e3738e9ffec71a7dfc899439b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/env_sphere/material.mtl",
+   "mode": "100644",
+   "oid": "7d4f044bca1d7733b1c98d579c7cc04933a0f7a5",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/env_sphere/material_0.png",
+   "mode": "100644",
+   "oid": "f8d397cab329c14976c58b3efe5b6542b854e64a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/icecream_dispenser.obj",
+   "mode": "100644",
+   "oid": "1b7a2130804808ebe2bb8feda9c3218c9d3e5785",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/sphere.obj",
+   "mode": "100644",
+   "oid": "9f84ff1ca5040f647a443e747bbf988b45ce3bde",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/stirrer.obj",
+   "mode": "100644",
+   "oid": "c6de13cf76030f4736f060ecaf1bd1ab29287c4b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/tank.obj",
+   "mode": "100644",
+   "oid": "25cc81cd7f495d8405aa0aec0837b1bba4e2fbc3",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/terrain_45.obj",
+   "mode": "100644",
+   "oid": "fd44507a8f641a40d657267d25bd289469fe04c8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/trashbag_rope.glb",
+   "mode": "100644",
+   "oid": "a3696435c12df38ee799a5365e1f9136dd49973b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/wooden_sphere_OBJ/wood_Mat_Diffuse.png",
+   "mode": "100644",
+   "oid": "edfbd0feb4ac0fe8230c1bf46b4de13c052b7b03",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/wooden_sphere_OBJ/wood_Mat_Glossiness.png",
+   "mode": "100644",
+   "oid": "1a315251d4e356c6517371df4ac2621379280e88",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/wooden_sphere_OBJ/wood_Mat_Normal.png",
+   "mode": "100644",
+   "oid": "4c575fec4cbebfa81aabd1631298d13b47d3d2b5",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/wooden_sphere_OBJ/wood_Mat_Specular.png",
+   "mode": "100644",
+   "oid": "fa309c8b434365c5aa08ca8de2ca569b608b06b4",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/wooden_sphere_OBJ/wooden_sphere.mtl",
+   "mode": "100644",
+   "oid": "62dbbad5cf4479cbeb961b2e06228be058ad7185",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/wooden_sphere_OBJ/wooden_sphere.obj",
+   "mode": "100644",
+   "oid": "8e2cebd5afdb2ed601b77fdb7ebbee2d7a3dff95",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/worm/bdy_Base_Color.png",
+   "mode": "100644",
+   "oid": "579a31028dd860b15353124d165bc5f6f0571070",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/worm/bdy_Height.png",
+   "mode": "100644",
+   "oid": "9951de436c6531637e50c03be50985d168704139",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/worm/bdy_Metallic.png",
+   "mode": "100644",
+   "oid": "e1c698975685b920f02e038517cbeacdde28ca01",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/worm/bdy_Normal_DirectX.png",
+   "mode": "100644",
+   "oid": "790582e9386896f81b381a516d2405b19897a151",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/worm/bdy_Roughness.png",
+   "mode": "100644",
+   "oid": "6bf48a12156de91443909f608da36f688735ebe5",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/worm/worm.mtl",
+   "mode": "100644",
+   "oid": "91592ec173fc59a5a5116f3667749b892f2c1a8b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/meshes/worm/worm.obj",
+   "mode": "100644",
+   "oid": "0903f51c1614a1908c9c0bfa7007ef91dd7f047f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/textures/checker.png",
+   "mode": "100644",
+   "oid": "7c57d0414b983e0366cc8de92dcae86504929520",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/textures/indoor_bright.png",
+   "mode": "100644",
+   "oid": "541692a16b10844224de2d4fdb404e64a310326b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ball.glb",
+   "mode": "100644",
+   "oid": "a17402f3eb587af27d5d0d647d59a7b0bcde5eaa",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ball.urdf",
+   "mode": "100644",
+   "oid": "b5b06d71e8b4d583f2d1bb8bda1551f7d16b350f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ball_coll.glb",
+   "mode": "100644",
+   "oid": "a5b36f0b8aba62cb273670219cfdcaa9bdbd034f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/base_pole.glb",
+   "mode": "100644",
+   "oid": "d2cd1e54979759b9d4a3f33631f1a94b6c0cc11d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/base_pole.urdf",
+   "mode": "100644",
+   "oid": "afbd9b77cec13ae25eddf94fbbe7555397f53241",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/base_pole_coll.glb",
+   "mode": "100644",
+   "oid": "9ac61f94017b9ebca614adc5f9a54df00d2cf95f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/generate_tower.py",
+   "mode": "100644",
+   "oid": "ba3eb26d56e0cb2764b6b223a56458628bbd4a25",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ring_01.glb",
+   "mode": "100644",
+   "oid": "2218c94f4779afcc49b3a4257b7d716025927bdf",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ring_01.urdf",
+   "mode": "100644",
+   "oid": "985b0c939d1da62114cc09b4ed44cb77713ad557",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ring_01_coll.glb",
+   "mode": "100644",
+   "oid": "b08f1d335e6cb8b416bc570017154c410273cd33",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ring_02.glb",
+   "mode": "100644",
+   "oid": "6ad5cf2717f616d53ad865ae0e7969309112eb95",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ring_02.urdf",
+   "mode": "100644",
+   "oid": "a9911384920305793b8e0cf0901a0aa059bce590",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ring_02_coll.glb",
+   "mode": "100644",
+   "oid": "0d0e28fd6d5b1c7e4ad1b7f8fb98af1cc2823149",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ring_03.glb",
+   "mode": "100644",
+   "oid": "235e305ce4008c58e00d4e4534d2b07b4c89ad94",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ring_03.urdf",
+   "mode": "100644",
+   "oid": "80ca7cf9db0996b9e21028023db62991267f4c6d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ring_03_coll.glb",
+   "mode": "100644",
+   "oid": "2f531339c93765aee80ed05a6e470fb27fcd6319",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ring_04.glb",
+   "mode": "100644",
+   "oid": "43f975815c5d379ff75f771f3765aea246165edc",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ring_04.urdf",
+   "mode": "100644",
+   "oid": "110a20fe9bd3de1d2e2a72595e839dc3ba5a6d68",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ring_04_coll.glb",
+   "mode": "100644",
+   "oid": "7c7494b7066beaf6a975db6310a5f38bf20fb7b6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ring_05.glb",
+   "mode": "100644",
+   "oid": "5da65f00c020365803f635a32de6fc68fc5a7299",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ring_05.urdf",
+   "mode": "100644",
+   "oid": "b377f3e86b85c39e70bf194e7ec6e3918c20e7b9",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ring_05_coll.glb",
+   "mode": "100644",
+   "oid": "9b4b5d641637221c66950c2a524e90d8e8b92123",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ring_06.glb",
+   "mode": "100644",
+   "oid": "23e85ce1493c44d2dbd4b459bf002e29369c52c3",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ring_06.urdf",
+   "mode": "100644",
+   "oid": "f23b7729a113dd5b8437c57bd2c6e71c817f1730",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/tower/ring_06_coll.glb",
+   "mode": "100644",
+   "oid": "7366e20a3353822f8a0453d13a6864cf0ac26902",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/bounding_box.json",
+   "mode": "100644",
+   "oid": "08bb98795ea522136e87e8ca5c14a000cf32a21e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/link_and_joint.txt",
+   "mode": "100644",
+   "oid": "d2290d659ae66c54651be09586cd176f1db3406f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/meta.json",
+   "mode": "100644",
+   "oid": "3c43d7e718d87bd0828b071f684624f92e614588",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/mobility.urdf",
+   "mode": "100644",
+   "oid": "cba7a23163b7173d1dece141c3b7d0fa18e90e53",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/mobility_v2.json",
+   "mode": "100644",
+   "oid": "456a50119965d833ee53634127bf610694d9efa1",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/mobility_vhacd.urdf",
+   "mode": "100644",
+   "oid": "b7606391ab012be47565af97fc43a0ff0801e6b2",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render/0.png",
+   "mode": "100644",
+   "oid": "d579a16c06ae09a4e979fa83c626d277490ee544",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render/0.txt",
+   "mode": "100644",
+   "oid": "9b5c125c2cb61462ff794f159c91f1caac02d56a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render/1.png",
+   "mode": "100644",
+   "oid": "d579a16c06ae09a4e979fa83c626d277490ee544",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render/1.txt",
+   "mode": "100644",
+   "oid": "e85f51e35c857bb9bf1198c45e4c6f990d0dc75a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render/5.png",
+   "mode": "100644",
+   "oid": "df2b9db59f9d9612af40cb955126f6c3b56cf4c2",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render/5.txt",
+   "mode": "100644",
+   "oid": "f8e0518f47d80a82b242cf13815baee3d16820f6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render/6.png",
+   "mode": "100644",
+   "oid": "ce1db1e3d87640433637a1b852cddabc6f8f1331",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render/6.txt",
+   "mode": "100644",
+   "oid": "6a84da8e65b833e7e4939c1bf4393c19efd1ad2d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render/7.png",
+   "mode": "100644",
+   "oid": "94f553875aa7aaa0c1d67b02b10cba5f6fe3dcb5",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render/7.txt",
+   "mode": "100644",
+   "oid": "8ff24fc4da4a27d489feafcb84617ad0126f0294",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render_after_merging/0.png",
+   "mode": "100644",
+   "oid": "5e5e4c9ea9ddf32564b2ebf95c37d7436b39523f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render_after_merging/0.txt",
+   "mode": "100644",
+   "oid": "379793de14c82d7275183be8bee6b61efc9a4202",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render_after_merging/1.png",
+   "mode": "100644",
+   "oid": "5e5e4c9ea9ddf32564b2ebf95c37d7436b39523f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render_after_merging/1.txt",
+   "mode": "100644",
+   "oid": "4694037e2139ddf4cb8d6eae34e78ce8af971689",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render_after_merging/2.png",
+   "mode": "100644",
+   "oid": "d1835ad0421e43d73440e9117d4c77c6ad1c3cf7",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render_after_merging/2.txt",
+   "mode": "100644",
+   "oid": "bc1172c14929f6145ae7af7493b62a82543486cc",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render_after_merging/3.png",
+   "mode": "100644",
+   "oid": "513e81b16901e142e264cd009b0a8f026b4e37b7",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render_after_merging/3.txt",
+   "mode": "100644",
+   "oid": "0616ada8ea9c3b6a5f328055cb403e376c29129e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render_after_merging/4.png",
+   "mode": "100644",
+   "oid": "4fc0e2fe321d3792f39e5fe4b49434ff3bd69f79",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/parts_render_after_merging/4.txt",
+   "mode": "100644",
+   "oid": "5c085e9786078c377bbe82c6d6938c60351a9ada",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/point_sample/label-10000.txt",
+   "mode": "100644",
+   "oid": "1905a9393095abc95fac1c4a9839420de4265910",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/point_sample/ply-10000.ply",
+   "mode": "100644",
+   "oid": "0127c6905894f8527a13edbfca513b3e6e43a879",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/point_sample/pts-10000.pts",
+   "mode": "100644",
+   "oid": "f38da9bbd3b360d3adf3d4f72e4beb8c1a666f83",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/point_sample/pts-10000.txt",
+   "mode": "100644",
+   "oid": "d2426ba75b4864aa7c0adcaeb4e4fa53d7b9a4fa",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/point_sample/sample-points-all-label-10000.txt",
+   "mode": "100644",
+   "oid": "e123f2c57acc51e9006a414e1fb77f2e5369c7be",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/point_sample/sample-points-all-pts-label-10000.ply",
+   "mode": "100644",
+   "oid": "c6a9f41dec0e86932d0917ab1cb4f2a46a39e6ca",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/point_sample/sample-points-all-pts-nor-rgba-10000.ply",
+   "mode": "100644",
+   "oid": "4a1f445998877f3621564e199c0604d58c46d06c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/point_sample/sample-points-all-pts-nor-rgba-10000.txt",
+   "mode": "100644",
+   "oid": "4ca9d9096540dd41499c420d726d96be61e101a2",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/result.json",
+   "mode": "100644",
+   "oid": "b565e9b8d5fd64e3f85831cb35d79ee3298eb612",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/result_after_merging.json",
+   "mode": "100644",
+   "oid": "116bbb13c872c2de45dfb8cbad2cd6bf378b2a62",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/semantics.txt",
+   "mode": "100644",
+   "oid": "699a99749dcced963f57a004018c005e623c99a8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/textured_objs/original-1.mtl",
+   "mode": "100644",
+   "oid": "db8fbbb3fb83a0ccc787af4804897abbd783e156",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/textured_objs/original-1.obj",
+   "mode": "100644",
+   "oid": "6c48a5e03422d540bb18981d6309ae47244f8e1c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/textured_objs/original-1_log.txt",
+   "mode": "100644",
+   "oid": "606efba350dbc309435b2872113961c7077e4396",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/textured_objs/original-1_vhacd.obj",
+   "mode": "100644",
+   "oid": "0b6d44c35a17f2aedad90a538d4156c64efb49ce",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/textured_objs/original-2.mtl",
+   "mode": "100644",
+   "oid": "fb07e1b45a0d7c81d4bcb5dd8e0f9e498ecfc82a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/textured_objs/original-2.obj",
+   "mode": "100644",
+   "oid": "8d05fc6befa8776cfd3fd257c0a72bf6e092f7c8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/textured_objs/original-2_log.txt",
+   "mode": "100644",
+   "oid": "a4ba31a2cc31d838df202a1d2bb774faa7154091",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/textured_objs/original-2_vhacd.obj",
+   "mode": "100644",
+   "oid": "a862aa23ba33ae88e149fa6d9b1cb36b1253f58c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/textured_objs/original-3.mtl",
+   "mode": "100644",
+   "oid": "db8fbbb3fb83a0ccc787af4804897abbd783e156",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/textured_objs/original-3.obj",
+   "mode": "100644",
+   "oid": "ccad39df517caefc174694750192993d046c14b8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/textured_objs/original-3_log.txt",
+   "mode": "100644",
+   "oid": "e5da99eb247f2ee6505b6e5f62fcf5410e136817",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/textured_objs/original-3_vhacd.obj",
+   "mode": "100644",
+   "oid": "972195ce161ff9dc649ed0b90ebce9faa853f46f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/tree_hier.html",
+   "mode": "100644",
+   "oid": "6598fe657a4fef90baa6c227b3dcbd6fb8245c72",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/3763/tree_hier_after_merging.html",
+   "mode": "100644",
+   "oid": "aaeb1bb60cad799261049c5a07aec64b6142e32b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/ANYmal_c_license.txt",
+   "mode": "100644",
+   "oid": "4defe40774fe22143cc6ef3a4c2567f628f67c19",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/base.dae",
+   "mode": "100644",
+   "oid": "c07f525d617d2d8b9d982e072e22168523564a3f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/base.jpg",
+   "mode": "100644",
+   "oid": "8af8bc33eb82e4470cf3ea28e0c8eb73ccd2edce",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/battery.dae",
+   "mode": "100644",
+   "oid": "5962b3b4efa990fe3da840ab1848a8280ad78050",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/battery.jpg",
+   "mode": "100644",
+   "oid": "1b6c624b7c65ee5af0aa98284d2a9ebeaa910fdc",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/bottom_shell.dae",
+   "mode": "100644",
+   "oid": "77977538b3c1387f7d9bf78566fa69ec04c72184",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/bottom_shell.jpg",
+   "mode": "100644",
+   "oid": "f17922b63be85d532b30d63ddb51aaf641f5ef74",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/depth_camera.dae",
+   "mode": "100644",
+   "oid": "d67505219bd03b1dcb52747aa10912f1a289785b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/depth_camera.jpg",
+   "mode": "100644",
+   "oid": "a7f1163a274d6b96757d2091ffae31cf9bfa0f25",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/drive.dae",
+   "mode": "100644",
+   "oid": "1d8427f1ffeb63a7b836c884040d7b729a1ece02",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/drive.jpg",
+   "mode": "100644",
+   "oid": "9570bc004dd16866ca05e0422079cc4c4d8a7918",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/face.dae",
+   "mode": "100644",
+   "oid": "577887cbe8beeae961496c8952c274d9fc6ec3a7",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/face.jpg",
+   "mode": "100644",
+   "oid": "571c2ef7d0fce9b2f8fac8ee542d256be3bc880d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/foot.dae",
+   "mode": "100644",
+   "oid": "da4f0a0c73a88aa515c67959e4b8078a075d68fd",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/foot.jpg",
+   "mode": "100644",
+   "oid": "a66ea5905e76e06988d9073b0d4468559736ce1b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/handle.dae",
+   "mode": "100644",
+   "oid": "81dbb6a085eff205b7ece0ef0041392f0c5c881e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/handle.jpg",
+   "mode": "100644",
+   "oid": "0300039bf96578a253b503a536d4b450b70d623f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/hatch.dae",
+   "mode": "100644",
+   "oid": "bc1783f2e090979696e6736d81bebcba28398357",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/hatch.jpg",
+   "mode": "100644",
+   "oid": "b404363483790d4fb6a8a0c5f756fbc81ad54319",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/hip.jpg",
+   "mode": "100644",
+   "oid": "5194cf588d0a1142fb5c206027b222c7843a82d3",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/hip_l.dae",
+   "mode": "100644",
+   "oid": "63fe36070cd4192067c26ffedd04e7556943cd33",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/hip_r.dae",
+   "mode": "100644",
+   "oid": "2702af3aed490b5a188e46b49b38998df5c087d9",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/lidar.dae",
+   "mode": "100644",
+   "oid": "fabd7769bdbce4b6830b55bf22d9fd53aa6f8a27",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/lidar.jpg",
+   "mode": "100644",
+   "oid": "01dc9203ce4721e2215c88735666028f4cb02f5a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/lidar_cage.dae",
+   "mode": "100644",
+   "oid": "1edfb761e4e1da3fc4a60c049ac7dd6ceec323af",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/lidar_cage.jpg",
+   "mode": "100644",
+   "oid": "27ef15b2ecacd957c63692d519e468517a804f09",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/remote.dae",
+   "mode": "100644",
+   "oid": "5b4b3e1d50e7cb63fb61a558b7ed9e8a5d9305d9",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/remote.jpg",
+   "mode": "100644",
+   "oid": "1426eb7d9f6d54e48bfab8721e4041a6825dc19d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/shank.jpg",
+   "mode": "100644",
+   "oid": "b803eaacd2bebb3563fb0f850bcc09ace635f1db",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/shank_l.dae",
+   "mode": "100644",
+   "oid": "177875366ca9634784755b3ef0d5730a76a324c0",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/shank_r.dae",
+   "mode": "100644",
+   "oid": "d0b8f22c1aaad18fa3d27680b35723d667c5cf65",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/thigh.dae",
+   "mode": "100644",
+   "oid": "3f6c6db01023bbc2f9bd84d609dd48c1cfb10040",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/thigh.jpg",
+   "mode": "100644",
+   "oid": "c3783c6fef43d1d0108b30f79ff5d6a6862dc056",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/top_shell.dae",
+   "mode": "100644",
+   "oid": "7c7a404d57e7354e725d059532389de6ddb7e103",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/top_shell.jpg",
+   "mode": "100644",
+   "oid": "9f02cc01b3c97fa818230a56f4f4c7480fa0d146",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/wide_angle_camera.dae",
+   "mode": "100644",
+   "oid": "209fc414b556d052feee27deebded0222ec15387",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/meshes/wide_angle_camera.jpg",
+   "mode": "100644",
+   "oid": "ca8e9620c43ca325295ab54d170e6d4361cdd0b7",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/anymal_c/urdf/anymal_c.urdf",
+   "mode": "100644",
+   "oid": "1899ec90c5090cf6e33163cf3505177aca8ee15b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/blue_box/assets/part_1.part",
+   "mode": "100644",
+   "oid": "9441cd334e32bc9daa2b9072f6957705df6d868a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/blue_box/assets/part_1.stl",
+   "mode": "100644",
+   "oid": "8c5c9e751a1f4a00b7f0c7018241494c20a04599",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/blue_box/model.urdf",
+   "mode": "100644",
+   "oid": "2beb33d62bdf9f8865e05b341e28edf471f4d525",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/drones/body.mtl",
+   "mode": "100644",
+   "oid": "b6aac24c2fcbb2aeb80a742276d31c696afd8720",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/drones/body.obj",
+   "mode": "100644",
+   "oid": "f43cf516f0bd5d1ee7ffa0adcb728c23e3ba1d4b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/drones/body.png",
+   "mode": "100644",
+   "oid": "6bb3cf2cedca84f63e021b01da23cb5e27857c35",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/drones/cf2.dae",
+   "mode": "100644",
+   "oid": "31caea1b4575cfbc5e7681a37c13e2fb8d26b38e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/drones/cf2p.urdf",
+   "mode": "100644",
+   "oid": "1a7e09904935bb237c479c9217721f64c5050d26",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/drones/cf2x.urdf",
+   "mode": "100644",
+   "oid": "42a55dcedd9b47e00d7b8878f8fd15c78521b7ce",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/drones/propeller0.mtl",
+   "mode": "100644",
+   "oid": "db0c86a1219d569c0d58c48b357a22e53843fc8a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/drones/propeller0.obj",
+   "mode": "100644",
+   "oid": "fc314384456516ac846656d51563aed3e69ae38d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/drones/propeller1.mtl",
+   "mode": "100644",
+   "oid": "db0c86a1219d569c0d58c48b357a22e53843fc8a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/drones/propeller1.obj",
+   "mode": "100644",
+   "oid": "1e8f325e68afa0266b225adfba4d117e5ac0bac1",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/drones/propeller2.mtl",
+   "mode": "100644",
+   "oid": "db0c86a1219d569c0d58c48b357a22e53843fc8a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/drones/propeller2.obj",
+   "mode": "100644",
+   "oid": "76d31a377e31558d2e6b177969854c236b451bd3",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/drones/propeller3.mtl",
+   "mode": "100644",
+   "oid": "db0c86a1219d569c0d58c48b357a22e53843fc8a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/drones/propeller3.obj",
+   "mode": "100644",
+   "oid": "f070c68513d50bb32909945816531d1d61eea2ea",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/drones/racer.urdf",
+   "mode": "100644",
+   "oid": "24a3df0296c85e45110ea05a6799e596e4d7ba04",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/go2/dae/base.dae",
+   "mode": "100644",
+   "oid": "4e47b5bec4a3c91ae4a1d49d73080d697a917cf1",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/go2/dae/calf.dae",
+   "mode": "100644",
+   "oid": "83221779392a5d19af59561d0ea4eea48ef6102a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/go2/dae/calf_mirror.dae",
+   "mode": "100644",
+   "oid": "413fd75d8b173b4597a35cc71e618a7d025069bd",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/go2/dae/foot.dae",
+   "mode": "100644",
+   "oid": "22bfcf49d7b6d07015c88f55e4ca153463bd5d0e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/go2/dae/hip.dae",
+   "mode": "100644",
+   "oid": "1bec1a72feb8a5d941ad6767341bc1d79d7eff0d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/go2/dae/thigh.dae",
+   "mode": "100644",
+   "oid": "a17c0482f296f2e19849f2544bf309866adfb801",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/go2/dae/thigh_mirror.dae",
+   "mode": "100644",
+   "oid": "fb424112d623ad912f75248bedb1f62c6c28d3b6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/go2/urdf/go2.urdf",
+   "mode": "100644",
+   "oid": "2c5d836f16cc0b07b885a9c92d0b9ffb9e16399c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/kuka_with_gripper.sdf",
+   "mode": "100644",
+   "oid": "4d2a07ec69e59b2d40f9f7a17c86a230dd0ba501",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/kuka_with_gripper2.sdf",
+   "mode": "100644",
+   "oid": "d9ef5197f2bbed35143850a4b0d98b0d6a9bbbb9",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/kuka_world.sdf",
+   "mode": "100644",
+   "oid": "3292b4b2e051c94ca57f538e32f8776858b4cd31",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/base_link.dae",
+   "mode": "100644",
+   "oid": "cd8a33737589ecf03e46e27f1b8fd316cfdbafda",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/base_link_uv.png",
+   "mode": "100644",
+   "oid": "4026668f28fd6e91749dbbf40ae31f9678cca6ba",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/finger_base_left.stl",
+   "mode": "100644",
+   "oid": "4ef4332724b4f11b90576cbc1640f735af613365",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/finger_base_right.stl",
+   "mode": "100644",
+   "oid": "0e7c91f14a3654a9ade7f25395e51a7537d380ee",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/finger_tip_left.stl",
+   "mode": "100644",
+   "oid": "2a258e339d29481fea5bc21346f8b7975e8adf7a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/finger_tip_right.stl",
+   "mode": "100644",
+   "oid": "458f26b0570f72b913b25600717339070d055400",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_0.mtl",
+   "mode": "100644",
+   "oid": "70d3ba1dabe6f47379805b4d5e0070f98d01ad8b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_0.obj",
+   "mode": "100644",
+   "oid": "8c6180750e09dc0963ac69031e015d80cf309db3",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_0.stl",
+   "mode": "100644",
+   "oid": "ed1447056f700525346b37ead13db0fb0054b6d0",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_1.mtl",
+   "mode": "100644",
+   "oid": "70d3ba1dabe6f47379805b4d5e0070f98d01ad8b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_1.obj",
+   "mode": "100644",
+   "oid": "8059af3d633b939a10c685921894dc2251ea8cf0",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_1.stl",
+   "mode": "100644",
+   "oid": "d9d043e694134a0d51a2c0afdfa26d9952715858",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_2.mtl",
+   "mode": "100644",
+   "oid": "70d3ba1dabe6f47379805b4d5e0070f98d01ad8b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_2.obj",
+   "mode": "100644",
+   "oid": "928db7fe0a8168ca6581bb0529862243c12b35ab",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_2.stl",
+   "mode": "100644",
+   "oid": "282aa787b4b158ee0936f84b1d414515d146e6f6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_3.mtl",
+   "mode": "100644",
+   "oid": "70d3ba1dabe6f47379805b4d5e0070f98d01ad8b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_3.obj",
+   "mode": "100644",
+   "oid": "16cbf3178c2fffa18fa6e8ccdfbe1b59e4ee9d66",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_3.stl",
+   "mode": "100644",
+   "oid": "50d856cb8fe32b2e49364ef818c94ab57bc44da7",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_4.mtl",
+   "mode": "100644",
+   "oid": "70d3ba1dabe6f47379805b4d5e0070f98d01ad8b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_4.obj",
+   "mode": "100644",
+   "oid": "b8c3576437bb989c82bc5b5ffa28553c614b056c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_4.stl",
+   "mode": "100644",
+   "oid": "ade9b0cf18ef99554088cb48960c1066269df69c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_5.mtl",
+   "mode": "100644",
+   "oid": "70d3ba1dabe6f47379805b4d5e0070f98d01ad8b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_5.obj",
+   "mode": "100644",
+   "oid": "525c3869ed87cf36906822f52268c9bc587f8d07",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_5.stl",
+   "mode": "100644",
+   "oid": "663ece5cd7e3683a97af1253e96d22fe5dc86570",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_6.mtl",
+   "mode": "100644",
+   "oid": "70d3ba1dabe6f47379805b4d5e0070f98d01ad8b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_6.obj",
+   "mode": "100644",
+   "oid": "7ade5d1c7311fcc7711604002a5faced36d038dd",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_6.stl",
+   "mode": "100644",
+   "oid": "7fb9fcad205c9e71ab48a3016e4fc6cec7891f38",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_7.mtl",
+   "mode": "100644",
+   "oid": "70d3ba1dabe6f47379805b4d5e0070f98d01ad8b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_7.obj",
+   "mode": "100644",
+   "oid": "4d6f0c31285a368c64cb657b84a2207f4cd92f52",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/meshes/link_7.stl",
+   "mode": "100644",
+   "oid": "e4e301b53c33f6792d98ebcd8fcea1eeba36d461",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/model.sdf",
+   "mode": "100644",
+   "oid": "4eb2c9c97565ee6051dff358a03c8174345e1039",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/model.urdf",
+   "mode": "100644",
+   "oid": "98e54cb3762e48e2a79c2a2e23628423bb160f9b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/model2.sdf",
+   "mode": "100644",
+   "oid": "ea244b8ac5cf45d0094ade1b223293595eed743c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/model_for_sdf.urdf",
+   "mode": "100644",
+   "oid": "12a165423faa185ecd155247909769de61d6c4ce",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/model_free_base.urdf",
+   "mode": "100644",
+   "oid": "b87373346417050a8db53555647affaf93d1027b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/model_mobile.urdf",
+   "mode": "100644",
+   "oid": "e45206abc982ae0ca5f114645e2b6651278d543c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/kuka_iiwa/model_vr_limits.urdf",
+   "mode": "100644",
+   "oid": "a5bff40ab33ebb8049853dc7b571f14199fd03df",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/LICENSE.txt",
+   "mode": "100644",
+   "oid": "2bb9ad240fa04c8cf706a4901c4807878e90c2dc",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/hand.urdf",
+   "mode": "100644",
+   "oid": "f3c3ac2c6a74667430450a501b1e9e4a6d19ea8a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/collision/finger.obj",
+   "mode": "100644",
+   "oid": "f26c8eccb82f18834579caae3b450dff4dac0124",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/collision/hand.obj",
+   "mode": "100644",
+   "oid": "e13ab22f0c5a8f177dd8d117c4b1bdc606b47e94",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/collision/link0.obj",
+   "mode": "100644",
+   "oid": "8c7162a2ef1135a1b162d2fde83b8c07a41cc2d8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/collision/link1.obj",
+   "mode": "100644",
+   "oid": "8a58a4762c1d0ccd357ce9b33d539d8cd53ce075",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/collision/link2.obj",
+   "mode": "100644",
+   "oid": "710ce6e161cc52fd3e66473741668b695f380bf9",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/collision/link3.obj",
+   "mode": "100644",
+   "oid": "fdb83d73fb145f4ce90a3f5fdce8b9956d5f277d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/collision/link4.obj",
+   "mode": "100644",
+   "oid": "e8ab05f4dc10e7b344d0d66037124d33ace13e82",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/collision/link5.obj",
+   "mode": "100644",
+   "oid": "ef7db8f7d5b264ce245c3b9db141a75feedf8423",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/collision/link6.mtl",
+   "mode": "100644",
+   "oid": "19918db1703465bffa9bdae71ea55d0590b2ff6e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/collision/link6.obj",
+   "mode": "100644",
+   "oid": "2aeb4ade45c713d2ca129b9edc0814f3130e9841",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/collision/link7.obj",
+   "mode": "100644",
+   "oid": "434ad28159a02eef84a5c02bfd1a830715f009b5",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/base_link.dae",
+   "mode": "100644",
+   "oid": "cd8a33737589ecf03e46e27f1b8fd316cfdbafda",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/base_link_uv.png",
+   "mode": "100644",
+   "oid": "4026668f28fd6e91749dbbf40ae31f9678cca6ba",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/colors.png",
+   "mode": "100644",
+   "oid": "d4c479e568d6703c81ce76ba4d756ff6236b0192",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/finger.mtl",
+   "mode": "100644",
+   "oid": "04763318c8b5962c7c7aac8c2bb043f5e62ed3bd",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/finger.obj",
+   "mode": "100644",
+   "oid": "197ba6cf45d226bab798ad25c4c176a432592e2f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/hand.mtl",
+   "mode": "100644",
+   "oid": "b5305974ac1be9415d9e6d090757ef35d785af3d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/hand.obj",
+   "mode": "100644",
+   "oid": "d6d4a507eaf23642cc970c99445e74bd6d7adbf0",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/link1.mtl",
+   "mode": "100644",
+   "oid": "a6d51eaf0fe94babda0fef6c7ef325341a6d6622",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/link1.obj",
+   "mode": "100644",
+   "oid": "0953701220a3e0cdd9045395d6107500ba4e079c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/link2.mtl",
+   "mode": "100644",
+   "oid": "aa8ff0721a93103e4609811787d693195d61ff1b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/link2.obj",
+   "mode": "100644",
+   "oid": "cb8969fe0d441cf7b383096b2f7c90a0b49ea71c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/link3.mtl",
+   "mode": "100644",
+   "oid": "12d989ea04b6a71844353ae2a0f9255214f8f87f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/link3.obj",
+   "mode": "100644",
+   "oid": "20c5c9ab0a1e7c9adce1d67eb70faa0265e0e6c1",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/link4.mtl",
+   "mode": "100644",
+   "oid": "359afbe4eecd2262faa3631bd6c1391295ca53dc",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/link4.obj",
+   "mode": "100644",
+   "oid": "8479cb50eb314012b915720987a31d01de667c5c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/link5.mtl",
+   "mode": "100644",
+   "oid": "f89b09aafd7fbdad317f614348ad4565af34c8b8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/link5.obj",
+   "mode": "100644",
+   "oid": "e1a06b826c859f44e2b8ebea9363596b848586a3",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/link6.mtl",
+   "mode": "100644",
+   "oid": "a78dec1ee7c25f0ce7bdcb718c9e96fbfbc13921",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/link6.obj",
+   "mode": "100644",
+   "oid": "c03c59e6f10c21c05de8d63b5835dee1adc89b6f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/meshes/visual/visualShapeBench.json_0.json",
+   "mode": "100644",
+   "oid": "49b460e83681dce3654ab6a828afc2ef83c04dfc",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/panda.urdf",
+   "mode": "100644",
+   "oid": "abb3b2edc01e71191a504b7b068bf9253a1b82de",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/panda_nohand.urdf",
+   "mode": "100644",
+   "oid": "9d6833e59a7293b0227889f29b697f678c429422",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/panda_slider_mobile.urdf",
+   "mode": "100644",
+   "oid": "e0e908f6848c20d821f21da7e3ec7a3261b03eda",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/panda_bullet/panda_suction.urdf",
+   "mode": "100644",
+   "oid": "53b5e3d23fb9c8b32c35d968cea7db673f9a3a36",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/plane/checker.png",
+   "mode": "100644",
+   "oid": "7c57d0414b983e0366cc8de92dcae86504929520",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/plane/checker_blue.png",
+   "mode": "100644",
+   "oid": "0894b91f1df3b097b25faf202db2da6984716d35",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/plane/plane.mtl",
+   "mode": "100644",
+   "oid": "12fb0655c2275d058e64c2cc8adff6211b2f67cc",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/plane/plane.urdf",
+   "mode": "100644",
+   "oid": "ce3816ae9d400ef51c8f8017699f02f142dc4b03",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/plane/plane100.obj",
+   "mode": "100644",
+   "oid": "3a74f590b5548ed1531e80f90e24e56d2f9cc33a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/plane/plane100_light.obj",
+   "mode": "100644",
+   "oid": "28986b4d98bf5cbe0b7ef8975d46a1e5d21dcb13",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/plane/plane_light.mtl",
+   "mode": "100644",
+   "oid": "9497db0d05c3309d5d2b5046cc36a12da063d708",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/plane/plane_light.urdf",
+   "mode": "100644",
+   "oid": "cb20cf4ff018fae2afda68572b42796345a5aa15",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/collision/finger_distal.stl",
+   "mode": "100644",
+   "oid": "fc02a47672a8f7b4437f27a1ebd4b7244ef7ab3a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/collision/finger_middle.stl",
+   "mode": "100644",
+   "oid": "413ac02947bb1d79616f169bde3aeee59bf8b8b5",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/collision/finger_proximal.stl",
+   "mode": "100644",
+   "oid": "6d16594e9b9017449b5f3ac2f3438e0fa8211f0f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/collision/forearm.stl",
+   "mode": "100644",
+   "oid": "27124dddb52d7db0f6c3b4b810605b1a8f0e6ead",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/collision/knuckle.stl",
+   "mode": "100644",
+   "oid": "1a390b1df2f7b581a892f101f710d5f59f054fd9",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/collision/metacarpal.stl",
+   "mode": "100644",
+   "oid": "41699dcf3d4fcbe42a1a0ae737ade3c354e0870f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/collision/palm.stl",
+   "mode": "100644",
+   "oid": "46bfe48591ba7d673ea82553f4a7a5279fbc848b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/collision/thumb_distal.stl",
+   "mode": "100644",
+   "oid": "634def794a8394fca3408f53326df66c671976d6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/collision/thumb_middle.stl",
+   "mode": "100644",
+   "oid": "69f23fede5d764b8bd78fd025028dc4dac6d458f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/collision/thumb_proximal.stl",
+   "mode": "100644",
+   "oid": "67224b1ccd8147418defc8cfed9aeafb29c579d6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/collision/wrist.stl",
+   "mode": "100644",
+   "oid": "5d880ca9d5e6588e4adbe649453a645862d48424",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/visual/finger_distal.dae",
+   "mode": "100644",
+   "oid": "acd5e8c661cb277c26f5a47b56ab31776f4ac60a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/visual/finger_middle.dae",
+   "mode": "100644",
+   "oid": "d1dafdadac953e2ad1fcc27ec534d33b97cd8388",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/visual/finger_proximal.dae",
+   "mode": "100644",
+   "oid": "1618dd76e184059ff683639d5fdaacdfc06eceeb",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/visual/forearm.dae",
+   "mode": "100644",
+   "oid": "68af66af9b57a41fe1b5d9ed8bc42818f62367da",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/visual/knuckle.dae",
+   "mode": "100644",
+   "oid": "5fc911657c8d64a154710f33bd200749b46c90a5",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/visual/metacarpal.dae",
+   "mode": "100644",
+   "oid": "7b584680948dbcf89b1a9ed303f01d28faae04ad",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/visual/palm.dae",
+   "mode": "100644",
+   "oid": "038c060cfa5714594ea341b4a25b30756613c77f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/visual/thumb_distal.dae",
+   "mode": "100644",
+   "oid": "e5dde4c1ea48eb668e5e34b51f1cdbcbfaf84078",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/visual/thumb_middle.dae",
+   "mode": "100644",
+   "oid": "fbf2970ae7df5496e4ee40a0be91832f9ce9649f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/visual/thumb_proximal.dae",
+   "mode": "100644",
+   "oid": "fcc48a956d4b779a2efb050c3a3a1487bb101779",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/meshes/visual/wrist.dae",
+   "mode": "100644",
+   "oid": "f93db5477e793723c68139fc6bdebfdd2c2513aa",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/shadow_hand/shadow_hand.urdf",
+   "mode": "100644",
+   "oid": "bed5cdf44272ca2faa0aeec794c59b38125251bd",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/simple/two_cube_prismatic.urdf",
+   "mode": "100644",
+   "oid": "2a51d357e8eded54cac38978fcec2200d2d6de52",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/simple/two_cube_revolute.urdf",
+   "mode": "100644",
+   "oid": "7fab0e1c8c348186b316160cb39c4cbabcd29604",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/simple/two_link_arm.urdf",
+   "mode": "100644",
+   "oid": "cd52448cde1a13ec079dbcf99b46b4c0daed0637",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/wheel/fancy_wheel.obj",
+   "mode": "100644",
+   "oid": "419af369227f85a734cb6e0224a92ce8564e0930",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/wheel/fancy_wheel.urdf",
+   "mode": "100644",
+   "oid": "7c3625b3085c97e26853cfd90a860373e7f4bd2e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/wheel/material.mtl",
+   "mode": "100644",
+   "oid": "7d4f044bca1d7733b1c98d579c7cc04933a0f7a5",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/wheel/material_0.png",
+   "mode": "100644",
+   "oid": "b002a1a8a431cf302b0ad9776d9a41e36235526c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/wheel/wheel.obj",
+   "mode": "100644",
+   "oid": "fdfb02037baaed5489f9541343b62e33b538551e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/urdf/wheel/wheel.urdf",
+   "mode": "100644",
+   "oid": "ff60ecd36ae3e88683e9b1cef838fb4c30f80a21",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/ant.xml",
+   "mode": "100644",
+   "oid": "4e93606fd4be7a1c7fb23488310fb15f87bae892",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/ant_grasp_ball.xml",
+   "mode": "100644",
+   "oid": "ac4d9c4e2cbaf4b6a75f1584aa98e695ec99a52e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/ant_grasp_body.xml",
+   "mode": "100644",
+   "oid": "cb36f7b8bc978686c806c53e7c734a36ec4def78",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/ant_grasp_ground.xml",
+   "mode": "100644",
+   "oid": "1e702552291d7b7a6c9b2e2178acd3eda03b24a7",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/cable.xml",
+   "mode": "100644",
+   "oid": "b8b3b15df6f0597cf228ad585e3f678568ccdd1c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/dominos.xml",
+   "mode": "100644",
+   "oid": "b7fdd9b9dfe62b2983773fb12368f168a702256c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/four_bar_linkage.xml",
+   "mode": "100644",
+   "oid": "d7e4b434f12156409bbd97f1fffb39d4b71fdadf",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/four_bar_linkage_weld.xml",
+   "mode": "100644",
+   "oid": "f5a5558f6e8ea6925acf6c575f4327532d70a8a8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/README.md",
+   "mode": "100644",
+   "oid": "b4a46c3faf820b76283bf11599a0a21c4bb695a9",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/finger_0.obj",
+   "mode": "100644",
+   "oid": "104cf631a225dad6a0bdc8f5cf31dc994c75216f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/finger_1.obj",
+   "mode": "100644",
+   "oid": "31364d4804285e0594878adf0972d543453caff1",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/hand.stl",
+   "mode": "100644",
+   "oid": "4e820902eba7b9d959a2e0cc8091f4b0f09ed77a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/hand_0.obj",
+   "mode": "100644",
+   "oid": "d211d88e9235bcf0aef55944c0a4dd442e6043bc",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/hand_1.obj",
+   "mode": "100644",
+   "oid": "88e32af1cf1e84c6c1a01506481630393b90b8dc",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/hand_2.obj",
+   "mode": "100644",
+   "oid": "1611d55faf3a901e13e51e499c19d9fff438c7db",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/hand_3.obj",
+   "mode": "100644",
+   "oid": "3fcd6f303523ad716ae56013a9b06acdd8b413d6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/hand_4.obj",
+   "mode": "100644",
+   "oid": "0b308459702bf47c8e1a17b60486a6f9c6aa77f2",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link0.stl",
+   "mode": "100644",
+   "oid": "def070c7077c0ddb33bbe16cd6c75f19dd318734",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link0_0.obj",
+   "mode": "100644",
+   "oid": "49d5e9f85dc38178073cfe0ff0cc007f9e0ea5fc",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link0_1.obj",
+   "mode": "100644",
+   "oid": "6bce09cfb9561bf387ab052a2ec0d0b514cfa269",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link0_10.obj",
+   "mode": "100644",
+   "oid": "b1475760a6c8bcd12252f74b55482faaf5202359",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link0_11.obj",
+   "mode": "100644",
+   "oid": "b4c3117c70af56a581e50a6758c60c2368d211cb",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link0_2.obj",
+   "mode": "100644",
+   "oid": "33fb68f14f85785ce5399a4a2e806ef30aeda624",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link0_3.obj",
+   "mode": "100644",
+   "oid": "2960c9116f94d3d71caa28efd2a4928997c8edaf",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link0_4.obj",
+   "mode": "100644",
+   "oid": "5218f67d8acfc17bf5b66b5d340b87ff557dff73",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link0_5.obj",
+   "mode": "100644",
+   "oid": "91dd8aff8f2d604d5b19f9d5b4fd9ef90944e740",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link0_7.obj",
+   "mode": "100644",
+   "oid": "68bcdf9cee7a61b10bd0b64b45cee82adb8da6c9",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link0_8.obj",
+   "mode": "100644",
+   "oid": "51f418a02bc35ae501e2243ffff81457c2fc85b4",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link0_9.obj",
+   "mode": "100644",
+   "oid": "3f809da9d0f0764dfa780b231edf9a0e8f729ce8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link1.obj",
+   "mode": "100644",
+   "oid": "f49e713092445a09b81f03552acf9e9d1b43b18e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link1.stl",
+   "mode": "100644",
+   "oid": "426bcf2d7a04e067e01ab198d0ccfef63c6846e8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link2.obj",
+   "mode": "100644",
+   "oid": "a1d5d92c7bf6549927ae704fa98cffeb512ad040",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link2.stl",
+   "mode": "100644",
+   "oid": "b369f1599a3c1356611716621f998bd8b5a8863b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link3.stl",
+   "mode": "100644",
+   "oid": "25162eeedf286d1e27fdd4ba38950ae90678bb0f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link3_0.obj",
+   "mode": "100644",
+   "oid": "039065e91d8e92ed12aed91f3540c36c605197b1",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link3_1.obj",
+   "mode": "100644",
+   "oid": "6ce40eb74eabd150e7a066198f983baf8e8ed042",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link3_2.obj",
+   "mode": "100644",
+   "oid": "00f2e27de6e5dbe773f7b056ba722421733bb08e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link3_3.obj",
+   "mode": "100644",
+   "oid": "428533ad0c7ba766f46a8ff572527b277c5b3928",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link4.stl",
+   "mode": "100644",
+   "oid": "76c8c33c3e1e6c184f8c3693b390892c25b179e3",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link4_0.obj",
+   "mode": "100644",
+   "oid": "d497e1d381adb44779b39d0273d3ee3e27eb2d3a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link4_1.obj",
+   "mode": "100644",
+   "oid": "32d853f4dc53639324923eadfd6eca1c0c101350",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link4_2.obj",
+   "mode": "100644",
+   "oid": "77b8a6d245b45955ecea73c18c80fffb977f23f6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link4_3.obj",
+   "mode": "100644",
+   "oid": "5f46aea8f9520cc60387d94fadc241a544de1ec7",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link5_0.obj",
+   "mode": "100644",
+   "oid": "b81d9466e2c535ab2c8e1a4d665d3e2d361eedbe",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link5_1.obj",
+   "mode": "100644",
+   "oid": "902daf327ca4d9388977bdc1f126e40d70945216",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link5_2.obj",
+   "mode": "100644",
+   "oid": "d598fc55e7da0843f957d664d79a6da3416d68c0",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link5_collision_0.obj",
+   "mode": "100644",
+   "oid": "6d6eb5203b88af66dd209f3866755fdaf718b22d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link5_collision_1.obj",
+   "mode": "100644",
+   "oid": "2eeeeea1709d0fe8f5232ee81544b1d520f0f5e1",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link5_collision_2.obj",
+   "mode": "100644",
+   "oid": "6b563bff798a9b4607e3ae7e4e2847f13c0bda0b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link6.stl",
+   "mode": "100644",
+   "oid": "2e9594a873f97e572ec68a4e0ab6d65f41f5007e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link6_0.obj",
+   "mode": "100644",
+   "oid": "a1816531102045e49d1bb7e533df8eb1dea2e87f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link6_1.obj",
+   "mode": "100644",
+   "oid": "7548d77d2984209889c7fa4c4afc36427783d021",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link6_10.obj",
+   "mode": "100644",
+   "oid": "9ff9ebdc5ce9055b2c2b0abb83de8d3fd6a04b83",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link6_11.obj",
+   "mode": "100644",
+   "oid": "4fdbfcd4255c063a62f3425ef15ecd03d511978d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link6_12.obj",
+   "mode": "100644",
+   "oid": "e5e59fa4b6d69d7f9133f9761456432c928d6902",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link6_13.obj",
+   "mode": "100644",
+   "oid": "e3e7a2e37284f9c66845b24708b5f3b20216cfd6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link6_14.obj",
+   "mode": "100644",
+   "oid": "3a28c781c3de90a5b23c1d78e1faf357888f5ec7",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link6_15.obj",
+   "mode": "100644",
+   "oid": "154c260c3664c349a83ea86cec2586368544a5c8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link6_16.obj",
+   "mode": "100644",
+   "oid": "ef541608c6e1722dc09c3752a06675110fbef7d7",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link6_2.obj",
+   "mode": "100644",
+   "oid": "6281d594fdad7ea84c116a2d515eca74fe87711d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link6_3.obj",
+   "mode": "100644",
+   "oid": "212943b17bd21713eab8279ad905b8323d366e09",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link6_4.obj",
+   "mode": "100644",
+   "oid": "17aff9f4a6d4103e35ae723c927a0749eaa67df3",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link6_5.obj",
+   "mode": "100644",
+   "oid": "af8b5cc59cb1c5c9c22993b7f2481b9e6baf63cb",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link6_6.obj",
+   "mode": "100644",
+   "oid": "db6f0d570a3f5bbfc52d0e12424f10dd3f79298b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link6_7.obj",
+   "mode": "100644",
+   "oid": "eb3a586c82ae32cfb63546b83a0d9142fdb8e9af",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link6_8.obj",
+   "mode": "100644",
+   "oid": "dc28c6d1d77f68a5796234a9702b6aa8776b5b60",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link6_9.obj",
+   "mode": "100644",
+   "oid": "56421f8d7f1dbc11460641e60fd419c83442de7b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link7.stl",
+   "mode": "100644",
+   "oid": "0532d057507637533d25f4b3ed451f213685a61d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link7_0.obj",
+   "mode": "100644",
+   "oid": "f87d32aa31656ceb036a4bedfddba0d9378b1336",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link7_1.obj",
+   "mode": "100644",
+   "oid": "762c0a8583367c5450efcfc74007c80d6b25ae14",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link7_2.obj",
+   "mode": "100644",
+   "oid": "2a35c5f8240c9fa0b163e201b01a458e3af8fa08",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link7_3.obj",
+   "mode": "100644",
+   "oid": "8ff85cf7722b24050e56cc4af50eeb24d48eb8c8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link7_4.obj",
+   "mode": "100644",
+   "oid": "2cdad2df7a5771fc0a1440992a5738ab9613a1d5",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link7_5.obj",
+   "mode": "100644",
+   "oid": "860d25fc767ed54c5c5ab92981de716a88496dc2",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link7_6.obj",
+   "mode": "100644",
+   "oid": "9c00fa0369770bbefdcc6e423b7e99e83aa69b77",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/assets/link7_7.obj",
+   "mode": "100644",
+   "oid": "19d7b0f6621e64114fc0ca49f87e8ebeade4d713",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/hand.xml",
+   "mode": "100644",
+   "oid": "b386048ef08f0ddb93a5f902efb09865be89af5f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/panda.png",
+   "mode": "100644",
+   "oid": "01e9cc58645e568cf28addcadea57f8517c857f3",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/panda.xml",
+   "mode": "100644",
+   "oid": "f2c9f3f3d4cec647ad58647d2f2bc587da5589ef",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/panda_free_base.xml",
+   "mode": "100644",
+   "oid": "0aeb43e66347f57da53d60f0255330d53b50d476",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/panda_no_tendon.xml",
+   "mode": "100644",
+   "oid": "6bf304a0c09ff956bb9e4b129c5041ac4af1fe7f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/panda_nohand.xml",
+   "mode": "100644",
+   "oid": "08464576f4c9ef2d28fe17091b08b5b33aa1fbd6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/panda_non_overlap.xml",
+   "mode": "100644",
+   "oid": "c1df330983b9731d853ec84e26113c6266c0f1d1",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/scene.xml",
+   "mode": "100644",
+   "oid": "4b322a111cc8ed315e0692c8ca1bb920b03a3abb",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_emika_panda/scene_no_tendon.xml",
+   "mode": "100644",
+   "oid": "6c896bc9f547e2e24d9d937fa17c0c5708e4c916",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/LICENSE",
+   "mode": "100644",
+   "oid": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/README.md",
+   "mode": "100644",
+   "oid": "4cfaa86458510a5459c6368c6787fb1d6cbdfb84",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/assets/actuator0.xml",
+   "mode": "100644",
+   "oid": "a61dc68a3719ec575bf6d572f5c11ea6ae1d0dfd",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/assets/actuator0_0.xml",
+   "mode": "100644",
+   "oid": "f6612b156234621f2e4b7df750062a7f9653ed77",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/assets/actuator0_2.xml",
+   "mode": "100644",
+   "oid": "c3a3d15f1f9f69e175c732ab1fc80072e0dd449f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/assets/actuator1.xml",
+   "mode": "100644",
+   "oid": "d0e9c30f8ef9fe07a1d097fc5ca0e4ea081b35b6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/assets/assets.xml",
+   "mode": "100644",
+   "oid": "fe5b46c99bde6f8400a9081bf905ffeeedd0b5e1",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/assets/assets_0.xml",
+   "mode": "100644",
+   "oid": "9b79d1a650b68eed65561ec787622f87f7fdbc37",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/assets/assets_2.xml",
+   "mode": "100644",
+   "oid": "2e94b5075e7a22904951845f6429d367b427ec3d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/assets/basic_scene.xml",
+   "mode": "100644",
+   "oid": "030db5964bf978fb1b40472c208b7efe85ef8d03",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/assets/chain0.xml",
+   "mode": "100644",
+   "oid": "bde0110da25aec9d72f98e688129f0eece3483f7",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/assets/chain0_nogripper.xml",
+   "mode": "100644",
+   "oid": "4423c5f714b60af65dcde287a24e53002f22acd5",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/assets/chain0_overlay.xml",
+   "mode": "100644",
+   "oid": "3cc824b879dcec25722e6d80c021e7c7c55077b6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/assets/chain1.xml",
+   "mode": "100644",
+   "oid": "5dd4d2a8839e3dd14dc4a6bba4ac407c9c2b1b94",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/assets/gripper_actuator0.xml",
+   "mode": "100644",
+   "oid": "06ab82ec15653dc1983c7f26486d9acf0c08f39a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/assets/gripper_assets.xml",
+   "mode": "100644",
+   "oid": "3fbbdc016db5e80ef3491fb08236893730f0a431",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/assets/teleop_actuator.xml",
+   "mode": "100644",
+   "oid": "f8cb6a58ddb208ee716581ae618488cc51e127c0",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/ball.xml",
+   "mode": "100644",
+   "oid": "a2de5cac0f86a3d7ddf6ee475f18e0445040e46b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/bi-franka_panda.xml",
+   "mode": "100644",
+   "oid": "3b818fa3b3223b54ca7aee3730e3bc349f4805cf",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/bi_franka.png",
+   "mode": "100644",
+   "oid": "46f66e82a40f1c44fb88688b0b3d90233b7e4269",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/franka.png",
+   "mode": "100644",
+   "oid": "aa3825ed08ebbd6f56c989f7e1898b838d2fcfad",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/franka_panda.xml",
+   "mode": "100644",
+   "oid": "2e8f38aa8deaeeb6f6c3f56f837ffe813f32b39a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/franka_panda_0.xml",
+   "mode": "100644",
+   "oid": "3ec901b1bf289d3607e26dde8cdf1a72a80e83b9",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/franka_panda_1.xml",
+   "mode": "100644",
+   "oid": "32d171ba390fa73498f8c586f2e61f9842ea15fb",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/franka_panda_2.xml",
+   "mode": "100644",
+   "oid": "b41c3a435a03d3c083abd010f4603befb3b75852",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/franka_panda_3.xml",
+   "mode": "100644",
+   "oid": "4a873b8bc7917508b700fdebd285c31ea0bda7c5",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/franka_panda_ball.xml",
+   "mode": "100644",
+   "oid": "d6aaa88a2aefef6c71b8d4710dfedd0ba77e18a6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/franka_panda_ball_.xml",
+   "mode": "100644",
+   "oid": "eb36fc82e90ddb21e07b94f052c01d7f83faf522",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/franka_panda_no_finger.xml",
+   "mode": "100644",
+   "oid": "894fa7ab0e58b4dc0c31a29bbd807e625ccf28a6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/franka_panda_teleop.xml",
+   "mode": "100644",
+   "oid": "2809503d99e2491bb09f7aaa469bc95ac10ea4fd",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/franka_panda_test_convex.xml",
+   "mode": "100644",
+   "oid": "c16019148b4e7a40815df868058351c230ed6c73",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/collision/finger.stl",
+   "mode": "100644",
+   "oid": "3b87289fea8128bcec3e0b4d174b169124e8e444",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/collision/hand.stl",
+   "mode": "100644",
+   "oid": "4e820902eba7b9d959a2e0cc8091f4b0f09ed77a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/collision/link0.stl",
+   "mode": "100644",
+   "oid": "def070c7077c0ddb33bbe16cd6c75f19dd318734",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/collision/link1.stl",
+   "mode": "100644",
+   "oid": "426bcf2d7a04e067e01ab198d0ccfef63c6846e8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/collision/link2.stl",
+   "mode": "100644",
+   "oid": "b369f1599a3c1356611716621f998bd8b5a8863b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/collision/link3.stl",
+   "mode": "100644",
+   "oid": "25162eeedf286d1e27fdd4ba38950ae90678bb0f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/collision/link4.stl",
+   "mode": "100644",
+   "oid": "76c8c33c3e1e6c184f8c3693b390892c25b179e3",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/collision/link5.stl",
+   "mode": "100644",
+   "oid": "3006a0b9a695f020e1887128d805d15aaa7fd342",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/collision/link6.stl",
+   "mode": "100644",
+   "oid": "2e9594a873f97e572ec68a4e0ab6d65f41f5007e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/collision/link7.stl",
+   "mode": "100644",
+   "oid": "0532d057507637533d25f4b3ed451f213685a61d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/visual/finger.stl",
+   "mode": "100644",
+   "oid": "2a5a2567dc89f46967556f6f2d0250b4cc955dd4",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/visual/hand.stl",
+   "mode": "100644",
+   "oid": "9ecd7f24db5f6bf7dfa6c01905e8427313762323",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/visual/link0.stl",
+   "mode": "100644",
+   "oid": "b2775d671b88b6df9390971683c3a8168acd0c54",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/visual/link1.stl",
+   "mode": "100644",
+   "oid": "6289e565cbb6c6c9b91055e0ddb5fbad360abb7d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/visual/link2.stl",
+   "mode": "100644",
+   "oid": "5580a806612b95949f576a20462e23eee5b0aff8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/visual/link3.stl",
+   "mode": "100644",
+   "oid": "dff3fe5398c8bddc4d25484db9b0b3a5f389ad6b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/visual/link3_dark.stl",
+   "mode": "100644",
+   "oid": "dadfb850da5f8544dbad22ff711348a1d4c9fbcd",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/visual/link4.stl",
+   "mode": "100644",
+   "oid": "df59a330bd3295625ec93eb7a5483a33d42942c1",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/visual/link4_dark.stl",
+   "mode": "100644",
+   "oid": "e370ab89eff13718f8fb7a459843f8b5c8620d11",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/visual/link5.stl",
+   "mode": "100644",
+   "oid": "9cb53606c501ce91db47a3a6aff39b8aca059372",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/visual/link5_dark.stl",
+   "mode": "100644",
+   "oid": "f45be0cfe9de1e65a45c9274eb95c9491ca6e26c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/visual/link6.stl",
+   "mode": "100644",
+   "oid": "d43652f19c5b9e01bc3fb9793bd4db9c1b760713",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/visual/link6_dark.stl",
+   "mode": "100644",
+   "oid": "d0f333ab12901813e87ab787bb39aadb22865844",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/visual/link7.stl",
+   "mode": "100644",
+   "oid": "6d369edfe305013e01cc0d57ba646a008a2e8c92",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/franka_sim/meshes/visual/link7_dark.stl",
+   "mode": "100644",
+   "oid": "87c8b5ffd2758a5a0028bfdee223a7446d68516d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/humanoid.xml",
+   "mode": "100644",
+   "oid": "a2c4a16fb59c725253859a9093493524db888675",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/one_ball_joint.xml",
+   "mode": "100644",
+   "oid": "82b136125b726d25281d3bc25a36745f65a753b5",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/one_tet.xml",
+   "mode": "100644",
+   "oid": "6303a9bcc38f79ed80e9c01d9303b0b755ed6dd3",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/rope_ball.xml",
+   "mode": "100644",
+   "oid": "7d12275243ed302c399f4868e4311d24520fd4fb",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/rope_hinge.xml",
+   "mode": "100644",
+   "oid": "9cb0258c3dec52b13d8060f03a9a48d4f02e78c4",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/tet.obj",
+   "mode": "100644",
+   "oid": "6db95d64eb0961deca71cc9063628cc7bd1b2202",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/tet_ball.xml",
+   "mode": "100644",
+   "oid": "bf53889b6afd2e45a976efd56feabbc81569dc08",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/tet_capsule.xml",
+   "mode": "100644",
+   "oid": "2b935410cb0df76f6c6c59dab5a696264d8ec211",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/tet_tet.xml",
+   "mode": "100644",
+   "oid": "c876392ecc6fbb1ec7fbe46aa5b89c3635d7043e",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/thin_box.xml",
+   "mode": "100644",
+   "oid": "ad9c8ab917b86b08c7df3a0232eb603ee5591521",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/thin_box_mesh.xml",
+   "mode": "100644",
+   "oid": "d32a3154611893613ab398b51f2366d2cc3f5245",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/thin_cube.obj",
+   "mode": "100644",
+   "oid": "b4c3b98ed4fdec8b8ab9fec7f212a0dcf664e86f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/three_joint_link.xml",
+   "mode": "100644",
+   "oid": "6c18c0422edc5ba418479316b5b9b6a209eda8ac",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/two_box.xml",
+   "mode": "100644",
+   "oid": "5924f46ea53c68784735c56874f3b5b00d40340b",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/two_skeleton.xml",
+   "mode": "100644",
+   "oid": "ed401c2fbcd94d0a0a753c4ff7d71424f9c8fbd8",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/LICENSE",
+   "mode": "100644",
+   "oid": "f24e07cb6524f2a5e42a466c27c655a9ceb674a6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/README.md",
+   "mode": "100644",
+   "oid": "e7544a2fe9b053820bdde193d572921fd6657c94",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/base_0.obj",
+   "mode": "100644",
+   "oid": "25107a3de8af5d2441e6c580e689feb0d99e41c6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/base_1.obj",
+   "mode": "100644",
+   "oid": "5459fa5805d822ecec64ab62a7766aeda54ea0a3",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/forearm_0.obj",
+   "mode": "100644",
+   "oid": "22505187a49a0e828da529f8f69f15c6a2f1ca9c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/forearm_1.obj",
+   "mode": "100644",
+   "oid": "ddc95e33bd6fb941c22318a8a17518dfb3b7c1e6",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/forearm_2.obj",
+   "mode": "100644",
+   "oid": "dc71f88f985cfb2cba78215681a7b4d1f4157a71",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/forearm_3.obj",
+   "mode": "100644",
+   "oid": "bade6fe9cc1875135c7f2336da6031e3d9bb0bed",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/shoulder_0.obj",
+   "mode": "100644",
+   "oid": "614ed810dde95952e568bf861934a3884e723446",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/shoulder_1.obj",
+   "mode": "100644",
+   "oid": "02689aeb311772b90e6b8eeb084535dea2d5f992",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/shoulder_2.obj",
+   "mode": "100644",
+   "oid": "bd1b208f22c7f079a168562824ed42c44cf5b856",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/upperarm_0.obj",
+   "mode": "100644",
+   "oid": "e0aaef2544745cfd7f45a96978ed2581bac83af4",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/upperarm_1.obj",
+   "mode": "100644",
+   "oid": "a7a93fbf51b1b8ca19316d5445e075286490ac26",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/upperarm_2.obj",
+   "mode": "100644",
+   "oid": "785a1c471e0eafb1a00e1d21dae5a48b1e8a4e07",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/upperarm_3.obj",
+   "mode": "100644",
+   "oid": "ec1021c45f4d89079d0b98b90755b09fddca196a",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/wrist1_0.obj",
+   "mode": "100644",
+   "oid": "f3576facd2c19623352ee7aa700eb919394ae1d3",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/wrist1_1.obj",
+   "mode": "100644",
+   "oid": "d84fc9d4d9bdad6f14485820852e6f231cf4d803",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/wrist1_2.obj",
+   "mode": "100644",
+   "oid": "a44022198eacae682556fb14031e8c1f5f91d94d",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/wrist2_0.obj",
+   "mode": "100644",
+   "oid": "068f5c00c047a021321427f25eea79a5689bfeac",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/wrist2_1.obj",
+   "mode": "100644",
+   "oid": "236cd7be295b0cf37114a4c875727c6ec9d2294c",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/wrist2_2.obj",
+   "mode": "100644",
+   "oid": "66872002fd7d3dd87ed680b6b9eff6eaf88b91af",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/assets/wrist3.obj",
+   "mode": "100644",
+   "oid": "8159d7d1d75cfe690cc666c641ecf8f2a19f87cd",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/scene.xml",
+   "mode": "100644",
+   "oid": "78883512beee58da7ba3a6bb067ff9036e9eb8f4",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/ur5e.png",
+   "mode": "100644",
+   "oid": "37e18bea616579d94b982f1e86944161256ae395",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/universal_robots_ur5e/ur5e.xml",
+   "mode": "100644",
+   "oid": "96e7d9f18dbeab3d1199f62e8be56ec4c97a58dd",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/assets/xml/walker.xml",
+   "mode": "100644",
+   "oid": "522696d8b58ddcca65dbf04f7d6151c52f6a3021",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "genesis/constants.py",
+   "mode": "100644",
+   "oid": "c5dc30fe286ac3f2f5486e38b78725b3d99a52cd",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/datatypes.py",
+   "mode": "100644",
+   "oid": "3100edc8985a49846111a62391b111e2f996a985",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/__init__.py",
+   "mode": "100644",
+   "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/boundaries/__init__.py",
+   "mode": "100644",
+   "oid": "db87f1956b6a30299e4ea82e7b43742fab03731b",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/boundaries/boundaries.py",
+   "mode": "100644",
+   "oid": "59ce49b74e971dbdff9c4007f29dc7c394c128c7",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/bvh.py",
+   "mode": "100644",
+   "oid": "b4d1a8c543a7a31386e22ee46636c9ce377b58f3",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/couplers/__init__.py",
+   "mode": "100644",
+   "oid": "5c71ad86503558a33f2a0d888729a692414d382d",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/couplers/ipc_coupler/__init__.py",
+   "mode": "100644",
+   "oid": "46af42196c481428bef49790e7c7748cb92cc100",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/couplers/ipc_coupler/coupler.py",
+   "mode": "100644",
+   "oid": "b91716677db259d8bbbaf7b7f03e3b95ce723664",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/couplers/ipc_coupler/data.py",
+   "mode": "100644",
+   "oid": "81aecf5be126d27956429c553ffd64fbbc0d22f0",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/couplers/ipc_coupler/utils.py",
+   "mode": "100644",
+   "oid": "66f9e0f62b95d97cb541ef345abc9520909e3d14",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/couplers/legacy_coupler.py",
+   "mode": "100644",
+   "oid": "1a110ab021a7e0a25c28d0e7b73770441efcf5b6",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/couplers/rigid_mpm_hybrid.py",
+   "mode": "100644",
+   "oid": "a66a891ca482f2af73beddc17b4674d7018cfc9b",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/couplers/sap_coupler.py",
+   "mode": "100644",
+   "oid": "eb0cc566dff798a1af7f013cd2f404c62b9f3aae",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/__init__.py",
+   "mode": "100644",
+   "oid": "0bee7c1e978e107a3c9e56b8605b11211bbe641d",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/base_entity.py",
+   "mode": "100644",
+   "oid": "6fef357a4d9d24203f1ce4ea717870066d41f540",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/emitter.py",
+   "mode": "100644",
+   "oid": "4d5ab46b82da5cf174ddb7b9e1f49a187e379ac4",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/fem_entity.py",
+   "mode": "100644",
+   "oid": "d1545e6b26f200589943a9b8aa09a518ee69d63a",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/hybrid_entity.py",
+   "mode": "100644",
+   "oid": "2ca8eb55f3bf1156c5d7d9ef512d9ac7e34b343e",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/mpm_entity.py",
+   "mode": "100644",
+   "oid": "2a89318e8e84aa971bb2f098482d2336747d7fbf",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/particle_entity.py",
+   "mode": "100644",
+   "oid": "b6fdc124663090503f903aef12aefe67833e6604",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/pbd_entity.py",
+   "mode": "100644",
+   "oid": "8b3dac163baaed9691ae1715cd362be50f1a374e",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/rigid_entity/__init__.py",
+   "mode": "100644",
+   "oid": "a4b0ada0d437ff233e8e6eee7fc2bf375453285c",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/rigid_entity/description.py",
+   "mode": "100644",
+   "oid": "f9deb9350c3547d2d53e7a7f87264ac54b0d03bd",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/rigid_entity/drone_entity.py",
+   "mode": "100644",
+   "oid": "79bbc144785206bd326fe0fcc22c7f037e0f4dcf",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/rigid_entity/inertial.py",
+   "mode": "100644",
+   "oid": "9a5419a7a475645a2bcd2d63a6bd92734f5f9420",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/rigid_entity/rigid_entity.py",
+   "mode": "100644",
+   "oid": "b7c7d5075f8775c9b11299353fd906c5cd7f3a92",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/rigid_entity/rigid_equality.py",
+   "mode": "100644",
+   "oid": "787aa019c28a11effe4e1531371d3ed513b30b73",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/rigid_entity/rigid_geom.py",
+   "mode": "100644",
+   "oid": "d8d6d61d28d87b9f7f18ae4d1ffe3434b6c93868",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/rigid_entity/rigid_joint.py",
+   "mode": "100644",
+   "oid": "14a1e47517a1c0c37d2cb6fb7f18af1ea45c5af4",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/rigid_entity/rigid_link.py",
+   "mode": "100644",
+   "oid": "c2be13842df3f93e9e3a61a54a877cbe650f0f1c",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/rigid_entity/terrain_entity.py",
+   "mode": "100644",
+   "oid": "f0911ebc956e6a5219bf19d28149e60362dd40c2",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/entities/sph_entity.py",
+   "mode": "100644",
+   "oid": "e3332c88344d92d5270438a9822f59c3040a4465",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/force_fields.py",
+   "mode": "100644",
+   "oid": "ea0d668ffd7b20f7fd0e787eb3a714a182fbfdde",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/interactive_scene.py",
+   "mode": "100644",
+   "oid": "70a1da26e671e037abcc7eb322b5ce2f050e37b0",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/FEM/__init__.py",
+   "mode": "100644",
+   "oid": "48668d2a3099111e7c382e9f71a37892e041232a",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/FEM/base.py",
+   "mode": "100644",
+   "oid": "0c4b952ebee5382d12c529cc69d56d4ad88b662e",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/FEM/cloth.py",
+   "mode": "100644",
+   "oid": "2752f5bb2fdc1ef7bdafdddc182cf49cc93eddd6",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/FEM/elastic.py",
+   "mode": "100644",
+   "oid": "faba5052f24c2ec8da1ac73c45494dd3022460b6",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/FEM/muscle.py",
+   "mode": "100644",
+   "oid": "238c466b211b15e06c51fbc82aaaa3fa86454124",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/MPM/__init__.py",
+   "mode": "100644",
+   "oid": "1bb7fd1f010e25988a4249c70f1f3b807eb8eaa5",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/MPM/base.py",
+   "mode": "100644",
+   "oid": "2953f53508aff62165986fbd209e9119395e41d3",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/MPM/elastic.py",
+   "mode": "100644",
+   "oid": "9eb4c0fb5904d87c9f5591c6b9a0928900b9b7d9",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/MPM/elasto_plastic.py",
+   "mode": "100644",
+   "oid": "55a5464ecddeb146b85fa16ebf6afee3d988a036",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/MPM/liquid.py",
+   "mode": "100644",
+   "oid": "764d95c87351dfccd754b040abc52d0eb1d2023e",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/MPM/muscle.py",
+   "mode": "100644",
+   "oid": "f4c5181ed82e0259efd3614071787882e0cd2b1e",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/MPM/sand.py",
+   "mode": "100644",
+   "oid": "85eb6df68016958ea9159d8a527f3ca5d52ddd3e",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/MPM/snow.py",
+   "mode": "100644",
+   "oid": "654926173527bc7f6e9c12389cd25b32ce61478a",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/PBD/__init__.py",
+   "mode": "100644",
+   "oid": "ef6bb33c8042d02bf1898472768ca2dd614e0f5d",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/PBD/base.py",
+   "mode": "100644",
+   "oid": "5f3ade125cb6246a2b5ae4f9014df02b0e1f555f",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/PBD/cloth.py",
+   "mode": "100644",
+   "oid": "ca7c6cc773d53bcb0f0b0c184db448cef55e77af",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/PBD/elastic.py",
+   "mode": "100644",
+   "oid": "25826d8e232397e6d71c1474f0bcc221a19a007f",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/PBD/liquid.py",
+   "mode": "100644",
+   "oid": "0edaa4dc2d9b06dc7553e705e03a54efdc698229",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/PBD/particle.py",
+   "mode": "100644",
+   "oid": "d7d701437bb958e68803989881151803ea703a1e",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/SPH/__init__.py",
+   "mode": "100644",
+   "oid": "29f207089ec0c71a8ab7cb4b4e570a733babcb9e",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/SPH/base.py",
+   "mode": "100644",
+   "oid": "a29064266a91737c8bf7f8736b9b878778a545fe",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/SPH/liquid.py",
+   "mode": "100644",
+   "oid": "e7eb62e3cde3ebeee259db6f5c6206a85f3689ac",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/__init__.py",
+   "mode": "100644",
+   "oid": "d867348d265d2361e993c58f4a37e3d4c9b581a7",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/base.py",
+   "mode": "100644",
+   "oid": "35ac6994d15c2fd7f1ec3abefb1110f181de3319",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/hybrid.py",
+   "mode": "100644",
+   "oid": "631daf309f7a4b063a837c70e448e5b9d3508b8f",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/kinematic.py",
+   "mode": "100644",
+   "oid": "7bbe22abb3f20f304b3a5e26b7e9eb13ec0b2862",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/materials/rigid.py",
+   "mode": "100644",
+   "oid": "59cd8bb2e346cebd0bf75911da026af185506a2f",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/mesh.py",
+   "mode": "100644",
+   "oid": "9bc1e5c3cc9674c1b465deb98160ff19aac24731",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/render_context.py",
+   "mode": "100644",
+   "oid": "df16f391e458980643c7666e8212233c2e53cc40",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/scene.py",
+   "mode": "100644",
+   "oid": "2339e142e7bc885efb443f165bd4d13490a63633",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/sensors/__init__.py",
+   "mode": "100644",
+   "oid": "42716e58ac7129c194b6245131bb0574e6f03d72",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/sensors/base_sensor.py",
+   "mode": "100644",
+   "oid": "3e6e32bf4c674672943851288f209600006caa4d",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/sensors/camera.py",
+   "mode": "100644",
+   "oid": "816e667a71790c0c6eed7f7bc60d62a9957b9f15",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/sensors/contact_force.py",
+   "mode": "100644",
+   "oid": "243f1d687e5deb3ae77a999296b0b24e12da29ae",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/sensors/depth_camera.py",
+   "mode": "100644",
+   "oid": "60989cd4836ccdd3c886d3d11cd920bbb70239ae",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/sensors/imu.py",
+   "mode": "100644",
+   "oid": "ba5f93e38525d652f961013f13aafa298834dc2c",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/sensors/joint_torque.py",
+   "mode": "100644",
+   "oid": "1d34a8928d35f47b8bc67d7d98e2ef5627eaa30f",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/sensors/kinematic_tactile.py",
+   "mode": "100644",
+   "oid": "5cc58633773d8a960ea568ca79062424b017fc7d",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/sensors/point_cloud_tactile.py",
+   "mode": "100644",
+   "oid": "3bf51603fbf513da79f5fc4256ff5158a758d4f6",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/sensors/probe.py",
+   "mode": "100644",
+   "oid": "ca71a597d6654c8b02f9d5d81865a4c804b0cad8",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/sensors/raycaster.py",
+   "mode": "100644",
+   "oid": "7db9322ede9bf84deaa372f67b7a5c5042fb4c09",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/sensors/sensor_manager.py",
+   "mode": "100644",
+   "oid": "9960e97f80a8c460b238ffc19ce2556887edf884",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/sensors/surface_distance_probe.py",
+   "mode": "100644",
+   "oid": "100e3c6fee991150f7672586b28f98ebacaf4ecb",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/sensors/tactile_shared.py",
+   "mode": "100644",
+   "oid": "c689d09bcad6696097a10679b8b9a522752bef73",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/sensors/temperature.py",
+   "mode": "100644",
+   "oid": "81f0e208c3078a9d7cc9aa76be61dda0b5922a3c",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/simulator.py",
+   "mode": "100644",
+   "oid": "a392e4951d57b4dddcec7fa2479cbf3e3a0d21f0",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/__init__.py",
+   "mode": "100644",
+   "oid": "c8e17278f2350560390a1915a84a3991e05162cc",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/base_solver.py",
+   "mode": "100644",
+   "oid": "4de0a437e5ec9fdb7c23f0de1047e4b6d06e4b02",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/fem_solver.py",
+   "mode": "100644",
+   "oid": "affa74ff9e9fb4371fb881707d89e4792550341b",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/kinematic_solver.py",
+   "mode": "100644",
+   "oid": "34ccdfcdfe74ac8521b0541def4dc9355f5d9840",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/mpm_solver.py",
+   "mode": "100644",
+   "oid": "f3ad43a664e85afa514ebc71259a819d8ecb64ca",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/particle_solver.py",
+   "mode": "100644",
+   "oid": "1fbdc0d97e2b30b0195a4f89f0b6345512ef79a7",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/pbd_solver.py",
+   "mode": "100644",
+   "oid": "e8ae2f5c3aa7a1a64121a55798f617d278045d23",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/__init__.py",
+   "mode": "100644",
+   "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/abd/__init__.py",
+   "mode": "100644",
+   "oid": "8b98165ad0aa58fe19ea89b0ad40bc4cd04fcc68",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/abd/accessor.py",
+   "mode": "100644",
+   "oid": "3450fd8edcb23ec5b41f9278d4ff2b51ff28fb22",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/abd/diff.py",
+   "mode": "100644",
+   "oid": "6156f4a4b2afff8586b720bce5a97b202912375a",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/abd/forward_dynamics.py",
+   "mode": "100644",
+   "oid": "f83b3e4acc92e886bcef3fbf8d70a697dc7b4bbe",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/abd/forward_kinematics.py",
+   "mode": "100644",
+   "oid": "cbe6205e302e3991fd25443b90059cb04ba32edd",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/abd/inverse_kinematics.py",
+   "mode": "100644",
+   "oid": "702d664d1562599b2fb3bd3240c71d69cb93a341",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/abd/island.py",
+   "mode": "100644",
+   "oid": "7965617c981f9a497f3e555f5934f2fa030491b1",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/abd/manual_bw.py",
+   "mode": "100644",
+   "oid": "45690ff80d25046eb5520ea790239b14eac2b816",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/abd/misc.py",
+   "mode": "100644",
+   "oid": "a7d1b1edf736edfdb872aa324606f37574e5354d",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/__init__.py",
+   "mode": "100644",
+   "oid": "4cfb3aad4b2d8c2e0082bdfefe2582d705775d87",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/box_contact.py",
+   "mode": "100644",
+   "oid": "cf6c433bbe52f191d320c1858f793e7ed9bf73b4",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/broadphase.py",
+   "mode": "100644",
+   "oid": "b0b3f98ffd2b92d0b8a93000fa410bccab1af055",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/capsule_contact.py",
+   "mode": "100644",
+   "oid": "d7f9dca8ab878a6bfc1e8a4786b699d71a5df784",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/collider.py",
+   "mode": "100644",
+   "oid": "9fb65b4c5351df74768a8cf80fcb54fbac874cc8",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/constants.py",
+   "mode": "100644",
+   "oid": "09d01640f327a941ecddad4506af4a026b43950e",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/contact.py",
+   "mode": "100644",
+   "oid": "ef64554369dfd7d5ae2565de4979c9ad19b4594e",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/data.py",
+   "mode": "100644",
+   "oid": "0e5f6e6cb5a7bafa198d0aac8d21c978f8a97d34",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/diff_gjk.py",
+   "mode": "100644",
+   "oid": "ba61c8a427a964aad1c6007174200625d9726f74",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/epa.py",
+   "mode": "100644",
+   "oid": "9505ec316b77f4a4dbf31b819ad33fae6a343e42",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/gjk.py",
+   "mode": "100644",
+   "oid": "4d57b005a8b1a73b1b9e6c4e9f4ca6e4e2598ea2",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/gjk_support.py",
+   "mode": "100644",
+   "oid": "a43efbbfb99db9225e5a16460e3fe4a28a496024",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/gjk_utils.py",
+   "mode": "100644",
+   "oid": "ba9be89d95e237264e3d1d7558a89940ea186dbc",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/mpr.py",
+   "mode": "100644",
+   "oid": "9652e6ef9971c3c79a10d019c7f28460efafb9f4",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/multi_contact.py",
+   "mode": "100644",
+   "oid": "4c5a7abbd202a295f22f67da00c9adeefa03cfd5",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/narrowphase.py",
+   "mode": "100644",
+   "oid": "d14d81d72cb15e81c5a8980c85a758665eb69e21",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/nonconvex.py",
+   "mode": "100644",
+   "oid": "9f3fdf5c360a5aaba5d62859a99bf2aac50dc570",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/support_field.py",
+   "mode": "100644",
+   "oid": "1096ec855565b4ec93c956b427942672b1c6aa58",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/collider/utils.py",
+   "mode": "100644",
+   "oid": "a0f3d0e54a333f9134b95eee2847a726bf976427",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/constraint/__init__.py",
+   "mode": "100644",
+   "oid": "d8a349cf01aac22bbd847d19005d2b72dd26ec01",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/constraint/backward.py",
+   "mode": "100644",
+   "oid": "9504a99061e16b6ff06fd1f041ea023d12041992",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/constraint/data.py",
+   "mode": "100644",
+   "oid": "ffbcafaa9d0989b437538a4138b0cc10ccb7891b",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/constraint/island.py",
+   "mode": "100644",
+   "oid": "2a9094ae7ddaa67625b921effc4e65995b33f73f",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/constraint/linesearch.py",
+   "mode": "100644",
+   "oid": "f54cf967bf0803b0fb1f5db2c3d382ac36df4329",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/constraint/noslip.py",
+   "mode": "100644",
+   "oid": "5d57caa5f162156b1242080b96c3e6c9e2f49e74",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/constraint/solver.py",
+   "mode": "100644",
+   "oid": "c8645f5c70664089a1b1e712edeeda82e2c0ee77",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/constraint/solver_breakdown.py",
+   "mode": "100644",
+   "oid": "b98316ee183035c948b2af833a5be88533e9bce5",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/data.py",
+   "mode": "100644",
+   "oid": "615ccb79d5a45ffa41e24dd85c70cc455cc70a44",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/planner/__init__.py",
+   "mode": "100644",
+   "oid": "f8c97a2baddce59acfc96ebe31aed8e64e2c770a",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/planner/collision.py",
+   "mode": "100644",
+   "oid": "139c1756566255f89b6c5575d5c2bfd12d4e4075",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/planner/data.py",
+   "mode": "100644",
+   "oid": "9b4ee508df6482f700c4dfb71337af1fe7e3b78f",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/planner/graph.py",
+   "mode": "100644",
+   "oid": "dfae09ee054cf12fbfb61ba1d66c5d5ac44e863a",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/planner/planner.py",
+   "mode": "100644",
+   "oid": "ac4ab5be049fd7878a59f53ba2be7c0b7eda3d18",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/planner/retime.py",
+   "mode": "100644",
+   "oid": "bab811d9d3996f9120eef694be1eb9f3824d0405",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/planner/sphere_proxy.py",
+   "mode": "100644",
+   "oid": "f91d97df592d0ae1f9917e590be5b5fa6951b166",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/planner/trajopt.py",
+   "mode": "100644",
+   "oid": "ad4f07a2ff6c48adf963a99fc7e23cf801aff667",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/planner/world.py",
+   "mode": "100644",
+   "oid": "3aa4971697a0873fd19c9fb5ab5657d791a43a57",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/render.py",
+   "mode": "100644",
+   "oid": "1ce57069463da8f1e8ff6960c0096b3e3e8c8333",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/rigid/rigid_solver.py",
+   "mode": "100644",
+   "oid": "d32cf0d52bdaee5779fb42ad6e5d2e03ed4a310f",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/solvers/sph_solver.py",
+   "mode": "100644",
+   "oid": "7c061b97296e6012431fdbd4558c309e38ad392e",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/state_change.py",
+   "mode": "100644",
+   "oid": "065c96e40304910a1f25e43921d4d994ef9a0329",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/states/__init__.py",
+   "mode": "100644",
+   "oid": "7b20d1478b0ad02daa92f7e0c915f3f283f1c44f",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/engine/states/solvers.py",
+   "mode": "100644",
+   "oid": "557a1d6ee69f01ec8b7733036ee87f286b8e5889",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/LuisaRender",
+   "mode": "160000",
+   "oid": "ac034080af1f537f4243bfa4914dd27adbca3589",
+   "excluded": "gitlink: separately locked"
+  },
+  {
+   "path": "genesis/ext/_trimesh_patch.py",
+   "mode": "100644",
+   "oid": "3cdd1d2f341c734e6e19f08fc66afba13603da5a",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/isaacgym/terrain_utils.py",
+   "mode": "100644",
+   "oid": "bc99350f3de8f956da05dd217a28c9d6c8f4ea0c",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/LICENSE",
+   "mode": "100644",
+   "oid": "4276f7d204e4d85104246df637e0e36adbef14a7",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/__init__.py",
+   "mode": "100644",
+   "oid": "21f7b799906d17960bb55fb722d72cf11aca45bf",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/camera.py",
+   "mode": "100644",
+   "oid": "8ac450d03afd27cc784f6e4d0726ffd6fccf8d87",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/constants.py",
+   "mode": "100644",
+   "oid": "40d0de3862e24709ddf22cb1e45def7ac7bd210b",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/font.py",
+   "mode": "100644",
+   "oid": "cc3562894ced869d86ecd8e9c7ae42b26bb78468",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/fonts/OpenSans-Regular.ttf",
+   "mode": "100644",
+   "oid": "db433349b7047f72f40072630c1bc110620bf09e",
+   "excluded": "media or fixture"
+  },
+  {
+   "path": "genesis/ext/pyrender/fonts/UbuntuMono-Regular.ttf",
+   "mode": "100644",
+   "oid": "4977028d132b681c035d427748f74afab9fd70bf",
+   "excluded": "media or fixture"
+  },
+  {
+   "path": "genesis/ext/pyrender/jit_render.py",
+   "mode": "100644",
+   "oid": "74e88c1a0dcf31471187e638cbca78b14e406437",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/light.py",
+   "mode": "100644",
+   "oid": "1124329f5d89a904148464eecbb72d3822219f46",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/material.py",
+   "mode": "100644",
+   "oid": "5db7e0768ecf78c48a0315e9196a8a19ac26720c",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/mesh.py",
+   "mode": "100644",
+   "oid": "3786effe492bbf2674b78548eb04f2ca94af4b2d",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/node.py",
+   "mode": "100644",
+   "oid": "7a735e4bc5f43e5485ea81a5a086cf9fb2a786b2",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/numba_gl_wrapper.py",
+   "mode": "100644",
+   "oid": "77bb6c4408bf80869f4519b7ba4228095571c480",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/offscreen.py",
+   "mode": "100644",
+   "oid": "807816d471a0fb41fe41d2215cbbe4a9253d8fed",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/overlay/__init__.py",
+   "mode": "100644",
+   "oid": "8c3ab1fd72d59c66e2d2b0a83563903fdaa5e42f",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/overlay/plugin.py",
+   "mode": "100644",
+   "oid": "5b870708bbb1a1d45e7189859ac1d9f53a1fe531",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/overlay/style.py",
+   "mode": "100644",
+   "oid": "3249daadbd5675fd2642587be621b42a4070c8a3",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/overlay/types.py",
+   "mode": "100644",
+   "oid": "548848fe1d29bf492ab7da13da958c5909e23c48",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/platforms/__init__.py",
+   "mode": "100644",
+   "oid": "f919311a0a28a70f45a1d9a80e11fbad02980ba3",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/platforms/base.py",
+   "mode": "100644",
+   "oid": "03f3167de7cbc7dc2dd77c7b5192b3e9ce1fedf6",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/platforms/cgl.py",
+   "mode": "100644",
+   "oid": "503d20c0f41a02766f8034bca9c6d34f9ddf3117",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/platforms/egl.py",
+   "mode": "100644",
+   "oid": "798857252a560c94bb2037a900b7c502926cdfab",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/platforms/osmesa.py",
+   "mode": "100644",
+   "oid": "589b44cc444ab7c714c4deb9264856017b65fb96",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/platforms/pyglet_platform.py",
+   "mode": "100644",
+   "oid": "8eb9cbca3323707dd03c76addf083163fd689147",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/primitive.py",
+   "mode": "100644",
+   "oid": "5cde388f8d7eab7db5604781d4eeb6241c80485c",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/renderer.py",
+   "mode": "100644",
+   "oid": "3b52a44ab9142e1cf74d91b17718379039fb1b6c",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/sampler.py",
+   "mode": "100644",
+   "oid": "e15972408d84365cd8d5c12262c9be20d92311ee",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/scene.py",
+   "mode": "100644",
+   "oid": "07ea8442a080c0a190146b4baa0cdfac4e42e0c3",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shader_program.py",
+   "mode": "100644",
+   "oid": "2bc54caedb445e4ac8828c7b9cda24b3d2aa8c0a",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/debug_quad.frag",
+   "mode": "100644",
+   "oid": "4647bb50dfa1e4510e2d4afb37959c7f57532eca",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/debug_quad.vert",
+   "mode": "100644",
+   "oid": "d2f2fcb7626f6c22e0d52bf4d6c91251cbdb9f52",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/fisheye.frag",
+   "mode": "100644",
+   "oid": "bc0588d1df2c726ec1fee07298317d374363ef9b",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/fisheye.vert",
+   "mode": "100644",
+   "oid": "edb7be4522d569751dfadc21d2d22c82afbc0de8",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/mesh.frag",
+   "mode": "100644",
+   "oid": "9cef646b0f8bbc2ea41676b3c62909da6dd53286",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/mesh.vert",
+   "mode": "100644",
+   "oid": "7a7a84e248876aa1538d0a827e20dd9a52fb7d4e",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/mesh_depth.frag",
+   "mode": "100644",
+   "oid": "65fa060e0ceaceec64d283a9b4cd754ed2b47b6a",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/mesh_depth.vert",
+   "mode": "100644",
+   "oid": "8a886fb93b30d8c0c7ce86d12da181d9272e4c27",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/mesh_double_sided.geom",
+   "mode": "100644",
+   "oid": "f730597d187b8eb1bbbb89c8be5ceabb2c384309",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/mesh_normal.frag",
+   "mode": "100644",
+   "oid": "1d66d91b6ae6b09261e77ee81c0e9c879a621b82",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/mesh_normal.vert",
+   "mode": "100644",
+   "oid": "27dd6f9ef6cf972ad63600c972cfc05a5081513f",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/mesh_normal_double_sided.geom",
+   "mode": "100644",
+   "oid": "0698c9471e5b70bdb0f08d60a102cf443d34b7e4",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/point_shadow.geom",
+   "mode": "100644",
+   "oid": "b931446bc5d336450fbee9c51916d2bb0a1f7be9",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/point_shadow.vert",
+   "mode": "100644",
+   "oid": "5a8dae833e20da992c84f62d823633053233cbf9",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/segmentation.frag",
+   "mode": "100644",
+   "oid": "7fd13eb27617eb9a3799e462294f837b498a9d70",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/segmentation.vert",
+   "mode": "100644",
+   "oid": "d9fe27f701a57e1be89d1c96081449b01eae2c9c",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/segmentation_double_sided.geom",
+   "mode": "100644",
+   "oid": "6dba9983aa50391a6df59a06b17616f558641bc4",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/text.frag",
+   "mode": "100644",
+   "oid": "486c97dc94ed5e9083ae348bc1e85c5cb26c44dc",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/text.vert",
+   "mode": "100644",
+   "oid": "005bc439b3d63522df99e5db2088953eb8defcf4",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/vertex_normals.frag",
+   "mode": "100644",
+   "oid": "0dae802bef71a295e4a1f9926e6bf45e7f6dffa4",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/vertex_normals.geom",
+   "mode": "100644",
+   "oid": "4dbdcf6ea222adbfb26f9d1372b0b296cfa3b70b",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/vertex_normals.vert",
+   "mode": "100644",
+   "oid": "a467f4e05311f04b5fc4232f08be4cf392a30c52",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/shaders/vertex_normals_pc.geom",
+   "mode": "100644",
+   "oid": "3a15558fc4391b68909cc32a3173ea6218728503",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/texture.py",
+   "mode": "100644",
+   "oid": "611deee7b27d991e7d0f17822a30f8e95181e256",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/trackball.py",
+   "mode": "100644",
+   "oid": "d6db453731f3cf10863f26bcc6614f6282a1c6a0",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/utils.py",
+   "mode": "100644",
+   "oid": "9632d84461ef3e0f43a6be4eaa5bbc4e8b380246",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/pyrender/viewer.py",
+   "mode": "100644",
+   "oid": "387977da0d27f9e79a0d0fc581da95af50d58883",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/urdfpy/__init__.py",
+   "mode": "100644",
+   "oid": "a037836c1f6d994d9a3612089eaec255c8157bc1",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/urdfpy/urdf.py",
+   "mode": "100644",
+   "oid": "252dee2c2b539b1d69940664427bb576c440867e",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/urdfpy/utils.py",
+   "mode": "100644",
+   "oid": "6d7720dba8faef5670aef4cc6e5820e85bd97074",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/ext/urdfpy/version.py",
+   "mode": "100644",
+   "oid": "479dad09192764cfeb33685e17f2b432f94a85b3",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/grad/__init__.py",
+   "mode": "100644",
+   "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/grad/bridge.py",
+   "mode": "100644",
+   "oid": "627c3324407b2188b5252453f5668b9594865cbc",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/logging/__init__.py",
+   "mode": "100644",
+   "oid": "c1f07e12ff1be991547af7b35911e37bb2a761ef",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/logging/logger.py",
+   "mode": "100644",
+   "oid": "64ad899a1e7779f32ef87fe8c9403723dc737bf0",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/__init__.py",
+   "mode": "100644",
+   "oid": "a9a83012abf089e8519e32b70d98fa81b1fa2640",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/entities.py",
+   "mode": "100644",
+   "oid": "918d94c45dfdb8f8f6a1c1760bdd600c90cca063",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/indices.py",
+   "mode": "100644",
+   "oid": "dc670873a987185e617b203c7ac17c52d11e76a9",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/misc.py",
+   "mode": "100644",
+   "oid": "9f3f34ca890b77bdbc10e486b0b944ecdace0aec",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/morphs.py",
+   "mode": "100644",
+   "oid": "069724a7fa5de5fe7c44a5e4c408ffca951ac657",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/options.py",
+   "mode": "100644",
+   "oid": "566ac0a39d1ac5b7ba471e1ad4c33a44d25efdd8",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/patches.py",
+   "mode": "100644",
+   "oid": "d24dd48b0267e8200d7ff342c3bdcdad22f175aa",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/profiling.py",
+   "mode": "100644",
+   "oid": "7e07f24b88c71e93fec6d7c03bce03c07709a8c9",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/recorders.py",
+   "mode": "100644",
+   "oid": "251b4dfe1a66dc29a0911b16ee92f332a5be2064",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/renderers.py",
+   "mode": "100644",
+   "oid": "3eede521bd1c155856fa511ffb30811b7e183372",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/scene.py",
+   "mode": "100644",
+   "oid": "97400d7a90e72c74c52bfae2914c20ff4d836c8d",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/sensors/__init__.py",
+   "mode": "100644",
+   "oid": "b6d5e8ddfff395d727a591ca68f784bb68d61f0f",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/sensors/camera.py",
+   "mode": "100644",
+   "oid": "391c1e94167ef12e1a06f127dd96caa9dfaf7efb",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/sensors/options.py",
+   "mode": "100644",
+   "oid": "25630a0220e85912b1e4caf0c2b6e551c351b0d8",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/sensors/raycaster.py",
+   "mode": "100644",
+   "oid": "eed3dd2dc00d47dd1ea0bf27e610ce3737a0898b",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/sensors/tactile.py",
+   "mode": "100644",
+   "oid": "81490f45def1eadeb174fff75524a191473f0584",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/solvers.py",
+   "mode": "100644",
+   "oid": "7cc583e218a863f54a2f393aca46a3796d68a474",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/surfaces.py",
+   "mode": "100644",
+   "oid": "fdef5dc99ddbbc16e76c338ead370b46d4bbfc4a",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/textures.py",
+   "mode": "100644",
+   "oid": "2c4ed22b9a30944e5e32e4b2bbad7f27671b9f42",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/options/vis.py",
+   "mode": "100644",
+   "oid": "87f8790c2c2087b59272f3faae15a146a4bb3c11",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/recorders/__init__.py",
+   "mode": "100644",
+   "oid": "a8a04c100f9c999a3e13b4fc6f46c08901296285",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/recorders/base_recorder.py",
+   "mode": "100644",
+   "oid": "c9ec8f46b10352121873835184b7540d5c31f8e3",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/recorders/file_writers.py",
+   "mode": "100644",
+   "oid": "941448838cef03f2fa6dcc12e2fb7df603f3854f",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/recorders/plotters.py",
+   "mode": "100644",
+   "oid": "7bdf1145bc4f4c0f262d75c6e2f42fb8a62dd24c",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/recorders/recorder_manager.py",
+   "mode": "100644",
+   "oid": "a9e1ad2b3b1621dffe057d78de50844d3886d6c5",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/recorders/trajectory.py",
+   "mode": "100644",
+   "oid": "a8152b433e3334f94a67f1eef780a75e2528c12d",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/repr_base.py",
+   "mode": "100644",
+   "oid": "e2ea427677d4bb99987638a75a7a6d1fae2d0b4e",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/styles.py",
+   "mode": "100644",
+   "oid": "38a52316369a3c475e39b0f3cd603c1dbbd715e1",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/typing.py",
+   "mode": "100644",
+   "oid": "1e11b8e5bf62e2ec59e34481ff205a8ca0dba31d",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/__init__.py",
+   "mode": "100644",
+   "oid": "0789bdb3927dcd3ae7392783184d13652b1cc403",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/cache.py",
+   "mode": "100644",
+   "oid": "70eb4d1ff47958902a140544c67430f4929ca3a2",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/data.py",
+   "mode": "100644",
+   "oid": "eb60cd6337308357df6eebd9309cc97d7dd70e62",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/element.py",
+   "mode": "100644",
+   "oid": "6ba24935d120c93ba0cce9889b5edec38017548e",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/geom.py",
+   "mode": "100644",
+   "oid": "aaa694131f580575cbfa44cbafee6911b47e68f9",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/gltf.py",
+   "mode": "100644",
+   "oid": "acba8dfc6ece61f179ac867e9d3e067c4ccd706b",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/hybrid.py",
+   "mode": "100644",
+   "oid": "90b52e379cc4d2e00cd02b78226820e1dc03989c",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/image_exporter.py",
+   "mode": "100644",
+   "oid": "3fc39c0acaaaed060f1158089d974fd1ae186f7a",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/kernel_access.py",
+   "mode": "100644",
+   "oid": "6410f770b7b74b231ef8c0e55fb8cd8ffe10a2ae",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/mesh.py",
+   "mode": "100644",
+   "oid": "964c69c02088a949a50d5cca6a87e9634b40e5ca",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/mesh_fusion.py",
+   "mode": "100644",
+   "oid": "b5ee1de516edd4d31288354392956d435091b3d8",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/misc.py",
+   "mode": "100644",
+   "oid": "fd056f8dc87dc89b524a3e7163f2bc4bb5280fe1",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/mjcf.py",
+   "mode": "100644",
+   "oid": "b29912ab949519c3a025b2fda1c5a47ac85f034f",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/particle.py",
+   "mode": "100644",
+   "oid": "051b2114f1138fe5fc308e26d42d1502932169d3",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/point_cloud.py",
+   "mode": "100644",
+   "oid": "4a6dd846f4b0f9ace3e9f8b3ddb06738c3f435da",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/raycast.py",
+   "mode": "100644",
+   "oid": "76006b7dae7ed70206eb7c039e1ba179eabfa832",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/raycast_qd.py",
+   "mode": "100644",
+   "oid": "62c4e0d93faccff3987505a74f5d31cab5ad2d55",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/ring_buffer.py",
+   "mode": "100644",
+   "oid": "e2cce52d78f55ceaf734ae8491a8ea6835c6f483",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/sdf.py",
+   "mode": "100644",
+   "oid": "6a3530ca13dac9a1540025d18aa7be5b15fb1b12",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/serialization.py",
+   "mode": "100644",
+   "oid": "d619998296e1b7081ddebef527322c3aad0c69d7",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/simt.py",
+   "mode": "100644",
+   "oid": "823d14952c5516ab84e9583db15348edd053b753",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/terrain.py",
+   "mode": "100644",
+   "oid": "a083d8083719add1cc2a28c467694a4abeeaa562",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/tools.py",
+   "mode": "100644",
+   "oid": "c8640d1368379ecc871c8982c942b941d0310d41",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/uid.py",
+   "mode": "100644",
+   "oid": "f401b855d89655b47481110dbd141c8f0f2f0c73",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/urdf.py",
+   "mode": "100644",
+   "oid": "9530ff18f08dc12dffc813acb65fb9b1b629d05d",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/usd/UsdParserSpec.md",
+   "mode": "100644",
+   "oid": "2ad69ebf51148f2d4764f5d63198e12925b505d4",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/usd/__init__.py",
+   "mode": "100644",
+   "oid": "3804d3c46a315d7a1acc45fb43d288f05b91c33c",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/usd/usd_bake.py",
+   "mode": "100644",
+   "oid": "03b03f80f5ad1a2b555957e6bd108f955c0919d4",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/usd/usd_collision.py",
+   "mode": "100644",
+   "oid": "8604cfc6b627fd1fea29b47be6c94275f91b2871",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/usd/usd_context.py",
+   "mode": "100644",
+   "oid": "4ee359ba480223db6459319914087ba6d38913d5",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/usd/usd_geometry.py",
+   "mode": "100644",
+   "oid": "b89efb555d2db404ffb7e8616e708e4835a58b5d",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/usd/usd_material.py",
+   "mode": "100644",
+   "oid": "ef553c9f2f0af7ecab5a9d0525fb776f0e7a33fb",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/usd/usd_rigid_entity.py",
+   "mode": "100644",
+   "oid": "8724a43b2949d0de8ac75c397ccc84bd31e6d74c",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/usd/usd_stage.py",
+   "mode": "100644",
+   "oid": "2420608b83aaa2fd6f2374328e4702396eb386b3",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/usd/usd_utils.py",
+   "mode": "100644",
+   "oid": "f2807c4568add11140749c922ba9050c7d586e68",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/video_encoder.py",
+   "mode": "100644",
+   "oid": "58a1dec296bbb5b7e7b334735c3e3e6a06ac71cd",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/warnings.py",
+   "mode": "100644",
+   "oid": "05175ad86e6397804a9df433ca832336cd7ede9a",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/utils/watertighten.py",
+   "mode": "100644",
+   "oid": "e32836107db0644dca0b7902571394f5cf006b25",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/version.py",
+   "mode": "100644",
+   "oid": "14d9d2f583a956d17d0191e80336d1db6fd648df",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/vis/__init__.py",
+   "mode": "100644",
+   "oid": "2585ba6587832e12cafb25bcc21d0251b7309585",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/vis/batch_renderer.py",
+   "mode": "100644",
+   "oid": "2466f3235a967534b16ce821fc32d2dedd824de6",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/vis/camera.py",
+   "mode": "100644",
+   "oid": "cad3e85ad5ffd5089544233033fbe1d619ab5935",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/vis/keybindings.py",
+   "mode": "100644",
+   "oid": "2e2d93707ae60f6840943506d716c7ee3be37b28",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/vis/rasterizer.py",
+   "mode": "100644",
+   "oid": "19ed4787d9aa895b91e0a3ffa3b793b35f95324e",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/vis/rasterizer_context.py",
+   "mode": "100644",
+   "oid": "73bcda6692ec62f0a2811f6087c3d1583c1c24fd",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/vis/raytracer.py",
+   "mode": "100644",
+   "oid": "7b49000bcfa34186d276cc94e3351af47e3c149c",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/vis/viewer.py",
+   "mode": "100644",
+   "oid": "5202030f925e7471a97c424d8c8ffa7ab30f1af4",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/vis/viewer_plugins/__init__.py",
+   "mode": "100644",
+   "oid": "8114cf9aa8adbaa1fd58970dc42e02c4a090a4cf",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/vis/viewer_plugins/base.py",
+   "mode": "100644",
+   "oid": "c26d03ce4fdc4fbf1ce000ac81c41789b3c49ad7",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/vis/viewer_plugins/plugins/__init__.py",
+   "mode": "100644",
+   "oid": "06750d6c9dcb42dfa6c7ed2cf6c5892256a1bc75",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/vis/viewer_plugins/plugins/default_controls.py",
+   "mode": "100644",
+   "oid": "11c0fb6f6cd10a7ffbde312506f4727c70dd4ae1",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/vis/viewer_plugins/plugins/mouse_interaction.py",
+   "mode": "100644",
+   "oid": "513ce5e154905a70fd262418a4a88e07a21084b8",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/vis/viewer_plugins/raycast.py",
+   "mode": "100644",
+   "oid": "0a8bc489c9de76b5e1349220b45c4259e67e02c7",
+   "excluded": ""
+  },
+  {
+   "path": "genesis/vis/visualizer.py",
+   "mode": "100644",
+   "oid": "79673bb2a24d836da869d814c096e0a749613c3f",
+   "excluded": ""
+  },
+  {
+   "path": "imgs/big_text.png",
+   "mode": "100644",
+   "oid": "6cb005f70e4b67f1da7489fbc1f5a645c3534aaf",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "imgs/logo_with_text.png",
+   "mode": "100644",
+   "oid": "2ff770cddac5180cd17dee738783ebb97954813f",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "imgs/teaser.png",
+   "mode": "100644",
+   "oid": "7f02000d13ad20726df3bc04ecacf5ecba74b656",
+   "excluded": "external content or non-target backend"
+  },
+  {
+   "path": "pyproject.toml",
+   "mode": "100644",
+   "oid": "a8d96df9e4ccada2cd6073a0da28f320ca912ec6",
+   "excluded": ""
+  },
+  {
+   "path": "tests/__init__.py",
+   "mode": "100644",
+   "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "excluded": ""
+  },
+  {
+   "path": "tests/benchmarks/__init__.py",
+   "mode": "100644",
+   "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "excluded": ""
+  },
+  {
+   "path": "tests/benchmarks/conftest.py",
+   "mode": "100644",
+   "oid": "068e689e12872b026f0b112897d7ca6d05050d73",
+   "excluded": ""
+  },
+  {
+   "path": "tests/benchmarks/test_planning.py",
+   "mode": "100644",
+   "oid": "79785cfb002c674d0cbfe3d244c5686acb89600c",
+   "excluded": ""
+  },
+  {
+   "path": "tests/benchmarks/test_rigid.py",
+   "mode": "100644",
+   "oid": "a65b384a9e4d00540fed2c935e27cb6ebb652061",
+   "excluded": ""
+  },
+  {
+   "path": "tests/conftest.py",
+   "mode": "100644",
+   "oid": "0b342bedcc9aeb30044a1015fc6c63dcb223cbaf",
+   "excluded": ""
+  },
+  {
+   "path": "tests/core/__init__.py",
+   "mode": "100644",
+   "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "excluded": ""
+  },
+  {
+   "path": "tests/core/test_backend.py",
+   "mode": "100644",
+   "oid": "3ac0bfe5e50671d79d29987d39e984be2cd6df28",
+   "excluded": ""
+  },
+  {
+   "path": "tests/core/test_bvh.py",
+   "mode": "100644",
+   "oid": "567fc5b26459b41e57149752652cbac9c522351a",
+   "excluded": ""
+  },
+  {
+   "path": "tests/core/test_entity_spec.py",
+   "mode": "100644",
+   "oid": "16b3ebe81cf2dea5392d5ad04f3f460eb00b0e3d",
+   "excluded": ""
+  },
+  {
+   "path": "tests/core/test_misc.py",
+   "mode": "100644",
+   "oid": "004991e4a8246f761d152f3c11b7c2c0586ed327",
+   "excluded": ""
+  },
+  {
+   "path": "tests/core/test_quadrants.py",
+   "mode": "100644",
+   "oid": "ce51485b03f9688b283d5a028862282aae765cbf",
+   "excluded": ""
+  },
+  {
+   "path": "tests/core/test_recorders.py",
+   "mode": "100644",
+   "oid": "34759273ce11f82c502ac49ce44e9bd387a3f7d1",
+   "excluded": ""
+  },
+  {
+   "path": "tests/core/test_surface.py",
+   "mode": "100644",
+   "oid": "e579763b0a0f5cc0c347b13d05bb946d49f22c94",
+   "excluded": ""
+  },
+  {
+   "path": "tests/core/test_utils.py",
+   "mode": "100644",
+   "oid": "f1ce5c9fc8641f5efce540101c1c8c1e60f58f2d",
+   "excluded": ""
+  },
+  {
+   "path": "tests/coupling/__init__.py",
+   "mode": "100644",
+   "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "excluded": ""
+  },
+  {
+   "path": "tests/coupling/test_hybrid.py",
+   "mode": "100644",
+   "oid": "bc20f7c45652c6847a93853ddadd19965258d5f3",
+   "excluded": ""
+  },
+  {
+   "path": "tests/coupling/test_sph_rigid.py",
+   "mode": "100644",
+   "oid": "abab84dedff3c31f3326a2d92aab307e9ba77d1d",
+   "excluded": ""
+  },
+  {
+   "path": "tests/deformable/__init__.py",
+   "mode": "100644",
+   "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "excluded": ""
+  },
+  {
+   "path": "tests/deformable/conftest.py",
+   "mode": "100644",
+   "oid": "2f184aed5d9a1f4e6f63cc535f63fdebf6cc3296",
+   "excluded": ""
+  },
+  {
+   "path": "tests/deformable/test_fem.py",
+   "mode": "100644",
+   "oid": "ba3a8a3dec9b2147ba90b3ecb68437f78f955d1f",
+   "excluded": ""
+  },
+  {
+   "path": "tests/deformable/test_muscle.py",
+   "mode": "100644",
+   "oid": "7821b49ab6d78ae2efab506f685add76340c8920",
+   "excluded": ""
+  },
+  {
+   "path": "tests/gpu_info.py",
+   "mode": "100644",
+   "oid": "637221eab6afc0435d6415dec4fd44ae65b4c9e8",
+   "excluded": ""
+  },
+  {
+   "path": "tests/grad/__init__.py",
+   "mode": "100644",
+   "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "excluded": ""
+  },
+  {
+   "path": "tests/grad/conftest.py",
+   "mode": "100644",
+   "oid": "a91b2664bc641a288e4ccc518be0bfee468019d6",
+   "excluded": ""
+  },
+  {
+   "path": "tests/grad/test_hybrid_push.py",
+   "mode": "100644",
+   "oid": "5a767de30ae9792252b39e80c9a0b3a8d12eef12",
+   "excluded": ""
+  },
+  {
+   "path": "tests/grad/test_rigid_collision.py",
+   "mode": "100644",
+   "oid": "8ff325ecc116dbb9fec67b4517c170b67882f438",
+   "excluded": ""
+  },
+  {
+   "path": "tests/grad/test_rigid_constraints.py",
+   "mode": "100644",
+   "oid": "b7015cda10ab4824e341a4bcf3c6974703aad5f4",
+   "excluded": ""
+  },
+  {
+   "path": "tests/grad/test_rigid_dynamics.py",
+   "mode": "100644",
+   "oid": "eda204960630d9f69576b9ca8df052a8fb579d70",
+   "excluded": ""
+  },
+  {
+   "path": "tests/grad/test_rigid_optim.py",
+   "mode": "100644",
+   "oid": "fe522b4a44e8f494a663374d86b5deab9e2f3928",
+   "excluded": ""
+  },
+  {
+   "path": "tests/grad/test_rollout.py",
+   "mode": "100644",
+   "oid": "bddb181dba826bb2c7aa75fb78bbb47466ccb2e6",
+   "excluded": ""
+  },
+  {
+   "path": "tests/grad/utils.py",
+   "mode": "100644",
+   "oid": "0e6ceb16db1c650a058c3f0bb174fbc380222805",
+   "excluded": ""
+  },
+  {
+   "path": "tests/integration/__init__.py",
+   "mode": "100644",
+   "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "excluded": ""
+  },
+  {
+   "path": "tests/integration/test_integration.py",
+   "mode": "100644",
+   "oid": "c904429f2ffb861e52a0b74ba0577ae0160ab5a4",
+   "excluded": ""
+  },
+  {
+   "path": "tests/ipc/__init__.py",
+   "mode": "100644",
+   "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "excluded": ""
+  },
+  {
+   "path": "tests/ipc/test_api.py",
+   "mode": "100644",
+   "oid": "292d2d099e2d3edbc83d639a3473c2d00f5023b5",
+   "excluded": ""
+  },
+  {
+   "path": "tests/ipc/test_deformable.py",
+   "mode": "100644",
+   "oid": "06036be2ac1794922241bfd549d0ad22981f4aa8",
+   "excluded": ""
+  },
+  {
+   "path": "tests/ipc/test_rigid.py",
+   "mode": "100644",
+   "oid": "3a432a7b53a93b3bfc03ce42667f1c497270b2a5",
+   "excluded": ""
+  },
+  {
+   "path": "tests/ipc/utils.py",
+   "mode": "100644",
+   "oid": "f57ef7d12ba4f0b2687e61a1c3ff11130dba7db9",
+   "excluded": ""
+  },
+  {
+   "path": "tests/monitor_test_mem.py",
+   "mode": "100644",
+   "oid": "f3515fb5a0504ced113ebd20ee39e08b4d08ab1c",
+   "excluded": ""
+  },
+  {
+   "path": "tests/parsers/__init__.py",
+   "mode": "100644",
+   "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "excluded": ""
+  },
+  {
+   "path": "tests/parsers/conftest.py",
+   "mode": "100644",
+   "oid": "2c67f96505499bdd8f81dd14e30050d7f48544f2",
+   "excluded": ""
+  },
+  {
+   "path": "tests/parsers/test_mesh.py",
+   "mode": "100644",
+   "oid": "58eb57f8e7aba3a3827e1fcfee2eae724f328522",
+   "excluded": ""
+  },
+  {
+   "path": "tests/parsers/test_usd.py",
+   "mode": "100644",
+   "oid": "f3258029ab1e9e63209be364174bbc6b66d34aa8",
+   "excluded": ""
+  },
+  {
+   "path": "tests/particles/__init__.py",
+   "mode": "100644",
+   "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "excluded": ""
+  },
+  {
+   "path": "tests/particles/test_mpm.py",
+   "mode": "100644",
+   "oid": "ef4d193f8bfa6d467f6f6bc47bb647f457374ce6",
+   "excluded": ""
+  },
+  {
+   "path": "tests/particles/test_pbd.py",
+   "mode": "100644",
+   "oid": "8b1b83cf24fd67fb09bf35395e5ca9370f6b7405",
+   "excluded": ""
+  },
+  {
+   "path": "tests/particles/test_sph.py",
+   "mode": "100644",
+   "oid": "687951e970c081301289175f66d513650292dd0a",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rendering/__init__.py",
+   "mode": "100644",
+   "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rendering/conftest.py",
+   "mode": "100644",
+   "oid": "3f642d4b9db0b555e1e398ea4d58f2ba22c6999b",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rendering/test_batch_render.py",
+   "mode": "100644",
+   "oid": "4e96a5ee156a84ce3c30728b7ce0a67f3300580e",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rendering/test_debug_draw.py",
+   "mode": "100644",
+   "oid": "056e95d33335d9e65e161f312d741b8bf556f1c6",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rendering/test_dynamic_meshes.py",
+   "mode": "100644",
+   "oid": "c10752e8d6ab6ef621ce2564be2ebfa5aa15a1a7",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rendering/test_imgui_overlay.py",
+   "mode": "100644",
+   "oid": "fab29c65b0483344e5629e689ca02f2ee7af8c0b",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rendering/test_interactive_viewer.py",
+   "mode": "100644",
+   "oid": "0af9dcbd9e497657b7bf88c4077d764a3a44ab68",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rendering/test_offscreen.py",
+   "mode": "100644",
+   "oid": "b5630ef400770e842af3957e8fdd9bbc1aa32efa",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/__init__.py",
+   "mode": "100644",
+   "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/conftest.py",
+   "mode": "100644",
+   "oid": "195cdff0465b5b0a84b66af89c9ad275e13ce104",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/test_api.py",
+   "mode": "100644",
+   "oid": "9264a58bad7f33865a408fa8b7a66b630d28fe85",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/test_asset_loading.py",
+   "mode": "100644",
+   "oid": "4f1ac39b476091090fe491dcf635be6c6db83f8e",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/test_collision.py",
+   "mode": "100644",
+   "oid": "83e4a4a39e0b5a88d7daaaa039b7a7a435178b3f",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/test_collision_nonconvex.py",
+   "mode": "100644",
+   "oid": "b32294cfea9598285b40abd4086b31de798ca1ce",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/test_constraints.py",
+   "mode": "100644",
+   "oid": "55f5f63815290d3f0ce2a98bf85bb6a86a3ddb4c",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/test_control.py",
+   "mode": "100644",
+   "oid": "8080e6332abfb9a8fea37df3cd628ca91350985b",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/test_dynamics.py",
+   "mode": "100644",
+   "oid": "12f2e86268e8d530d28b44ad37cae39cb67c06d3",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/test_friction.py",
+   "mode": "100644",
+   "oid": "6488f36b98bd63762639617cb6cca502e51d94a9",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/test_heterogeneous.py",
+   "mode": "100644",
+   "oid": "c533e01a4397bf9029c3940368476d98eeaedd97",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/test_islands.py",
+   "mode": "100644",
+   "oid": "ace165d2dc784b19eebc3d9a592b57fc4395a8b0",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/test_kinematics.py",
+   "mode": "100644",
+   "oid": "b8298aea20c979b06d302e815d6c84cd4fef1a2d",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/test_mujoco_parity.py",
+   "mode": "100644",
+   "oid": "6435154c0df46c2eaf98c82739ac65f7f88e61f7",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/test_narrowphase.py",
+   "mode": "100644",
+   "oid": "0dfd498224cf0599a08d2e54117f8953bb61231f",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/test_path_planning.py",
+   "mode": "100644",
+   "oid": "ae4bd60153c8a364d19efc91f48076957f6c8c6d",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/test_serialization.py",
+   "mode": "100644",
+   "oid": "aa8bf5abaf096f32e11b78705e05e993185223e6",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/test_sparse.py",
+   "mode": "100644",
+   "oid": "f16a078b3103e7215a2e267dd7e2a8ed5b583153",
+   "excluded": ""
+  },
+  {
+   "path": "tests/rigid/test_terrain.py",
+   "mode": "100644",
+   "oid": "a89a46c0837df0f00b11e25c1249a150b9c4fe09",
+   "excluded": ""
+  },
+  {
+   "path": "tests/sensors/__init__.py",
+   "mode": "100644",
+   "oid": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "excluded": ""
+  },
+  {
+   "path": "tests/sensors/conftest.py",
+   "mode": "100644",
+   "oid": "d17029171a14e91e382566d481f3ea701a91f7a7",
+   "excluded": ""
+  },
+  {
+   "path": "tests/sensors/test_api.py",
+   "mode": "100644",
+   "oid": "607d569c12f457f66b16fa5957f18b5f61d6971a",
+   "excluded": ""
+  },
+  {
+   "path": "tests/sensors/test_camera.py",
+   "mode": "100644",
+   "oid": "59489f11aad0212d2a4a49306476f241e27ec50d",
+   "excluded": ""
+  },
+  {
+   "path": "tests/sensors/test_contact.py",
+   "mode": "100644",
+   "oid": "653d767fd5a58bff6ed7ceac92339b761c86bfad",
+   "excluded": ""
+  },
+  {
+   "path": "tests/sensors/test_imu.py",
+   "mode": "100644",
+   "oid": "cd690333ac52be1f66fdc9d9ffd7790098339a16",
+   "excluded": ""
+  },
+  {
+   "path": "tests/sensors/test_joint_torque.py",
+   "mode": "100644",
+   "oid": "fed0d8a711e46186e0b3d3ef18bd467387393cd4",
+   "excluded": ""
+  },
+  {
+   "path": "tests/sensors/test_raycaster.py",
+   "mode": "100644",
+   "oid": "f8af24359c3c23744b36da14f3d36fefea9e69f8",
+   "excluded": ""
+  },
+  {
+   "path": "tests/sensors/test_tactile.py",
+   "mode": "100644",
+   "oid": "ef8b8dd9522d913cc3023637f73d07155d204a03",
+   "excluded": ""
+  },
+  {
+   "path": "tests/sensors/test_temperature.py",
+   "mode": "100644",
+   "oid": "0679e89c44ecc5b628ec82e47017d222d921e57b",
+   "excluded": ""
+  },
+  {
+   "path": "tests/snapshots.lock",
+   "mode": "100644",
+   "oid": "2a62c09fe69d8ac72f356928abb41a06e41450f6",
+   "excluded": ""
+  },
+  {
+   "path": "tests/test_examples.py",
+   "mode": "100644",
+   "oid": "cb1c7255659e9aa54fad8a437d0429fa3b1bb2bb",
+   "excluded": ""
+  },
+  {
+   "path": "tests/upload_benchmarks_table_to_wandb.py",
+   "mode": "100644",
+   "oid": "a70e0efc4ee09b38099aa29c26b56df008985c1b",
+   "excluded": ""
+  },
+  {
+   "path": "tests/utils/assertions.py",
+   "mode": "100644",
+   "oid": "c58e0f7d4dda3594421eb5a8829b9ca0d494c657",
+   "excluded": ""
+  },
+  {
+   "path": "tests/utils/assets.py",
+   "mode": "100644",
+   "oid": "5e06e21d87bbf647547a24b6cb263aa3e3f6e4cc",
+   "excluded": ""
+  },
+  {
+   "path": "tests/utils/collision.py",
+   "mode": "100644",
+   "oid": "2961410c7ab6e791dc0000bcb63de5197ee62a48",
+   "excluded": ""
+  },
+  {
+   "path": "tests/utils/mesh_pairs_viewer.html",
+   "mode": "100644",
+   "oid": "cb8581b44c34cc06f86d4c4357c058cd2e039139",
+   "excluded": ""
+  },
+  {
+   "path": "tests/utils/meshes.py",
+   "mode": "100644",
+   "oid": "3089c8a274abd5ebb108e53512e56236cf002717",
+   "excluded": ""
+  },
+  {
+   "path": "tests/utils/misc.py",
+   "mode": "100644",
+   "oid": "0350bd997f82391051b0b5742b88ed4abe13205a",
+   "excluded": ""
+  },
+  {
+   "path": "tests/utils/mujoco_parity.py",
+   "mode": "100644",
+   "oid": "e3803e15d9d233b01afddb1420f13e1e089410b6",
+   "excluded": ""
+  },
+  {
+   "path": "tests/utils/simulators.py",
+   "mode": "100644",
+   "oid": "cf28c5900c367497392a9c0049f69869ed13e792",
+   "excluded": ""
+  }
+ ]
+}

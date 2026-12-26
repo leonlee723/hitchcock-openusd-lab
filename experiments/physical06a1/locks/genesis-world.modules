@@ -1,0 +1,3 @@
+[submodule "genesis/ext/LuisaRender"]
+	path = genesis/ext/LuisaRender
+	url = https://github.com/Alif-01/LuisaRender

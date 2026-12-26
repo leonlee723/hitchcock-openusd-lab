@@ -1,0 +1,8 @@
+50d198e44b0ffe4c5ffe7950da0a05e77b7a60e4 quadrants: expose a read-only native diagnostic for local integration tests
+diff --git a/third_party/quadrants/quadrants/python/export_lang.cpp b/third_party/quadrants/quadrants/python/export_lang.cpp
+index bc7d649..ed0bb0a 100644
+--- a/third_party/quadrants/quadrants/python/export_lang.cpp
++++ b/third_party/quadrants/quadrants/python/export_lang.cpp
+@@ -1052,0 +1053,2 @@ void export_lang(nb::module_ &m) {
++  // Hitchcock 0.6A.1: opt-in diagnostic for the compiled binding.
++  m.def("hitchcock_build_marker", []() { return std::string("hitchcock-qd-diagnostic-v1"); });

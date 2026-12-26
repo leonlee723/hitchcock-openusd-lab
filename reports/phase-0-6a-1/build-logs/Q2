@@ -1,0 +1,6 @@
+rc=0
+* Building wheel...
+-- Compiling LLVM byte code file for arch x64
+-- Compiling LLVM byte code file for arch cuda
+*** Created quadrants-1.6.0-cp312-cp312-linux_x86_64.whl
+Successfully built quadrants-1.6.0-cp312-cp312-linux_x86_64.whl

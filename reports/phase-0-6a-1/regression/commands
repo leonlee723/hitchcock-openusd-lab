@@ -1,0 +1,20 @@
+full exit=0 expected=0 bash environments/core.sh python -B -m pytest -q -p no:cacheprovider -ra
+replay exit=0 expected=0 .venv/bin/python -B scripts/opendcc/replay.py .lab/compute05/recheck.QHwEMMRE/v1
+v1 exit=0 expected=0 bash scripts/unified/slice.sh headless
+v1gui exit=0 expected=0 bash scripts/unified/slice.sh
+v2 exit=0 expected=0 bash scripts/unified/authoring-slice.sh headless
+stress exit=0 expected=0 bash scripts/unified/stress.sh 0
+history exit=0 expected=0 bash experiments/compute04/python.sh author.2okgbZBY 2
+layers exit=0 expected=0 bash -c cd\ .lab/dcc/author.2okgbZBY\ \&\&\ sha256sum\ -c\ \"\$1/reports/phase-0-3/layers.sha256\" bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab
+geometry exit=0 expected=0 env -i PATH=/usr/bin:/bin LD_LIBRARY_PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib .lab/compute04/install/bin/geometry
+material exit=0 expected=0 bash experiments/compute04/material.sh .lab/compute04/mat.XVlQAjZO
+preview exit=0 expected=0 bash experiments/compute04/shade.sh preview .lab/compute04/mat.XVlQAjZO
+discovery exit=2 expected=2 bash experiments/compute04/shade.sh discovery .lab/compute04/mat.XVlQAjZO
+candidate exit=0 expected=0 bash experiments/compute04/shade.sh candidate .lab/compute04/mat.XVlQAjZO
+mx exit=0 expected=0 .lab/p1/envs/core/bin/python -B experiments/compute04/native.py .lab/compute04/mat.XVlQAjZO --feature
+source exit=0 expected=0 .lab/p1/envs/core/bin/python -B scripts/unified/verify-source.py
+subtree exit=0 expected=0 .venv/bin/python -B scripts/opendcc/verify-native.py
+native exit=0 expected=0 .venv/bin/python -B scripts/unified/native_audit.py .lab/h/release.T2sEL9k6/stage
+release exit=0 expected=0 .venv/bin/python -B scripts/unified/audit.py .lab/h/release.T2sEL9k6
+hashes exit=0 expected=0 sha256sum -c reports/phase-0-4/checksums.sha256 reports/phase-0-4/native.sha256 reports/phase-0-3/source.sha256 reports/phase-0-3/packages.sha256 reports/phase-0-3/hashes environments/sources.sha256
+local exit=0 expected=0 .lab/p1/envs/core/bin/python -B -c $'import pathlib,hashlib,json\nfiles=json.load(open("reports/phase-0-4/local-files.json"))\nfor name,v in files.items():\n    p=pathlib.Path(name)\n    with p.open("rb") as f:\n        assert p.stat().st_size==v["bytes"] and hashlib.file_digest(f,"sha256").hexdigest()==v["sha256"],p\nprint(len(files),"matched")'

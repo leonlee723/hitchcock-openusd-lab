@@ -1,0 +1,46 @@
++ set -euo pipefail
++ cd /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU
++ export HOME=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/home TMPDIR=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/tmp GIT_LFS_SKIP_SMUDGE=1
++ HOME=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/home
++ TMPDIR=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/tmp
++ GIT_LFS_SKIP_SMUDGE=1
++ sha=7c48cb71e997a022595910549ab6c5a8bb6c0e8d
++ for url in https://projects.blender.org/blender/cycles.git https://github.com/blender/cycles.git
++ git ls-remote https://projects.blender.org/blender/cycles.git HEAD
+7c48cb71e997a022595910549ab6c5a8bb6c0e8d	HEAD
++ for url in https://projects.blender.org/blender/cycles.git https://github.com/blender/cycles.git
++ git ls-remote https://github.com/blender/cycles.git HEAD
+7c48cb71e997a022595910549ab6c5a8bb6c0e8d	HEAD
++ git clone --filter=blob:none --no-checkout --depth 1 https://github.com/blender/cycles.git cycles
+正克隆到 'cycles'...
++ cd cycles
+++ git rev-parse HEAD
++ test 7c48cb71e997a022595910549ab6c5a8bb6c0e8d = 7c48cb71e997a022595910549ab6c5a8bb6c0e8d
+++ git rev-parse 'HEAD^{tree}'
++ test 48714ef36b944c2f5a9cdddf58036c31fc0d798f = 48714ef36b944c2f5a9cdddf58036c31fc0d798f
++ git sparse-checkout set src third_party cmake build_files
++ git checkout --detach 7c48cb71e997a022595910549ab6c5a8bb6c0e8d
+HEAD 目前位于 7c48cb7 Separate texture wrapping along s and t
++ git status -sb
+## HEAD（非分支）
++ git ls-tree HEAD
+100644 blob 7860f4d4d9b868e9dc1d0e4b9f4c3d493cc5bd47	.clang-format
+040000 tree 7b0e40424b736c0cf9c121a60dc0073992684933	.gitea
+040000 tree 61131a30efb5f03955cbc3a0c92844df054e36e0	.github
+100644 blob 4d6cfc428b6681816194f30223499a0ee059a3cc	.gitignore
+100644 blob 76f57d8bc2f1f47c11ec1628c5bb9a89b49db71e	.gitmodules
+100644 blob 07a70595defda89427c6bb88e76f7fde579c1d74	AUTHORS
+100644 blob 7a5f7c4acfee530a1e4dd5673117e5f9541de5e5	BUILDING.md
+100644 blob 7c0d9fd552d801c2874c00357b9cf0b121b3f215	CMakeLists.txt
+100644 blob d5db2d5226c1fb07aa5b3d59244cccf66d348638	GNUmakefile
+100644 blob 6b0b1270ff0ca8f03867efcd09ba6ddb6392b1e1	LICENSE
+100644 blob 1176b29305afa3434da4e2892f616e43a2525980	README.md
+040000 tree 42ab231cd3256187d62a949c4dbee3fa792b7a99	examples
+040000 tree 2a5a057bfa07c690da8fc1928ff3fddb8eff6b18	lib
+100644 blob 35608d526db3a39726908caa6c13684a33fc1d03	make.bat
+040000 tree 32809c6eb5b3e2dbaab0b4a1d47c349af11f13db	src
+040000 tree c3120379cb7e679899f496ea3228aadb6604cb11	third_party
+040000 tree 0e5f2f215818ddcdd35432b568a597b1889900de	tools
+040000 tree 7b665c18bf371ac0962ba6e71b28fd5d33ed3f4c	web
++ git ls-tree HEAD lib/linux_x64
+160000 commit bd0e2baa6748315282b8b95749d421c4b2ed8b4c	lib/linux_x64

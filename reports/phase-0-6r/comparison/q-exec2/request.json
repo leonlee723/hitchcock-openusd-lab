@@ -1,0 +1,34 @@
+{
+ "renderer": "HdCyclesPlugin",
+ "library": "30d3d571f655ce9f5533a7dc4f36753f6620aac0ae130f17feb65131cc8371e2",
+ "sdk": "c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c",
+ "host": "55e7ede2abe3b262c451a69e9b93e609cbfc4aee955c018af717510477835609",
+ "device": "CPU",
+ "variant": "fixtures2",
+ "build": null,
+ "receipt": null,
+ "revision": "a63d1dac849432282ba6760f765c4725e99067109cc6ff38725027104598d14e",
+ "run": null,
+ "step": null,
+ "time": 0,
+ "camera": "/World/Cameras/Front",
+ "source": "fixtures2/q-exec2.usda",
+ "closure": {
+  "fixtures2/q-exec2.usda": "a63d1dac849432282ba6760f765c4725e99067109cc6ff38725027104598d14e",
+  "fixtures2/typed.json": "a71b6d54fd854da01d331347841e3f2d6fdbfb6f62c66d54b749edfdeb239c03"
+ },
+ "size": [
+  320,
+  180
+ ],
+ "samples": 8,
+ "passes": [
+  "color",
+  "depth",
+  "normal",
+  "primId",
+  "instanceId"
+ ],
+ "deadline": 180,
+ "publish": false
+}

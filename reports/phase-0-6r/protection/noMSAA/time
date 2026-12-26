@@ -1,0 +1,23 @@
+	Command being timed: "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/envs/SOURCE_PRISTINE/bin/python -IB /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/render06r/guard.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/manifests/SOURCE_PRISTINE.json 0a06857376e101d897535fce50a72a7253c80a21fcd0abc530488dbe6de38f37 SOURCE_PRISTINE cpu /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/envs/SOURCE_PRISTINE /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU camera /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/jobs/noMSAA/noMSAA"
+	User time (seconds): 96.11
+	System time (seconds): 3.24
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:39.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1522160
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 5
+	Minor (reclaiming a frame) page faults: 486831
+	Voluntary context switches: 651
+	Involuntary context switches: 2741
+	Swaps: 0
+	File system inputs: 432
+	File system outputs: 21152
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

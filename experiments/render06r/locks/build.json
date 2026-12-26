@@ -1,0 +1,15 @@
+{
+ "route":"A", "platform":"linux-x86_64", "repo":"https://projects.blender.org/blender/cycles.git",
+ "mirror":"https://github.com/blender/cycles.git",
+ "commit":"7c48cb71e997a022595910549ab6c5a8bb6c0e8d", "tree":"48714ef36b944c2f5a9cdddf58036c31fc0d798f",
+ "dependencyRepo":"https://projects.blender.org/blender/lib-linux_x64.git",
+ "libCommit":"bd0e2baa6748315282b8b95749d421c4b2ed8b4c","libTree":"aa4c626c176beaf9a4cdba6ed4d308bf30b5e155",
+ "sdk":"usd-v26.11.1-ec284aa60e6c60ce","python":"3.12.16",
+ "toolkit":"12.8.1","driver":"580.196.07","sm":86,
+ "compiler":"GCC 12.3, Clang 14 for cycles_hydra and hdCycles, libstdc++ ABI 1",
+ "configure":"bash -x $x/build.sh $w -DCMAKE_PROJECT_INCLUDE=$x/compat.cmake -DHITCH_CLANG=$x/clang.sh",
+ "options":"reports/phase-0-6r/build/CMakeCache.txt",
+ "renderer":"HdCyclesPlugin","elf":"b016b2b1e66aba07de1310a5cc444e021687e9e3",
+ "artifact":"30d3d571f655ce9f5533a7dc4f36753f6620aac0ae130f17feb65131cc8371e2",
+ "cubin":"c89a421f815995a11cf7a7cd5531c4a9013acb9beb6ceefbd44aeeefce2e4290"
+}

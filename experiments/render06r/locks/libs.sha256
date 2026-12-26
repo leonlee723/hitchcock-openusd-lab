@@ -1,0 +1,13 @@
+fe9bd567e63fae8cb87d9fdfc96e9b4192c55c14288002e2d6856f973cbb4fee  fmt/lib/libfmt.a
+52c02dc6b54f4337f45fb3c15222c7c00dc2b14666dc66f709dbafcdc6a87ab0  imath/lib/libImath.so.30.3.2.2
+f4b045ecb77be2e9222dc70fc89b795832bd18101030f3d9455eda0f4d51deeb  opencolorio/lib/libOpenColorIO.so.2.5.0
+e6bf4daa0414066b383a9970301621eb51fcb37ac913c79105020983fbfdc4c2  openexr/lib/libIex.so.33.3.4.10
+0b6925646f49b299d6b2a5cd9a9ec96fb616ea266c5e607595ea504e7dea931a  openexr/lib/libIlmThread.so.33.3.4.10
+ef85b0242307fc0bd56425de3b547ae74e89b9d7cb3f62401e6ba3c4a72c65f8  openexr/lib/libOpenEXR.so.33.3.4.10
+e31117d02a77fce6815942f76a204388b297c2d84e8b3d44b1cab790f4083cf7  openexr/lib/libOpenEXRCore.so.33.3.4.10
+3c6528dfabd20e6ae0e47a75078b43bcb681a4c1ec12638ad4a4c72f616292b2  openexr/lib/libOpenEXRUtil.so.33.3.4.10
+3d968e166701bd64d606db43840835f5b3fc7ce3a60303612d15e6f120c083b1  openimageio/lib/libOpenImageIO.so.3.1.16
+f1809ae2d646071e28c5b5a4e8ca773f5da3622bb57fa99edf9815673a995085  openimageio/lib/libOpenImageIO_Util.so.3.1.16
+cd768db6216c84e029943454ba7f8bba8143138dc08f26e82fcf9d677bb25386  openjph/lib/libopenjph.so.0.25.2
+7527e0a41c1fa9c473c82fb8f704acdaa94df32f32e3b3188b02ff372c3e6355  pugixml/lib/libpugixml.a
+8783b2e9924592134e8424091564a84ff7a1fe5b91bd725f54d782ea7394d5eb  zstd/lib/libzstd.a

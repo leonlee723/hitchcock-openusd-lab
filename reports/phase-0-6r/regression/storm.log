@@ -1,0 +1,7 @@
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+base HdStormRendererPlugin (0, 26, 11) /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/python3.12/site-packages/pxr/Usd/__init__.py
+dim HdStormRendererPlugin (0, 26, 11) /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/python3.12/site-packages/pxr/Usd/__init__.py
+instances HdStormRendererPlugin (0, 26, 11) /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/python3.12/site-packages/pxr/Usd/__init__.py
+subdiv HdStormRendererPlugin (0, 26, 11) /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/python3.12/site-packages/pxr/Usd/__init__.py

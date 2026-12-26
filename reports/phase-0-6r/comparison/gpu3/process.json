@@ -1,0 +1,62 @@
+{
+ "job": "gpu3",
+ "cmd": [
+  "/usr/bin/time",
+  "-v",
+  "-o",
+  "time",
+  "/usr/bin/taskset",
+  "-c",
+  "0-3",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/host",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/fixtures2/base.usda",
+  "/World/Cameras/Front",
+  "0",
+  "320",
+  "180",
+  "CUDA",
+  "8"
+ ],
+ "env": {
+  "PATH": "/usr/local/cuda-12.8/bin:/usr/bin:/bin",
+  "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/gpu3",
+  "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/gpu3",
+  "LD_LIBRARY_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/zstd/lib:/usr/local/cuda-12.8/lib64",
+  "PXR_PLUGINPATH_NAME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/hydra",
+  "PXR_WORK_THREAD_LIMIT": "4",
+  "OMP_NUM_THREADS": "4",
+  "XDG_CACHE_HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/gpu3/xdg",
+  "CUDA_CACHE_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/gpu3/cuda",
+  "CUDA_VISIBLE_DEVICES": "0",
+  "CYCLES_LOGGING": "1",
+  "CYCLES_LOGGING_LEVEL": "info",
+  "CYCLES_DEVICE": "CUDA"
+ },
+ "request": "bb87f639bcbc0c7673ca0e4c05b8f119e779b34b75cda75ec871e3f572679c53",
+ "samples": [
+  [
+   0.2993325050047133,
+   1035546,
+   10
+  ],
+  [
+   0.391138601989951,
+   1035546,
+   160
+  ],
+  [
+   0.46966825699200854,
+   1035546,
+   184
+  ],
+  [
+   0.5467087980068754,
+   1035546,
+   584
+  ]
+ ],
+ "published": false,
+ "pgid": 1035544,
+ "rc": 0,
+ "wall": 0.7076154650130775
+}

@@ -1,0 +1,41 @@
+{
+ "job": "Newton8",
+ "cmd": [
+  "/usr/bin/time",
+  "-v",
+  "-o",
+  "time",
+  "/usr/bin/taskset",
+  "-c",
+  "0-3",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/host",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/scenes0/Newton/lit.usda",
+  "/World/Cameras/Front",
+  "8",
+  "960",
+  "540",
+  "CPU",
+  "8"
+ ],
+ "env": {
+  "PATH": "/usr/local/cuda-12.8/bin:/usr/bin:/bin",
+  "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/Newton8",
+  "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/Newton8",
+  "LD_LIBRARY_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/zstd/lib:/usr/local/cuda-12.8/lib64",
+  "PXR_PLUGINPATH_NAME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/hydra",
+  "PXR_WORK_THREAD_LIMIT": "4",
+  "OMP_NUM_THREADS": "4",
+  "XDG_CACHE_HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/Newton8/xdg",
+  "CUDA_CACHE_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/Newton8/cuda",
+  "CUDA_VISIBLE_DEVICES": "0",
+  "CYCLES_LOGGING": "1",
+  "CYCLES_LOGGING_LEVEL": "info",
+  "CYCLES_DEVICE": "CPU"
+ },
+ "request": "c69b82927c54d0c05d6b8bd5601d3c2777fb0d381c3d24cd6722f87f491bf252",
+ "samples": [],
+ "published": false,
+ "pgid": 1016878,
+ "rc": 0,
+ "wall": 2.6685681709786877
+}

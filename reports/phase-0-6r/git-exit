@@ -1,0 +1,9 @@
+?? docs/architecture/RENDER_BACKEND_COMPATIBILITY_MATRIX.md
+?? docs/architecture/RENDER_JOB_AND_ARTIFACT_CONTRACT.md
+?? docs/architecture/RENDER_SIMULATION_INTEROP.md
+?? docs/decisions/phase06r-renderer-assessment.md
+?? docs/learning_notes/phase-0-6r-rendering.md
+?? experiments/render06r/
+?? reports/PHASE_0_6R_REPORT.md
+?? reports/phase-0-6r/
+?? tests/test_render06r.py

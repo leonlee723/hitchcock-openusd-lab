@@ -1,0 +1,38 @@
++ set -euo pipefail
+++ realpath /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU
++ w=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU
++ sdk=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk
++ py=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu
++ cmake=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/lib/python3.12/site-packages/cmake/data/bin/cmake
++ export HOME=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/home TMPDIR=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/tmp PATH=/usr/local/cuda-12.8/bin:/usr/bin:/bin
++ HOME=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/home
++ TMPDIR=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/tmp
++ PATH=/usr/local/cuda-12.8/bin:/usr/bin:/bin
++ cd /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU
+++ git -C cycles rev-parse HEAD
++ test 7c48cb71e997a022595910549ab6c5a8bb6c0e8d = 7c48cb71e997a022595910549ab6c5a8bb6c0e8d
++ git -C cycles diff --exit-code HEAD
++ args=()
++ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_OPTIX DEVICE_HIP DEVICE_ONEAPI
++ args+=("-DWITH_CYCLES_$flag=OFF")
++ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_OPTIX DEVICE_HIP DEVICE_ONEAPI
++ args+=("-DWITH_CYCLES_$flag=OFF")
++ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_OPTIX DEVICE_HIP DEVICE_ONEAPI
++ args+=("-DWITH_CYCLES_$flag=OFF")
++ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_OPTIX DEVICE_HIP DEVICE_ONEAPI
++ args+=("-DWITH_CYCLES_$flag=OFF")
++ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_OPTIX DEVICE_HIP DEVICE_ONEAPI
++ args+=("-DWITH_CYCLES_$flag=OFF")
++ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_OPTIX DEVICE_HIP DEVICE_ONEAPI
++ args+=("-DWITH_CYCLES_$flag=OFF")
++ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_OPTIX DEVICE_HIP DEVICE_ONEAPI
++ args+=("-DWITH_CYCLES_$flag=OFF")
++ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_OPTIX DEVICE_HIP DEVICE_ONEAPI
++ args+=("-DWITH_CYCLES_$flag=OFF")
++ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_OPTIX DEVICE_HIP DEVICE_ONEAPI
++ args+=("-DWITH_CYCLES_$flag=OFF")
++ /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/lib/python3.12/site-packages/cmake/data/bin/cmake -G Ninja -S cycles -B build -DPXR_ROOT=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk '-DCMAKE_PREFIX_PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk;/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/deps' -DCMAKE_INSTALL_PREFIX=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_BUILD_TYPE=Release -DPYTHON_VERSION=3.12 -DPYTHON_ROOT_DIR=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu -DWITH_LIBS_PRECOMPILED=OFF -DWITH_CYCLES_NATIVE_ONLY=ON -DWITH_CYCLES_HYDRA_RENDER_DELEGATE=ON -DWITH_CYCLES_DEVICE_CUDA=ON -DWITH_CYCLES_CUDA_BINARIES=OFF -DWITH_CYCLES_ALEMBIC=OFF -DWITH_CYCLES_EMBREE=OFF -DWITH_CYCLES_OPENIMAGEDENOISE=OFF -DWITH_CYCLES_OPENVDB=OFF -DWITH_CYCLES_NANOVDB=OFF -DWITH_CYCLES_OSL=OFF -DWITH_CYCLES_DEVICE_OPTIX=OFF -DWITH_CYCLES_DEVICE_HIP=OFF -DWITH_CYCLES_DEVICE_ONEAPI=OFF
+CMake Error: CMake was unable to find a build program corresponding to "Ninja".  CMAKE_MAKE_PROGRAM is not set.  You probably need to select a different build tool.
+CMake Error: CMAKE_C_COMPILER not set, after EnableLanguage
+CMake Error: CMAKE_CXX_COMPILER not set, after EnableLanguage
+-- Configuring incomplete, errors occurred!

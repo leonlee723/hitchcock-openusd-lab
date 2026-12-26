@@ -1,0 +1,16 @@
++ set -euo pipefail
++ w=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU
++ ulimit -c 0
++ test '!' -e /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/kernel.lock
++ sha256sum /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/kernel/cycles_kernel_sm_86_124FFF6F669783D1B4B244F0AAC06466.cubin
++ cut '-d ' -f1
++ for n in gpu2 gpu3
++ /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/envs/SOURCE_PRISTINE/bin/python -B experiments/render06r/worker.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU gpu2 fixtures2/base.usda 0 CUDA 320 180
+gpu2 1.0256738669995684 [11.642419815063477, 0.047504208981990814, 13466]
++ for n in gpu2 gpu3
++ /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/envs/SOURCE_PRISTINE/bin/python -B experiments/render06r/worker.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU gpu3 fixtures2/base.usda 0 CUDA 320 180
+gpu3 0.7076154650130775 [11.642419815063477, 0.047504208981990814, 13466]
++ /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/envs/SOURCE_PRISTINE/bin/python -B experiments/render06r/worker.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU gpu4 scenes0/SOURCE_PRISTINE/lit.usda 8 CUDA 960 540
+gpu4 0.9251784530060831 [0.9898368120193481, 0.059847649186849594, 153651]
++ nvidia-smi --query-compute-apps=pid,used_memory --format=csv
+pid, used_gpu_memory [MiB]

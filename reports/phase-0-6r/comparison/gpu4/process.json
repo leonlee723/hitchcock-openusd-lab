@@ -1,0 +1,72 @@
+{
+ "job": "gpu4",
+ "cmd": [
+  "/usr/bin/time",
+  "-v",
+  "-o",
+  "time",
+  "/usr/bin/taskset",
+  "-c",
+  "0-3",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/host",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/scenes0/SOURCE_PRISTINE/lit.usda",
+  "/World/Cameras/Front",
+  "8",
+  "960",
+  "540",
+  "CUDA",
+  "8"
+ ],
+ "env": {
+  "PATH": "/usr/local/cuda-12.8/bin:/usr/bin:/bin",
+  "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/gpu4",
+  "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/gpu4",
+  "LD_LIBRARY_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/zstd/lib:/usr/local/cuda-12.8/lib64",
+  "PXR_PLUGINPATH_NAME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/hydra",
+  "PXR_WORK_THREAD_LIMIT": "4",
+  "OMP_NUM_THREADS": "4",
+  "XDG_CACHE_HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/gpu4/xdg",
+  "CUDA_CACHE_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/gpu4/cuda",
+  "CUDA_VISIBLE_DEVICES": "0",
+  "CYCLES_LOGGING": "1",
+  "CYCLES_LOGGING_LEVEL": "info",
+  "CYCLES_DEVICE": "CUDA"
+ },
+ "request": "0384fcc4f9d040971084a40a94e8660b5423d6c5eee3d666dbe33baa5b70283e",
+ "samples": [
+  [
+   0.2837450779916253,
+   1035635,
+   10
+  ],
+  [
+   0.37261202398804016,
+   1035635,
+   160
+  ],
+  [
+   0.4483565289992839,
+   1035635,
+   592
+  ],
+  [
+   0.5247501689882483,
+   1035635,
+   1132
+  ],
+  [
+   0.6025775079906452,
+   1035635,
+   1132
+  ],
+  [
+   0.6799182510003448,
+   1035635,
+   1090
+  ]
+ ],
+ "published": false,
+ "pgid": 1035633,
+ "rc": 0,
+ "wall": 0.9251784530060831
+}

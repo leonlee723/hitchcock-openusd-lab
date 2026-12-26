@@ -1,0 +1,29 @@
++ set -euo pipefail
++ cd /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU
++ export HOME=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/home TMPDIR=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/tmp GIT_LFS_SKIP_SMUDGE=1
++ HOME=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/home
++ TMPDIR=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/tmp
++ GIT_LFS_SKIP_SMUDGE=1
++ pin=bd0e2baa6748315282b8b95749d421c4b2ed8b4c
++ [[ ! -e libs ]]
++ cd libs
++ git sparse-checkout set imath openexr opencolorio openimageio openjph pugixml fmt zstd
++ git checkout --detach bd0e2baa6748315282b8b95749d421c4b2ed8b4c
+HEAD 目前位于 bd0e2ba Merge branch 'blender-v5.3-release'
++ unset GIT_LFS_SKIP_SMUDGE
++ git lfs pull -I 'imath/lib/*.so*,openexr/lib/*.so*,opencolorio/lib/*.so*,openimageio/lib/*.so*,openjph/lib/*,pugixml/lib/*,fmt/lib/*,zstd/lib/*' -X '**/python*/**'
++ git lfs ls-files
++ grep ' \* '
+fe9bd567e6 * fmt/lib/libfmt.a
+52c02dc6b5 * imath/lib/libImath.so.30.3.2.2
+f4b045ecb7 * opencolorio/lib/libOpenColorIO.so.2.5.0
+e6bf4daa04 * openexr/lib/libIex.so.33.3.4.10
+0b6925646f * openexr/lib/libIlmThread.so.33.3.4.10
+ef85b02423 * openexr/lib/libOpenEXR.so.33.3.4.10
+e31117d02a * openexr/lib/libOpenEXRCore.so.33.3.4.10
+3c6528dfab * openexr/lib/libOpenEXRUtil.so.33.3.4.10
+3d968e1667 * openimageio/lib/libOpenImageIO.so.3.1.16
+f1809ae2d6 * openimageio/lib/libOpenImageIO_Util.so.3.1.16
+cd768db621 * openjph/lib/libopenjph.so.0.25.2
+7527e0a41c * pugixml/lib/libpugixml.a
+8783b2e992 * zstd/lib/libzstd.a

@@ -1,0 +1,193 @@
+plugin HdCyclesPlugin
+plugin HdStormRendererPlugin
+00:00.00 | CUEW initialization succeeded
+00:00.00 | Found CUDA compiler /usr/local/cuda/bin/nvcc
+00:00.06 | Device has compute preemption or is not used for display.
+00:00.06 | Added device "NVIDIA GeForce RTX 3080 Laptop GPU" with id "CUDA_NVIDIA GeForce RTX 3080 Laptop GPU_0000:01:00".
+00:00.06 | Mapped host memory limit set to 62,904,950,784 bytes. (58.58G)
+00:00.19 | Using default CPU kernels.
+renderer HdCyclesPlugin
+device CUDA
+samples 8
+available color
+available primId
+available depth
+available normal
+00:00.21 | Adaptive sampling: automatic min samples = 64
+00:00.21 | Effective scene passes:
+00:00.21 | - type: combined, name: "color", mode: NOISY, is_written: True
+00:00.21 | - type: adaptive_aux_buffer, name: "", mode: NOISY, is_written: True
+00:00.21 | - type: normal, name: "normal", mode: NOISY, is_written: True
+00:00.21 | - type: depth, name: "depth", mode: NOISY, is_written: True
+00:00.21 | - type: object_id, name: "primId", mode: NOISY, is_written: True
+00:00.21 | - type: aov_value, name: "instanceId", mode: NOISY, is_written: True
+00:00.21 | - type: sample_count, name: "", mode: NOISY, is_written: True
+00:00.21 | Requested features:
+00:00.21 | Use BSDF True
+00:00.21 | Use Emission True
+00:00.21 | Use Volume False
+00:00.21 | Use Bump False
+00:00.21 | Use Voronoi False
+00:00.21 | Use Shader Raytrace False
+00:00.21 | Use MNEE False
+00:00.21 | Use Transparent False
+00:00.21 | Use Denoising False
+00:00.21 | Use Path Tracing True
+00:00.21 | Use Hair False
+00:00.21 | Use Pointclouds False
+00:00.21 | Use Object Motion False
+00:00.21 | Use Baking False
+00:00.21 | Use Subsurface False
+00:00.21 | Use Volume False
+00:00.21 | Use Shadow Catcher False
+00:00.21 | Use Portal Node False
+00:00.21 | Use Light Linking False
+00:00.21 | Use Shadow Linking False
+00:00.21 | Use Gaussian Splats False
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_sm_86.cubin.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_sm_85.cubin.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_sm_84.cubin.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_sm_83.cubin.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_sm_82.cubin.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_sm_81.cubin.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_sm_80.cubin.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_86.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_85.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_84.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_83.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_82.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_81.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_80.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_79.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_78.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_77.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_76.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_75.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_74.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_73.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_72.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_71.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_70.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_69.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_68.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_67.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_66.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_65.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_64.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_63.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_62.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_61.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_60.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_59.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_58.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_57.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_56.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_55.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_54.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_53.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_52.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_51.ptx.zst.
+00:00.21 | Testing for pre-compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/lib/kernel_compute_50.ptx.zst.
+00:00.23 | Testing for locally compiled kernel /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/gpu4/xdg/cycles/kernels/cycles_kernel_sm_86_124FFF6F669783D1B4B244F0AAC06466.cubin.
+00:00.23 | Using locally compiled kernel.
+00:00.30 | Local memory reserved 425,721,856 bytes. (406.00M)
+00:00.30 | Adaptive sampling: automatic min samples = 64
+00:00.30 | Effective scene passes:
+00:00.30 | - type: combined, name: "color", mode: NOISY, is_written: True
+00:00.30 | - type: adaptive_aux_buffer, name: "", mode: NOISY, is_written: True
+00:00.30 | - type: normal, name: "normal", mode: NOISY, is_written: True
+00:00.30 | - type: depth, name: "depth", mode: NOISY, is_written: True
+00:00.30 | - type: object_id, name: "primId", mode: NOISY, is_written: True
+00:00.30 | - type: aov_value, name: "instanceId", mode: NOISY, is_written: True
+00:00.30 | - type: sample_count, name: "", mode: NOISY, is_written: True
+00:00.30 | Total 11 shaders.
+00:00.31 | Shader manager updated 11 shaders in 0.0020648 seconds.
+00:00.31 | Total 4 objects.
+00:00.31 | Total 0 particle systems.
+00:00.31 | Total 4 meshes.
+00:00.31 | Using BVH2 layout.
+00:00.31 | Total 10 lookup tables.
+00:00.31 | Total 1 lights.
+00:00.31 | Number of lights sent to the device: 1
+00:00.31 | Use light tree with 1 emitters and 3 nodes.
+00:00.31 | Total 11 lookup tables.
+00:00.31 | System memory statistics after full device sync:
+00:00.31 |   Usage: 1,645,084 (1.57M)
+00:00.31 |   Peak: 19,352,128 (18.46M)
+00:00.31 | Adaptive sampling: automatic min samples = 64
+00:00.33 | Rendered 1 samples in 0.00438263 seconds (0.00438263 seconds per sample), occupancy: 0.0340662
+00:00.38 | Adaptive sampling: automatic min samples = 64
+00:00.38 | Rendered 1 samples in 0.00436634 seconds (0.00436634 seconds per sample), occupancy: 0.0340662
+00:00.40 | Adaptive sampling: automatic min samples = 64
+00:00.42 | Rendered 7 samples in 0.0199945 seconds (0.00285636 seconds per sample), occupancy: 0.201702
+converged 0.245841
+color format 15
+depth format 12
+normal format 14
+primId format 24
+00:00.47 | Adaptive sampling: automatic min samples = 64
+00:00.47 | Rendering in main loop is done in 0.0891623 seconds.
+00:00.47 | Full path tracing report:
+00:00.47 | 
+00:00.47 | Path tracing on: NVIDIA GeForce RTX 3080 Laptop GPU (CUDA) [CUDA_NVIDIA GeForce RTX 3080 Laptop GPU_0000:01:00]
+00:00.47 |                    Hardware Ray-Tracing: Off
+00:00.47 | 
+00:00.47 | Render Scheduler Summary
+00:00.47 | 
+00:00.47 | Mode: Interactive
+00:00.47 | Resolution: 960x540
+00:00.47 | 
+00:00.47 | Adaptive sampling:
+00:00.47 |   Use: True
+00:00.47 |   Step: 16
+00:00.47 |   Min Samples: 64
+00:00.47 |   Threshold: 0.050000
+00:00.47 | 
+00:00.47 | Denoiser:
+00:00.47 |   Use: False
+00:00.47 | 
+00:00.47 | Time (in seconds):
+00:00.47 |                                        Wall              Average
+00:00.47 |           Path Tracing             0.024428             0.003053
+00:00.47 |        Adaptive Filter             0.000000             0.000000
+00:00.47 |         Display Update             0.045931             0.022965
+00:00.47 | 
+00:00.47 |   Total: 0.070358
+00:00.47 | 
+00:00.47 | Rendered 8 samples in 0.089088 seconds
+00:00.47 | Adaptive sampling: automatic min samples = 64
+00:00.47 | Rendering in main loop is done in 0.0892081 seconds.
+00:00.47 | Full path tracing report:
+00:00.47 | 
+00:00.47 | Path tracing on: NVIDIA GeForce RTX 3080 Laptop GPU (CUDA) [CUDA_NVIDIA GeForce RTX 3080 Laptop GPU_0000:01:00]
+00:00.47 |                    Hardware Ray-Tracing: Off
+00:00.47 | 
+00:00.47 | Render Scheduler Summary
+00:00.47 | 
+00:00.47 | Mode: Interactive
+00:00.47 | Resolution: 960x540
+00:00.47 | 
+00:00.47 | Adaptive sampling:
+00:00.47 |   Use: True
+00:00.47 |   Step: 16
+00:00.47 |   Min Samples: 64
+00:00.47 |   Threshold: 0.050000
+00:00.47 | 
+00:00.47 | Denoiser:
+00:00.47 |   Use: False
+00:00.47 | 
+00:00.47 | Time (in seconds):
+00:00.47 |                                        Wall              Average
+00:00.47 |           Path Tracing             0.024428             0.003053
+00:00.47 |        Adaptive Filter             0.000000             0.000000
+00:00.47 |         Display Update             0.045931             0.022965
+00:00.47 | 
+00:00.47 |   Total: 0.070358
+00:00.47 | 
+00:00.47 | Rendered 8 samples in 0.089138 seconds
+id 0 /World/Props/Ground/Visual
+id 2 /World/Props/LightBox/Visual
+id 4 /World/Props/HeavyBox/Visual
+instanceId format 24
+00:00.53 | Adaptive sampling: automatic min samples = 64
+00:00.53 | Rendering was canceled.

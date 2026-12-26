@@ -1,0 +1,582 @@
+200000000-200200000 ---p 00000000 00:00 0 
+200200000-200400000 rw-s 00000000 00:05 1203                             /dev/nvidia0
+200400000-203400000 rw-s 00000000 00:05 1202                             /dev/nvidiactl
+203400000-204400000 ---p 00000000 00:00 0 
+204400000-204600000 rw-s 00000000 00:05 1202                             /dev/nvidiactl
+204600000-204800000 rw-s 00000000 00:05 1202                             /dev/nvidiactl
+204800000-204a00000 rw-s 204800000 00:05 1204                            /dev/nvidia-uvm
+204a00000-300200000 ---p 00000000 00:00 0 
+10000000000-10004000000 ---p 00000000 00:00 0 
+64c0abbed000-64c0abbf5000 r--p 00000000 08:02 42247356                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/host
+64c0abbf5000-64c0abc01000 r-xp 00008000 08:02 42247356                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/host
+64c0abc01000-64c0abc08000 r--p 00014000 08:02 42247356                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/host
+64c0abc09000-64c0abc0a000 r--p 0001b000 08:02 42247356                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/host
+64c0abc0a000-64c0abc0b000 rw-p 0001c000 08:02 42247356                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/host
+64c0d3774000-64c0d61a4000 rw-p 00000000 00:00 0                          [heap]
+79cdd4000000-79ce10000000 ---p 00000000 00:00 0 
+79ce10000000-79ce13308000 rw-p 00000000 00:00 0 
+79ce13308000-79ce14000000 ---p 00000000 00:00 0 
+79ce14256000-79ce16000000 rw-p 00000000 00:00 0 
+79ce16000000-79ce22400000 ---p 00000000 00:00 0 
+79ce22400000-79ce22600000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce22600000-79ce22800000 rw-s 00000000 00:01 1197568                    /dev/zero (deleted)
+79ce22800000-79ce22a00000 rw-s 00000000 00:01 1197569                    /dev/zero (deleted)
+79ce22a00000-79ce23000000 ---p 00000000 00:00 0 
+79ce23000000-79ce23200000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce23200000-79ce23400000 ---p 00000000 00:00 0 
+79ce23400000-79ce23600000 rw-s 00000000 00:01 1197571                    /dev/zero (deleted)
+79ce23600000-79ce23b33000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce23b33000-79ce24000000 ---p 00000000 00:00 0 
+79ce24000000-79ce24021000 rw-p 00000000 00:00 0 
+79ce24021000-79ce28000000 ---p 00000000 00:00 0 
+79ce28585000-79ce297ff000 rw-p 00000000 00:00 0 
+79ce297ff000-79ce29800000 ---p 00000000 00:00 0 
+79ce29800000-79ce2a000000 rw-p 00000000 00:00 0 
+79ce2a000000-79ce30000000 ---p 00000000 00:00 0 
+79ce30000000-79ce30021000 rw-p 00000000 00:00 0 
+79ce30021000-79ce34000000 ---p 00000000 00:00 0 
+79ce34307000-79ce343a2000 r--p 00000000 08:02 43820754                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdSkelImaging.so
+79ce343a2000-79ce3443a000 r-xp 0009b000 08:02 43820754                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdSkelImaging.so
+79ce3443a000-79ce34472000 r--p 00133000 08:02 43820754                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdSkelImaging.so
+79ce34472000-79ce34473000 ---p 0016b000 08:02 43820754                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdSkelImaging.so
+79ce34473000-79ce3447b000 r--p 0016b000 08:02 43820754                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdSkelImaging.so
+79ce3447b000-79ce3447e000 rw-p 00173000 08:02 43820754                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdSkelImaging.so
+79ce3447e000-79ce345de000 rw-p 00000000 00:00 0 
+79ce345de000-79ce347de000 rw-s 00000000 00:01 1197570                    /dev/zero (deleted)
+79ce347de000-79ce347df000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce347df000-79ce347e0000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce347e0000-79ce347e1000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce347e1000-79ce347e2000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce347e2000-79ce347e3000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce347e3000-79ce347e4000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce347e4000-79ce347e5000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce347e5000-79ce347e6000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce347e6000-79ce347e7000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce347e7000-79ce347e8000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce347e8000-79ce347e9000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce347e9000-79ce347ea000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce347ea000-79ce347eb000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce347eb000-79ce347ec000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce347ec000-79ce347ed000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce347ed000-79ce347ee000 rw-s 00000000 00:05 1202                       /dev/nvidiactl
+79ce347ee000-79ce359ff000 ---p 00000000 00:00 0 
+79ce359ff000-79ce35a00000 ---p 00000000 00:00 0 
+79ce35a00000-79ce36200000 rw-p 00000000 00:00 0 
+79ce36200000-79ce36366000 r--p 00000000 08:02 51380371                   /usr/lib/x86_64-linux-gnu/libcuda.so.580.196.07
+79ce36366000-79ce372ea000 r-xp 00166000 08:02 51380371                   /usr/lib/x86_64-linux-gnu/libcuda.so.580.196.07
+79ce372ea000-79ce3bc99000 r--p 010ea000 08:02 51380371                   /usr/lib/x86_64-linux-gnu/libcuda.so.580.196.07
+79ce3bc99000-79ce3bc9a000 ---p 05a99000 08:02 51380371                   /usr/lib/x86_64-linux-gnu/libcuda.so.580.196.07
+79ce3bc9a000-79ce3bdcf000 r--p 05a99000 08:02 51380371                   /usr/lib/x86_64-linux-gnu/libcuda.so.580.196.07
+79ce3bdcf000-79ce3bdd8000 rw-p 05bce000 08:02 51380371                   /usr/lib/x86_64-linux-gnu/libcuda.so.580.196.07
+79ce3bdd8000-79ce3be50000 rw-p 00000000 00:00 0 
+79ce3be6f000-79ce3c000000 rw-p 00000000 00:00 0 
+79ce3c000000-79ce3c021000 rw-p 00000000 00:00 0 
+79ce3c021000-79ce40000000 ---p 00000000 00:00 0 
+79ce40089000-79ce4008a000 ---p 00000000 00:00 0 
+79ce4008a000-79ce4088a000 rw-p 00000000 00:00 0 
+79ce4088a000-79ce41aab000 ---p 00000000 00:00 0 
+79ce41aab000-79ce41dff000 rw-p 00000000 00:00 0 
+79ce41dff000-79ce41e00000 ---p 00000000 00:00 0 
+79ce41e00000-79ce42600000 rw-p 00000000 00:00 0 
+79ce42600000-79ce4268c000 r--p 00000000 08:02 45772450                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/opencolorio/lib/libOpenColorIO.so.2.5.0
+79ce4268c000-79ce42b2d000 r-xp 0008c000 08:02 45772450                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/opencolorio/lib/libOpenColorIO.so.2.5.0
+79ce42b2d000-79ce42cbb000 r--p 0052d000 08:02 45772450                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/opencolorio/lib/libOpenColorIO.so.2.5.0
+79ce42cbb000-79ce42cdf000 r--p 006bb000 08:02 45772450                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/opencolorio/lib/libOpenColorIO.so.2.5.0
+79ce42cdf000-79ce42ce2000 rw-p 006df000 08:02 45772450                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/opencolorio/lib/libOpenColorIO.so.2.5.0
+79ce42ce2000-79ce42ce8000 rw-p 00000000 00:00 0 
+79ce42d7f000-79ce42dd3000 r--p 00000000 08:02 45772619                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libIex.so.33.3.4.10
+79ce42dd3000-79ce42de7000 r-xp 00054000 08:02 45772619                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libIex.so.33.3.4.10
+79ce42de7000-79ce42dfb000 r--p 00068000 08:02 45772619                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libIex.so.33.3.4.10
+79ce42dfb000-79ce42dff000 r--p 0007c000 08:02 45772619                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libIex.so.33.3.4.10
+79ce42dff000-79ce42e00000 rw-p 00080000 08:02 45772619                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libIex.so.33.3.4.10
+79ce42e00000-79ce42e99000 r--p 00000000 08:02 45772739                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib/libOpenImageIO.so.3.1.16
+79ce42e99000-79ce43ad9000 r-xp 00099000 08:02 45772739                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib/libOpenImageIO.so.3.1.16
+79ce43ad9000-79ce43dae000 r--p 00cd9000 08:02 45772739                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib/libOpenImageIO.so.3.1.16
+79ce43dae000-79ce43dd9000 r--p 00fad000 08:02 45772739                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib/libOpenImageIO.so.3.1.16
+79ce43dd9000-79ce43ee5000 rw-p 00fd8000 08:02 45772739                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib/libOpenImageIO.so.3.1.16
+79ce43ee5000-79ce43f39000 rw-p 00000000 00:00 0 
+79ce43f7a000-79ce43f87000 r--p 00000000 08:02 45772775                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openjph/lib/libopenjph.so.0.25.2
+79ce43f87000-79ce43fca000 r-xp 0000d000 08:02 45772775                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openjph/lib/libopenjph.so.0.25.2
+79ce43fca000-79ce43feb000 r--p 00050000 08:02 45772775                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openjph/lib/libopenjph.so.0.25.2
+79ce43feb000-79ce43fec000 r--p 00071000 08:02 45772775                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openjph/lib/libopenjph.so.0.25.2
+79ce43fec000-79ce43fed000 rw-p 00072000 08:02 45772775                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openjph/lib/libopenjph.so.0.25.2
+79ce43fed000-79ce43ff9000 rw-p 00000000 00:00 0 
+79ce43ff9000-79ce44000000 rw-p 00073000 08:02 45772775                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openjph/lib/libopenjph.so.0.25.2
+79ce44000000-79ce44181000 rw-p 00000000 00:00 0 
+79ce44181000-79ce5c000000 ---p 00000000 00:00 0 
+79ce5c000000-79ce5c02c000 rw-p 00000000 00:00 0 
+79ce5c02c000-79ce60000000 ---p 00000000 00:00 0 
+79ce60000000-79ce60051000 rw-p 00000000 00:00 0 
+79ce60051000-79ce64000000 ---p 00000000 00:00 0 
+79ce64000000-79ce64054000 rw-p 00000000 00:00 0 
+79ce64054000-79ce68000000 ---p 00000000 00:00 0 
+79ce68074000-79ce68076000 r--p 00000000 08:02 45772430                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/imath/lib/libImath.so.30.3.2.2
+79ce68076000-79ce6807f000 r-xp 00002000 08:02 45772430                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/imath/lib/libImath.so.30.3.2.2
+79ce6807f000-79ce680c0000 r--p 0000b000 08:02 45772430                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/imath/lib/libImath.so.30.3.2.2
+79ce680c0000-79ce680c1000 r--p 0004b000 08:02 45772430                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/imath/lib/libImath.so.30.3.2.2
+79ce680c1000-79ce680c2000 rw-p 0004c000 08:02 45772430                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/imath/lib/libImath.so.30.3.2.2
+79ce680c2000-79ce6810d000 r--p 00000000 08:02 45772629                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libOpenEXR.so.33.3.4.10
+79ce6810d000-79ce681c0000 r-xp 0004b000 08:02 45772629                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libOpenEXR.so.33.3.4.10
+79ce681c0000-79ce681f9000 r--p 000fe000 08:02 45772629                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libOpenEXR.so.33.3.4.10
+79ce681f9000-79ce681fc000 r--p 00136000 08:02 45772629                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libOpenEXR.so.33.3.4.10
+79ce681fc000-79ce681ff000 rw-p 00139000 08:02 45772629                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libOpenEXR.so.33.3.4.10
+79ce681ff000-79ce68200000 rw-p 00000000 00:00 0 
+79ce68200000-79ce68242000 r--p 00000000 08:02 45910528                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/hydra/hdCycles.so
+79ce68242000-79ce686f1000 r-xp 00042000 08:02 45910528                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/hydra/hdCycles.so
+79ce686f1000-79ce6882f000 r--p 004f1000 08:02 45910528                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/hydra/hdCycles.so
+79ce6882f000-79ce68840000 r--p 0062e000 08:02 45910528                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/hydra/hdCycles.so
+79ce68840000-79ce68842000 rw-p 0063f000 08:02 45910528                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/hydra/hdCycles.so
+79ce68842000-79ce6885d000 rw-p 00000000 00:00 0 
+79ce68865000-79ce68882000 r--p 00000000 08:02 45772744                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib/libOpenImageIO_Util.so.3.1.16
+79ce68882000-79ce68945000 r-xp 0001d000 08:02 45772744                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib/libOpenImageIO_Util.so.3.1.16
+79ce68945000-79ce6896e000 r--p 000e0000 08:02 45772744                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib/libOpenImageIO_Util.so.3.1.16
+79ce6896e000-79ce68971000 r--p 00108000 08:02 45772744                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib/libOpenImageIO_Util.so.3.1.16
+79ce68971000-79ce68973000 rw-p 0010b000 08:02 45772744                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib/libOpenImageIO_Util.so.3.1.16
+79ce68973000-79ce689f8000 rw-p 00000000 00:00 0 
+79ce689f8000-79ce689f9000 ---p 00000000 00:00 0 
+79ce689f9000-79ce691f9000 rw-p 00000000 00:00 0 
+79ce691f9000-79ce691fa000 ---p 00000000 00:00 0 
+79ce691fa000-79ce695fa000 rw-p 00000000 00:00 0 
+79ce695fa000-79ce695fb000 ---p 00000000 00:00 0 
+79ce695fb000-79ce699fb000 rw-p 00000000 00:00 0 
+79ce699fb000-79ce699fc000 ---p 00000000 00:00 0 
+79ce699fc000-79ce69dfc000 rw-p 00000000 00:00 0 
+79ce69dfc000-79ce6a381000 rw-p 00000000 00:00 0 
+79ce6a381000-79ce82200000 ---p 00000000 00:00 0 
+79ce82200000-79ce82400000 rw-p 00000000 00:00 0 
+79ce8240b000-79ce82411000 r--p 00000000 08:02 45772634                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libOpenEXRCore.so.33.3.4.10
+79ce82411000-79ce82458000 r-xp 00006000 08:02 45772634                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libOpenEXRCore.so.33.3.4.10
+79ce82458000-79ce8246c000 r--p 0004d000 08:02 45772634                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libOpenEXRCore.so.33.3.4.10
+79ce8246c000-79ce8246d000 r--p 00060000 08:02 45772634                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libOpenEXRCore.so.33.3.4.10
+79ce8246d000-79ce8246e000 rw-p 00061000 08:02 45772634                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libOpenEXRCore.so.33.3.4.10
+79ce8246e000-79ce8253e000 rw-p 00000000 00:00 0 
+79ce8253e000-79ce82544000 r--p 00000000 08:02 43806854                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libtbbmalloc.so.2.12
+79ce82544000-79ce8255f000 r-xp 00006000 08:02 43806854                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libtbbmalloc.so.2.12
+79ce8255f000-79ce82564000 r--p 00021000 08:02 43806854                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libtbbmalloc.so.2.12
+79ce82564000-79ce82565000 r--p 00025000 08:02 43806854                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libtbbmalloc.so.2.12
+79ce82565000-79ce82567000 rw-p 00026000 08:02 43806854                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libtbbmalloc.so.2.12
+79ce82567000-79ce82588000 rw-p 00000000 00:00 0 
+79ce82588000-79ce825c8000 r--p 00000000 08:02 51407817                   /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
+79ce825c8000-79ce82607000 r-xp 00040000 08:02 51407817                   /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
+79ce82607000-79ce8261a000 r--p 0007f000 08:02 51407817                   /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
+79ce8261a000-79ce8261b000 ---p 00092000 08:02 51407817                   /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
+79ce8261b000-79ce82637000 r--p 00092000 08:02 51407817                   /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
+79ce82637000-79ce82638000 rw-p 000ae000 08:02 51407817                   /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
+79ce82638000-79ce82640000 rw-p 00000000 00:00 0 
+79ce82640000-79ce826d5000 r--p 00000000 08:02 43820709                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_pcp.so
+79ce826d5000-79ce827dc000 r-xp 00095000 08:02 43820709                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_pcp.so
+79ce827dc000-79ce82831000 r--p 0019c000 08:02 43820709                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_pcp.so
+79ce82831000-79ce82835000 r--p 001f0000 08:02 43820709                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_pcp.so
+79ce82835000-79ce8283a000 rw-p 001f4000 08:02 43820709                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_pcp.so
+79ce8283a000-79ce828d2000 r--p 00000000 08:02 43820723                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdSkel.so
+79ce828d2000-79ce829a9000 r-xp 00098000 08:02 43820723                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdSkel.so
+79ce829a9000-79ce829f5000 r--p 0016f000 08:02 43820723                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdSkel.so
+79ce829f5000-79ce829fd000 r--p 001ba000 08:02 43820723                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdSkel.so
+79ce829fd000-79ce82a00000 rw-p 001c2000 08:02 43820723                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdSkel.so
+79ce82a00000-79ce82c2a000 r--p 00000000 08:02 43820748                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdsi.so
+79ce82c2a000-79ce82da0000 r-xp 0022a000 08:02 43820748                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdsi.so
+79ce82da0000-79ce82e44000 r--p 003a0000 08:02 43820748                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdsi.so
+79ce82e44000-79ce82e45000 ---p 00444000 08:02 43820748                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdsi.so
+79ce82e45000-79ce82e6a000 r--p 00444000 08:02 43820748                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdsi.so
+79ce82e6a000-79ce82e6f000 rw-p 00469000 08:02 43820748                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdsi.so
+79ce82e6f000-79ce82e73000 rw-p 00000000 00:00 0 
+79ce82e75000-79ce82e8d000 r--p 00000000 08:02 43820747                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdGp.so
+79ce82e8d000-79ce82eac000 r-xp 00018000 08:02 43820747                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdGp.so
+79ce82eac000-79ce82eb6000 r--p 00037000 08:02 43820747                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdGp.so
+79ce82eb6000-79ce82eb7000 r--p 00040000 08:02 43820747                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdGp.so
+79ce82eb7000-79ce82eb8000 rw-p 00041000 08:02 43820747                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdGp.so
+79ce82eb8000-79ce82ece000 r--p 00000000 08:02 43820663                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_arch.so
+79ce82ece000-79ce82ef3000 r-xp 00016000 08:02 43820663                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_arch.so
+79ce82ef3000-79ce82efd000 r--p 0003b000 08:02 43820663                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_arch.so
+79ce82efd000-79ce82efe000 r--p 00044000 08:02 43820663                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_arch.so
+79ce82efe000-79ce82f00000 rw-p 00045000 08:02 43820663                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_arch.so
+79ce82f00000-79ce83000000 rw-p 00000000 00:00 0 
+79ce83000000-79ce83177000 r--p 00000000 08:02 43820749                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdSt.so
+79ce83177000-79ce8338c000 r-xp 00177000 08:02 43820749                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdSt.so
+79ce8338c000-79ce8342e000 r--p 0038c000 08:02 43820749                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdSt.so
+79ce8342e000-79ce8342f000 ---p 0042e000 08:02 43820749                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdSt.so
+79ce8342f000-79ce83440000 r--p 0042e000 08:02 43820749                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdSt.so
+79ce83440000-79ce83447000 rw-p 0043f000 08:02 43820749                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdSt.so
+79ce83447000-79ce83448000 rw-p 00000000 00:00 0 
+79ce8345d000-79ce8346d000 -w-s 00000000 00:05 1203                       /dev/nvidia0
+79ce8346d000-79ce83490000 rw-p 00000000 00:00 0 
+79ce83490000-79ce8349e000 r--p 00000000 08:02 51389137                   /usr/lib/x86_64-linux-gnu/libm.so.6
+79ce8349e000-79ce8351a000 r-xp 0000e000 08:02 51389137                   /usr/lib/x86_64-linux-gnu/libm.so.6
+79ce8351a000-79ce83575000 r--p 0008a000 08:02 51389137                   /usr/lib/x86_64-linux-gnu/libm.so.6
+79ce83575000-79ce83576000 r--p 000e4000 08:02 51389137                   /usr/lib/x86_64-linux-gnu/libm.so.6
+79ce83576000-79ce83577000 rw-p 000e5000 08:02 51389137                   /usr/lib/x86_64-linux-gnu/libm.so.6
+79ce83577000-79ce835a5000 r--p 00000000 08:02 43820698                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_trace.so
+79ce835a5000-79ce835e9000 r-xp 0002e000 08:02 43820698                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_trace.so
+79ce835e9000-79ce835fc000 r--p 00072000 08:02 43820698                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_trace.so
+79ce835fc000-79ce835fe000 r--p 00084000 08:02 43820698                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_trace.so
+79ce835fe000-79ce83600000 rw-p 00086000 08:02 43820698                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_trace.so
+79ce83600000-79ce83b3c000 r--p 00000000 08:02 43820751                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdImaging.so
+79ce83b3c000-79ce83f0b000 r-xp 0053c000 08:02 43820751                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdImaging.so
+79ce83f0b000-79ce84087000 r--p 0090b000 08:02 43820751                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdImaging.so
+79ce84087000-79ce840c7000 r--p 00a86000 08:02 43820751                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdImaging.so
+79ce840c7000-79ce840d5000 rw-p 00ac6000 08:02 43820751                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdImaging.so
+79ce840d5000-79ce840df000 rw-p 00000000 00:00 0 
+79ce840e4000-79ce8412b000 rw-p 00000000 00:00 0 
+79ce8412b000-79ce8412e000 r--p 00000000 08:02 51407812                   /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
+79ce8412e000-79ce84149000 r-xp 00003000 08:02 51407812                   /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
+79ce84149000-79ce8414c000 r--p 0001e000 08:02 51407812                   /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
+79ce8414c000-79ce8414d000 ---p 00021000 08:02 51407812                   /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
+79ce8414d000-79ce8414e000 r--p 00021000 08:02 51407812                   /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
+79ce8414e000-79ce8414f000 rw-p 00022000 08:02 51407812                   /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
+79ce8414f000-79ce8415f000 rw-p 00000000 00:00 0 
+79ce8415f000-79ce8417a000 r--p 00000000 08:02 43820664                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_gf.so
+79ce8417a000-79ce841af000 r-xp 0001b000 08:02 43820664                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_gf.so
+79ce841af000-79ce841fc000 r--p 00050000 08:02 43820664                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_gf.so
+79ce841fc000-79ce841fd000 ---p 0009d000 08:02 43820664                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_gf.so
+79ce841fd000-79ce841fe000 r--p 0009d000 08:02 43820664                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_gf.so
+79ce841fe000-79ce841ff000 rw-p 0009e000 08:02 43820664                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_gf.so
+79ce841ff000-79ce84200000 rw-p 00000000 00:00 0 
+79ce84200000-79ce84302000 r--p 00000000 08:02 43820750                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdx.so
+79ce84302000-79ce843e5000 r-xp 00102000 08:02 43820750                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdx.so
+79ce843e5000-79ce84432000 r--p 001e5000 08:02 43820750                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdx.so
+79ce84432000-79ce84433000 ---p 00232000 08:02 43820750                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdx.so
+79ce84433000-79ce8443f000 r--p 00232000 08:02 43820750                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdx.so
+79ce8443f000-79ce84443000 rw-p 0023e000 08:02 43820750                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdx.so
+79ce84443000-79ce84446000 rw-p 00000000 00:00 0 
+79ce84449000-79ce8446f000 rw-p 00000000 00:00 0 
+79ce8446f000-79ce84471000 r--p 00000000 08:02 51407853                   /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+79ce84471000-79ce84473000 r-xp 00002000 08:02 51407853                   /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+79ce84473000-79ce84475000 r--p 00004000 08:02 51407853                   /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+79ce84475000-79ce84476000 r--p 00005000 08:02 51407853                   /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+79ce84476000-79ce84477000 rw-p 00006000 08:02 51407853                   /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+79ce84477000-79ce84482000 r--p 00000000 08:02 51409459                   /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+79ce84482000-79ce84496000 r-xp 0000b000 08:02 51409459                   /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+79ce84496000-79ce8449f000 r--p 0001f000 08:02 51409459                   /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+79ce8449f000-79ce844a0000 r--p 00027000 08:02 51409459                   /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+79ce844a0000-79ce844a1000 rw-p 00028000 08:02 51409459                   /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+79ce844a1000-79ce844c1000 r--p 00000000 08:02 43820702                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_plug.so
+79ce844c1000-79ce844ed000 r-xp 00020000 08:02 43820702                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_plug.so
+79ce844ed000-79ce844fc000 r--p 0004c000 08:02 43820702                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_plug.so
+79ce844fc000-79ce844fe000 r--p 0005a000 08:02 43820702                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_plug.so
+79ce844fe000-79ce84500000 rw-p 0005c000 08:02 43820702                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_plug.so
+79ce84500000-79ce8451b000 r--p 00000000 08:02 43820705                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_ar.so
+79ce8451b000-79ce84538000 r-xp 0001b000 08:02 43820705                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_ar.so
+79ce84538000-79ce84544000 r--p 00038000 08:02 43820705                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_ar.so
+79ce84544000-79ce84546000 r--p 00043000 08:02 43820705                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_ar.so
+79ce84546000-79ce84547000 rw-p 00045000 08:02 43820705                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_ar.so
+79ce84547000-79ce84595000 r--p 00000000 08:02 43820695                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_sdr.so
+79ce84595000-79ce845e0000 r-xp 0004e000 08:02 43820695                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_sdr.so
+79ce845e0000-79ce845fa000 r--p 00099000 08:02 43820695                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_sdr.so
+79ce845fa000-79ce845fb000 ---p 000b3000 08:02 43820695                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_sdr.so
+79ce845fb000-79ce845fe000 r--p 000b3000 08:02 43820695                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_sdr.so
+79ce845fe000-79ce84600000 rw-p 000b6000 08:02 43820695                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_sdr.so
+79ce84600000-79ce84628000 r--p 00000000 08:02 51383893                   /usr/lib/x86_64-linux-gnu/libc.so.6
+79ce84628000-79ce847bd000 r-xp 00028000 08:02 51383893                   /usr/lib/x86_64-linux-gnu/libc.so.6
+79ce847bd000-79ce84815000 r--p 001bd000 08:02 51383893                   /usr/lib/x86_64-linux-gnu/libc.so.6
+79ce84815000-79ce84816000 ---p 00215000 08:02 51383893                   /usr/lib/x86_64-linux-gnu/libc.so.6
+79ce84816000-79ce8481a000 r--p 00215000 08:02 51383893                   /usr/lib/x86_64-linux-gnu/libc.so.6
+79ce8481a000-79ce8481c000 rw-p 00219000 08:02 51383893                   /usr/lib/x86_64-linux-gnu/libc.so.6
+79ce8481c000-79ce84829000 rw-p 00000000 00:00 0 
+79ce84829000-79ce8482f000 rw-p 00000000 00:00 0 
+79ce8482f000-79ce84841000 r--p 00000000 08:02 43820697                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_js.so
+79ce84841000-79ce84856000 r-xp 00012000 08:02 43820697                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_js.so
+79ce84856000-79ce8485e000 r--p 00027000 08:02 43820697                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_js.so
+79ce8485e000-79ce8485f000 r--p 0002e000 08:02 43820697                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_js.so
+79ce8485f000-79ce84860000 rw-p 0002f000 08:02 43820697                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_js.so
+79ce84860000-79ce8489e000 r--p 00000000 08:02 43820714                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdShade.so
+79ce8489e000-79ce848f4000 r-xp 0003e000 08:02 43820714                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdShade.so
+79ce848f4000-79ce84910000 r--p 00094000 08:02 43820714                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdShade.so
+79ce84910000-79ce84911000 ---p 000b0000 08:02 43820714                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdShade.so
+79ce84911000-79ce84913000 r--p 000b0000 08:02 43820714                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdShade.so
+79ce84913000-79ce84915000 rw-p 000b2000 08:02 43820714                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdShade.so
+79ce84915000-79ce8493b000 r--p 00000000 08:02 43806947                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libosdCPU.so.3.6.1
+79ce8493b000-79ce849e7000 r-xp 00026000 08:02 43806947                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libosdCPU.so.3.6.1
+79ce849e7000-79ce849fc000 r--p 000d2000 08:02 43806947                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libosdCPU.so.3.6.1
+79ce849fc000-79ce849fd000 ---p 000e7000 08:02 43806947                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libosdCPU.so.3.6.1
+79ce849fd000-79ce849fe000 r--p 000e7000 08:02 43806947                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libosdCPU.so.3.6.1
+79ce849fe000-79ce84a00000 rw-p 000e8000 08:02 43806947                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libosdCPU.so.3.6.1
+79ce84a00000-79ce84aa3000 r--p 00000000 08:02 51395225                   /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35
+79ce84aa3000-79ce84bfe000 r-xp 000a3000 08:02 51395225                   /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35
+79ce84bfe000-79ce84c8b000 r--p 001fe000 08:02 51395225                   /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35
+79ce84c8b000-79ce84c8c000 ---p 0028b000 08:02 51395225                   /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35
+79ce84c8c000-79ce84c9b000 r--p 0028b000 08:02 51395225                   /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35
+79ce84c9b000-79ce84c9e000 rw-p 0029a000 08:02 51395225                   /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35
+79ce84c9e000-79ce84ca2000 rw-p 00000000 00:00 0 
+79ce84ca2000-79ce84ca3000 r--p 00000000 08:02 51407842                   /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+79ce84ca3000-79ce84ca5000 r-xp 00001000 08:02 51407842                   /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+79ce84ca5000-79ce84ca6000 r--p 00003000 08:02 51407842                   /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+79ce84ca6000-79ce84ca7000 r--p 00003000 08:02 51407842                   /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+79ce84ca7000-79ce84ca8000 rw-p 00004000 08:02 51407842                   /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+79ce84ca8000-79ce84cac000 r--p 00000000 08:02 51408135                   /usr/lib/x86_64-linux-gnu/libbsd.so.0.11.5
+79ce84cac000-79ce84cb9000 r-xp 00004000 08:02 51408135                   /usr/lib/x86_64-linux-gnu/libbsd.so.0.11.5
+79ce84cb9000-79ce84cbc000 r--p 00011000 08:02 51408135                   /usr/lib/x86_64-linux-gnu/libbsd.so.0.11.5
+79ce84cbc000-79ce84cbd000 ---p 00014000 08:02 51408135                   /usr/lib/x86_64-linux-gnu/libbsd.so.0.11.5
+79ce84cbd000-79ce84cbe000 r--p 00014000 08:02 51408135                   /usr/lib/x86_64-linux-gnu/libbsd.so.0.11.5
+79ce84cbe000-79ce84cbf000 rw-p 00015000 08:02 51408135                   /usr/lib/x86_64-linux-gnu/libbsd.so.0.11.5
+79ce84cbf000-79ce84cc0000 rw-p 00000000 00:00 0 
+79ce84cc0000-79ce84cd9000 r--p 00000000 08:02 51389783                   /usr/lib/x86_64-linux-gnu/libX11.so.6.4.0
+79ce84cd9000-79ce84d65000 r-xp 00019000 08:02 51389783                   /usr/lib/x86_64-linux-gnu/libX11.so.6.4.0
+79ce84d65000-79ce84dfa000 r--p 000a5000 08:02 51389783                   /usr/lib/x86_64-linux-gnu/libX11.so.6.4.0
+79ce84dfa000-79ce84dfb000 ---p 0013a000 08:02 51389783                   /usr/lib/x86_64-linux-gnu/libX11.so.6.4.0
+79ce84dfb000-79ce84dfc000 r--p 0013a000 08:02 51389783                   /usr/lib/x86_64-linux-gnu/libX11.so.6.4.0
+79ce84dfc000-79ce84e00000 rw-p 0013b000 08:02 51389783                   /usr/lib/x86_64-linux-gnu/libX11.so.6.4.0
+79ce84e00000-79ce85229000 r--p 00000000 08:02 42896504                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+79ce85229000-79ce8591c000 r-xp 00428000 08:02 42896504                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+79ce8591c000-79ce85a13000 r--p 00b1a000 08:02 42896504                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+79ce85a13000-79ce85b77000 rw-p 00c10000 08:02 42896504                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0
+79ce85b77000-79ce85b7b000 rw-p 00000000 00:00 0 
+79ce85b7c000-79ce85b7e000 rw-p 00000000 00:00 0 
+79ce85b7e000-79ce85b80000 r--p 00000000 08:02 51408801                   /usr/lib/x86_64-linux-gnu/libmd.so.0.0.5
+79ce85b80000-79ce85b87000 r-xp 00002000 08:02 51408801                   /usr/lib/x86_64-linux-gnu/libmd.so.0.0.5
+79ce85b87000-79ce85b89000 r--p 00009000 08:02 51408801                   /usr/lib/x86_64-linux-gnu/libmd.so.0.0.5
+79ce85b89000-79ce85b8a000 r--p 0000a000 08:02 51408801                   /usr/lib/x86_64-linux-gnu/libmd.so.0.0.5
+79ce85b8a000-79ce85b8b000 rw-p 0000b000 08:02 51408801                   /usr/lib/x86_64-linux-gnu/libmd.so.0.0.5
+79ce85b8b000-79ce85b8d000 r--p 00000000 08:02 51381148                   /usr/lib/x86_64-linux-gnu/libuuid.so.1.3.0
+79ce85b8d000-79ce85b91000 r-xp 00002000 08:02 51381148                   /usr/lib/x86_64-linux-gnu/libuuid.so.1.3.0
+79ce85b91000-79ce85b92000 r--p 00006000 08:02 51381148                   /usr/lib/x86_64-linux-gnu/libuuid.so.1.3.0
+79ce85b92000-79ce85b93000 r--p 00006000 08:02 51381148                   /usr/lib/x86_64-linux-gnu/libuuid.so.1.3.0
+79ce85b93000-79ce85b94000 rw-p 00007000 08:02 51381148                   /usr/lib/x86_64-linux-gnu/libuuid.so.1.3.0
+79ce85b94000-79ce85bb9000 r--p 00000000 08:02 43820704                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_ts.so
+79ce85bb9000-79ce85be9000 r-xp 00025000 08:02 43820704                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_ts.so
+79ce85be9000-79ce85bfc000 r--p 00055000 08:02 43820704                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_ts.so
+79ce85bfc000-79ce85bfd000 ---p 00068000 08:02 43820704                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_ts.so
+79ce85bfd000-79ce85bff000 r--p 00068000 08:02 43820704                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_ts.so
+79ce85bff000-79ce85c00000 rw-p 0006a000 08:02 43820704                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_ts.so
+79ce85c00000-79ce85e0e000 r--p 00000000 08:02 43820703                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_vt.so
+79ce85e0e000-79ce86011000 r-xp 0020e000 08:02 43820703                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_vt.so
+79ce86011000-79ce860be000 r--p 00411000 08:02 43820703                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_vt.so
+79ce860be000-79ce860bf000 ---p 004be000 08:02 43820703                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_vt.so
+79ce860bf000-79ce860d1000 r--p 004be000 08:02 43820703                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_vt.so
+79ce860d1000-79ce860d7000 rw-p 004d0000 08:02 43820703                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_vt.so
+79ce860d7000-79ce860d8000 rw-p 00000000 00:00 0 
+79ce860d9000-79ce860df000 rw-p 00000000 00:00 0 
+79ce860df000-79ce860e0000 r--p 00000000 08:02 51395752                   /usr/lib/x86_64-linux-gnu/libutil.so.1
+79ce860e0000-79ce860e1000 r-xp 00001000 08:02 51395752                   /usr/lib/x86_64-linux-gnu/libutil.so.1
+79ce860e1000-79ce860e2000 r--p 00002000 08:02 51395752                   /usr/lib/x86_64-linux-gnu/libutil.so.1
+79ce860e2000-79ce860e3000 r--p 00002000 08:02 51395752                   /usr/lib/x86_64-linux-gnu/libutil.so.1
+79ce860e3000-79ce860e4000 rw-p 00003000 08:02 51395752                   /usr/lib/x86_64-linux-gnu/libutil.so.1
+79ce860e4000-79ce860e5000 r--p 00000000 08:02 51383900                   /usr/lib/x86_64-linux-gnu/libdl.so.2
+79ce860e5000-79ce860e6000 r-xp 00001000 08:02 51383900                   /usr/lib/x86_64-linux-gnu/libdl.so.2
+79ce860e6000-79ce860e7000 r--p 00002000 08:02 51383900                   /usr/lib/x86_64-linux-gnu/libdl.so.2
+79ce860e7000-79ce860e8000 r--p 00002000 08:02 51383900                   /usr/lib/x86_64-linux-gnu/libdl.so.2
+79ce860e8000-79ce860e9000 rw-p 00003000 08:02 51383900                   /usr/lib/x86_64-linux-gnu/libdl.so.2
+79ce860e9000-79ce860ea000 r--p 00000000 08:02 51395744                   /usr/lib/x86_64-linux-gnu/libpthread.so.0
+79ce860ea000-79ce860eb000 r-xp 00001000 08:02 51395744                   /usr/lib/x86_64-linux-gnu/libpthread.so.0
+79ce860eb000-79ce860ec000 r--p 00002000 08:02 51395744                   /usr/lib/x86_64-linux-gnu/libpthread.so.0
+79ce860ec000-79ce860ed000 r--p 00002000 08:02 51395744                   /usr/lib/x86_64-linux-gnu/libpthread.so.0
+79ce860ed000-79ce860ee000 rw-p 00003000 08:02 51395744                   /usr/lib/x86_64-linux-gnu/libpthread.so.0
+79ce860ee000-79ce860f5000 r--p 00000000 08:02 43820699                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_work.so
+79ce860f5000-79ce860fa000 r-xp 00007000 08:02 43820699                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_work.so
+79ce860fa000-79ce860fd000 r--p 0000c000 08:02 43820699                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_work.so
+79ce860fd000-79ce860fe000 r--p 0000e000 08:02 43820699                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_work.so
+79ce860fe000-79ce860ff000 rw-p 0000f000 08:02 43820699                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_work.so
+79ce860ff000-79ce86104000 r--p 00000000 08:02 43820708                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_kind.so
+79ce86104000-79ce86108000 r-xp 00005000 08:02 43820708                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_kind.so
+79ce86108000-79ce8610a000 r--p 00009000 08:02 43820708                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_kind.so
+79ce8610a000-79ce8610b000 r--p 0000a000 08:02 43820708                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_kind.so
+79ce8610b000-79ce8610c000 rw-p 0000b000 08:02 43820708                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_kind.so
+79ce8610c000-79ce86179000 r--p 00000000 08:02 43820737                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_garch.so
+79ce86179000-79ce861e1000 r-xp 0006d000 08:02 43820737                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_garch.so
+79ce861e1000-79ce861f3000 r--p 000d5000 08:02 43820737                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_garch.so
+79ce861f3000-79ce861fa000 r--p 000e6000 08:02 43820737                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_garch.so
+79ce861fa000-79ce861fb000 rw-p 000ed000 08:02 43820737                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_garch.so
+79ce861fb000-79ce86200000 rw-p 00000000 00:00 0 
+79ce86200000-79ce86264000 r--p 00000000 08:02 43807262                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_tf.so
+79ce86264000-79ce8630e000 r-xp 00064000 08:02 43807262                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_tf.so
+79ce8630e000-79ce86343000 r--p 0010e000 08:02 43807262                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_tf.so
+79ce86343000-79ce86346000 r--p 00142000 08:02 43807262                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_tf.so
+79ce86346000-79ce86349000 rw-p 00145000 08:02 43807262                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_tf.so
+79ce86349000-79ce8654a000 rw-p 00000000 00:00 0 
+79ce8654b000-79ce8654f000 rw-p 00000000 00:00 0 
+79ce8654f000-79ce86550000 r--p 00000000 08:02 43807259                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_boost.so
+79ce86550000-79ce86551000 r-xp 00001000 08:02 43807259                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_boost.so
+79ce86551000-79ce86552000 r--p 00002000 08:02 43807259                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_boost.so
+79ce86552000-79ce86553000 r--p 00002000 08:02 43807259                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_boost.so
+79ce86553000-79ce86554000 rw-p 00003000 08:02 43807259                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_boost.so
+79ce86554000-79ce86556000 rw-p 00000000 00:00 0 
+79ce86556000-79ce86564000 r--p 00000000 08:02 43820719                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdRender.so
+79ce86564000-79ce86574000 r-xp 0000e000 08:02 43820719                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdRender.so
+79ce86574000-79ce8657a000 r--p 0001e000 08:02 43820719                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdRender.so
+79ce8657a000-79ce8657b000 ---p 00024000 08:02 43820719                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdRender.so
+79ce8657b000-79ce8657c000 r--p 00024000 08:02 43820719                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdRender.so
+79ce8657c000-79ce8657d000 rw-p 00025000 08:02 43820719                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdRender.so
+79ce8657d000-79ce8659f000 r--p 00000000 08:02 43820716                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdLux.so
+79ce8659f000-79ce865cb000 r-xp 00022000 08:02 43820716                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdLux.so
+79ce865cb000-79ce865de000 r--p 0004e000 08:02 43820716                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdLux.so
+79ce865de000-79ce865df000 ---p 00061000 08:02 43820716                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdLux.so
+79ce865df000-79ce865e1000 r--p 00061000 08:02 43820716                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdLux.so
+79ce865e1000-79ce865e2000 rw-p 00063000 08:02 43820716                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdLux.so
+79ce865e2000-79ce865e3000 rw-p 00000000 00:00 0 
+79ce865e3000-79ce865e6000 r--p 00000000 08:02 43820740                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_cameraUtil.so
+79ce865e6000-79ce865e8000 r-xp 00003000 08:02 43820740                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_cameraUtil.so
+79ce865e8000-79ce865e9000 r--p 00005000 08:02 43820740                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_cameraUtil.so
+79ce865e9000-79ce865ea000 r--p 00005000 08:02 43820740                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_cameraUtil.so
+79ce865ea000-79ce865eb000 rw-p 00006000 08:02 43820740                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_cameraUtil.so
+79ce865eb000-79ce865f1000 r--p 00000000 08:02 43820741                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_pxOsd.so
+79ce865f1000-79ce865fb000 r-xp 00006000 08:02 43820741                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_pxOsd.so
+79ce865fb000-79ce865fe000 r--p 00010000 08:02 43820741                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_pxOsd.so
+79ce865fe000-79ce865ff000 r--p 00012000 08:02 43820741                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_pxOsd.so
+79ce865ff000-79ce86600000 rw-p 00013000 08:02 43820741                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_pxOsd.so
+79ce86600000-79ce86ac4000 r--p 00000000 08:02 43806972                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_sdf.so
+79ce86ac4000-79ce8704d000 r-xp 004c4000 08:02 43806972                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_sdf.so
+79ce8704d000-79ce87213000 r--p 00a4d000 08:02 43806972                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_sdf.so
+79ce87213000-79ce8722f000 r--p 00c12000 08:02 43806972                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_sdf.so
+79ce8722f000-79ce87244000 rw-p 00c2e000 08:02 43806972                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_sdf.so
+79ce87244000-79ce87249000 rw-p 00000000 00:00 0 
+79ce87249000-79ce8724a000 r--p 00000000 08:02 43820696                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_pegtl.so
+79ce8724a000-79ce8724b000 r-xp 00001000 08:02 43820696                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_pegtl.so
+79ce8724b000-79ce8724c000 r--p 00002000 08:02 43820696                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_pegtl.so
+79ce8724c000-79ce8724d000 r--p 00002000 08:02 43820696                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_pegtl.so
+79ce8724d000-79ce8724e000 rw-p 00003000 08:02 43820696                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_pegtl.so
+79ce8724e000-79ce87250000 rw-p 00000000 00:00 0 
+79ce87250000-79ce87255000 r--p 00000000 08:02 43820738                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hf.so
+79ce87255000-79ce87259000 r-xp 00005000 08:02 43820738                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hf.so
+79ce87259000-79ce8725b000 r--p 00009000 08:02 43820738                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hf.so
+79ce8725b000-79ce8725c000 r--p 0000a000 08:02 43820738                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hf.so
+79ce8725c000-79ce8725d000 rw-p 0000b000 08:02 43820738                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hf.so
+79ce8725d000-79ce87273000 r--p 00000000 08:02 43820712                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdVol.so
+79ce87273000-79ce8728a000 r-xp 00016000 08:02 43820712                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdVol.so
+79ce8728a000-79ce87296000 r--p 0002d000 08:02 43820712                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdVol.so
+79ce87296000-79ce87297000 ---p 00039000 08:02 43820712                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdVol.so
+79ce87297000-79ce87298000 r--p 00039000 08:02 43820712                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdVol.so
+79ce87298000-79ce87299000 rw-p 0003a000 08:02 43820712                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdVol.so
+79ce87299000-79ce872bd000 r--p 00000000 08:02 43820739                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hio.so
+79ce872bd000-79ce87314000 r-xp 00024000 08:02 43820739                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hio.so
+79ce87314000-79ce87327000 r--p 0007b000 08:02 43820739                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hio.so
+79ce87327000-79ce87329000 r--p 0008d000 08:02 43820739                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hio.so
+79ce87329000-79ce8732a000 rw-p 0008f000 08:02 43820739                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hio.so
+79ce8732a000-79ce8732b000 rw-p 00000000 00:00 0 
+79ce8732b000-79ce87386000 r--p 00000000 08:02 43806949                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libosdGPU.so.3.6.1
+79ce87386000-79ce873ad000 r-xp 0005b000 08:02 43806949                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libosdGPU.so.3.6.1
+79ce873ad000-79ce873f3000 r--p 00082000 08:02 43806949                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libosdGPU.so.3.6.1
+79ce873f3000-79ce873fa000 r--p 000c7000 08:02 43806949                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libosdGPU.so.3.6.1
+79ce873fa000-79ce873fb000 rw-p 000ce000 08:02 43806949                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libosdGPU.so.3.6.1
+79ce873fb000-79ce87400000 rw-p 00000000 00:00 0 
+79ce87400000-79ce87638000 r--p 00000000 08:02 43820710                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usd.so
+79ce87638000-79ce87864000 r-xp 00238000 08:02 43820710                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usd.so
+79ce87864000-79ce8792f000 r--p 00464000 08:02 43820710                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usd.so
+79ce8792f000-79ce87930000 ---p 0052f000 08:02 43820710                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usd.so
+79ce87930000-79ce87945000 r--p 0052f000 08:02 43820710                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usd.so
+79ce87945000-79ce8794d000 rw-p 00544000 08:02 43820710                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usd.so
+79ce8794d000-79ce8794f000 rw-p 00000000 00:00 0 
+79ce87950000-79ce87954000 r--p 00000000 08:02 43820742                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_geomUtil.so
+79ce87954000-79ce8795a000 r-xp 00004000 08:02 43820742                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_geomUtil.so
+79ce8795a000-79ce8795c000 r--p 0000a000 08:02 43820742                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_geomUtil.so
+79ce8795c000-79ce8795d000 r--p 0000b000 08:02 43820742                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_geomUtil.so
+79ce8795d000-79ce8795e000 rw-p 0000c000 08:02 43820742                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_geomUtil.so
+79ce8795e000-79ce87968000 r--p 00000000 08:02 43820720                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdHydra.so
+79ce87968000-79ce87972000 r-xp 0000a000 08:02 43820720                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdHydra.so
+79ce87972000-79ce87976000 r--p 00014000 08:02 43820720                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdHydra.so
+79ce87976000-79ce87977000 ---p 00018000 08:02 43820720                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdHydra.so
+79ce87977000-79ce87978000 r--p 00018000 08:02 43820720                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdHydra.so
+79ce87978000-79ce87979000 rw-p 00019000 08:02 43820720                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdHydra.so
+79ce87979000-79ce879bc000 r--p 00000000 08:02 51407806                   /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
+79ce879bc000-79ce879db000 r-xp 00043000 08:02 51407806                   /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
+79ce879db000-79ce879f0000 r--p 00062000 08:02 51407806                   /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
+79ce879f0000-79ce879fe000 r--p 00076000 08:02 51407806                   /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
+79ce879fe000-79ce879ff000 rw-p 00084000 08:02 51407806                   /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
+79ce879ff000-79ce87a00000 rw-p 00000000 00:00 0 
+79ce87a00000-79ce87ac1000 r--p 00000000 08:02 43820711                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdGeom.so
+79ce87ac1000-79ce87bb0000 r-xp 000c1000 08:02 43820711                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdGeom.so
+79ce87bb0000-79ce87c05000 r--p 001b0000 08:02 43820711                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdGeom.so
+79ce87c05000-79ce87c0d000 r--p 00204000 08:02 43820711                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdGeom.so
+79ce87c0d000-79ce87c11000 rw-p 0020c000 08:02 43820711                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdGeom.so
+79ce87c11000-79ce87c12000 rw-p 00000000 00:00 0 
+79ce87c12000-79ce87c16000 rw-p 00000000 00:00 0 
+79ce87c16000-79ce87c19000 r--p 00000000 08:02 43820743                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdar.so
+79ce87c19000-79ce87c1b000 r-xp 00003000 08:02 43820743                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdar.so
+79ce87c1b000-79ce87c1c000 r--p 00005000 08:02 43820743                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdar.so
+79ce87c1c000-79ce87c1d000 r--p 00005000 08:02 43820743                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdar.so
+79ce87c1d000-79ce87c1e000 rw-p 00006000 08:02 43820743                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hdar.so
+79ce87c1e000-79ce87c20000 rw-p 00000000 00:00 0 
+79ce87c20000-79ce87c31000 r--p 00000000 08:02 43820744                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hgi.so
+79ce87c31000-79ce87c41000 r-xp 00011000 08:02 43820744                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hgi.so
+79ce87c41000-79ce87c48000 r--p 00021000 08:02 43820744                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hgi.so
+79ce87c48000-79ce87c49000 ---p 00028000 08:02 43820744                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hgi.so
+79ce87c49000-79ce87c4a000 r--p 00028000 08:02 43820744                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hgi.so
+79ce87c4a000-79ce87c4b000 rw-p 00029000 08:02 43820744                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hgi.so
+79ce87c4b000-79ce87c4f000 r--p 00000000 08:02 51407855                   /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+79ce87c4f000-79ce87c5a000 r-xp 00004000 08:02 51407855                   /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+79ce87c5a000-79ce87c5e000 r--p 0000f000 08:02 51407855                   /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+79ce87c5e000-79ce87c5f000 r--p 00012000 08:02 51407855                   /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+79ce87c5f000-79ce87c60000 rw-p 00013000 08:02 51407855                   /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+79ce87c60000-79ce87c62000 rw-p 00000000 00:00 0 
+79ce87c62000-79ce87c66000 r--p 00000000 08:02 51407821                   /usr/lib/x86_64-linux-gnu/libICE.so.6.3.0
+79ce87c66000-79ce87c75000 r-xp 00004000 08:02 51407821                   /usr/lib/x86_64-linux-gnu/libICE.so.6.3.0
+79ce87c75000-79ce87c7a000 r--p 00013000 08:02 51407821                   /usr/lib/x86_64-linux-gnu/libICE.so.6.3.0
+79ce87c7a000-79ce87c7b000 r--p 00017000 08:02 51407821                   /usr/lib/x86_64-linux-gnu/libICE.so.6.3.0
+79ce87c7b000-79ce87c7c000 rw-p 00018000 08:02 51407821                   /usr/lib/x86_64-linux-gnu/libICE.so.6.3.0
+79ce87c7c000-79ce87c7f000 rw-p 00000000 00:00 0 
+79ce87c7f000-79ce87c81000 r--p 00000000 08:02 51407831                   /usr/lib/x86_64-linux-gnu/libSM.so.6.0.1
+79ce87c81000-79ce87c86000 r-xp 00002000 08:02 51407831                   /usr/lib/x86_64-linux-gnu/libSM.so.6.0.1
+79ce87c86000-79ce87c88000 r--p 00007000 08:02 51407831                   /usr/lib/x86_64-linux-gnu/libSM.so.6.0.1
+79ce87c88000-79ce87c89000 r--p 00008000 08:02 51407831                   /usr/lib/x86_64-linux-gnu/libSM.so.6.0.1
+79ce87c89000-79ce87c8a000 rw-p 00009000 08:02 51407831                   /usr/lib/x86_64-linux-gnu/libSM.so.6.0.1
+79ce87c8a000-79ce87c8d000 r--p 00000000 08:02 43820746                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hgiInterop.so
+79ce87c8d000-79ce87c8f000 r-xp 00003000 08:02 43820746                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hgiInterop.so
+79ce87c8f000-79ce87c90000 r--p 00005000 08:02 43820746                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hgiInterop.so
+79ce87c90000-79ce87c91000 ---p 00006000 08:02 43820746                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hgiInterop.so
+79ce87c91000-79ce87c92000 r--p 00006000 08:02 43820746                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hgiInterop.so
+79ce87c92000-79ce87c93000 rw-p 00007000 08:02 43820746                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hgiInterop.so
+79ce87c93000-79ce87c95000 rw-p 00000000 00:00 0 
+79ce87c95000-79ce87cb9000 r--p 00000000 08:02 43820745                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hgiGL.so
+79ce87cb9000-79ce87ce0000 r-xp 00024000 08:02 43820745                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hgiGL.so
+79ce87ce0000-79ce87cf2000 r--p 0004b000 08:02 43820745                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hgiGL.so
+79ce87cf2000-79ce87cf3000 ---p 0005d000 08:02 43820745                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hgiGL.so
+79ce87cf3000-79ce87cf5000 r--p 0005d000 08:02 43820745                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hgiGL.so
+79ce87cf5000-79ce87cf6000 rw-p 0005f000 08:02 43820745                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hgiGL.so
+79ce87cf6000-79ce87cf7000 rw-p 00000000 00:00 0 
+79ce87cf7000-79ce87d0a000 r--p 00000000 08:02 43820735                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_glf.so
+79ce87d0a000-79ce87d18000 r-xp 00013000 08:02 43820735                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_glf.so
+79ce87d18000-79ce87d1f000 r--p 00021000 08:02 43820735                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_glf.so
+79ce87d1f000-79ce87d20000 ---p 00028000 08:02 43820735                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_glf.so
+79ce87d20000-79ce87d21000 r--p 00028000 08:02 43820735                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_glf.so
+79ce87d21000-79ce87d22000 rw-p 00029000 08:02 43820735                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_glf.so
+79ce87d22000-79ce87d25000 r--p 00000000 08:02 51380430                   /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+79ce87d25000-79ce87d3c000 r-xp 00003000 08:02 51380430                   /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+79ce87d3c000-79ce87d40000 r--p 0001a000 08:02 51380430                   /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+79ce87d40000-79ce87d41000 r--p 0001d000 08:02 51380430                   /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+79ce87d41000-79ce87d42000 rw-p 0001e000 08:02 51380430                   /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+79ce87d4c000-79ce87d4d000 r--p 00000000 08:02 51395748                   /usr/lib/x86_64-linux-gnu/librt.so.1
+79ce87d4d000-79ce87d4e000 r-xp 00001000 08:02 51395748                   /usr/lib/x86_64-linux-gnu/librt.so.1
+79ce87d4e000-79ce87d4f000 r--p 00002000 08:02 51395748                   /usr/lib/x86_64-linux-gnu/librt.so.1
+79ce87d4f000-79ce87d50000 r--p 00002000 08:02 51395748                   /usr/lib/x86_64-linux-gnu/librt.so.1
+79ce87d50000-79ce87d51000 rw-p 00003000 08:02 51395748                   /usr/lib/x86_64-linux-gnu/librt.so.1
+79ce87d51000-79ce87d55000 r--p 00000000 08:02 45772624                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libIlmThread.so.33.3.4.10
+79ce87d55000-79ce87d59000 r-xp 00004000 08:02 45772624                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libIlmThread.so.33.3.4.10
+79ce87d59000-79ce87d5b000 r--p 00008000 08:02 45772624                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libIlmThread.so.33.3.4.10
+79ce87d5b000-79ce87d5c000 r--p 0000a000 08:02 45772624                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libIlmThread.so.33.3.4.10
+79ce87d5c000-79ce87d5d000 rw-p 0000b000 08:02 45772624                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib/libIlmThread.so.33.3.4.10
+79ce87d5d000-79ce87d69000 r--p 00000000 08:02 43806849                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libtbb.so.12.12
+79ce87d69000-79ce87d93000 r-xp 0000c000 08:02 43806849                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libtbb.so.12.12
+79ce87d93000-79ce87d9e000 r--p 00036000 08:02 43806849                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libtbb.so.12.12
+79ce87d9e000-79ce87d9f000 ---p 00041000 08:02 43806849                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libtbb.so.12.12
+79ce87d9f000-79ce87da1000 r--p 00041000 08:02 43806849                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libtbb.so.12.12
+79ce87da1000-79ce87da4000 rw-p 00043000 08:02 43806849                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libtbb.so.12.12
+79ce87da4000-79ce87dba000 rw-p 00000000 00:00 0 
+79ce87dba000-79ce87dd3000 r--p 00000000 08:02 43807519                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_python.so
+79ce87dd3000-79ce87df0000 r-xp 00019000 08:02 43807519                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_python.so
+79ce87df0000-79ce87dfc000 r--p 00036000 08:02 43807519                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_python.so
+79ce87dfc000-79ce87dfd000 ---p 00042000 08:02 43807519                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_python.so
+79ce87dfd000-79ce87dfe000 r--p 00042000 08:02 43807519                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_python.so
+79ce87dfe000-79ce87e00000 rw-p 00043000 08:02 43807519                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_python.so
+79ce87e00000-79ce88170000 r--p 00000000 08:02 43820736                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hd.so
+79ce88170000-79ce88463000 r-xp 00370000 08:02 43820736                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hd.so
+79ce88463000-79ce8857a000 r--p 00663000 08:02 43820736                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hd.so
+79ce8857a000-79ce8857b000 ---p 0077a000 08:02 43820736                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hd.so
+79ce8857b000-79ce885a3000 r--p 0077a000 08:02 43820736                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hd.so
+79ce885a3000-79ce885ac000 rw-p 007a2000 08:02 43820736                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_hd.so
+79ce885ac000-79ce885b2000 rw-p 00000000 00:00 0 
+79ce885b3000-79ce885b9000 rw-p 00000000 00:00 0 
+79ce885b9000-79ce885ea000 r--p 00000000 08:02 43820752                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdImagingGL.so
+79ce885ea000-79ce8860d000 r-xp 00031000 08:02 43820752                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdImagingGL.so
+79ce8860d000-79ce8861c000 r--p 00054000 08:02 43820752                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdImagingGL.so
+79ce8861c000-79ce8861d000 ---p 00063000 08:02 43820752                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdImagingGL.so
+79ce8861d000-79ce8861f000 r--p 00063000 08:02 43820752                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdImagingGL.so
+79ce8861f000-79ce88621000 rw-p 00065000 08:02 43820752                   /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_usdImagingGL.so
+79ce88621000-79ce88623000 rw-p 00000000 00:00 0 
+79ce88623000-79ce88625000 r--p 00000000 08:02 51380765                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+79ce88625000-79ce8864f000 r-xp 00002000 08:02 51380765                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+79ce8864f000-79ce8865a000 r--p 0002c000 08:02 51380765                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+79ce8865a000-79ce8865b000 r--s 00000000 00:05 1202                       /dev/nvidiactl
+79ce8865b000-79ce8865d000 r--p 00037000 08:02 51380765                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+79ce8865d000-79ce8865f000 rw-p 00039000 08:02 51380765                   /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7ffd9da8e000-7ffd9daaf000 rw-p 00000000 00:00 0                          [stack]
+7ffd9db80000-7ffd9db84000 r--p 00000000 00:00 0                          [vvar]
+7ffd9db84000-7ffd9db86000 r-xp 00000000 00:00 0                          [vdso]
+ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]

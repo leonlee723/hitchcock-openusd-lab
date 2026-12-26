@@ -1,0 +1,45 @@
+{
+ "exe": "host",
+ "renderer": "HdCyclesPlugin",
+ "library": "30d3d571f655ce9f5533a7dc4f36753f6620aac0ae130f17feb65131cc8371e2",
+ "sdk": "c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c",
+ "host": "55e7ede2abe3b262c451a69e9b93e609cbfc4aee955c018af717510477835609",
+ "device": "CUDA",
+ "variant": "SOURCE_PRISTINE",
+ "build": "5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f",
+ "receipt": "c912cfaf09ed360afa7f403eb3bd19503907cb3aac70940acdf5eb7f34ed490a",
+ "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+ "run": "gs4",
+ "step": 80,
+ "time": 8,
+ "camera": "/World/Cameras/Front",
+ "source": "scenes0/SOURCE_PRISTINE/lit.usda",
+ "closure": {
+  "scenes0/SOURCE_PRISTINE/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+  "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+  "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+  "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+  "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+  "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+  "scenes0/SOURCE_PRISTINE/snap.json": "970376f1b479b2c2c7fc010dd07fe505329af0aa9f0754197d068b42bf519703",
+  "scenes0/SOURCE_PRISTINE/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+  "scenes0/SOURCE_PRISTINE/gs4/session.json": "d1b48f321f51e18564775c99ff84efb4a788f82269d33a2f9361a91daf025668",
+  "scenes0/SOURCE_PRISTINE/gs4/states.npy": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+  "scenes0/SOURCE_PRISTINE/gs4/verified.json": "c912cfaf09ed360afa7f403eb3bd19503907cb3aac70940acdf5eb7f34ed490a",
+  "scenes0/SOURCE_PRISTINE/transfer.json": "0e5b819ebe02d6fe1de1b517110ff0b2c9f337f595a91e8e6f6ff4431babc9f1"
+ },
+ "size": [
+  960,
+  540
+ ],
+ "samples": 8,
+ "passes": [
+  "color",
+  "depth",
+  "normal",
+  "primId",
+  "instanceId"
+ ],
+ "deadline": 180,
+ "publish": false
+}

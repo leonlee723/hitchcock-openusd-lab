@@ -1,0 +1,13 @@
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+pid 1016485 sdk /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk api (0, 26, 11)
+GL NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2 4.6.0 NVIDIA 580.196.07
+binding /World/Looks/Surface shader UsdPreviewSurface
+renderer HdStormRendererPlugin
+red 840 480 [250.63, 78.52, 70.83] distinct 12
+primary stddev 0.5059410354586261
+binding /World/Looks/Surface shader UsdPreviewSurface
+renderer HdStormRendererPlugin
+blue 840 480 [70.83, 93.49, 250.63] distinct 12
+primary stddev 0.5059410354586261

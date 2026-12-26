@@ -1,0 +1,62 @@
+{
+  "R01": {
+    "research": "PASS",
+    "ability": "PASS",
+    "evidence": "history、regress、imports、camera1、q1。三旧 SDK Subtree 与两物理树通过。Newton 14、Genesis 3×10 分别验证。保持隔离恢复"
+  },
+  "R02": {
+    "research": "PASS",
+    "ability": "PARTIAL",
+    "evidence": "source、deps；官方与镜像 HEAD 同为 7c48cb71，树 48714ef3。lib-linux_x64 bd0e2baa，13 个 LFS 工件实核。分发待审"
+  },
+  "R03": {
+    "research": "PASS",
+    "ability": "PARTIAL",
+    "evidence": "Route A，config0/1/2 各 1，config3 为 0，host0 为 1 后修复。真实 CPU、CUDA 成像，OptiX 严格配置 1、运行 7。无需 Route B"
+  },
+  "R04": {
+    "research": "PASS",
+    "ability": "PARTIAL",
+    "evidence": "fixtures、extra、storm。原生球和 Cube 原型缺失，细分要显式 refine，Mesh 实例可见，曲线仅部分。后续增加能力预检"
+  },
+  "R05": {
+    "research": "PASS",
+    "ability": "PARTIAL",
+    "evidence": "old 和 mx；正式 discovery 为预期 2，候选 Storm 为 0。Cycles 的 3 个 MX stage 在组合阶段各 3，未进入节点转译，BLOCKED"
+  },
+  "R06": {
+    "research": "PASS",
+    "ability": "PARTIAL",
+    "evidence": "planes、tilt、near、far 等 0。Beauty、深度、世界法线、primId 有实证。稳定实例 ID、运动模糊 FAIL，色彩管理待审"
+  },
+  "R07": {
+    "research": "PASS",
+    "ability": "PASS 限定",
+    "evidence": "validate、matrix、gui。Newton 与原版各 4 帧，定制版帧 8。原始光照过暗，须显式归一化层。变形可消费，近景质量待测"
+  },
+  "R08": {
+    "research": "PASS",
+    "ability": "PASS 限定",
+    "evidence": "exec、q1、S0/S2、q-exec/ordinary 0/2。18 个 Exec 二进制、10 个新 CUDA 输出逐字节相等。首次 fixtures0 的宽度假设错误 rc=1，按原公式修复"
+  },
+  "R09": {
+    "research": "PASS",
+    "ability": "PARTIAL",
+    "evidence": "dynamic1、noMSAA、metrics。默认静态严格 FAIL，动态内部 ID PASS、深度 FAIL，需单独校准光栅采样"
+  },
+  "R10": {
+    "research": "PARTIAL",
+    "ability": "PARTIAL",
+    "evidence": "独立 Worker、正式 GUI 心跳和顺序 GPU 通过。双 GPU 工作负载并行按串行授权 NOT_RUN，未在 Studio 内嵌 Cycles 或结果面板"
+  },
+  "R11": {
+    "research": "PASS",
+    "ability": "PARTIAL",
+    "evidence": "negative、trace、原 pytest 222、新增 14、合并 236 passed。发布包、IPC、几何、MX、Exec、物理关键路径核对。未全量重跑旧 solver、上游测试及跨平台矩阵"
+  },
+  "R12": {
+    "research": "PASS",
+    "ability": "Limited",
+    "evidence": "[决策](../docs/decisions/phase06r-renderer-assessment.md)、[能力表](../docs/architecture/RENDER_BACKEND_COMPATIBILITY_MATRIX.md)、[作业合同](../docs/architecture/RENDER_JOB_AND_ARTIFACT_CONTRACT.md)、[交接合同](../docs/architecture/RENDER_SIMULATION_INTEROP.md)。正式选择待用户确认"
+  }
+}

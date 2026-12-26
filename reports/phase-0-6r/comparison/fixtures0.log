@@ -1,0 +1,11 @@
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+Traceback (most recent call last):
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/render06r/fixtures.py", line 127, in <module>
+    exec_bake(folder)
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/render06r/fixtures.py", line 119, in exec_bake
+    require(abs(float(np.ptp(pts[:,0]))-(2 if i==0 else 3))<.001,'width')
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/physical06a/contract.py", line 7, in require
+    raise ValueError(reason)
+ValueError: width

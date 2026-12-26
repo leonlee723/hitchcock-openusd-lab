@@ -1,0 +1,1042 @@
+{
+ "Newton0": {
+  "request": "b097a7bc296a1594c114cfec16ef39d4b1a1c552e6a692b8c43d2a9d2eae691d",
+  "source": "scenes0/Newton/lit.usda",
+  "input": {
+   "scenes0/Newton/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/Newton/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/Newton/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/Newton/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/Newton/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/Newton/motion.usda": "e3769d6d76e648a4bb541fd95eec7758c9609d1f07766e840b1fb68427e0241c",
+   "scenes0/Newton/snap.json": "5d57c4c6c4be86b5f30b1097157ceca72cd683c46e492248236329e6355113b4",
+   "scenes0/Newton/quadrants.usda": "a36f2f64b48db1536cae7cbbffa96abf55373647485843690cca906352934823",
+   "scenes0/Newton/cloth.usda": "1809863e9b36d67d3607e73d1911ecbc07c2346c5ee0eb7b25b1d264ac6a7431",
+   "scenes0/Newton/softstiffdrag.usda": "0525de19ed172e9aff78f342ce56a3f84345957d08227f83dc9c40d0be979802",
+   "scenes0/Newton/q-exec-cuda-2.bin": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+   "scenes0/Newton/cloth.json": "633d6503df7477cfe51936cf7a3cf288e6f0ce6c0fe2f7ada3adca79eef15cca",
+   "scenes0/Newton/softstiffdrag.json": "69fab41b49e7e40d7c17fa306e68ab3c45db70dba878ea10a12f132296b6bedf",
+   "scenes0/Newton/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/Newton/A.review.json": "0afa32b87c9d0779c49ea5426b70e67a7c41df3b4a794286ad3e95c5471cf711",
+   "scenes0/Newton/transfer.json": "676972044cad8a25918f192d041a851151678f1b8dd604227a9bc77e45bd51c6"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "Newton24": {
+  "request": "fad3592a9ab29baf31728c3e9df4a3d374c4c539db26f1c0706fa968fe6f16dc",
+  "source": "scenes0/Newton/lit.usda",
+  "input": {
+   "scenes0/Newton/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/Newton/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/Newton/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/Newton/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/Newton/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/Newton/motion.usda": "e3769d6d76e648a4bb541fd95eec7758c9609d1f07766e840b1fb68427e0241c",
+   "scenes0/Newton/snap.json": "5d57c4c6c4be86b5f30b1097157ceca72cd683c46e492248236329e6355113b4",
+   "scenes0/Newton/quadrants.usda": "a36f2f64b48db1536cae7cbbffa96abf55373647485843690cca906352934823",
+   "scenes0/Newton/cloth.usda": "1809863e9b36d67d3607e73d1911ecbc07c2346c5ee0eb7b25b1d264ac6a7431",
+   "scenes0/Newton/softstiffdrag.usda": "0525de19ed172e9aff78f342ce56a3f84345957d08227f83dc9c40d0be979802",
+   "scenes0/Newton/q-exec-cuda-2.bin": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+   "scenes0/Newton/cloth.json": "633d6503df7477cfe51936cf7a3cf288e6f0ce6c0fe2f7ada3adca79eef15cca",
+   "scenes0/Newton/softstiffdrag.json": "69fab41b49e7e40d7c17fa306e68ab3c45db70dba878ea10a12f132296b6bedf",
+   "scenes0/Newton/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/Newton/A.review.json": "0afa32b87c9d0779c49ea5426b70e67a7c41df3b4a794286ad3e95c5471cf711",
+   "scenes0/Newton/transfer.json": "676972044cad8a25918f192d041a851151678f1b8dd604227a9bc77e45bd51c6"
+  },
+  "time": 24,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "Newton48": {
+  "request": "6b1ddaad7945afcaf515e57a356a2c003e553d1fcf147095fa19d972407a6556",
+  "source": "scenes0/Newton/lit.usda",
+  "input": {
+   "scenes0/Newton/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/Newton/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/Newton/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/Newton/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/Newton/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/Newton/motion.usda": "e3769d6d76e648a4bb541fd95eec7758c9609d1f07766e840b1fb68427e0241c",
+   "scenes0/Newton/snap.json": "5d57c4c6c4be86b5f30b1097157ceca72cd683c46e492248236329e6355113b4",
+   "scenes0/Newton/quadrants.usda": "a36f2f64b48db1536cae7cbbffa96abf55373647485843690cca906352934823",
+   "scenes0/Newton/cloth.usda": "1809863e9b36d67d3607e73d1911ecbc07c2346c5ee0eb7b25b1d264ac6a7431",
+   "scenes0/Newton/softstiffdrag.usda": "0525de19ed172e9aff78f342ce56a3f84345957d08227f83dc9c40d0be979802",
+   "scenes0/Newton/q-exec-cuda-2.bin": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+   "scenes0/Newton/cloth.json": "633d6503df7477cfe51936cf7a3cf288e6f0ce6c0fe2f7ada3adca79eef15cca",
+   "scenes0/Newton/softstiffdrag.json": "69fab41b49e7e40d7c17fa306e68ab3c45db70dba878ea10a12f132296b6bedf",
+   "scenes0/Newton/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/Newton/A.review.json": "0afa32b87c9d0779c49ea5426b70e67a7c41df3b4a794286ad3e95c5471cf711",
+   "scenes0/Newton/transfer.json": "676972044cad8a25918f192d041a851151678f1b8dd604227a9bc77e45bd51c6"
+  },
+  "time": 48,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "Newton8": {
+  "request": "c69b82927c54d0c05d6b8bd5601d3c2777fb0d381c3d24cd6722f87f491bf252",
+  "source": "scenes0/Newton/lit.usda",
+  "input": {
+   "scenes0/Newton/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/Newton/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/Newton/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/Newton/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/Newton/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/Newton/motion.usda": "e3769d6d76e648a4bb541fd95eec7758c9609d1f07766e840b1fb68427e0241c",
+   "scenes0/Newton/snap.json": "5d57c4c6c4be86b5f30b1097157ceca72cd683c46e492248236329e6355113b4",
+   "scenes0/Newton/quadrants.usda": "a36f2f64b48db1536cae7cbbffa96abf55373647485843690cca906352934823",
+   "scenes0/Newton/cloth.usda": "1809863e9b36d67d3607e73d1911ecbc07c2346c5ee0eb7b25b1d264ac6a7431",
+   "scenes0/Newton/softstiffdrag.usda": "0525de19ed172e9aff78f342ce56a3f84345957d08227f83dc9c40d0be979802",
+   "scenes0/Newton/q-exec-cuda-2.bin": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+   "scenes0/Newton/cloth.json": "633d6503df7477cfe51936cf7a3cf288e6f0ce6c0fe2f7ada3adca79eef15cca",
+   "scenes0/Newton/softstiffdrag.json": "69fab41b49e7e40d7c17fa306e68ab3c45db70dba878ea10a12f132296b6bedf",
+   "scenes0/Newton/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/Newton/A.review.json": "0afa32b87c9d0779c49ea5426b70e67a7c41df3b4a794286ad3e95c5471cf711",
+   "scenes0/Newton/transfer.json": "676972044cad8a25918f192d041a851151678f1b8dd604227a9bc77e45bd51c6"
+  },
+  "time": 8,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "S0": {
+  "request": "d2fcb0ce8446ba65d94981af281e4c2c83e77982769b2f1c45c24877428a78a1",
+  "source": "settings/exec/litS0.usda",
+  "input": {
+   "settings/exec/litS0.usda": "708ebf849ef71981625dcbbfeefd20adac96dbf33b47a11af6cca23dda67ecbb",
+   "settings/exec/S0.usdc": "1bea867aa52644797ae512ce4d4c52aca200b9c1de34dee0931670eed89138b1"
+  },
+  "time": 0,
+  "execManifest": "f12ee8a9fc363b401219049fc7607ff3329798c5152ceb3d1615e4e58fa6a66d",
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "S2": {
+  "request": "e0004263e8d20697eb754940a416beb6cef625270c130b597880e5dc98d7a341",
+  "source": "settings/exec/litS2.usda",
+  "input": {
+   "settings/exec/litS2.usda": "a5636783c6b3626592901e47404187259ca6b61ae858b694db9d3f44d449dac9",
+   "settings/exec/S2.usdc": "0894f9d4ef86a89d0359b4f29cf070e92b745000d9b5366c72e2ed01306381ee"
+  },
+  "time": 0,
+  "execManifest": "f12ee8a9fc363b401219049fc7607ff3329798c5152ceb3d1615e4e58fa6a66d",
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "SOURCE_CUSTOM8": {
+  "request": "3f4f1221dd21ebdbbb952a5e900850a31314c0d9e21e69e5bebd4a90e3e72f78",
+  "source": "scenes0/SOURCE_CUSTOM/lit.usda",
+  "input": {
+   "scenes0/SOURCE_CUSTOM/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/SOURCE_CUSTOM/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_CUSTOM/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_CUSTOM/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_CUSTOM/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_CUSTOM/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_CUSTOM/snap.json": "5da92fa01f0389ae9b5bbee3671b463a98361b949cd96774e85c09cb86a2b357",
+   "scenes0/SOURCE_CUSTOM/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/SOURCE_CUSTOM/gs4/session.json": "425c4e58d57f685666080e8433903e0f9bda22ace2e07e7e863c493c98eeda3c",
+   "scenes0/SOURCE_CUSTOM/gs4/states.npy": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+   "scenes0/SOURCE_CUSTOM/gs4/verified.json": "a3bf46d7ac52f1099e9d8279dffccfe1d4efa3dd8cfb4697b971da1a2a7a9adf",
+   "scenes0/SOURCE_CUSTOM/transfer.json": "e35693904d6d3cbc9a41f0b5e63723c5879e6b297cfd13c15482b201f057f39e"
+  },
+  "time": 8,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "SOURCE_PRISTINE0": {
+  "request": "3466b662ce1bba1ee87bd1b11776b30919a0c9e68d285f1646d81fde1d120599",
+  "source": "scenes0/SOURCE_PRISTINE/lit.usda",
+  "input": {
+   "scenes0/SOURCE_PRISTINE/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_PRISTINE/snap.json": "970376f1b479b2c2c7fc010dd07fe505329af0aa9f0754197d068b42bf519703",
+   "scenes0/SOURCE_PRISTINE/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/SOURCE_PRISTINE/gs4/session.json": "d1b48f321f51e18564775c99ff84efb4a788f82269d33a2f9361a91daf025668",
+   "scenes0/SOURCE_PRISTINE/gs4/states.npy": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+   "scenes0/SOURCE_PRISTINE/gs4/verified.json": "c912cfaf09ed360afa7f403eb3bd19503907cb3aac70940acdf5eb7f34ed490a",
+   "scenes0/SOURCE_PRISTINE/transfer.json": "0e5b819ebe02d6fe1de1b517110ff0b2c9f337f595a91e8e6f6ff4431babc9f1"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "SOURCE_PRISTINE24": {
+  "request": "f2e25baccf6714ade46ec086fbe2d3aaaeed13d3b1dfc837c8172ed90d20b075",
+  "source": "scenes0/SOURCE_PRISTINE/lit.usda",
+  "input": {
+   "scenes0/SOURCE_PRISTINE/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_PRISTINE/snap.json": "970376f1b479b2c2c7fc010dd07fe505329af0aa9f0754197d068b42bf519703",
+   "scenes0/SOURCE_PRISTINE/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/SOURCE_PRISTINE/gs4/session.json": "d1b48f321f51e18564775c99ff84efb4a788f82269d33a2f9361a91daf025668",
+   "scenes0/SOURCE_PRISTINE/gs4/states.npy": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+   "scenes0/SOURCE_PRISTINE/gs4/verified.json": "c912cfaf09ed360afa7f403eb3bd19503907cb3aac70940acdf5eb7f34ed490a",
+   "scenes0/SOURCE_PRISTINE/transfer.json": "0e5b819ebe02d6fe1de1b517110ff0b2c9f337f595a91e8e6f6ff4431babc9f1"
+  },
+  "time": 24,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "SOURCE_PRISTINE48": {
+  "request": "0f93e91fd69f7b130e8a533f266d72b2afe2c480579a6fe7aff9c42c16fd8f74",
+  "source": "scenes0/SOURCE_PRISTINE/lit.usda",
+  "input": {
+   "scenes0/SOURCE_PRISTINE/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_PRISTINE/snap.json": "970376f1b479b2c2c7fc010dd07fe505329af0aa9f0754197d068b42bf519703",
+   "scenes0/SOURCE_PRISTINE/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/SOURCE_PRISTINE/gs4/session.json": "d1b48f321f51e18564775c99ff84efb4a788f82269d33a2f9361a91daf025668",
+   "scenes0/SOURCE_PRISTINE/gs4/states.npy": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+   "scenes0/SOURCE_PRISTINE/gs4/verified.json": "c912cfaf09ed360afa7f403eb3bd19503907cb3aac70940acdf5eb7f34ed490a",
+   "scenes0/SOURCE_PRISTINE/transfer.json": "0e5b819ebe02d6fe1de1b517110ff0b2c9f337f595a91e8e6f6ff4431babc9f1"
+  },
+  "time": 48,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "SOURCE_PRISTINE8": {
+  "request": "13f11dbf49b2ce793920054f38f17d6cee6f1521c7566462c21bea72ca96e6ce",
+  "source": "scenes0/SOURCE_PRISTINE/lit.usda",
+  "input": {
+   "scenes0/SOURCE_PRISTINE/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_PRISTINE/snap.json": "970376f1b479b2c2c7fc010dd07fe505329af0aa9f0754197d068b42bf519703",
+   "scenes0/SOURCE_PRISTINE/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/SOURCE_PRISTINE/gs4/session.json": "d1b48f321f51e18564775c99ff84efb4a788f82269d33a2f9361a91daf025668",
+   "scenes0/SOURCE_PRISTINE/gs4/states.npy": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+   "scenes0/SOURCE_PRISTINE/gs4/verified.json": "c912cfaf09ed360afa7f403eb3bd19503907cb3aac70940acdf5eb7f34ed490a",
+   "scenes0/SOURCE_PRISTINE/transfer.json": "0e5b819ebe02d6fe1de1b517110ff0b2c9f337f595a91e8e6f6ff4431babc9f1"
+  },
+  "time": 8,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "aligned0": {
+  "request": "6101d828463a5c7f2f70c84e507d0ccf89bd48ae2fb4d591076c29d69e2a7a95",
+  "source": "scenes0/SOURCE_PRISTINE/lit.usda",
+  "input": {
+   "scenes0/SOURCE_PRISTINE/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_PRISTINE/snap.json": "970376f1b479b2c2c7fc010dd07fe505329af0aa9f0754197d068b42bf519703",
+   "scenes0/SOURCE_PRISTINE/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/SOURCE_PRISTINE/gs4/session.json": "d1b48f321f51e18564775c99ff84efb4a788f82269d33a2f9361a91daf025668",
+   "scenes0/SOURCE_PRISTINE/gs4/states.npy": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+   "scenes0/SOURCE_PRISTINE/gs4/verified.json": "c912cfaf09ed360afa7f403eb3bd19503907cb3aac70940acdf5eb7f34ed490a",
+   "scenes0/SOURCE_PRISTINE/transfer.json": "0e5b819ebe02d6fe1de1b517110ff0b2c9f337f595a91e8e6f6ff4431babc9f1"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "aligned24": {
+  "request": "b0f75cdd16427c111e30b0aeb191832b72b2c3da73752a099821784aeb062f21",
+  "source": "scenes0/SOURCE_PRISTINE/lit.usda",
+  "input": {
+   "scenes0/SOURCE_PRISTINE/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_PRISTINE/snap.json": "970376f1b479b2c2c7fc010dd07fe505329af0aa9f0754197d068b42bf519703",
+   "scenes0/SOURCE_PRISTINE/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/SOURCE_PRISTINE/gs4/session.json": "d1b48f321f51e18564775c99ff84efb4a788f82269d33a2f9361a91daf025668",
+   "scenes0/SOURCE_PRISTINE/gs4/states.npy": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+   "scenes0/SOURCE_PRISTINE/gs4/verified.json": "c912cfaf09ed360afa7f403eb3bd19503907cb3aac70940acdf5eb7f34ed490a",
+   "scenes0/SOURCE_PRISTINE/transfer.json": "0e5b819ebe02d6fe1de1b517110ff0b2c9f337f595a91e8e6f6ff4431babc9f1"
+  },
+  "time": 24,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "aligned48": {
+  "request": "b26e31e1985ff6c36e1e47aace9ed3412622780c3524a3ca5bb3b1860d0171d8",
+  "source": "scenes0/SOURCE_PRISTINE/lit.usda",
+  "input": {
+   "scenes0/SOURCE_PRISTINE/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_PRISTINE/snap.json": "970376f1b479b2c2c7fc010dd07fe505329af0aa9f0754197d068b42bf519703",
+   "scenes0/SOURCE_PRISTINE/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/SOURCE_PRISTINE/gs4/session.json": "d1b48f321f51e18564775c99ff84efb4a788f82269d33a2f9361a91daf025668",
+   "scenes0/SOURCE_PRISTINE/gs4/states.npy": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+   "scenes0/SOURCE_PRISTINE/gs4/verified.json": "c912cfaf09ed360afa7f403eb3bd19503907cb3aac70940acdf5eb7f34ed490a",
+   "scenes0/SOURCE_PRISTINE/transfer.json": "0e5b819ebe02d6fe1de1b517110ff0b2c9f337f595a91e8e6f6ff4431babc9f1"
+  },
+  "time": 48,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "aligned8": {
+  "request": "eb374eeec771ada997637ff4ba567787cf9de98024df7c820fc7dde5d104f8e5",
+  "source": "scenes0/SOURCE_PRISTINE/lit.usda",
+  "input": {
+   "scenes0/SOURCE_PRISTINE/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_PRISTINE/snap.json": "970376f1b479b2c2c7fc010dd07fe505329af0aa9f0754197d068b42bf519703",
+   "scenes0/SOURCE_PRISTINE/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/SOURCE_PRISTINE/gs4/session.json": "d1b48f321f51e18564775c99ff84efb4a788f82269d33a2f9361a91daf025668",
+   "scenes0/SOURCE_PRISTINE/gs4/states.npy": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+   "scenes0/SOURCE_PRISTINE/gs4/verified.json": "c912cfaf09ed360afa7f403eb3bd19503907cb3aac70940acdf5eb7f34ed490a",
+   "scenes0/SOURCE_PRISTINE/transfer.json": "0e5b819ebe02d6fe1de1b517110ff0b2c9f337f595a91e8e6f6ff4431babc9f1"
+  },
+  "time": 8,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "area": {
+  "request": "6ab27cc63f0679587d4779871cb511cb9909be27f3cbb2641729edcf23720412",
+  "source": "fixtures2/area.usda",
+  "input": {
+   "fixtures2/area.usda": "397ea4aef166558be26ff87864896baf88c776c62799700d8e08b8434005ddba"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "base": {
+  "request": "75cbd18c00db7bc64fbca12c21e0e7d7bf2996d9a5a467149c301d8951a3f7a1",
+  "source": "fixtures2/base.usda",
+  "input": {
+   "fixtures2/base.usda": "397861de83b2aff677b6d3e1816db11a88f3cba93c86452c5ab2b2a00d32ca7f"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "blur": {
+  "request": "58dcf15d6634a5bd59cd873985214451fe9742bad8e9ae7276b522fe97353d08",
+  "source": "fixtures2/blur.usda",
+  "input": {
+   "fixtures2/blur.usda": "eddf15c6d9e90cbffe857fcc36f5945509dead92e565080f013d7e5f9b9fa677"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "cage": {
+  "request": "04cc00659fbf76e91565aae83b3c49bfc73c26d8fcca5a493769b500de54345b",
+  "source": "extra/cage.usda",
+  "input": {
+   "extra/cage.usda": "1d9413dbf46e348fe56ca69df9bd64b244660af6509c2f8e8c09e1546f38fa91"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "candidate-blue": {
+  "request": "e1186690b1be2a6e10d6c6d1b770c9ed0b5dc81de835d48c09f0175cf135901a",
+  "source": "regression/mat.00000001/candidate-blue.usda",
+  "input": {
+   "regression/mat.00000001/candidate-blue.usda": "193f04a093b9bab5826691c07cce01c06cf33d1aad3d186fc9dd7e96d8cccb67",
+   "regression/mat.00000001/blue.mtlx": "c854abae539deb190e1c90e96cf113938ca32b097b2766cf7ff681f7a45033a9"
+  },
+  "time": 0,
+  "state": "NO_ARTIFACT",
+  "rc": 3
+ },
+ "candidate-flat": {
+  "request": "ab3a732b20c4cb8f2e4657885a2a6bc8c82fe4864217fa7ea1f255fdcf950a53",
+  "source": "regression/mat.00000001/candidate-flat.usda",
+  "input": {
+   "regression/mat.00000001/candidate-flat.usda": "b2b49bcdc2007fe6831e140ca4740a6224cf4de11300fdeee02701f65e8f3a3b",
+   "regression/mat.00000001/flat.mtlx": "f1b0a5420169af46e2420bd24b44b3e3cebee3ca04b304756ed5ea6931182b14"
+  },
+  "time": 0,
+  "state": "NO_ARTIFACT",
+  "rc": 3
+ },
+ "candidate-red": {
+  "request": "b48e339c4309263c59e748b3be2718082d9920b1676539f675883d5a5a535086",
+  "source": "regression/mat.00000001/candidate-red.usda",
+  "input": {
+   "regression/mat.00000001/candidate-red.usda": "20421174489b63f16822c166192ce3619ab5de70e516d202c581d02c8045f4b2",
+   "regression/mat.00000001/red.mtlx": "6bf34539a08dafafeeb5fcacf44a04829b618ff3892ef19d9770133d0fdb2e32"
+  },
+  "time": 0,
+  "state": "NO_ARTIFACT",
+  "rc": 3
+ },
+ "cloth0": {
+  "request": "1c59e4c88e8875768adf753e4dccb2c112d3cf10eb1f4d586e470e5e0b26fa7f",
+  "source": "scenes0/Newton/litcloth.usda",
+  "input": {
+   "scenes0/Newton/litcloth.usda": "15ce446a3bb2ee922bf9013111c2cb414b57df84f3d71386f64e0ae92d0acb7a",
+   "scenes0/Newton/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/Newton/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/Newton/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/Newton/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/Newton/motion.usda": "e3769d6d76e648a4bb541fd95eec7758c9609d1f07766e840b1fb68427e0241c",
+   "scenes0/Newton/snap.json": "5d57c4c6c4be86b5f30b1097157ceca72cd683c46e492248236329e6355113b4",
+   "scenes0/Newton/quadrants.usda": "a36f2f64b48db1536cae7cbbffa96abf55373647485843690cca906352934823",
+   "scenes0/Newton/cloth.usda": "1809863e9b36d67d3607e73d1911ecbc07c2346c5ee0eb7b25b1d264ac6a7431",
+   "scenes0/Newton/softstiffdrag.usda": "0525de19ed172e9aff78f342ce56a3f84345957d08227f83dc9c40d0be979802",
+   "scenes0/Newton/q-exec-cuda-2.bin": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+   "scenes0/Newton/cloth.json": "633d6503df7477cfe51936cf7a3cf288e6f0ce6c0fe2f7ada3adca79eef15cca",
+   "scenes0/Newton/softstiffdrag.json": "69fab41b49e7e40d7c17fa306e68ab3c45db70dba878ea10a12f132296b6bedf",
+   "scenes0/Newton/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/Newton/A.review.json": "0afa32b87c9d0779c49ea5426b70e67a7c41df3b4a794286ad3e95c5471cf711",
+   "scenes0/Newton/transfer.json": "676972044cad8a25918f192d041a851151678f1b8dd604227a9bc77e45bd51c6"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "cloth12": {
+  "request": "6bddde0c1dadddfb4876142e588c4da212f2cd7eee83d41a65b2b883d368d075",
+  "source": "scenes0/Newton/litcloth.usda",
+  "input": {
+   "scenes0/Newton/litcloth.usda": "15ce446a3bb2ee922bf9013111c2cb414b57df84f3d71386f64e0ae92d0acb7a",
+   "scenes0/Newton/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/Newton/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/Newton/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/Newton/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/Newton/motion.usda": "e3769d6d76e648a4bb541fd95eec7758c9609d1f07766e840b1fb68427e0241c",
+   "scenes0/Newton/snap.json": "5d57c4c6c4be86b5f30b1097157ceca72cd683c46e492248236329e6355113b4",
+   "scenes0/Newton/quadrants.usda": "a36f2f64b48db1536cae7cbbffa96abf55373647485843690cca906352934823",
+   "scenes0/Newton/cloth.usda": "1809863e9b36d67d3607e73d1911ecbc07c2346c5ee0eb7b25b1d264ac6a7431",
+   "scenes0/Newton/softstiffdrag.usda": "0525de19ed172e9aff78f342ce56a3f84345957d08227f83dc9c40d0be979802",
+   "scenes0/Newton/q-exec-cuda-2.bin": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+   "scenes0/Newton/cloth.json": "633d6503df7477cfe51936cf7a3cf288e6f0ce6c0fe2f7ada3adca79eef15cca",
+   "scenes0/Newton/softstiffdrag.json": "69fab41b49e7e40d7c17fa306e68ab3c45db70dba878ea10a12f132296b6bedf",
+   "scenes0/Newton/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/Newton/A.review.json": "0afa32b87c9d0779c49ea5426b70e67a7c41df3b4a794286ad3e95c5471cf711",
+   "scenes0/Newton/transfer.json": "676972044cad8a25918f192d041a851151678f1b8dd604227a9bc77e45bd51c6"
+  },
+  "time": 12,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "cloth24": {
+  "request": "54a3d9b27fa8d5559150fac3c6f78f7be9abf5f1bd3703610a24a15a98aab769",
+  "source": "scenes0/Newton/litcloth.usda",
+  "input": {
+   "scenes0/Newton/litcloth.usda": "15ce446a3bb2ee922bf9013111c2cb414b57df84f3d71386f64e0ae92d0acb7a",
+   "scenes0/Newton/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/Newton/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/Newton/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/Newton/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/Newton/motion.usda": "e3769d6d76e648a4bb541fd95eec7758c9609d1f07766e840b1fb68427e0241c",
+   "scenes0/Newton/snap.json": "5d57c4c6c4be86b5f30b1097157ceca72cd683c46e492248236329e6355113b4",
+   "scenes0/Newton/quadrants.usda": "a36f2f64b48db1536cae7cbbffa96abf55373647485843690cca906352934823",
+   "scenes0/Newton/cloth.usda": "1809863e9b36d67d3607e73d1911ecbc07c2346c5ee0eb7b25b1d264ac6a7431",
+   "scenes0/Newton/softstiffdrag.usda": "0525de19ed172e9aff78f342ce56a3f84345957d08227f83dc9c40d0be979802",
+   "scenes0/Newton/q-exec-cuda-2.bin": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+   "scenes0/Newton/cloth.json": "633d6503df7477cfe51936cf7a3cf288e6f0ce6c0fe2f7ada3adca79eef15cca",
+   "scenes0/Newton/softstiffdrag.json": "69fab41b49e7e40d7c17fa306e68ab3c45db70dba878ea10a12f132296b6bedf",
+   "scenes0/Newton/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/Newton/A.review.json": "0afa32b87c9d0779c49ea5426b70e67a7c41df3b4a794286ad3e95c5471cf711",
+   "scenes0/Newton/transfer.json": "676972044cad8a25918f192d041a851151678f1b8dd604227a9bc77e45bd51c6"
+  },
+  "time": 24,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "curves": {
+  "request": "b89b5cd8e386c00757587b87ef6f414b62593bd7771e4ed60aebeff19736a6d1",
+  "source": "fixtures2/curves.usda",
+  "input": {
+   "fixtures2/curves.usda": "831d6e678b2098fc44a3f103d2467b4226f3187781f1b3816a870ecdc1dc61d8"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "dim": {
+  "request": "1ab0d1aa6f04e79b1fca2c49665415825ab2131ca98f6703ca275f57e78a9c92",
+  "source": "fixtures2/dim.usda",
+  "input": {
+   "fixtures2/dim.usda": "615152b6790da95cd8931a84f01c47916286a93e1acad468bde1ef9dbaa4ad95"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "direct": {
+  "request": "e14f6a0b8da7c5516bc8c5347d8b2b230fc66347aaee9bd0e5d32ee55ce774de",
+  "source": "scenes0/SOURCE_PRISTINE/motion.usda",
+  "input": {
+   "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_PRISTINE/snap.json": "970376f1b479b2c2c7fc010dd07fe505329af0aa9f0754197d068b42bf519703",
+   "scenes0/SOURCE_PRISTINE/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/SOURCE_PRISTINE/gs4/session.json": "d1b48f321f51e18564775c99ff84efb4a788f82269d33a2f9361a91daf025668",
+   "scenes0/SOURCE_PRISTINE/gs4/states.npy": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+   "scenes0/SOURCE_PRISTINE/gs4/verified.json": "c912cfaf09ed360afa7f403eb3bd19503907cb3aac70940acdf5eb7f34ed490a",
+   "scenes0/SOURCE_PRISTINE/transfer.json": "0e5b819ebe02d6fe1de1b517110ff0b2c9f337f595a91e8e6f6ff4431babc9f1"
+  },
+  "time": 0,
+  "state": "DARK",
+  "rc": 0
+ },
+ "dof": {
+  "request": "ba0ea865d956d81bc909a971b1611a4006cd7197da75b68a9fe2f462fce94881",
+  "source": "fixtures2/dof.usda",
+  "input": {
+   "fixtures2/dof.usda": "397dec0bccb83d41d004b01cb3488f611f276846a175f806ad9abaf18c471756"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "far": {
+  "request": "a307152dfd8ea4931805e7a9b9fd9ddadea8765032c641e85e363b8ce3ae3dec",
+  "source": "extra/far.usda",
+  "input": {
+   "extra/far.usda": "1416ed960e515664fd097a42f85706ba1e53e948c989535228a4174a1a550edb"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "focusOff": {
+  "request": "a3ae9c8ab4cfab0fed586cf61dd464e63eb27202c06440e5dda98252d14ecdf4",
+  "source": "extra/focusOff.usda",
+  "input": {
+   "extra/focusOff.usda": "86ba4d24f39170a2d9a428498e173de1dfbb1c72f8df37ac33d2616f72e0f5d7"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "gpu1": {
+  "request": "1c2be0a244f2c119296c5d849c0adb7e13f21f84a9a71121c0a619b97b69fc50",
+  "source": "fixtures2/base.usda",
+  "input": {
+   "fixtures2/base.usda": "397861de83b2aff677b6d3e1816db11a88f3cba93c86452c5ab2b2a00d32ca7f"
+  },
+  "time": 0,
+  "state": "NO_ARTIFACT",
+  "rc": -9
+ },
+ "gpu2": {
+  "request": "bb87f639bcbc0c7673ca0e4c05b8f119e779b34b75cda75ec871e3f572679c53",
+  "source": "fixtures2/base.usda",
+  "input": {
+   "fixtures2/base.usda": "397861de83b2aff677b6d3e1816db11a88f3cba93c86452c5ab2b2a00d32ca7f"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "gpu3": {
+  "request": "bb87f639bcbc0c7673ca0e4c05b8f119e779b34b75cda75ec871e3f572679c53",
+  "source": "fixtures2/base.usda",
+  "input": {
+   "fixtures2/base.usda": "397861de83b2aff677b6d3e1816db11a88f3cba93c86452c5ab2b2a00d32ca7f"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "gpu4": {
+  "request": "0384fcc4f9d040971084a40a94e8660b5423d6c5eee3d666dbe33baa5b70283e",
+  "source": "scenes0/SOURCE_PRISTINE/lit.usda",
+  "input": {
+   "scenes0/SOURCE_PRISTINE/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_PRISTINE/snap.json": "970376f1b479b2c2c7fc010dd07fe505329af0aa9f0754197d068b42bf519703",
+   "scenes0/SOURCE_PRISTINE/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/SOURCE_PRISTINE/gs4/session.json": "d1b48f321f51e18564775c99ff84efb4a788f82269d33a2f9361a91daf025668",
+   "scenes0/SOURCE_PRISTINE/gs4/states.npy": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+   "scenes0/SOURCE_PRISTINE/gs4/verified.json": "c912cfaf09ed360afa7f403eb3bd19503907cb3aac70940acdf5eb7f34ed490a",
+   "scenes0/SOURCE_PRISTINE/transfer.json": "0e5b819ebe02d6fe1de1b517110ff0b2c9f337f595a91e8e6f6ff4431babc9f1"
+  },
+  "time": 8,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "guiNewton": {
+  "request": "c69b82927c54d0c05d6b8bd5601d3c2777fb0d381c3d24cd6722f87f491bf252",
+  "source": "scenes0/Newton/lit.usda",
+  "input": {
+   "scenes0/Newton/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/Newton/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/Newton/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/Newton/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/Newton/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/Newton/motion.usda": "e3769d6d76e648a4bb541fd95eec7758c9609d1f07766e840b1fb68427e0241c",
+   "scenes0/Newton/snap.json": "5d57c4c6c4be86b5f30b1097157ceca72cd683c46e492248236329e6355113b4",
+   "scenes0/Newton/quadrants.usda": "a36f2f64b48db1536cae7cbbffa96abf55373647485843690cca906352934823",
+   "scenes0/Newton/cloth.usda": "1809863e9b36d67d3607e73d1911ecbc07c2346c5ee0eb7b25b1d264ac6a7431",
+   "scenes0/Newton/softstiffdrag.usda": "0525de19ed172e9aff78f342ce56a3f84345957d08227f83dc9c40d0be979802",
+   "scenes0/Newton/q-exec-cuda-2.bin": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+   "scenes0/Newton/cloth.json": "633d6503df7477cfe51936cf7a3cf288e6f0ce6c0fe2f7ada3adca79eef15cca",
+   "scenes0/Newton/softstiffdrag.json": "69fab41b49e7e40d7c17fa306e68ab3c45db70dba878ea10a12f132296b6bedf",
+   "scenes0/Newton/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/Newton/A.review.json": "0afa32b87c9d0779c49ea5426b70e67a7c41df3b4a794286ad3e95c5471cf711",
+   "scenes0/Newton/transfer.json": "676972044cad8a25918f192d041a851151678f1b8dd604227a9bc77e45bd51c6"
+  },
+  "time": 8,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "guiSOURCE_PRISTINE": {
+  "request": "13f11dbf49b2ce793920054f38f17d6cee6f1521c7566462c21bea72ca96e6ce",
+  "source": "scenes0/SOURCE_PRISTINE/lit.usda",
+  "input": {
+   "scenes0/SOURCE_PRISTINE/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_PRISTINE/snap.json": "970376f1b479b2c2c7fc010dd07fe505329af0aa9f0754197d068b42bf519703",
+   "scenes0/SOURCE_PRISTINE/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/SOURCE_PRISTINE/gs4/session.json": "d1b48f321f51e18564775c99ff84efb4a788f82269d33a2f9361a91daf025668",
+   "scenes0/SOURCE_PRISTINE/gs4/states.npy": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+   "scenes0/SOURCE_PRISTINE/gs4/verified.json": "c912cfaf09ed360afa7f403eb3bd19503907cb3aac70940acdf5eb7f34ed490a",
+   "scenes0/SOURCE_PRISTINE/transfer.json": "0e5b819ebe02d6fe1de1b517110ff0b2c9f337f595a91e8e6f6ff4431babc9f1"
+  },
+  "time": 8,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "instances": {
+  "request": "7b733c25a26963432aab4863c81cdea43a33d289fd2081c4fc510aef98f0b299",
+  "source": "fixtures2/instances.usda",
+  "input": {
+   "fixtures2/instances.usda": "3f9ccaacf7cf3431746a3bbbe949a7ea9b3812182b7dd0882a78af2ab19fc673"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "instcontrol": {
+  "request": "9e3d719914a1b6c906f1085b1b887f89517cf8fbb2e40d58df79a6b03029e206",
+  "source": "extra/instcontrol.usda",
+  "input": {
+   "extra/instcontrol.usda": "1d9413dbf46e348fe56ca69df9bd64b244660af6509c2f8e8c09e1546f38fa91"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "instmesh": {
+  "request": "fdc4711ef0fafe5fd3eb413dcca616d9ec7e7dc47507fb053e18e366f5329cc7",
+  "source": "extra/instmesh.usda",
+  "input": {
+   "extra/instmesh.usda": "22d3554237ebcb8f8c250b1b268d269191b6f0389c575810f770752841da99b2"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "metal": {
+  "request": "d00d46b710e3bc83519e6b5a32d239d04559089b70a3a5de5bce51510cc73800",
+  "source": "fixtures2/metal.usda",
+  "input": {
+   "fixtures2/metal.usda": "c7d5bc433ae1d83231a986905369663b31fe41f7893b0d3dac4140247aafff12"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "moving": {
+  "request": "c5fe6fe42b68447a10ac701eba3a55a097ca9b455f2b2935f9a1084ca4b4cd9d",
+  "source": "fixtures2/base.usda",
+  "input": {
+   "fixtures2/base.usda": "397861de83b2aff677b6d3e1816db11a88f3cba93c86452c5ab2b2a00d32ca7f"
+  },
+  "time": 1,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "near": {
+  "request": "f0cc03153e96feb71eb9ecb801aee5f608266dc468efc8d44c7716d0d1c829b7",
+  "source": "extra/near.usda",
+  "input": {
+   "extra/near.usda": "0a9905d67a1212e9d0e4eac218d2e5639cd6b9e94302794e7da9d23cd2e8810a"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "negcancel": {
+  "request": "eb374eeec771ada997637ff4ba567787cf9de98024df7c820fc7dde5d104f8e5",
+  "source": "scenes0/SOURCE_PRISTINE/lit.usda",
+  "input": {
+   "scenes0/SOURCE_PRISTINE/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_PRISTINE/snap.json": "970376f1b479b2c2c7fc010dd07fe505329af0aa9f0754197d068b42bf519703",
+   "scenes0/SOURCE_PRISTINE/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/SOURCE_PRISTINE/gs4/session.json": "d1b48f321f51e18564775c99ff84efb4a788f82269d33a2f9361a91daf025668",
+   "scenes0/SOURCE_PRISTINE/gs4/states.npy": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+   "scenes0/SOURCE_PRISTINE/gs4/verified.json": "c912cfaf09ed360afa7f403eb3bd19503907cb3aac70940acdf5eb7f34ed490a",
+   "scenes0/SOURCE_PRISTINE/transfer.json": "0e5b819ebe02d6fe1de1b517110ff0b2c9f337f595a91e8e6f6ff4431babc9f1"
+  },
+  "time": 8,
+  "state": "NO_ARTIFACT",
+  "rc": -9
+ },
+ "neglost": {
+  "request": "eb374eeec771ada997637ff4ba567787cf9de98024df7c820fc7dde5d104f8e5",
+  "source": "scenes0/SOURCE_PRISTINE/lit.usda",
+  "input": {
+   "scenes0/SOURCE_PRISTINE/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_PRISTINE/snap.json": "970376f1b479b2c2c7fc010dd07fe505329af0aa9f0754197d068b42bf519703",
+   "scenes0/SOURCE_PRISTINE/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/SOURCE_PRISTINE/gs4/session.json": "d1b48f321f51e18564775c99ff84efb4a788f82269d33a2f9361a91daf025668",
+   "scenes0/SOURCE_PRISTINE/gs4/states.npy": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+   "scenes0/SOURCE_PRISTINE/gs4/verified.json": "c912cfaf09ed360afa7f403eb3bd19503907cb3aac70940acdf5eb7f34ed490a",
+   "scenes0/SOURCE_PRISTINE/transfer.json": "0e5b819ebe02d6fe1de1b517110ff0b2c9f337f595a91e8e6f6ff4431babc9f1"
+  },
+  "time": 8,
+  "state": "NO_ARTIFACT",
+  "rc": -9
+ },
+ "negmissing": {
+  "request": "eb374eeec771ada997637ff4ba567787cf9de98024df7c820fc7dde5d104f8e5",
+  "source": "scenes0/SOURCE_PRISTINE/lit.usda",
+  "input": {
+   "scenes0/SOURCE_PRISTINE/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_PRISTINE/snap.json": "970376f1b479b2c2c7fc010dd07fe505329af0aa9f0754197d068b42bf519703",
+   "scenes0/SOURCE_PRISTINE/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/SOURCE_PRISTINE/gs4/session.json": "d1b48f321f51e18564775c99ff84efb4a788f82269d33a2f9361a91daf025668",
+   "scenes0/SOURCE_PRISTINE/gs4/states.npy": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+   "scenes0/SOURCE_PRISTINE/gs4/verified.json": "c912cfaf09ed360afa7f403eb3bd19503907cb3aac70940acdf5eb7f34ed490a",
+   "scenes0/SOURCE_PRISTINE/transfer.json": "0e5b819ebe02d6fe1de1b517110ff0b2c9f337f595a91e8e6f6ff4431babc9f1"
+  },
+  "time": 8,
+  "state": "NO_ARTIFACT",
+  "rc": 5
+ },
+ "negtimeout": {
+  "request": "eb374eeec771ada997637ff4ba567787cf9de98024df7c820fc7dde5d104f8e5",
+  "source": "scenes0/SOURCE_PRISTINE/lit.usda",
+  "input": {
+   "scenes0/SOURCE_PRISTINE/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_PRISTINE/snap.json": "970376f1b479b2c2c7fc010dd07fe505329af0aa9f0754197d068b42bf519703",
+   "scenes0/SOURCE_PRISTINE/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/SOURCE_PRISTINE/gs4/session.json": "d1b48f321f51e18564775c99ff84efb4a788f82269d33a2f9361a91daf025668",
+   "scenes0/SOURCE_PRISTINE/gs4/states.npy": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+   "scenes0/SOURCE_PRISTINE/gs4/verified.json": "c912cfaf09ed360afa7f403eb3bd19503907cb3aac70940acdf5eb7f34ed490a",
+   "scenes0/SOURCE_PRISTINE/transfer.json": "0e5b819ebe02d6fe1de1b517110ff0b2c9f337f595a91e8e6f6ff4431babc9f1"
+  },
+  "time": 8,
+  "state": "NO_ARTIFACT",
+  "rc": -9
+ },
+ "planes": {
+  "request": "1da941cbee1465b9cebe1e671f05dacf9789d5e6549d776fd1f9abcbc11980c0",
+  "source": "fixtures2/planes.usda",
+  "input": {
+   "fixtures2/planes.usda": "4aca01ea8d93314df57b63d5de5f7b787ce66f0d68661c80698abef9a96b787e"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "points": {
+  "request": "2e12efd134db6442c29e8d111ef9ad55b4accce4833cefbe6902a654040cf660",
+  "source": "extra/points.usda",
+  "input": {
+   "extra/points.usda": "4e8576df09411949f8118951d09c36b8aaf68fb39b41e4b6680d89137744cc59"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "points1": {
+  "request": "74f0f6e903573ee1f4258b096cc946b14e11f2b1ff672aadd83e1ac0acc61ca2",
+  "source": "extra/points.usda",
+  "input": {
+   "extra/points.usda": "4e8576df09411949f8118951d09c36b8aaf68fb39b41e4b6680d89137744cc59"
+  },
+  "time": 1,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "preview-blue": {
+  "request": "c511cc9712687f09ec8176559388ccaebdb617abf6e91d34846589555b248346",
+  "source": "regression/mat.00000001/preview-blue.usda",
+  "input": {
+   "regression/mat.00000001/preview-blue.usda": "af71ade45b715d688711af6907b2dc4e760633f0a4a27c889497c478b3a2d245"
+  },
+  "time": 0,
+  "state": "DARK",
+  "rc": 0
+ },
+ "preview-red": {
+  "request": "d614f6ea4134018c22e7943c6705a6f406a6aabc45fedb69746d15022c765d7a",
+  "source": "regression/mat.00000001/preview-red.usda",
+  "input": {
+   "regression/mat.00000001/preview-red.usda": "8b49d3a9e4af7c578f10e846ba46d0142aef84d10cbd1eea9e2f4f6a6e606de4"
+  },
+  "time": 0,
+  "state": "DARK",
+  "rc": 0
+ },
+ "q-exec0": {
+  "request": "a788d2f055d153075372e0331ed49b2838b56e39aaed55e9a9f22b68b52bc6be",
+  "source": "fixtures2/q-exec0.usda",
+  "input": {
+   "fixtures2/q-exec0.usda": "5ac5260cc470f6e2ff1a0f546ae1421278536d1716d02fd7845f431ad688a726",
+   "fixtures2/typed.json": "a71b6d54fd854da01d331347841e3f2d6fdbfb6f62c66d54b749edfdeb239c03",
+   "jobs/q1/q-exec-cuda-0.bin": "8e483c04800dfe0b5d5c3dacfffe6cacc57576e0be3c83f9cdf96ecfc6df26f5",
+   "jobs/q1/q1/verified.json": "d24590150cadd9d298b7f693c361c7b92899e350dce3437ac5cb1d3d2035a533",
+   "jobs/q1/bridge-cuda-warm.json": "c7ae2ea923a65f185b9d4097a3c14e2267165debdea72a95e313466be024cca3",
+   "jobs/q1/exec.json": "1039316512cfbc1292f404418fbad429e32604dc2be7618f26e5b100446765ea"
+  },
+  "time": 0,
+  "backend": "5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f",
+  "receipt": "d24590150cadd9d298b7f693c361c7b92899e350dce3437ac5cb1d3d2035a533",
+  "typed": "q-exec-cuda-0.bin",
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "q-exec2": {
+  "request": "86037abfb21c25f0859155d364f13eee1c8238fcf0ca01f04e9d9efa9acf20ad",
+  "source": "fixtures2/q-exec2.usda",
+  "input": {
+   "fixtures2/q-exec2.usda": "a63d1dac849432282ba6760f765c4725e99067109cc6ff38725027104598d14e",
+   "fixtures2/typed.json": "a71b6d54fd854da01d331347841e3f2d6fdbfb6f62c66d54b749edfdeb239c03",
+   "jobs/q1/q-exec-cuda-2.bin": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+   "jobs/q1/q1/verified.json": "d24590150cadd9d298b7f693c361c7b92899e350dce3437ac5cb1d3d2035a533",
+   "jobs/q1/bridge-cuda-warm.json": "c7ae2ea923a65f185b9d4097a3c14e2267165debdea72a95e313466be024cca3",
+   "jobs/q1/exec.json": "1039316512cfbc1292f404418fbad429e32604dc2be7618f26e5b100446765ea"
+  },
+  "time": 0,
+  "backend": "5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f",
+  "receipt": "d24590150cadd9d298b7f693c361c7b92899e350dce3437ac5cb1d3d2035a533",
+  "typed": "q-exec-cuda-2.bin",
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "q-ordinary0": {
+  "request": "9c286faf36365601574b06b3dfd9454d3f7743449149f488430f9005a7f1cf58",
+  "source": "fixtures2/q-ordinary0.usda",
+  "input": {
+   "fixtures2/q-ordinary0.usda": "5ac5260cc470f6e2ff1a0f546ae1421278536d1716d02fd7845f431ad688a726",
+   "fixtures2/typed.json": "a71b6d54fd854da01d331347841e3f2d6fdbfb6f62c66d54b749edfdeb239c03",
+   "jobs/q1/q-ordinary-cuda-0.bin": "8e483c04800dfe0b5d5c3dacfffe6cacc57576e0be3c83f9cdf96ecfc6df26f5",
+   "jobs/q1/q1/verified.json": "d24590150cadd9d298b7f693c361c7b92899e350dce3437ac5cb1d3d2035a533",
+   "jobs/q1/bridge-cuda-warm.json": "c7ae2ea923a65f185b9d4097a3c14e2267165debdea72a95e313466be024cca3",
+   "jobs/q1/exec.json": "1039316512cfbc1292f404418fbad429e32604dc2be7618f26e5b100446765ea"
+  },
+  "time": 0,
+  "backend": "5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f",
+  "receipt": "d24590150cadd9d298b7f693c361c7b92899e350dce3437ac5cb1d3d2035a533",
+  "typed": "q-ordinary-cuda-0.bin",
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "q-ordinary2": {
+  "request": "41d3d815d56bf987613a7c03a8a8e1f6de65aef4a194904c5822745744f6f8ff",
+  "source": "fixtures2/q-ordinary2.usda",
+  "input": {
+   "fixtures2/q-ordinary2.usda": "a63d1dac849432282ba6760f765c4725e99067109cc6ff38725027104598d14e",
+   "fixtures2/typed.json": "a71b6d54fd854da01d331347841e3f2d6fdbfb6f62c66d54b749edfdeb239c03",
+   "jobs/q1/q-ordinary-cuda-2.bin": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+   "jobs/q1/q1/verified.json": "d24590150cadd9d298b7f693c361c7b92899e350dce3437ac5cb1d3d2035a533",
+   "jobs/q1/bridge-cuda-warm.json": "c7ae2ea923a65f185b9d4097a3c14e2267165debdea72a95e313466be024cca3",
+   "jobs/q1/exec.json": "1039316512cfbc1292f404418fbad429e32604dc2be7618f26e5b100446765ea"
+  },
+  "time": 0,
+  "backend": "5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f",
+  "receipt": "d24590150cadd9d298b7f693c361c7b92899e350dce3437ac5cb1d3d2035a533",
+  "typed": "q-ordinary-cuda-2.bin",
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "repeat": {
+  "request": "75cbd18c00db7bc64fbca12c21e0e7d7bf2996d9a5a467149c301d8951a3f7a1",
+  "source": "fixtures2/base.usda",
+  "input": {
+   "fixtures2/base.usda": "397861de83b2aff677b6d3e1816db11a88f3cba93c86452c5ab2b2a00d32ca7f"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "retry": {
+  "request": "eb374eeec771ada997637ff4ba567787cf9de98024df7c820fc7dde5d104f8e5",
+  "source": "scenes0/SOURCE_PRISTINE/lit.usda",
+  "input": {
+   "scenes0/SOURCE_PRISTINE/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_PRISTINE/snap.json": "970376f1b479b2c2c7fc010dd07fe505329af0aa9f0754197d068b42bf519703",
+   "scenes0/SOURCE_PRISTINE/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/SOURCE_PRISTINE/gs4/session.json": "d1b48f321f51e18564775c99ff84efb4a788f82269d33a2f9361a91daf025668",
+   "scenes0/SOURCE_PRISTINE/gs4/states.npy": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+   "scenes0/SOURCE_PRISTINE/gs4/verified.json": "c912cfaf09ed360afa7f403eb3bd19503907cb3aac70940acdf5eb7f34ed490a",
+   "scenes0/SOURCE_PRISTINE/transfer.json": "0e5b819ebe02d6fe1de1b517110ff0b2c9f337f595a91e8e6f6ff4431babc9f1"
+  },
+  "time": 8,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "rough": {
+  "request": "159124b40fbdeebee7b448520b5fd80ed30eee09ac03045e99fe3268a87ddaae",
+  "source": "fixtures2/rough.usda",
+  "input": {
+   "fixtures2/rough.usda": "a5041bdde66a76d8dc57ba4a7bd898e5a80f10a864e5d4395441aa933d3c6f52"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "rounded": {
+  "request": "6caac4aa360b1cc62578c658aeef9b1fa305c2dc633bc5390f646fca197ab7c7",
+  "source": "extra/rounded.usda",
+  "input": {
+   "extra/rounded.usda": "13c31a1a9104e27a0a3909508c310321fa7511e078558a2f8a1443e761a4b460"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "softstiffdrag0": {
+  "request": "be985466aaad03c2fe6553a6534164678dcef0e9f323889dc352aeda2b330e46",
+  "source": "scenes0/Newton/litsoftstiffdrag.usda",
+  "input": {
+   "scenes0/Newton/litsoftstiffdrag.usda": "5e6ec7addc0c6f388d6ff1b89f639103dd41219df0c84077a781694542611279",
+   "scenes0/Newton/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/Newton/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/Newton/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/Newton/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/Newton/motion.usda": "e3769d6d76e648a4bb541fd95eec7758c9609d1f07766e840b1fb68427e0241c",
+   "scenes0/Newton/snap.json": "5d57c4c6c4be86b5f30b1097157ceca72cd683c46e492248236329e6355113b4",
+   "scenes0/Newton/quadrants.usda": "a36f2f64b48db1536cae7cbbffa96abf55373647485843690cca906352934823",
+   "scenes0/Newton/cloth.usda": "1809863e9b36d67d3607e73d1911ecbc07c2346c5ee0eb7b25b1d264ac6a7431",
+   "scenes0/Newton/softstiffdrag.usda": "0525de19ed172e9aff78f342ce56a3f84345957d08227f83dc9c40d0be979802",
+   "scenes0/Newton/q-exec-cuda-2.bin": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+   "scenes0/Newton/cloth.json": "633d6503df7477cfe51936cf7a3cf288e6f0ce6c0fe2f7ada3adca79eef15cca",
+   "scenes0/Newton/softstiffdrag.json": "69fab41b49e7e40d7c17fa306e68ab3c45db70dba878ea10a12f132296b6bedf",
+   "scenes0/Newton/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/Newton/A.review.json": "0afa32b87c9d0779c49ea5426b70e67a7c41df3b4a794286ad3e95c5471cf711",
+   "scenes0/Newton/transfer.json": "676972044cad8a25918f192d041a851151678f1b8dd604227a9bc77e45bd51c6"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "softstiffdrag12": {
+  "request": "90cde2d04bd0e9902134ec5ae32142f8bfa2c71eac407e6ef1787b93e2e2abac",
+  "source": "scenes0/Newton/litsoftstiffdrag.usda",
+  "input": {
+   "scenes0/Newton/litsoftstiffdrag.usda": "5e6ec7addc0c6f388d6ff1b89f639103dd41219df0c84077a781694542611279",
+   "scenes0/Newton/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/Newton/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/Newton/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/Newton/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/Newton/motion.usda": "e3769d6d76e648a4bb541fd95eec7758c9609d1f07766e840b1fb68427e0241c",
+   "scenes0/Newton/snap.json": "5d57c4c6c4be86b5f30b1097157ceca72cd683c46e492248236329e6355113b4",
+   "scenes0/Newton/quadrants.usda": "a36f2f64b48db1536cae7cbbffa96abf55373647485843690cca906352934823",
+   "scenes0/Newton/cloth.usda": "1809863e9b36d67d3607e73d1911ecbc07c2346c5ee0eb7b25b1d264ac6a7431",
+   "scenes0/Newton/softstiffdrag.usda": "0525de19ed172e9aff78f342ce56a3f84345957d08227f83dc9c40d0be979802",
+   "scenes0/Newton/q-exec-cuda-2.bin": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+   "scenes0/Newton/cloth.json": "633d6503df7477cfe51936cf7a3cf288e6f0ce6c0fe2f7ada3adca79eef15cca",
+   "scenes0/Newton/softstiffdrag.json": "69fab41b49e7e40d7c17fa306e68ab3c45db70dba878ea10a12f132296b6bedf",
+   "scenes0/Newton/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/Newton/A.review.json": "0afa32b87c9d0779c49ea5426b70e67a7c41df3b4a794286ad3e95c5471cf711",
+   "scenes0/Newton/transfer.json": "676972044cad8a25918f192d041a851151678f1b8dd604227a9bc77e45bd51c6"
+  },
+  "time": 12,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "softstiffdrag24": {
+  "request": "f2ab5fb642686f34cc28c687b4502f20beb6be0d3c24348ac7a6d8205055e99d",
+  "source": "scenes0/Newton/litsoftstiffdrag.usda",
+  "input": {
+   "scenes0/Newton/litsoftstiffdrag.usda": "5e6ec7addc0c6f388d6ff1b89f639103dd41219df0c84077a781694542611279",
+   "scenes0/Newton/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/Newton/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/Newton/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/Newton/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/Newton/motion.usda": "e3769d6d76e648a4bb541fd95eec7758c9609d1f07766e840b1fb68427e0241c",
+   "scenes0/Newton/snap.json": "5d57c4c6c4be86b5f30b1097157ceca72cd683c46e492248236329e6355113b4",
+   "scenes0/Newton/quadrants.usda": "a36f2f64b48db1536cae7cbbffa96abf55373647485843690cca906352934823",
+   "scenes0/Newton/cloth.usda": "1809863e9b36d67d3607e73d1911ecbc07c2346c5ee0eb7b25b1d264ac6a7431",
+   "scenes0/Newton/softstiffdrag.usda": "0525de19ed172e9aff78f342ce56a3f84345957d08227f83dc9c40d0be979802",
+   "scenes0/Newton/q-exec-cuda-2.bin": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+   "scenes0/Newton/cloth.json": "633d6503df7477cfe51936cf7a3cf288e6f0ce6c0fe2f7ada3adca79eef15cca",
+   "scenes0/Newton/softstiffdrag.json": "69fab41b49e7e40d7c17fa306e68ab3c45db70dba878ea10a12f132296b6bedf",
+   "scenes0/Newton/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+   "scenes0/Newton/A.review.json": "0afa32b87c9d0779c49ea5426b70e67a7c41df3b4a794286ad3e95c5471cf711",
+   "scenes0/Newton/transfer.json": "676972044cad8a25918f192d041a851151678f1b8dd604227a9bc77e45bd51c6"
+  },
+  "time": 24,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "subdiv": {
+  "request": "36e825b4d23a511f31f8c0af6f238f64eed997b0535a248253ae3dc4922f2ad9",
+  "source": "fixtures2/subdiv.usda",
+  "input": {
+   "fixtures2/subdiv.usda": "663d7c1505119debd75662c28fb432ea2f44ff56cd45b5d531355fcfb3f294ea"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ },
+ "tilt": {
+  "request": "9e60c4704cc0de3d0d60af2867809f400a4d25ef8522d5f2bc861c3762c66378",
+  "source": "extra/tilt.usda",
+  "input": {
+   "extra/tilt.usda": "daf7090427f0734f9cef1109cc4a85aea12be112d020cd567f9fd377a961c570"
+  },
+  "time": 0,
+  "state": "ACCEPTED_BUFFER",
+  "rc": 0
+ }
+}

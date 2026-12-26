@@ -1,0 +1,3 @@
+[Quadrants] version 1.6.0, llvm 22.1.8, commit aada5c77, linux, python 3.12.16
+[Quadrants] Starting on arch=cuda
+quadrants (1, 6, 0) Arch.cuda

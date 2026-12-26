@@ -1,0 +1,129 @@
+plugin HdCyclesPlugin
+plugin HdStormRendererPlugin
+00:00.00 | Using default CPU kernels.
+00:00.00 | Using default CPU kernels.
+renderer HdCyclesPlugin
+device CPU
+samples 8
+available color
+available primId
+available depth
+available normal
+00:00.02 | Adaptive sampling: automatic min samples = 64
+00:00.02 | Effective scene passes:
+00:00.02 | - type: combined, name: "color", mode: NOISY, is_written: True
+00:00.02 | - type: adaptive_aux_buffer, name: "", mode: NOISY, is_written: True
+00:00.02 | - type: normal, name: "normal", mode: NOISY, is_written: True
+00:00.02 | - type: depth, name: "depth", mode: NOISY, is_written: True
+00:00.02 | - type: object_id, name: "primId", mode: NOISY, is_written: True
+00:00.02 | - type: aov_value, name: "instanceId", mode: NOISY, is_written: True
+00:00.02 | - type: sample_count, name: "", mode: NOISY, is_written: True
+00:00.02 | Requested features:
+00:00.02 | Use BSDF True
+00:00.02 | Use Emission True
+00:00.02 | Use Volume False
+00:00.02 | Use Bump False
+00:00.02 | Use Voronoi False
+00:00.02 | Use Shader Raytrace False
+00:00.02 | Use MNEE False
+00:00.02 | Use Transparent False
+00:00.02 | Use Denoising False
+00:00.02 | Use Path Tracing True
+00:00.02 | Use Hair False
+00:00.02 | Use Pointclouds False
+00:00.02 | Use Object Motion False
+00:00.02 | Use Baking False
+00:00.02 | Use Subsurface False
+00:00.02 | Use Volume False
+00:00.02 | Use Shadow Catcher False
+00:00.02 | Use Portal Node False
+00:00.02 | Use Light Linking False
+00:00.02 | Use Shadow Linking False
+00:00.02 | Use Gaussian Splats False
+00:00.02 | Total 8 shaders.
+00:00.03 | Shader manager updated 8 shaders in 0.00211343 seconds.
+00:00.03 | Total 2 objects.
+00:00.03 | Total 0 particle systems.
+00:00.03 | Total 2 meshes.
+00:00.03 | Using BVH2 layout.
+00:00.03 | Total 10 lookup tables.
+00:00.03 | Total 1 lights.
+00:00.03 | Number of lights sent to the device: 1
+00:00.03 | Use light tree with 1 emitters and 3 nodes.
+00:00.03 | Total 11 lookup tables.
+00:00.03 | System memory statistics after full device sync:
+00:00.03 |   Usage: 2,884,172 (2.75M)
+00:00.03 |   Peak: 3,450,444 (3.29M)
+00:00.03 | Adaptive sampling: automatic min samples = 64
+00:00.05 | Rendered 1 samples in 0.0161382 seconds (0.0161382 seconds per sample), occupancy: 1
+00:00.06 | Adaptive sampling: automatic min samples = 64
+00:00.16 | Rendered 7 samples in 0.103407 seconds (0.0147724 seconds per sample), occupancy: 1
+converged 0.152548
+00:00.16 | Adaptive sampling: automatic min samples = 64
+00:00.16 | Rendering in main loop is done in 0.127751 seconds.
+00:00.16 | Full path tracing report:
+00:00.16 | 
+00:00.16 | Path tracing on: 11th Gen Intel Core i7-11800H @ 2.30GHz (CPU) (4 threads) [CPU]
+00:00.16 |                    Hardware Ray-Tracing: Off
+00:00.16 | 
+00:00.16 | Render Scheduler Summary
+00:00.16 | 
+00:00.16 | Mode: Interactive
+00:00.16 | Resolution: 336x192
+00:00.16 | 
+00:00.16 | Adaptive sampling:
+00:00.16 |   Use: True
+00:00.16 |   Step: 16
+00:00.16 |   Min Samples: 64
+00:00.16 |   Threshold: 0.050000
+00:00.16 | 
+00:00.16 | Denoiser:
+00:00.16 |   Use: False
+00:00.16 | 
+00:00.16 | Time (in seconds):
+00:00.16 |                                        Wall              Average
+00:00.16 |           Path Tracing             0.119618             0.014952
+00:00.16 |        Adaptive Filter             0.000000             0.000000
+00:00.16 |         Display Update             0.004370             0.002185
+00:00.16 | 
+00:00.16 |   Total: 0.123988
+00:00.16 | 
+00:00.16 | Rendered 8 samples in 0.127687 seconds
+00:00.16 | Adaptive sampling: automatic min samples = 64
+00:00.16 | Rendering in main loop is done in 0.127837 seconds.
+00:00.16 | Full path tracing report:
+00:00.16 | 
+00:00.16 | Path tracing on: 11th Gen Intel Core i7-11800H @ 2.30GHz (CPU) (4 threads) [CPU]
+00:00.16 |                    Hardware Ray-Tracing: Off
+00:00.16 | 
+00:00.16 | Render Scheduler Summary
+00:00.16 | 
+00:00.16 | Mode: Interactive
+00:00.16 | Resolution: 336x192
+00:00.16 | 
+00:00.16 | Adaptive sampling:
+00:00.16 |   Use: True
+00:00.16 |   Step: 16
+00:00.16 |   Min Samples: 64
+00:00.16 |   Threshold: 0.050000
+00:00.16 | 
+00:00.16 | Denoiser:
+00:00.16 |   Use: False
+00:00.16 | 
+00:00.16 | Time (in seconds):
+00:00.16 |                                        Wall              Average
+00:00.16 |           Path Tracing             0.119618             0.014952
+00:00.16 |        Adaptive Filter             0.000000             0.000000
+00:00.16 |         Display Update             0.004370             0.002185
+00:00.16 | 
+00:00.16 |   Total: 0.123988
+00:00.16 | 
+00:00.16 | Rendered 8 samples in 0.127782 seconds
+color format 15
+depth format 12
+normal format 14
+primId format 24
+id 0 /World/Props/Patch
+instanceId format 24
+00:00.17 | Adaptive sampling: automatic min samples = 64
+00:00.17 | Rendering was canceled.

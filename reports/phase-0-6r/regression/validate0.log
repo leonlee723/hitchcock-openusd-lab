@@ -1,0 +1,6 @@
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+cloth 35 48 False
+softstiffdrag 27 48 False
+motion 19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d 19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d

@@ -1,0 +1,101 @@
++ set -euo pipefail
+++ realpath /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU
++ w=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU
++ sdk=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk
++ py=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu
++ cmake=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/lib/python3.12/site-packages/cmake/data/bin/cmake
++ export HOME=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/home TMPDIR=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/tmp PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/bin:/usr/local/cuda-12.8/bin:/usr/bin:/bin
++ HOME=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/home
++ TMPDIR=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/tmp
++ PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/bin:/usr/local/cuda-12.8/bin:/usr/bin:/bin
++ cd /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU
+++ git -C cycles rev-parse HEAD
++ test 7c48cb71e997a022595910549ab6c5a8bb6c0e8d = 7c48cb71e997a022595910549ab6c5a8bb6c0e8d
++ git -C cycles diff --exit-code HEAD
++ args=()
++ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_OPTIX DEVICE_HIP DEVICE_ONEAPI
++ args+=("-DWITH_CYCLES_$flag=OFF")
++ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_OPTIX DEVICE_HIP DEVICE_ONEAPI
++ args+=("-DWITH_CYCLES_$flag=OFF")
++ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_OPTIX DEVICE_HIP DEVICE_ONEAPI
++ args+=("-DWITH_CYCLES_$flag=OFF")
++ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_OPTIX DEVICE_HIP DEVICE_ONEAPI
++ args+=("-DWITH_CYCLES_$flag=OFF")
++ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_OPTIX DEVICE_HIP DEVICE_ONEAPI
++ args+=("-DWITH_CYCLES_$flag=OFF")
++ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_OPTIX DEVICE_HIP DEVICE_ONEAPI
++ args+=("-DWITH_CYCLES_$flag=OFF")
++ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_OPTIX DEVICE_HIP DEVICE_ONEAPI
++ args+=("-DWITH_CYCLES_$flag=OFF")
++ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_OPTIX DEVICE_HIP DEVICE_ONEAPI
++ args+=("-DWITH_CYCLES_$flag=OFF")
++ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_OPTIX DEVICE_HIP DEVICE_ONEAPI
++ args+=("-DWITH_CYCLES_$flag=OFF")
++ /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/lib/python3.12/site-packages/cmake/data/bin/cmake -G Ninja -S cycles -B optix-config -DPXR_ROOT=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk '-DCMAKE_PREFIX_PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk;/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/imath;/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr;/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio;/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/opencolorio;/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openjph;/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/pugixml;/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/fmt;/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/zstd' -DCMAKE_INSTALL_PREFIX=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_BUILD_TYPE=Release -DPYTHON_VERSION=3.12 -DPYTHON_ROOT_DIR=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu -DWITH_LIBS_PRECOMPILED=OFF -DWITH_CYCLES_NATIVE_ONLY=ON -DWITH_CYCLES_HYDRA_RENDER_DELEGATE=ON -DWITH_CYCLES_DEVICE_CUDA=ON -DWITH_CYCLES_CUDA_BINARIES=OFF -DWITH_CYCLES_ALEMBIC=OFF -DWITH_CYCLES_EMBREE=OFF -DWITH_CYCLES_OPENIMAGEDENOISE=OFF -DWITH_CYCLES_OPENVDB=OFF -DWITH_CYCLES_NANOVDB=OFF -DWITH_CYCLES_OSL=OFF -DWITH_CYCLES_DEVICE_OPTIX=OFF -DWITH_CYCLES_DEVICE_HIP=OFF -DWITH_CYCLES_DEVICE_ONEAPI=OFF -DWITH_CYCLES_DEVICE_OPTIX=ON -DWITH_STRICT_BUILD_OPTIONS=ON
+-- The C compiler identification is GNU 12.3.0
+-- The CXX compiler identification is GNU 12.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Warning (dev) at /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.venv/lib/python3.12/site-packages/cmake/data/share/cmake-3.31/Modules/FindOpenGL.cmake:415 (message):
+  Policy CMP0072 is not set: FindOpenGL prefers GLVND by default when
+  available.  Run "cmake --help-policy CMP0072" for policy details.  Use the
+  cmake_policy command to set the policy and suppress this warning.
+
+  FindOpenGL found both a legacy GL library:
+
+    OPENGL_gl_LIBRARY: /usr/lib/x86_64-linux-gnu/libGL.so
+
+  and GLVND libraries for OpenGL and GLX:
+
+    OPENGL_opengl_LIBRARY: /usr/lib/x86_64-linux-gnu/libOpenGL.so
+    OPENGL_glx_LIBRARY: /usr/lib/x86_64-linux-gnu/libGLX.so
+
+  OpenGL_GL_PREFERENCE has not been set to "GLVND" or "LEGACY", so for
+  compatibility with CMake 3.10 and below the legacy GL library will be used.
+Call Stack (most recent call first):
+  src/cmake/external_libs.cmake:29 (find_package)
+  CMakeLists.txt:248 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so
+-- Found Python3: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/include/python3.12 (found suitable exact version "3.12.16") found components: Development Development.Module Development.Embed
+-- Found USD: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk
+-- OSL is not part of the USD package, disabling WITH_CYCLES_OSL
+-- NanoVDB is not part of the USD package, disabling WITH_CYCLES_NANOVDB
+-- Not using precompiled libraries
+-- Attempting to use system libraries instead
+-- Found PythonLibsUnix: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11")
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Found PugiXML: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/pugixml/lib/libpugixml.a
+-- Found OpenColorIO: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/opencolorio/lib/cmake/OpenColorIO/OpenColorIOConfig.cmake (found version "2.5.0")
+-- Found Epoxy: /usr/lib/x86_64-linux-gnu/libepoxy.so
+-- Found Zstd: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/zstd/lib/libzstd.a
+-- Performing Test SUPPORTS_NEON_BUILD
+-- Performing Test SUPPORTS_NEON_BUILD - Failed
+-- Performing Test _has_march_native
+-- Performing Test _has_march_native - Success
+-- Could NOT find OptiX (missing: OPTIX_INCLUDE_DIR) (Required is at least version "8.0.0")
+CMake Error at src/cmake/macros.cmake:210 (message):
+  OptiX required but not found
+Call Stack (most recent call first):
+  src/CMakeLists.txt:271 (set_and_warn_library_found)
+
+
+-- Performing Test _has_no_error_unused_macros
+-- Performing Test _has_no_error_unused_macros - Success
+-- Performing Test _has_cxxflag_float_conversion
+-- Performing Test _has_cxxflag_float_conversion - Success
+-- Performing Test _has_cxxflag_double_promotion
+-- Performing Test _has_cxxflag_double_promotion - Success
+-- Configuring incomplete, errors occurred!

@@ -1,0 +1,42 @@
+[
+ {
+  "name": "q-exec-cuda-0.bin",
+  "sha": "8e483c04800dfe0b5d5c3dacfffe6cacc57576e0be3c83f9cdf96ecfc6df26f5",
+  "source": "f01199ac5349f03faea3deafa390c4630900451e5c26d3cf3c31074c7702e837",
+  "dims": [
+   2,
+   1.0
+  ],
+  "maxError": 1.641520519513051e-08
+ },
+ {
+  "name": "q-ordinary-cuda-0.bin",
+  "sha": "8e483c04800dfe0b5d5c3dacfffe6cacc57576e0be3c83f9cdf96ecfc6df26f5",
+  "source": "f01199ac5349f03faea3deafa390c4630900451e5c26d3cf3c31074c7702e837",
+  "dims": [
+   2,
+   1.0
+  ],
+  "maxError": 1.641520519513051e-08
+ },
+ {
+  "name": "q-exec-cuda-2.bin",
+  "sha": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+  "source": "cea50552a35475218a1d98001fae0071f1de59dbe7d88961f747833e60539a4f",
+  "dims": [
+   3.0,
+   1.0
+  ],
+  "maxError": 1.917423309016897e-08
+ },
+ {
+  "name": "q-ordinary-cuda-2.bin",
+  "sha": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+  "source": "cea50552a35475218a1d98001fae0071f1de59dbe7d88961f747833e60539a4f",
+  "dims": [
+   3.0,
+   1.0
+  ],
+  "maxError": 1.917423309016897e-08
+ }
+]

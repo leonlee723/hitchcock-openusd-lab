@@ -1,0 +1,153 @@
++ set -euo pipefail
+++ realpath /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU
++ w=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU
++ job=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/test1
++ s=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk
++ p=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu
+++ echo /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/fmt/lib /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/imath/lib /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/opencolorio/lib /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openjph/lib /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/pugixml/lib /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/zstd/lib
+++ tr ' ' :
++ libs=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/zstd/lib
++ mkdir /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/test1
++ cd /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/test1
++ ulimit -c 0
++ export LC_ALL=C
++ LC_ALL=C
++ exec timeout -k 3 180 env -i LD_LIBRARY_PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/zstd/lib:/usr/local/cuda-12.8/lib64 PXR_PLUGINPATH_NAME=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/hydra PXR_WORK_THREAD_LIMIT=4 OMP_NUM_THREADS=4 HOME=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/test1 TMPDIR=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/test1 CUDA_CACHE_PATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/test1/cuda XDG_CACHE_HOME=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/test1/xdg CUDA_VISIBLE_DEVICES=0 CYCLES_LOGGING=1 CYCLES_LOGGING_LEVEL=info CYCLES_DEVICE=CPU PATH=/usr/local/cuda-12.8/bin:/usr/bin:/bin /usr/bin/taskset -c 0-3 /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/host /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/fixtures1/base.usda /World/Cameras/Front 0 320 180 CPU 8
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+plugin HdCyclesPlugin
+plugin HdStormRendererPlugin
+##################################################################
+#  CYCLES_LOGGING is overridden to 'true'.  Default is 'false'.  #
+##################################################################
+##########################################################################
+#  CYCLES_LOGGING_LEVEL is overridden to 'info'.  Default is 'warning'.  #
+##########################################################################
+00:00.00 | Using default CPU kernels.
+[OpenColorIO Info]: Color management disabled. (Specify the $OCIO environment variable to enable.)
+00:00.01 | Using default CPU kernels.
+renderer HdCyclesPlugin
+device CPU
+samples 8
+available color
+available primId
+available depth
+available normal
+00:00.02 | Adaptive sampling: automatic min samples = 64
+00:00.02 | Effective scene passes:
+00:00.02 | - type: combined, name: "color", mode: NOISY, is_written: True
+00:00.02 | - type: adaptive_aux_buffer, name: "", mode: NOISY, is_written: True
+00:00.02 | - type: normal, name: "normal", mode: NOISY, is_written: True
+00:00.02 | - type: depth, name: "depth", mode: NOISY, is_written: True
+00:00.02 | - type: object_id, name: "primId", mode: NOISY, is_written: True
+00:00.02 | - type: aov_value, name: "instanceId", mode: NOISY, is_written: True
+00:00.02 | - type: sample_count, name: "", mode: NOISY, is_written: True
+00:00.02 | Requested features:
+00:00.02 | Use BSDF True
+00:00.02 | Use Emission True
+00:00.02 | Use Volume False
+00:00.02 | Use Bump False
+00:00.02 | Use Voronoi False
+00:00.02 | Use Shader Raytrace False
+00:00.02 | Use MNEE False
+00:00.02 | Use Transparent False
+00:00.02 | Use Denoising False
+00:00.02 | Use Path Tracing True
+00:00.02 | Use Hair False
+00:00.02 | Use Pointclouds False
+00:00.02 | Use Object Motion False
+00:00.02 | Use Baking False
+00:00.02 | Use Subsurface False
+00:00.02 | Use Volume False
+00:00.02 | Use Shadow Catcher False
+00:00.02 | Use Portal Node False
+00:00.02 | Use Light Linking False
+00:00.02 | Use Shadow Linking False
+00:00.02 | Use Gaussian Splats False
+00:00.02 | Total 9 shaders.
+00:00.03 | Shader manager updated 9 shaders in 0.0024499 seconds.
+00:00.03 | Total 3 objects.
+00:00.03 | Total 0 particle systems.
+00:00.03 | Total 3 meshes.
+00:00.03 | Using BVH2 layout.
+00:00.03 | Total 10 lookup tables.
+00:00.03 | Total 1 lights.
+00:00.03 | Number of lights sent to the device: 1
+00:00.03 | Use light tree with 1 emitters and 3 nodes.
+00:00.03 | Total 11 lookup tables.
+00:00.03 | System memory statistics after full device sync:
+00:00.03 |   Usage: 1,638,630 (1.56M)
+00:00.03 |   Peak: 2,204,902 (2.10M)
+00:00.03 | Adaptive sampling: automatic min samples = 64
+00:00.04 | Rendered 1 samples in 0.0125013 seconds (0.0125013 seconds per sample), occupancy: 1
+00:00.04 | Adaptive sampling: automatic min samples = 64
+00:00.13 | Rendered 7 samples in 0.0825272 seconds (0.0117896 seconds per sample), occupancy: 1
+converged 0.115825
+color format 15
+00:00.13 | Adaptive sampling: automatic min samples = 64
+00:00.13 | Rendering in main loop is done in 0.100838 seconds.
+00:00.13 | Full path tracing report:
+00:00.13 | 
+00:00.13 | Path tracing on: 11th Gen Intel Core i7-11800H @ 2.30GHz (CPU) (4 threads) [CPU]
+00:00.13 |                    Hardware Ray-Tracing: Off
+00:00.13 | 
+00:00.13 | Render Scheduler Summary
+00:00.13 | 
+00:00.13 | Mode: Interactive
+00:00.13 | Resolution: 320x180
+00:00.13 | 
+00:00.13 | Adaptive sampling:
+00:00.13 |   Use: True
+00:00.13 |   Step: 16
+00:00.13 |   Min Samples: 64
+00:00.13 |   Threshold: 0.050000
+00:00.13 | 
+00:00.13 | Denoiser:
+00:00.13 |   Use: False
+00:00.13 | 
+00:00.13 | Time (in seconds):
+00:00.13 |                                        Wall              Average
+00:00.13 |           Path Tracing             0.095092             0.011887
+00:00.13 |        Adaptive Filter             0.000000             0.000000
+00:00.13 |         Display Update             0.002728             0.001364
+00:00.13 | 
+00:00.13 |   Total: 0.097820
+00:00.13 | 
+00:00.13 | Rendered 8 samples in 0.100817 seconds
+00:00.13 | Adaptive sampling: automatic min samples = 64
+00:00.13 | Rendering in main loop is done in 0.100884 seconds.
+00:00.13 | Full path tracing report:
+00:00.13 | 
+00:00.13 | Path tracing on: 11th Gen Intel Core i7-11800H @ 2.30GHz (CPU) (4 threads) [CPU]
+00:00.13 |                    Hardware Ray-Tracing: Off
+00:00.13 | 
+00:00.13 | Render Scheduler Summary
+00:00.13 | 
+00:00.13 | Mode: Interactive
+00:00.13 | Resolution: 320x180
+00:00.13 | 
+00:00.13 | Adaptive sampling:
+00:00.13 |   Use: True
+00:00.13 |   Step: 16
+00:00.13 |   Min Samples: 64
+00:00.13 |   Threshold: 0.050000
+00:00.13 | 
+00:00.13 | Denoiser:
+00:00.13 |   Use: False
+00:00.13 | 
+00:00.13 | Time (in seconds):
+00:00.13 |                                        Wall              Average
+00:00.13 |           Path Tracing             0.095092             0.011887
+00:00.13 |        Adaptive Filter             0.000000             0.000000
+00:00.13 |         Display Update             0.002728             0.001364
+00:00.13 | 
+00:00.13 |   Total: 0.097820
+00:00.13 | 
+00:00.13 | Rendered 8 samples in 0.100868 seconds
+depth format 12
+normal format 14
+primId format 24
+instanceId format 24
+00:00.13 | Adaptive sampling: automatic min samples = 64
+00:00.13 | Rendering was canceled.

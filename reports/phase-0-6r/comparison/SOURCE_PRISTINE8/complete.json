@@ -1,0 +1,118 @@
+{
+ "job": "SOURCE_PRISTINE8",
+ "cmd": [
+  "/usr/bin/time",
+  "-v",
+  "-o",
+  "time",
+  "/usr/bin/taskset",
+  "-c",
+  "0-3",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/host",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/scenes0/SOURCE_PRISTINE/lit.usda",
+  "/World/Cameras/Front",
+  "8",
+  "960",
+  "540",
+  "CPU",
+  "8"
+ ],
+ "env": {
+  "PATH": "/usr/local/cuda-12.8/bin:/usr/bin:/bin",
+  "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/SOURCE_PRISTINE8",
+  "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/SOURCE_PRISTINE8",
+  "LD_LIBRARY_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/zstd/lib:/usr/local/cuda-12.8/lib64",
+  "PXR_PLUGINPATH_NAME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/hydra",
+  "PXR_WORK_THREAD_LIMIT": "4",
+  "OMP_NUM_THREADS": "4",
+  "XDG_CACHE_HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/SOURCE_PRISTINE8/xdg",
+  "CUDA_CACHE_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/SOURCE_PRISTINE8/cuda",
+  "CUDA_VISIBLE_DEVICES": "0",
+  "CYCLES_LOGGING": "1",
+  "CYCLES_LOGGING_LEVEL": "info",
+  "CYCLES_DEVICE": "CPU"
+ },
+ "request": "13f11dbf49b2ce793920054f38f17d6cee6f1521c7566462c21bea72ca96e6ce",
+ "samples": [],
+ "published": false,
+ "pgid": 1017563,
+ "rc": 0,
+ "wall": 2.263358743977733,
+ "stats": {
+  "color": [
+   0.0,
+   1.0
+  ],
+  "rgb": [
+   0.9898357391357422,
+   0.059847552329301834,
+   153651
+  ],
+  "depth": [
+   10.0,
+   10000000000.0
+  ],
+  "normal": [
+   -0.9987306594848633,
+   0.9999920725822449
+  ],
+  "primId": [
+   -1.0,
+   4.0
+  ],
+  "instanceId": [
+   -2.0,
+   -1.0
+  ]
+ },
+ "files": {
+  "primId.bin": [
+   2073600,
+   "6e709ca035996d926c070b66dcce38afb5552179c2c41b17e78c39c630943589"
+  ],
+  "time": [
+   983,
+   "5899e5754bfc60dca5e67a918f8c379ae6d93e8e5eff5ba358592896680b5d51"
+  ],
+  "request.json": [
+   2163,
+   "13f11dbf49b2ce793920054f38f17d6cee6f1521c7566462c21bea72ca96e6ce"
+  ],
+  "instanceId.bin": [
+   2073600,
+   "e80a33067d8fd248aa003c7e7591f87179d21fe3219e2b6e817bbee30d8dbaf5"
+  ],
+  "stderr": [
+   929,
+   "511628bea60257d00044d63923cd64cad5a1b603e2606509e5ea5d3a101b46d3"
+  ],
+  "normal.bin": [
+   6220800,
+   "ab26b444fbc1ad20d18e0cce3aa6325af9107784cacfab182363c9c47e590e4a"
+  ],
+  "stdout": [
+   5787,
+   "bd048e1ad8b43d7de225e33c20ed3a1db8a7bfef57431100940f4f89f363190c"
+  ],
+  "maps": [
+   70397,
+   "7d1e6114da2d4a3d6035da751b9ba796c89e5d3389e90ff02e8033753d3b56bf"
+  ],
+  "color.bin": [
+   8294400,
+   "526d605335ed35dde20ce48c94216f2fdf62230d9d8245c22220f97d611d72dd"
+  ],
+  "depth.bin": [
+   2073600,
+   "14340cfda323e92c98e0b0cbf5d2d72a94b36c6e6095d88c435fe76b9c9e7644"
+  ],
+  "process.json": [
+   2413,
+   "8e3f1f312a1aebeec6edb1377b2b653e65a83877de9a5a0fb20a36c608e0d594"
+  ],
+  "preview.png": [
+   147487,
+   "23a488f768a2c5435b57db83ce3cc650b26af3ffb3017b1feb86fefe6cbb5a1a"
+  ]
+ }
+}

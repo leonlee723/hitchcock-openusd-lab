@@ -1,0 +1,11 @@
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+##################################################################
+#  CYCLES_LOGGING is overridden to 'true'.  Default is 'false'.  #
+##################################################################
+##########################################################################
+#  CYCLES_LOGGING_LEVEL is overridden to 'info'.  Default is 'warning'.  #
+##########################################################################
+[OpenColorIO Info]: Color management disabled. (Specify the $OCIO environment variable to enable.)
+Warning: in Sync at line 291 of /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/cycles/src/hydra/material.cpp -- Could not get a material network for /World/Looks/Contact.

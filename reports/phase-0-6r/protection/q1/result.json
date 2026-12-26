@@ -1,0 +1,52 @@
+{
+ "command": [
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/envs/SOURCE_PRISTINE/bin/python",
+  "-IB",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/render06r/guard.py",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/manifests/SOURCE_PRISTINE.json",
+  "0a06857376e101d897535fce50a72a7253c80a21fcd0abc530488dbe6de38f37",
+  "SOURCE_PRISTINE",
+  "cuda",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/envs/SOURCE_PRISTINE",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU",
+  "bridge",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/jobs/q1",
+  "cuda",
+  "warm"
+ ],
+ "env": {
+  "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/home/5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f/cuda/q1",
+  "PATH": "/usr/local/cuda-12.8/bin:/usr/bin:/bin",
+  "LANG": "C.UTF-8",
+  "CUDA_PATH": "/usr/local/cuda-12.8",
+  "CUDA_HOME": "/usr/local/cuda-12.8",
+  "LD_LIBRARY_PATH": "/usr/local/cuda-12.8/lib64:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/abi",
+  "CUDA_VISIBLE_DEVICES": "0",
+  "PXR_WORK_THREAD_LIMIT": "4",
+  "OMP_NUM_THREADS": "4",
+  "OPENBLAS_NUM_THREADS": "1",
+  "NUMBA_NUM_THREADS": "4",
+  "PYOPENGL_PLATFORM": "egl",
+  "MPLBACKEND": "Agg",
+  "__NV_PRIME_RENDER_OFFLOAD": "1",
+  "NUMBA_CACHE_DIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/home/5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f/cuda/q1/numba",
+  "NUMBA_CACHE_LOCATOR_CLASSES": "UserProvidedCacheLocator",
+  "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/home/5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f/cuda/q1",
+  "XDG_CACHE_HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/home/5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f/cuda/q1/xdg",
+  "CUDA_CACHE_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/home/5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f/cuda/q1/cuda",
+  "TORCH_HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/home/5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f/cuda/q1/torch",
+  "PYTHONPYCACHEPREFIX": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/home/5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f/cuda/q1/pycache",
+  "__GL_SHADER_DISK_CACHE_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/home/5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f/cuda/q1/gl"
+ },
+ "cache_before": {
+  "files": 0,
+  "bytes": 0
+ },
+ "cache_after": {
+  "files": 14,
+  "bytes": 532349
+ },
+ "rc": 0,
+ "elapsed": 9.731522740010405,
+ "gpu_mib": 250
+}

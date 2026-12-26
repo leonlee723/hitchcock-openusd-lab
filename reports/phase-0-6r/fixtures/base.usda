@@ -1,0 +1,124 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    framesPerSecond = 24
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    timeCodesPerSecond = 24
+    upAxis = "Y"
+)
+
+def Xform "World"
+{
+    def "Cameras"
+    {
+        def Camera "Front"
+        {
+            float2 clippingRange = (0.1, 100)
+            float focalLength = 45
+            float horizontalAperture = 27
+            float verticalAperture = 15.1875
+            double3 xformOp:translate = (0, 0, 12)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def "Lights"
+    {
+        def DistantLight "Key"
+        {
+            float inputs:intensity = 3
+            bool inputs:normalize = 1
+            float3 xformOp:rotateXYZ = (-30, 20, 0)
+            uniform token[] xformOpOrder = ["xformOp:rotateXYZ"]
+        }
+    }
+
+    def "Props"
+    {
+        def "Box"
+        {
+            def Mesh "Visual" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                uniform bool doubleSided = 1
+                float3[] extent = [(-0.65, -0.65, -0.65), (0.65, 0.65, 0.65)]
+                int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+                int[] faceVertexIndices = [0, 3, 2, 1, 4, 5, 6, 7, 0, 1, 5, 4, 3, 7, 6, 2, 0, 4, 7, 3, 1, 2, 6, 5]
+                rel material:binding = </World/Looks/BoxPaint>
+                point3f[] points = [(-0.65, -0.65, 0.65), (0.65, -0.65, 0.65), (0.65, -0.65, -0.65), (-0.65, -0.65, -0.65), (-0.65, 0.65, 0.65), (0.65, 0.65, 0.65), (0.65, 0.65, -0.65), (-0.65, 0.65, -0.65)]
+                color3f[] primvars:displayColor = [(0.85, 0.24, 0.06)]
+                uniform token subdivisionScheme = "none"
+                double3 xformOp:translate.timeSamples = {
+                    0: (-1.25, 0, 2),
+                    1: (-0.25, 0, 2),
+                }
+                uniform token[] xformOpOrder = ["xformOp:translate"]
+            }
+        }
+
+        def Sphere "Ball" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            rel material:binding = </World/Looks/BoxPaint>
+            color3f[] primvars:displayColor = [(0.1, 0.45, 0.85)]
+            double radius = 0.78
+            double3 xformOp:translate = (1.15, 0.03, -0.5)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def "Floor"
+        {
+            def Mesh "Visual" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                float3[] extent = [(-5, -0.78, -5), (5, -0.78, 4)]
+                int[] faceVertexCounts = [3, 3]
+                int[] faceVertexIndices = [0, 1, 2, 0, 2, 3]
+                rel material:binding = </World/Looks/FloorPaint>
+                normal3f[] normals = [(0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0)] (
+                    interpolation = "vertex"
+                )
+                point3f[] points = [(-5, -0.78, 4), (5, -0.78, 4), (5, -0.78, -5), (-5, -0.78, -5)]
+                color3f[] primvars:displayColor = [(0.38, 0.4, 0.44)]
+                texCoord2f[] primvars:st = [(0, 0), (1, 0), (1, 1), (0, 1)] (
+                    interpolation = "vertex"
+                )
+                uniform token subdivisionScheme = "none"
+            }
+        }
+    }
+
+    def "Looks"
+    {
+        def Material "BoxPaint"
+        {
+            token outputs:surface.connect = </World/Looks/BoxPaint/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.85, 0.24, 0.06)
+                float inputs:metallic = 0
+                float inputs:roughness = 0.16
+                token outputs:surface
+            }
+        }
+
+        def Material "FloorPaint"
+        {
+            token outputs:surface.connect = </World/Looks/FloorPaint/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                color3f inputs:diffuseColor = (0.38, 0.4, 0.44)
+                token outputs:surface
+            }
+        }
+    }
+}
+

@@ -1,0 +1,7 @@
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+Newton 14 None e3769d6d76e648a4bb541fd95eec7758c9609d1f07766e840b1fb68427e0241c
+SOURCE_PRISTINE 10 5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f 19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d
+SOURCE_CUSTOM 10 16776615241558588a20366da513b6644d1a1142cca08dd8b00984d49c56d2d0 19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d
+WHEEL_REF 10 99cae47ef06bb445e9ee48d85b16e533ab63f2160a43d93ad8eccc786ae6526e 19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/render06r/worker.py", line 133, in <module>
+    execute(w,sys.argv[2],q,q.copy())
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/render06r/worker.py", line 88, in execute
+    check(dt<q['deadline'] and mode!='timeout','DEADLINE_EXCEEDED')
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/render06r/worker.py", line 15, in check
+    if not ok:raise ValueError(msg)
+              ^^^^^^^^^^^^^^^^^^^^^
+ValueError: DEADLINE_EXCEEDED

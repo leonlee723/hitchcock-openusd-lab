@@ -1,0 +1,158 @@
+{
+ "job": "gpu2",
+ "cmd": [
+  "/usr/bin/time",
+  "-v",
+  "-o",
+  "time",
+  "/usr/bin/taskset",
+  "-c",
+  "0-3",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/host",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/fixtures2/base.usda",
+  "/World/Cameras/Front",
+  "0",
+  "320",
+  "180",
+  "CUDA",
+  "8"
+ ],
+ "env": {
+  "PATH": "/usr/local/cuda-12.8/bin:/usr/bin:/bin",
+  "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/gpu2",
+  "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/gpu2",
+  "LD_LIBRARY_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/zstd/lib:/usr/local/cuda-12.8/lib64",
+  "PXR_PLUGINPATH_NAME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/hydra",
+  "PXR_WORK_THREAD_LIMIT": "4",
+  "OMP_NUM_THREADS": "4",
+  "XDG_CACHE_HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/gpu2/xdg",
+  "CUDA_CACHE_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/gpu2/cuda",
+  "CUDA_VISIBLE_DEVICES": "0",
+  "CYCLES_LOGGING": "1",
+  "CYCLES_LOGGING_LEVEL": "info",
+  "CYCLES_DEVICE": "CUDA"
+ },
+ "request": "bb87f639bcbc0c7673ca0e4c05b8f119e779b34b75cda75ec871e3f572679c53",
+ "samples": [
+  [
+   0.4003716579754837,
+   1035366,
+   10
+  ],
+  [
+   0.4897367289813701,
+   1035366,
+   160
+  ],
+  [
+   0.5692173879942857,
+   1035366,
+   162
+  ],
+  [
+   0.645136791979894,
+   1035366,
+   162
+  ],
+  [
+   0.7193033609946724,
+   1035366,
+   162
+  ],
+  [
+   0.7946390459837858,
+   1035366,
+   592
+  ],
+  [
+   0.8704163989750668,
+   1035366,
+   566
+  ]
+ ],
+ "published": false,
+ "pgid": 1035364,
+ "rc": 0,
+ "wall": 1.0256738669995684,
+ "stats": {
+  "color": [
+   0.0,
+   11.642419815063477
+  ],
+  "rgb": [
+   11.642419815063477,
+   0.047504208981990814,
+   13466
+  ],
+  "depth": [
+   8.07774543762207,
+   10000000000.0
+  ],
+  "normal": [
+   -0.6859664916992188,
+   1.0
+  ],
+  "primId": [
+   -1.0,
+   2.0
+  ],
+  "instanceId": [
+   -2.0,
+   -1.0
+  ]
+ },
+ "files": {
+  "primId.bin": [
+   230400,
+   "81a02f31043e883079fd253f70adc067a2684551f74e366bd6cd787321c23abd"
+  ],
+  "time": [
+   969,
+   "1889a3987f0baa54d94bef785b7624d5aec91eb953338928a07337eb2a431e16"
+  ],
+  "request.json": [
+   819,
+   "bb87f639bcbc0c7673ca0e4c05b8f119e779b34b75cda75ec871e3f572679c53"
+  ],
+  "kernel.json": [
+   152,
+   "92f44debed77e370e06270d5915f994d059acd57c3dc7c4d0ef34534d36442e3"
+  ],
+  "instanceId.bin": [
+   230400,
+   "d63079a3196832ef9a8d88fe8c116d85f75d81d73a8786405fdf6910e55fe7bb"
+  ],
+  "stderr": [
+   726,
+   "7415ded63e5e69e42688cbb81490be7b7627466f4452fb2f41d983e91988ada1"
+  ],
+  "normal.bin": [
+   691200,
+   "81d91069edbe881327869963deb5e68b1ab7f651cb10eca48a8e9bf0a1572669"
+  ],
+  "stdout": [
+   13422,
+   "89322d113bf50ddf8d16f73dad65f4ef3dac8aaaece45a5ff2acd9d305c5c45b"
+  ],
+  "maps": [
+   75535,
+   "3af657f26d6edd389c467e4e4c886b8b8aa68f8117a3fc9448c3136a67c4f921"
+  ],
+  "color.bin": [
+   921600,
+   "61abf87bab69987c107b4148b4904e7229f7a70d937d9829716324693bf0053e"
+  ],
+  "depth.bin": [
+   230400,
+   "d34cd25cc73e8731c77fccb9243f5f872bfa6bceae8f6b1eeee233a695a94908"
+  ],
+  "process.json": [
+   2699,
+   "a67495b9547554826b4dbf524314d2a7ed0e7b117f956135f72fde0052624c70"
+  ],
+  "preview.png": [
+   16533,
+   "fb50ecb8448624865be4851b354f518710b2e49d8345f4b20389789ace5f470c"
+  ]
+ }
+}

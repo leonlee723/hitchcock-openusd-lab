@@ -1,0 +1,118 @@
+{
+ "job": "q-exec2",
+ "cmd": [
+  "/usr/bin/time",
+  "-v",
+  "-o",
+  "time",
+  "/usr/bin/taskset",
+  "-c",
+  "0-3",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/host",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/fixtures2/q-exec2.usda",
+  "/World/Cameras/Front",
+  "0",
+  "320",
+  "180",
+  "CPU",
+  "8"
+ ],
+ "env": {
+  "PATH": "/usr/local/cuda-12.8/bin:/usr/bin:/bin",
+  "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/q-exec2",
+  "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/q-exec2",
+  "LD_LIBRARY_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/libs/zstd/lib:/usr/local/cuda-12.8/lib64",
+  "PXR_PLUGINPATH_NAME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/install/hydra",
+  "PXR_WORK_THREAD_LIMIT": "4",
+  "OMP_NUM_THREADS": "4",
+  "XDG_CACHE_HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/q-exec2/xdg",
+  "CUDA_CACHE_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/runs/q-exec2/cuda",
+  "CUDA_VISIBLE_DEVICES": "0",
+  "CYCLES_LOGGING": "1",
+  "CYCLES_LOGGING_LEVEL": "info",
+  "CYCLES_DEVICE": "CPU"
+ },
+ "request": "86037abfb21c25f0859155d364f13eee1c8238fcf0ca01f04e9d9efa9acf20ad",
+ "samples": [],
+ "published": false,
+ "pgid": 1016657,
+ "rc": 0,
+ "wall": 0.3020802340179216,
+ "stats": {
+  "color": [
+   0.0,
+   1.0
+  ],
+  "rgb": [
+   0.6798456907272339,
+   0.04255343973636627,
+   6580
+  ],
+  "depth": [
+   11.5,
+   10000000000.0
+  ],
+  "normal": [
+   0.0,
+   1.0
+  ],
+  "primId": [
+   -1.0,
+   0.0
+  ],
+  "instanceId": [
+   -2.0,
+   -1.0
+  ]
+ },
+ "files": {
+  "primId.bin": [
+   230400,
+   "ea5670ca27433f68cfe09fcc0df395704dec906209297ba4f83184640287e4e2"
+  ],
+  "time": [
+   971,
+   "5b98c9413c318b5eb989373231f12ee1df56d1fd2acba0ce5f98bbef4411c659"
+  ],
+  "request.json": [
+   902,
+   "86037abfb21c25f0859155d364f13eee1c8238fcf0ca01f04e9d9efa9acf20ad"
+  ],
+  "instanceId.bin": [
+   230400,
+   "5398e9c5e82e90846342917857715ef9ccdc1144675399f15951654ab244e3b3"
+  ],
+  "stderr": [
+   726,
+   "7415ded63e5e69e42688cbb81490be7b7627466f4452fb2f41d983e91988ada1"
+  ],
+  "normal.bin": [
+   691200,
+   "83d459fe38c4d1d590a050aab68248076143645e392e3f17c87880a66d6d0e61"
+  ],
+  "stdout": [
+   4820,
+   "3eaeff36616bfda5acb8fb4b779b77fc82e10e7d1439cd4a3e6429f96b656141"
+  ],
+  "maps": [
+   70446,
+   "52cceecb14fb3106007c5d50fc952b6be4711b95ecd1d121b17db60a3b5992fb"
+  ],
+  "color.bin": [
+   921600,
+   "60ee90b1030eab4258b3a6e2a6801a2fbb80b9b4f840c12661ca2919eec9ef1e"
+  ],
+  "depth.bin": [
+   230400,
+   "10708271dc35c0539f935722f15747e30c8a56ca9c2a2e567f51ad6ac4a7f8df"
+  ],
+  "process.json": [
+   2359,
+   "fb15101560a00203608febd85aac9027fdf3974acc0f5322ffdfeb09d0e17e3a"
+  ],
+  "preview.png": [
+   2442,
+   "0c35a524340ab2bf6deb40f897510b0edb4623d97479f4fd165fa35050c960f9"
+  ]
+ }
+}

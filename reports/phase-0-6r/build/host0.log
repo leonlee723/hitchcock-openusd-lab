@@ -1,0 +1,20 @@
++ set -eu
++ s=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk
++ p=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu
++ export TMPDIR=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/tmp
++ TMPDIR=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/tmp
++ g++ -std=c++17 -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/include -I/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/include/python3.12 experiments/render06r/host.cpp -o /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/host -L/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib -L/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib -Wl,-rpath-link,/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib -lusd_usdImagingGL -lusd_usdImaging -lusd_hd -lusd_usdGeom -lusd_usd -lusd_sdf -lusd_tf -lusd_gf -lusd_vt -lusd_ar -lusd_plug -lusd_work -ltbb -lpython3.12
+In file included from /usr/include/c++/12/ext/hash_set:60,
+                 from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/include/pxr/base/tf/hashset.h:22,
+                 from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/include/pxr/base/tf/token.h:20,
+                 from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/include/pxr/imaging/hd/dataSourceLocator.h:11,
+                 from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/include/pxr/imaging/hd/dataSource.h:13,
+                 from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/include/pxr/usdImaging/usdImaging/legacyRenderSettingsSceneIndex.h:12,
+                 from /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/include/pxr/usdImaging/usdImagingGL/engine.h:14,
+                 from experiments/render06r/host.cpp:2:
+/usr/include/c++/12/backward/backward_warning.h:32:2: warning: #warning This file includes at least one deprecated or antiquated header which may be removed without further notice at a future date. Please use a non-deprecated interface with equivalent functionality instead. For a listing of replacement headers and interfaces, consult the file backward_warning.h. To disable this warning use -Wno-deprecated. [-Wcpp]
+   32 | #warning \
+      |  ^~~~~~~
+/usr/bin/ld: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r.rVv6mGQU/tmp/ccFlobbd.o: undefined reference to symbol '_ZN35pxrInternal_v0_26_11__pxrReserved__9pxr_boost6python23throw_error_already_setEv'
+/usr/bin/ld: /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib/libusd_python.so: error adding symbols: DSO missing from command line
+collect2: error: ld returned 1 exit status

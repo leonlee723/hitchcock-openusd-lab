@@ -1,0 +1,34 @@
+{
+    "Plugins": [
+        {
+            "Info": {
+                "Types": {
+                    "HdCyclesPlugin": {
+                        "bases": [
+                            "HdRendererPlugin"
+                        ],
+                        "displayName": "Cycles",
+                        "priority": 0
+                    },
+                    "SdrCyclesDiscoveryPlugin": {
+                        "bases": [
+                            "SdrDiscoveryPlugin"
+                        ],
+                        "displayName": "Cycles Shader Node Discovery"
+                    },
+                    "SdrCyclesParserPlugin": {
+                        "bases": [
+                            "SdrParserPlugin"
+                        ],
+                        "displayName": "Cycles Shader Node Parser"
+                    }
+                }
+            },
+            "LibraryPath": "..//hdCycles.so",
+            "Name": "hdCycles",
+            "ResourcePath": "../../",
+            "Root": "..",
+            "Type": "library"
+        }
+    ]
+}

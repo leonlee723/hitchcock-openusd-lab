@@ -1,0 +1,48 @@
+{
+ "renderer": "HdCyclesPlugin",
+ "library": "30d3d571f655ce9f5533a7dc4f36753f6620aac0ae130f17feb65131cc8371e2",
+ "sdk": "c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c",
+ "host": "55e7ede2abe3b262c451a69e9b93e609cbfc4aee955c018af717510477835609",
+ "device": "CPU",
+ "variant": "Newton",
+ "build": null,
+ "receipt": null,
+ "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+ "run": "nt4",
+ "step": 80,
+ "time": 8,
+ "camera": "/World/Cameras/Front",
+ "source": "scenes0/Newton/lit.usda",
+ "closure": {
+  "scenes0/Newton/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+  "scenes0/Newton/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+  "scenes0/Newton/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+  "scenes0/Newton/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+  "scenes0/Newton/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+  "scenes0/Newton/motion.usda": "e3769d6d76e648a4bb541fd95eec7758c9609d1f07766e840b1fb68427e0241c",
+  "scenes0/Newton/snap.json": "5d57c4c6c4be86b5f30b1097157ceca72cd683c46e492248236329e6355113b4",
+  "scenes0/Newton/quadrants.usda": "a36f2f64b48db1536cae7cbbffa96abf55373647485843690cca906352934823",
+  "scenes0/Newton/cloth.usda": "1809863e9b36d67d3607e73d1911ecbc07c2346c5ee0eb7b25b1d264ac6a7431",
+  "scenes0/Newton/softstiffdrag.usda": "0525de19ed172e9aff78f342ce56a3f84345957d08227f83dc9c40d0be979802",
+  "scenes0/Newton/q-exec-cuda-2.bin": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+  "scenes0/Newton/cloth.json": "633d6503df7477cfe51936cf7a3cf288e6f0ce6c0fe2f7ada3adca79eef15cca",
+  "scenes0/Newton/softstiffdrag.json": "69fab41b49e7e40d7c17fa306e68ab3c45db70dba878ea10a12f132296b6bedf",
+  "scenes0/Newton/A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+  "scenes0/Newton/A.review.json": "0afa32b87c9d0779c49ea5426b70e67a7c41df3b4a794286ad3e95c5471cf711",
+  "scenes0/Newton/transfer.json": "676972044cad8a25918f192d041a851151678f1b8dd604227a9bc77e45bd51c6"
+ },
+ "size": [
+  960,
+  540
+ ],
+ "samples": 8,
+ "passes": [
+  "color",
+  "depth",
+  "normal",
+  "primId",
+  "instanceId"
+ ],
+ "deadline": 180,
+ "publish": false
+}

@@ -25,7 +25,7 @@ copy(w/'mx2/results.json',d/'mx.json')
 copy(n/'preflight.json',d/'preflight.json')
 copy(n/'scenes0/Newton/close.json',d/'deformation.json')
 copy(n/'fixtures2/mapping.json',d/'mapping.json')
-for src in ['pytest.log','exec.log','old.log','serial.log','recovery','first/negative.log','second/contract.log','second/gui.log','second/resources.log','second/launch.log','repeat/launch.log','mx2/translation.log']:
+for src in ['pytest.log','exec.log','old.log','serial.log','recovery','first/negative.log','second/contract.log','second/gui.log','second/resources.log','second/launch.log','second/remaining.log','single.log','repeat/launch.log','mx2/translation.log']:
     copy(w/src,d/'regression'/src.replace('/','-'))
 for name in ['verified','scan','scan2','protection.log','deps.log','recovered.log','build.log','regression.log','exit.log','history-after','render-after','remote-after']:
     if (w/'audit'/name).is_file():copy(w/'audit'/name,d/'protection'/name)
@@ -53,9 +53,17 @@ leases=[json.loads(l) for l in (w/'lease.jsonl').read_text().splitlines()]
 emit('gpu-lease-trace',leases)
 emit('gpu-resource-inventory',dict(device=identity['second']['gpu'],driver=identity['second']['driver'],budgetMiB=8192,headroomMiB=2048,mode='serial on one UUID, soft polling, same-process Genesis+Quadrants billed once',unexpectedExit=(w/'recovery').read_text()))
 gen={}
-for k in ('q1','q2','dynamic3','camera1','noMSAA'):
+for k in ("q1","q2","dynamic3","dynamicSingle","camera1","noMSAA"):
     item=read(w/'jobs'/k/k/'result.json')
     gen[k]={f:item[f] for f in ('rc','elapsed','gpu_mib')}
 render={p.parent.name:dict(wall=row['wall'],MiB=max((v[2] for v in row['samples']),default=None),rc=row['rc']) for p in sorted((n/'runs').glob('*/process.json')) if (row:=read(p))}
 emit('gpu-resource-metrics',dict(simulation=gen,renders=render,monitor='sampled per process group, not an allocation limit',missing=['dynamic2 supervisor tail','overlapping heavy loads','OS hard partition']))
 emit('gpu-data-interop',dict(USD=dict(status='CYCLES_RENDER_CONSUMED',payload='4x4 xyzr, f32le, 16-byte row stride, right-handed Y up, metres',rebake=read(w/'rebake/trace.json'),jobs=['q-exec0','q-exec2','q-ordinary0','q-ordinary2'],bridge=read(w/'jobs/q1/bridge-cuda-warm.json'),flow=['Quadrants CUDA','synchronize','CPU binary','USD','Hydra VtVec3fArray','Cycles packed_float3','device allocation','BVH'],uploadSeconds=None),DLPack=dict(status='PROBE_VERIFIED',probe=read(w/'interop2/interop.json'),consumer='PyTorch only',ownership='producer held until aliases released after explicit synchronization'),CUDA_IPC='NOT_RUN',cyclesExternal='UNSUPPORTED by examined Hydra mesh entry',fallback='explicit USD + receipt',reference='docs/architecture/RENDER_SIMULATION_INTEROP_0_6R_1.md'))
+copy(n/'calibration/color.json',d/'color-calibration.json')
+copy(n/'calibration/bake/bake.json',d/'color-bake.json')
+copy(n/'calibration/bake/preview.png',r/'linear-bake.png')
+for name in ('sensor-default.json','sensor-single.json','rebuild-check.json'):
+    copy(w/name,d/name)
+copy(w/'rebake/trace.json',d/'rebake.json')
+copy(w/'interop2/interop.json',d/'interop.json')
+copy(w/'sensor-pair.json',d/'sensor-pair.json')

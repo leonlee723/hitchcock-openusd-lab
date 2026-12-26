@@ -1,0 +1,98 @@
+{
+ "red-raw": {
+  "command": [
+   "taskset",
+   "-c",
+   "0-3",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/host",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/calibration/red-raw/source.usda",
+   "/World/Cameras/Front",
+   "0",
+   "320",
+   "180",
+   "CPU",
+   "8"
+  ],
+  "mae": 4.992614281962293e-05,
+  "samples": 16,
+  "source": "f38503406586befdc68868b96befb9f83b41138a9dc021e8862f5ff33eb4fb09",
+  "color": "5cf1f6e711ede9b15c7a8eb347036ce0634dc8ea8f7a131c3a7e58255e5d20c7",
+  "rgb": [
+   0.7529411764705882,
+   0.12549019607843137,
+   0.09411764705882353
+  ]
+ },
+ "red-linearized": {
+  "command": [
+   "taskset",
+   "-c",
+   "0-3",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/host",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/calibration/red-linearized/source.usda",
+   "/World/Cameras/Front",
+   "0",
+   "320",
+   "180",
+   "CPU",
+   "8"
+  ],
+  "mae": 0.1292273523285985,
+  "samples": 16,
+  "source": "b228bad65ac2034611ec3a54dac205bacc5a3a9799d246675428194f0818035e",
+  "color": "a59d476067d62966545d2e32e5d94e7887f09b2868f783a15d7e88b497efee6e",
+  "rgb": [
+   0.5271151257058131,
+   0.014443843596092545,
+   0.009134058702220787
+  ]
+ },
+ "blue-raw": {
+  "command": [
+   "taskset",
+   "-c",
+   "0-3",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/host",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/calibration/blue-raw/source.usda",
+   "/World/Cameras/Front",
+   "0",
+   "320",
+   "180",
+   "CPU",
+   "8"
+  ],
+  "mae": 0.0002904352355593831,
+  "samples": 16,
+  "source": "2175cbbc6757ac1eac4c71663be2afb958eb32c438a63982260413061ad812c2",
+  "color": "fffaea201a0d0308ae82c1e026cf767928bcaa0de8f154fdcf33abad1257ee99",
+  "rgb": [
+   0.11764705882352941,
+   0.43137254901960786,
+   0.9019607843137255
+  ]
+ },
+ "blue-linearized": {
+  "command": [
+   "taskset",
+   "-c",
+   "0-3",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/host",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/calibration/blue-linearized/source.usda",
+   "/World/Cameras/Front",
+   "0",
+   "320",
+   "180",
+   "CPU",
+   "8"
+  ],
+  "mae": 0.15026188176125288,
+  "samples": 16,
+  "source": "6eb295bcce24f6ab5a296544fae605fda80c51c39f49a8e8db422d6eb05bd2ff",
+  "color": "9199e9e904ffdaef56bc47f1dc23d09832674e2fef3bb87ce6e8ccc67bd1fb08",
+  "rgb": [
+   0.012983032342173012,
+   0.1559264637078274,
+   0.7912979403326302
+  ]
+ }
+}

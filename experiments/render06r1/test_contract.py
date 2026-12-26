@@ -51,3 +51,35 @@ def test_lifetime(changes,reason):
     require_live(item,item,{'one'},'torch.dlpack')
     with pytest.raises(ValueError,match=reason):require_live(replace(item,**changes),item,{'one'},'torch.dlpack')
     with pytest.raises(ValueError,match='REQUIRES_USD_BAKE'):require_live(item,item,{'one'},'HdCyclesPlugin')
+
+
+@pytest.mark.parametrize('fault,reason', [
+    ('missing', 'MISSING_PASS'), ('truncate', 'SHAPE'), ('flip', 'INVALID_ARTIFACT')])
+def test_readback(tmp_path, fault, reason):
+    import shutil
+    from verify_buffers import verify
+    src = w/'runs/CPU_adapt_0'
+    for name in ['complete.json', 'request.json', 'color.bin']:
+        shutil.copyfile(src/name, tmp_path/name)
+    target = tmp_path/'color.bin'
+    if fault == 'missing':
+        target.rename(tmp_path/'held')
+    elif fault == 'truncate':
+        target.write_bytes(target.read_bytes()[:-4])
+    else:
+        data = bytearray(target.read_bytes())
+        data[0] ^= 1
+        target.write_bytes(data)
+    with pytest.raises(ValueError, match=reason):
+        verify(tmp_path, digest(src/'complete.json'))
+
+
+def test_stage_composition():
+    rejected = [key for key, item in read(w/'preflight.json').items()
+                if item.get('reason') == 'STAGE_COMPOSITION']
+    assert rejected
+    for key in rejected:
+        q = packet(w, w/key, 0)
+        q['profile'] = 'EXACT_NATIVE'
+        with pytest.raises(ValueError, match='STAGE_COMPOSITION'):
+            validate(w, q, deepcopy(q))

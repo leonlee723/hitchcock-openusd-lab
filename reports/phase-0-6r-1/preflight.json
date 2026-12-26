@@ -1,0 +1,3794 @@
+{
+ "fixtures2/patchpolished.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/P0": "",
+   "/World/Props/P0/Visual": "Mesh",
+   "/World/Props/P1": "",
+   "/World/Props/P1/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/P0Paint": "Material",
+   "/World/Looks/P0Paint/Surface": "Shader",
+   "/World/Looks/P1Paint": "Material",
+   "/World/Looks/P1Paint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/patchpolished.usda": "0d5b1991258518f93f886869ed89471c68e5ea2ba80cde61a16e5a338e28eaa0",
+   "fixtures2/planes.usda": "4aca01ea8d93314df57b63d5de5f7b787ce66f0d68661c80698abef9a96b787e"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "fixtures2/standmesh.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Mesh",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Props/Group": "PointInstancer",
+   "/World/Props/Group/Proto": "Mesh",
+   "/World/Props/Parent": "Xform",
+   "/World/Props/Parent/Cube": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/standmesh.usda": "6173d7e48bb77d127ae8f5d6522401300d1727e2f9f4049fa5904584662e9e1a",
+   "fixtures2/instances.usda": "3f9ccaacf7cf3431746a3bbbe949a7ea9b3812182b7dd0882a78af2ab19fc673"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "fixtures2/S2.usdc": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     2.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     false,
+     false
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Patch": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/Surface": "Material",
+   "/World/Looks/Surface/PBR": "Shader",
+   "/World/Cameras": "",
+   "/World/Cameras/Top": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight"
+  },
+  "closure": {
+   "fixtures2/S2.usdc": "0894f9d4ef86a89d0359b4f29cf070e92b745000d9b5366c72e2ed01306381ee"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "fixtures2/unnorm.usda": {
+  "issues": {
+   "/World/Props/Ball": "UNSUPPORTED_PRIM",
+   "/World/Props/Group/Proto": "UNSUPPORTED_PRIM"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     false,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Sphere",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Props/Group": "PointInstancer",
+   "/World/Props/Group/Proto": "Cube",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/instances.usda": "3f9ccaacf7cf3431746a3bbbe949a7ea9b3812182b7dd0882a78af2ab19fc673",
+   "fixtures2/unnorm.usda": "649517ff19d14fcd966da85032bd79c69688078feef73ffb2bb5bf37ee995a72"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/dof.usda": {
+  "issues": {
+   "/World/Props/Ball": "UNSUPPORTED_PRIM"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Sphere",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/dof.usda": "397dec0bccb83d41d004b01cb3488f611f276846a175f806ad9abaf18c471756"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/curves.usda": {
+  "issues": {
+   "/World/Props/Ball": "UNSUPPORTED_PRIM",
+   "/World/Props/Strands": "UNSUPPORTED_PRIM"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Sphere",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Props/Strands": "BasisCurves",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/curves.usda": "831d6e678b2098fc44a3f103d2467b4226f3187781f1b3816a870ecdc1dc61d8"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/patchflatblue.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/P0": "",
+   "/World/Props/P0/Visual": "Mesh",
+   "/World/Props/P1": "",
+   "/World/Props/P1/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/P0Paint": "Material",
+   "/World/Looks/P0Paint/Surface": "Shader",
+   "/World/Looks/P1Paint": "Material",
+   "/World/Looks/P1Paint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/patchflatblue.usda": "0d2f708ae11bc09bb6b63c9869c735a2506baabbec8b504bb042a0b1ec947f7c",
+   "fixtures2/planes.usda": "4aca01ea8d93314df57b63d5de5f7b787ce66f0d68661c80698abef9a96b787e"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "fixtures2/base.usda": {
+  "issues": {
+   "/World/Props/Ball": "UNSUPPORTED_PRIM"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Sphere",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/base.usda": "397861de83b2aff677b6d3e1816db11a88f3cba93c86452c5ab2b2a00d32ca7f"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/S0.usdc": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     2.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     false,
+     false
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Patch": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/Surface": "Material",
+   "/World/Looks/Surface/PBR": "Shader",
+   "/World/Cameras": "",
+   "/World/Cameras/Top": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight"
+  },
+  "closure": {
+   "fixtures2/S0.usdc": "1bea867aa52644797ae512ce4d4c52aca200b9c1de34dee0931670eed89138b1"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "fixtures2/patchunbound.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/P0": "",
+   "/World/Props/P0/Visual": "Mesh",
+   "/World/Props/P1": "",
+   "/World/Props/P1/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/P0Paint": "Material",
+   "/World/Looks/P0Paint/Surface": "Shader",
+   "/World/Looks/P1Paint": "Material",
+   "/World/Looks/P1Paint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/planes.usda": "4aca01ea8d93314df57b63d5de5f7b787ce66f0d68661c80698abef9a96b787e",
+   "fixtures2/patchunbound.usda": "b3929902b75971fff46a0c5049e5ecaa9cf57735bf986bbcd0546799f3c35ddf"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "fixtures2/texsrgb.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Mesh",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Props/Group": "PointInstancer",
+   "/World/Props/Group/Proto": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint/Tex": "Shader",
+   "/World/Looks/FloorPaint/UV": "Shader"
+  },
+  "closure": {
+   "fixtures2/texsrgb.usda": "300ac72ffd296a187f7e57c132a89349094112eaf1aea6a0096365f7c2893e3b",
+   "fixtures2/instances.usda": "3f9ccaacf7cf3431746a3bbbe949a7ea9b3812182b7dd0882a78af2ab19fc673",
+   "fixtures2/check.png": "79f646d22745f9699f1d03f96ba33d5bb0f0b960cb64667264d9ce26f6b00ee0"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "fixtures2/metal.usda": {
+  "issues": {
+   "/World/Props/Ball": "UNSUPPORTED_PRIM"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Sphere",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/metal.usda": "c7d5bc433ae1d83231a986905369663b31fe41f7893b0d3dac4140247aafff12"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/texflip.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Mesh",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Props/Group": "PointInstancer",
+   "/World/Props/Group/Proto": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint/Tex": "Shader",
+   "/World/Looks/FloorPaint/UV": "Shader"
+  },
+  "closure": {
+   "fixtures2/instances.usda": "3f9ccaacf7cf3431746a3bbbe949a7ea9b3812182b7dd0882a78af2ab19fc673",
+   "fixtures2/texflip.usda": "ac43082b9726000cc0a73a7668a9128841323a22aa5cd48d778ab05be24a73b3",
+   "fixtures2/check.png": "79f646d22745f9699f1d03f96ba33d5bb0f0b960cb64667264d9ce26f6b00ee0"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "fixtures2/sphere2.usda": {
+  "issues": {
+   "/World/Props/Ball": "UNSUPPORTED_PRIM",
+   "/World/Props/Group/Proto": "UNSUPPORTED_PRIM"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     0.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   },
+   "/World/Lights/Area": {
+    "intensity": [
+     200.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "radius": [
+     0.5,
+     true
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Lights/Area": "SphereLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Sphere",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Props/Group": "PointInstancer",
+   "/World/Props/Group/Proto": "Cube",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/instances.usda": "3f9ccaacf7cf3431746a3bbbe949a7ea9b3812182b7dd0882a78af2ab19fc673",
+   "fixtures2/sphere2.usda": "8a6c8af371947406f5c88b48e143c3933036914f1107736f2f015bb26b3ee7e6"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/area.usda": {
+  "issues": {
+   "/World/Props/Ball": "UNSUPPORTED_PRIM"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   },
+   "/World/Lights/Fill": {
+    "intensity": [
+     100.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     false,
+     false
+    ],
+    "radius": [
+     0.5,
+     true
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Lights/Fill": "SphereLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Sphere",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/area.usda": "397ea4aef166558be26ff87864896baf88c776c62799700d8e08b8434005ddba"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/q-ordinary0.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Result": "",
+   "/World/Props/Result/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/ResultPaint": "Material",
+   "/World/Looks/ResultPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/q-ordinary0.usda": "5ac5260cc470f6e2ff1a0f546ae1421278536d1716d02fd7845f431ad688a726"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "fixtures2/instances.usda": {
+  "issues": {
+   "/World/Props/Ball": "UNSUPPORTED_PRIM",
+   "/World/Props/Group/Proto": "UNSUPPORTED_PRIM"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Sphere",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Props/Group": "PointInstancer",
+   "/World/Props/Group/Proto": "Cube",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/instances.usda": "3f9ccaacf7cf3431746a3bbbe949a7ea9b3812182b7dd0882a78af2ab19fc673"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/q-ordinary2.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Result": "",
+   "/World/Props/Result/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/ResultPaint": "Material",
+   "/World/Looks/ResultPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/q-ordinary2.usda": "a63d1dac849432282ba6760f765c4725e99067109cc6ff38725027104598d14e"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "fixtures2/patchsrgb.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/P0": "",
+   "/World/Props/P0/Visual": "Mesh",
+   "/World/Props/P1": "",
+   "/World/Props/P1/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/P0Paint": "Material",
+   "/World/Looks/P0Paint/Surface": "Shader",
+   "/World/Looks/P0Paint/File": "Shader",
+   "/World/Looks/P0Paint/UV": "Shader",
+   "/World/Looks/P1Paint": "Material",
+   "/World/Looks/P1Paint/Surface": "Shader",
+   "/World/Looks/P1Paint/File": "Shader",
+   "/World/Looks/P1Paint/UV": "Shader"
+  },
+  "closure": {
+   "fixtures2/planes.usda": "4aca01ea8d93314df57b63d5de5f7b787ce66f0d68661c80698abef9a96b787e",
+   "fixtures2/patchsrgb.usda": "c2bfb9a48e880af2adf60f1a78bb029b2039c600f5a14b12dbcad61ea5c6c3b2",
+   "fixtures2/check.png": "79f646d22745f9699f1d03f96ba33d5bb0f0b960cb64667264d9ce26f6b00ee0"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "fixtures2/sphere1.usda": {
+  "issues": {
+   "/World/Props/Ball": "UNSUPPORTED_PRIM",
+   "/World/Props/Group/Proto": "UNSUPPORTED_PRIM"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     0.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   },
+   "/World/Lights/Area": {
+    "intensity": [
+     100.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "radius": [
+     0.5,
+     true
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Lights/Area": "SphereLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Sphere",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Props/Group": "PointInstancer",
+   "/World/Props/Group/Proto": "Cube",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/instances.usda": "3f9ccaacf7cf3431746a3bbbe949a7ea9b3812182b7dd0882a78af2ab19fc673",
+   "fixtures2/sphere1.usda": "52858b47269b017a4c3e0cf7c2888a45541fa5c220285c18aa2ad8386f7a83b0"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/adapt.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Mesh",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Props/Group": "PointInstancer",
+   "/World/Props/Group/Proto": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/instances.usda": "3f9ccaacf7cf3431746a3bbbe949a7ea9b3812182b7dd0882a78af2ab19fc673",
+   "fixtures2/adapt.usda": "1d28f132820e6626deaf5d8596dcf07968f612f507807cd57b3aac0d9d4947b7"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "fixtures2/patchbadport.usda": {
+  "issues": {
+   "/World/Looks/P0Paint/Surface": "UNSUPPORTED_PORT",
+   "/World/Looks/P1Paint/Surface": "UNSUPPORTED_PORT"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/P0": "",
+   "/World/Props/P0/Visual": "Mesh",
+   "/World/Props/P1": "",
+   "/World/Props/P1/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/P0Paint": "Material",
+   "/World/Looks/P0Paint/Surface": "Shader",
+   "/World/Looks/P1Paint": "Material",
+   "/World/Looks/P1Paint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/planes.usda": "4aca01ea8d93314df57b63d5de5f7b787ce66f0d68661c80698abef9a96b787e",
+   "fixtures2/patchbadport.usda": "6bc81a9c0cb31f900f8a90520c72ee30b31973384381dbceb12c7cc82119691e"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/q-exec2.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Result": "",
+   "/World/Props/Result/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/ResultPaint": "Material",
+   "/World/Looks/ResultPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/q-exec2.usda": "a63d1dac849432282ba6760f765c4725e99067109cc6ff38725027104598d14e"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "fixtures2/patchboth.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/P0": "",
+   "/World/Props/P0/Visual": "Mesh",
+   "/World/Props/P1": "",
+   "/World/Props/P1/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/P0Paint": "Material",
+   "/World/Looks/P0Paint/Surface": "Shader",
+   "/World/Looks/P1Paint": "Material",
+   "/World/Looks/P1Paint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/patchboth.usda": "837f74a23ec118094dbe36756de80df2fb94ae02389cb65db39b31a91304fab1",
+   "fixtures2/planes.usda": "4aca01ea8d93314df57b63d5de5f7b787ce66f0d68661c80698abef9a96b787e"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "fixtures2/patchbadshader.usda": {
+  "issues": {
+   "/World/Looks/P0Paint/Surface": "UNSUPPORTED_MATERIAL",
+   "/World/Looks/P1Paint/Surface": "UNSUPPORTED_MATERIAL"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/P0": "",
+   "/World/Props/P0/Visual": "Mesh",
+   "/World/Props/P1": "",
+   "/World/Props/P1/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/P0Paint": "Material",
+   "/World/Looks/P0Paint/Surface": "Shader",
+   "/World/Looks/P1Paint": "Material",
+   "/World/Looks/P1Paint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/planes.usda": "4aca01ea8d93314df57b63d5de5f7b787ce66f0d68661c80698abef9a96b787e",
+   "fixtures2/patchbadshader.usda": "e0d69bca2ce29f1769107b27512ba974d4182708d7a1864d6d2b4581028ebbe5"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/standalone.usda": {
+  "issues": {
+   "/World/Props/Ball": "UNSUPPORTED_PRIM",
+   "/World/Props/Group/Proto": "UNSUPPORTED_PRIM",
+   "/World/Props/Parent/Cube": "UNSUPPORTED_PRIM"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Sphere",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Props/Group": "PointInstancer",
+   "/World/Props/Group/Proto": "Cube",
+   "/World/Props/Parent": "Xform",
+   "/World/Props/Parent/Cube": "Cube",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/instances.usda": "3f9ccaacf7cf3431746a3bbbe949a7ea9b3812182b7dd0882a78af2ab19fc673",
+   "fixtures2/standalone.usda": "1de286f15f0c40b092a52a74170e4d094b84a801cb9d97f7f5edda36ed9ce6aa"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/blur.usda": {
+  "issues": {
+   "/World/Props/Ball": "UNSUPPORTED_PRIM"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Sphere",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/blur.usda": "eddf15c6d9e90cbffe857fcc36f5945509dead92e565080f013d7e5f9b9fa677"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/q-exec0.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Result": "",
+   "/World/Props/Result/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/ResultPaint": "Material",
+   "/World/Looks/ResultPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/q-exec0.usda": "5ac5260cc470f6e2ff1a0f546ae1421278536d1716d02fd7845f431ad688a726"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "fixtures2/dim.usda": {
+  "issues": {
+   "/World/Props/Ball": "UNSUPPORTED_PRIM"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     1.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Sphere",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/dim.usda": "615152b6790da95cd8931a84f01c47916286a93e1acad468bde1ef9dbaa4ad95"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/patchconductor.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/P0": "",
+   "/World/Props/P0/Visual": "Mesh",
+   "/World/Props/P1": "",
+   "/World/Props/P1/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/P0Paint": "Material",
+   "/World/Looks/P0Paint/Surface": "Shader",
+   "/World/Looks/P1Paint": "Material",
+   "/World/Looks/P1Paint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/planes.usda": "4aca01ea8d93314df57b63d5de5f7b787ce66f0d68661c80698abef9a96b787e",
+   "fixtures2/patchconductor.usda": "f89b4c98d024eeb1c66cada4bb8d899f3abb29d3a0465646c227b23683e764dd"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "fixtures2/dark.usda": {
+  "issues": {
+   "/World/Props/Ball": "UNSUPPORTED_PRIM",
+   "/World/Props/Group/Proto": "UNSUPPORTED_PRIM"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     0.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Sphere",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Props/Group": "PointInstancer",
+   "/World/Props/Group/Proto": "Cube",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/dark.usda": "089063d64a005c1eff7280ed36c608d006972be19c6d7fc1561438888ef766fd",
+   "fixtures2/instances.usda": "3f9ccaacf7cf3431746a3bbbe949a7ea9b3812182b7dd0882a78af2ab19fc673"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/planes.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/P0": "",
+   "/World/Props/P0/Visual": "Mesh",
+   "/World/Props/P1": "",
+   "/World/Props/P1/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/P0Paint": "Material",
+   "/World/Looks/P0Paint/Surface": "Shader",
+   "/World/Looks/P1Paint": "Material",
+   "/World/Looks/P1Paint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/planes.usda": "4aca01ea8d93314df57b63d5de5f7b787ce66f0d68661c80698abef9a96b787e"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "fixtures2/subdiv.usda": {
+  "issues": {
+   "/World/Props/Ball": "UNSUPPORTED_PRIM"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Sphere",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/subdiv.usda": "663d7c1505119debd75662c28fb432ea2f44ff56cd45b5d531355fcfb3f294ea"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/double.usda": {
+  "issues": {
+   "/World/Props/Ball": "UNSUPPORTED_PRIM",
+   "/World/Props/Group/Proto": "UNSUPPORTED_PRIM"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     6.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Sphere",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Props/Group": "PointInstancer",
+   "/World/Props/Group/Proto": "Cube",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/double.usda": "4014936d8abb742e5e4c272700d5feeadfcd48cece0fd2068607501992de36ba",
+   "fixtures2/instances.usda": "3f9ccaacf7cf3431746a3bbbe949a7ea9b3812182b7dd0882a78af2ab19fc673"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/patchreverse.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/P0": "",
+   "/World/Props/P0/Visual": "Mesh",
+   "/World/Props/P1": "",
+   "/World/Props/P1/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/P0Paint": "Material",
+   "/World/Looks/P0Paint/Surface": "Shader",
+   "/World/Looks/P1Paint": "Material",
+   "/World/Looks/P1Paint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/planes.usda": "4aca01ea8d93314df57b63d5de5f7b787ce66f0d68661c80698abef9a96b787e",
+   "fixtures2/patchreverse.usda": "4c3f3253008772789d7d081abb7b457032573a1c6e0f3666548e3109ad05f4b6"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "fixtures2/patchmatte.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/P0": "",
+   "/World/Props/P0/Visual": "Mesh",
+   "/World/Props/P1": "",
+   "/World/Props/P1/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/P0Paint": "Material",
+   "/World/Looks/P0Paint/Surface": "Shader",
+   "/World/Looks/P1Paint": "Material",
+   "/World/Looks/P1Paint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/planes.usda": "4aca01ea8d93314df57b63d5de5f7b787ce66f0d68661c80698abef9a96b787e",
+   "fixtures2/patchmatte.usda": "be4808e4da1402292e216d0365413ffa389c44d19b81326ab6d5955a43f9f17c"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "fixtures2/expose.usda": {
+  "issues": {
+   "/World/Props/Ball": "UNSUPPORTED_PRIM",
+   "/World/Props/Group/Proto": "UNSUPPORTED_PRIM"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     1.0,
+     true
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Sphere",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Props/Group": "PointInstancer",
+   "/World/Props/Group/Proto": "Cube",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/instances.usda": "3f9ccaacf7cf3431746a3bbbe949a7ea9b3812182b7dd0882a78af2ab19fc673",
+   "fixtures2/expose.usda": "7be503b9449513ffe211f95a5dc83339a35204bec8e1f86dd3832dd303ad8fc8"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/complex.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   },
+   "/World/Lights/Area": {
+    "intensity": [
+     100.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "radius": [
+     0.5,
+     true
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Lights/Area": "SphereLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Mesh",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Props/Group": "PointInstancer",
+   "/World/Props/Group/Proto": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint/Tex": "Shader",
+   "/World/Looks/FloorPaint/UV": "Shader"
+  },
+  "closure": {
+   "fixtures2/complex.usda": "fa5787fcdf1a8246fd20b30d0b1ef2347ef18b20034f656a5321d7098df40baf",
+   "fixtures2/instances.usda": "3f9ccaacf7cf3431746a3bbbe949a7ea9b3812182b7dd0882a78af2ab19fc673",
+   "fixtures2/check.png": "79f646d22745f9699f1d03f96ba33d5bb0f0b960cb64667264d9ce26f6b00ee0"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "fixtures2/patchflatred.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/P0": "",
+   "/World/Props/P0/Visual": "Mesh",
+   "/World/Props/P1": "",
+   "/World/Props/P1/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/P0Paint": "Material",
+   "/World/Looks/P0Paint/Surface": "Shader",
+   "/World/Looks/P1Paint": "Material",
+   "/World/Looks/P1Paint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/planes.usda": "4aca01ea8d93314df57b63d5de5f7b787ce66f0d68661c80698abef9a96b787e",
+   "fixtures2/patchflatred.usda": "be4808e4da1402292e216d0365413ffa389c44d19b81326ab6d5955a43f9f17c"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "fixtures2/patchabsent.usda": {
+  "issues": {
+   "/World/Looks/P0Paint/File": "MISSING_TEXTURE",
+   "/World/Looks/P1Paint/File": "MISSING_TEXTURE"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/P0": "",
+   "/World/Props/P0/Visual": "Mesh",
+   "/World/Props/P1": "",
+   "/World/Props/P1/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/P0Paint": "Material",
+   "/World/Looks/P0Paint/Surface": "Shader",
+   "/World/Looks/P0Paint/File": "Shader",
+   "/World/Looks/P0Paint/UV": "Shader",
+   "/World/Looks/P1Paint": "Material",
+   "/World/Looks/P1Paint/Surface": "Shader",
+   "/World/Looks/P1Paint/File": "Shader",
+   "/World/Looks/P1Paint/UV": "Shader"
+  },
+  "closure": {
+   "fixtures2/planes.usda": "4aca01ea8d93314df57b63d5de5f7b787ce66f0d68661c80698abef9a96b787e",
+   "fixtures2/patchabsent.usda": "4ee0c847de39896c34819ad5ef4b9764bd989d6d42db845553d8f6e758021ba3"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "fixtures2/tex.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Mesh",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Props/Group": "PointInstancer",
+   "/World/Props/Group/Proto": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint/Tex": "Shader",
+   "/World/Looks/FloorPaint/UV": "Shader"
+  },
+  "closure": {
+   "fixtures2/instances.usda": "3f9ccaacf7cf3431746a3bbbe949a7ea9b3812182b7dd0882a78af2ab19fc673",
+   "fixtures2/tex.usda": "405b6b317e9cedd28097a07061d7a0c1ada6620d4e78df5267863707ca7c7997",
+   "fixtures2/check.png": "79f646d22745f9699f1d03f96ba33d5bb0f0b960cb64667264d9ce26f6b00ee0"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "fixtures2/patchflip.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/P0": "",
+   "/World/Props/P0/Visual": "Mesh",
+   "/World/Props/P1": "",
+   "/World/Props/P1/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/P0Paint": "Material",
+   "/World/Looks/P0Paint/Surface": "Shader",
+   "/World/Looks/P0Paint/File": "Shader",
+   "/World/Looks/P0Paint/UV": "Shader",
+   "/World/Looks/P1Paint": "Material",
+   "/World/Looks/P1Paint/Surface": "Shader",
+   "/World/Looks/P1Paint/File": "Shader",
+   "/World/Looks/P1Paint/UV": "Shader"
+  },
+  "closure": {
+   "fixtures2/planes.usda": "4aca01ea8d93314df57b63d5de5f7b787ce66f0d68661c80698abef9a96b787e",
+   "fixtures2/patchflip.usda": "bc7b2f931077c70c15ecb671b8c191e726f1e452571c6c0c44874f2052009f19",
+   "fixtures2/check.png": "79f646d22745f9699f1d03f96ba33d5bb0f0b960cb64667264d9ce26f6b00ee0"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "fixtures2/patchraw.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/P0": "",
+   "/World/Props/P0/Visual": "Mesh",
+   "/World/Props/P1": "",
+   "/World/Props/P1/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/P0Paint": "Material",
+   "/World/Looks/P0Paint/Surface": "Shader",
+   "/World/Looks/P0Paint/File": "Shader",
+   "/World/Looks/P0Paint/UV": "Shader",
+   "/World/Looks/P1Paint": "Material",
+   "/World/Looks/P1Paint/Surface": "Shader",
+   "/World/Looks/P1Paint/File": "Shader",
+   "/World/Looks/P1Paint/UV": "Shader"
+  },
+  "closure": {
+   "fixtures2/planes.usda": "4aca01ea8d93314df57b63d5de5f7b787ce66f0d68661c80698abef9a96b787e",
+   "fixtures2/patchraw.usda": "0fb9425fc25abc4b44a6f183d73a037a5bac7d8a1f6ef492c7781192a17dccc0",
+   "fixtures2/check.png": "79f646d22745f9699f1d03f96ba33d5bb0f0b960cb64667264d9ce26f6b00ee0"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "fixtures2/rough.usda": {
+  "issues": {
+   "/World/Props/Ball": "UNSUPPORTED_PRIM"
+  },
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Props/Ball": "Sphere",
+   "/World/Props/Floor": "",
+   "/World/Props/Floor/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader",
+   "/World/Looks/FloorPaint": "Material",
+   "/World/Looks/FloorPaint/Surface": "Shader"
+  },
+  "closure": {
+   "fixtures2/rough.usda": "a5041bdde66a76d8dc57ba4a7bd898e5a80f10a864e5d4395441aa933d3c6f52"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "UNSUPPORTED"
+ },
+ "extra/far.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Focus0": "",
+   "/World/Props/Focus0/Visual": "Mesh",
+   "/World/Props/Focus1": "",
+   "/World/Props/Focus1/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/Focus0Paint": "Material",
+   "/World/Looks/Focus0Paint/Surface": "Shader",
+   "/World/Looks/Focus1Paint": "Material",
+   "/World/Looks/Focus1Paint/Surface": "Shader"
+  },
+  "closure": {
+   "extra/far.usda": "1416ed960e515664fd097a42f85706ba1e53e948c989535228a4174a1a550edb"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "extra/instmesh.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Group": "PointInstancer",
+   "/World/Props/Group/Proto": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/GroupPaint": "Material",
+   "/World/Looks/GroupPaint/Surface": "Shader"
+  },
+  "closure": {
+   "extra/instmesh.usda": "22d3554237ebcb8f8c250b1b268d269191b6f0389c575810f770752841da99b2"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "extra/rounded.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader"
+  },
+  "closure": {
+   "extra/rounded.usda": "13c31a1a9104e27a0a3909508c310321fa7511e078558a2f8a1443e761a4b460"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "extra/focusOff.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Focus0": "",
+   "/World/Props/Focus0/Visual": "Mesh",
+   "/World/Props/Focus1": "",
+   "/World/Props/Focus1/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/Focus0Paint": "Material",
+   "/World/Looks/Focus0Paint/Surface": "Shader",
+   "/World/Looks/Focus1Paint": "Material",
+   "/World/Looks/Focus1Paint/Surface": "Shader"
+  },
+  "closure": {
+   "extra/focusOff.usda": "86ba4d24f39170a2d9a428498e173de1dfbb1c72f8df37ac33d2616f72e0f5d7"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "extra/points.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader"
+  },
+  "closure": {
+   "extra/points.usda": "4e8576df09411949f8118951d09c36b8aaf68fb39b41e4b6680d89137744cc59"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "extra/tilt.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Test": "",
+   "/World/Props/Test/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/TestPaint": "Material",
+   "/World/Looks/TestPaint/Surface": "Shader"
+  },
+  "closure": {
+   "extra/tilt.usda": "daf7090427f0734f9cef1109cc4a85aea12be112d020cd567f9fd377a961c570"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "extra/cage.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader"
+  },
+  "closure": {
+   "extra/cage.usda": "1d9413dbf46e348fe56ca69df9bd64b244660af6509c2f8e8c09e1546f38fa91"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "extra/near.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Focus0": "",
+   "/World/Props/Focus0/Visual": "Mesh",
+   "/World/Props/Focus1": "",
+   "/World/Props/Focus1/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/Focus0Paint": "Material",
+   "/World/Looks/Focus0Paint/Surface": "Shader",
+   "/World/Looks/Focus1Paint": "Material",
+   "/World/Looks/Focus1Paint/Surface": "Shader"
+  },
+  "closure": {
+   "extra/near.usda": "0a9905d67a1212e9d0e4eac218d2e5639cd6b9e94302794e7da9d23cd2e8810a"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "extra/instcontrol.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Props": "",
+   "/World/Props/Box": "",
+   "/World/Props/Box/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/BoxPaint": "Material",
+   "/World/Looks/BoxPaint/Surface": "Shader"
+  },
+  "closure": {
+   "extra/instcontrol.usda": "1d9413dbf46e348fe56ca69df9bd64b244660af6509c2f8e8c09e1546f38fa91"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "scenes0/WHEEL_REF/lit.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Ground": "Xform",
+   "/World/Props/Ground/Visual": "Mesh",
+   "/World/Props/Ground/Proxy": "Cube",
+   "/World/Props/LightBox": "Xform",
+   "/World/Props/LightBox/Visual": "Mesh",
+   "/World/Props/LightBox/Proxy": "Cube",
+   "/World/Props/HeavyBox": "Xform",
+   "/World/Props/HeavyBox/Visual": "Mesh",
+   "/World/Props/HeavyBox/Proxy": "Cube",
+   "/World/Looks": "",
+   "/World/Looks/GroundPaint": "Material",
+   "/World/Looks/GroundPaint/Surface": "Shader",
+   "/World/Looks/LightBoxPaint": "Material",
+   "/World/Looks/LightBoxPaint/Surface": "Shader",
+   "/World/Looks/HeavyBoxPaint": "Material",
+   "/World/Looks/HeavyBoxPaint/Surface": "Shader",
+   "/World/Looks/Contact": "Material",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Physics": "PhysicsScene"
+  },
+  "closure": {
+   "scenes0/WHEEL_REF/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/WHEEL_REF/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/WHEEL_REF/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/WHEEL_REF/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/WHEEL_REF/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/WHEEL_REF/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "excluded": [
+   "/World/Props/Ground/Proxy",
+   "/World/Props/LightBox/Proxy",
+   "/World/Props/HeavyBox/Proxy",
+   "/World/Physics"
+  ],
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "scenes0/WHEEL_REF/motion.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     false,
+     false
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Ground": "Xform",
+   "/World/Props/Ground/Visual": "Mesh",
+   "/World/Props/Ground/Proxy": "Cube",
+   "/World/Props/LightBox": "Xform",
+   "/World/Props/LightBox/Visual": "Mesh",
+   "/World/Props/LightBox/Proxy": "Cube",
+   "/World/Props/HeavyBox": "Xform",
+   "/World/Props/HeavyBox/Visual": "Mesh",
+   "/World/Props/HeavyBox/Proxy": "Cube",
+   "/World/Looks": "",
+   "/World/Looks/GroundPaint": "Material",
+   "/World/Looks/GroundPaint/Surface": "Shader",
+   "/World/Looks/LightBoxPaint": "Material",
+   "/World/Looks/LightBoxPaint/Surface": "Shader",
+   "/World/Looks/HeavyBoxPaint": "Material",
+   "/World/Looks/HeavyBoxPaint/Surface": "Shader",
+   "/World/Looks/Contact": "Material",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Physics": "PhysicsScene"
+  },
+  "closure": {
+   "scenes0/WHEEL_REF/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/WHEEL_REF/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/WHEEL_REF/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/WHEEL_REF/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/WHEEL_REF/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "excluded": [
+   "/World/Props/Ground/Proxy",
+   "/World/Props/LightBox/Proxy",
+   "/World/Props/HeavyBox/Proxy",
+   "/World/Physics"
+  ],
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "scenes0/SOURCE_CUSTOM/lit.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Ground": "Xform",
+   "/World/Props/Ground/Visual": "Mesh",
+   "/World/Props/Ground/Proxy": "Cube",
+   "/World/Props/LightBox": "Xform",
+   "/World/Props/LightBox/Visual": "Mesh",
+   "/World/Props/LightBox/Proxy": "Cube",
+   "/World/Props/HeavyBox": "Xform",
+   "/World/Props/HeavyBox/Visual": "Mesh",
+   "/World/Props/HeavyBox/Proxy": "Cube",
+   "/World/Looks": "",
+   "/World/Looks/GroundPaint": "Material",
+   "/World/Looks/GroundPaint/Surface": "Shader",
+   "/World/Looks/LightBoxPaint": "Material",
+   "/World/Looks/LightBoxPaint/Surface": "Shader",
+   "/World/Looks/HeavyBoxPaint": "Material",
+   "/World/Looks/HeavyBoxPaint/Surface": "Shader",
+   "/World/Looks/Contact": "Material",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Physics": "PhysicsScene"
+  },
+  "closure": {
+   "scenes0/SOURCE_CUSTOM/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_CUSTOM/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_CUSTOM/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_CUSTOM/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/SOURCE_CUSTOM/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_CUSTOM/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "excluded": [
+   "/World/Props/Ground/Proxy",
+   "/World/Props/LightBox/Proxy",
+   "/World/Props/HeavyBox/Proxy",
+   "/World/Physics"
+  ],
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "scenes0/SOURCE_CUSTOM/motion.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     false,
+     false
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Ground": "Xform",
+   "/World/Props/Ground/Visual": "Mesh",
+   "/World/Props/Ground/Proxy": "Cube",
+   "/World/Props/LightBox": "Xform",
+   "/World/Props/LightBox/Visual": "Mesh",
+   "/World/Props/LightBox/Proxy": "Cube",
+   "/World/Props/HeavyBox": "Xform",
+   "/World/Props/HeavyBox/Visual": "Mesh",
+   "/World/Props/HeavyBox/Proxy": "Cube",
+   "/World/Looks": "",
+   "/World/Looks/GroundPaint": "Material",
+   "/World/Looks/GroundPaint/Surface": "Shader",
+   "/World/Looks/LightBoxPaint": "Material",
+   "/World/Looks/LightBoxPaint/Surface": "Shader",
+   "/World/Looks/HeavyBoxPaint": "Material",
+   "/World/Looks/HeavyBoxPaint/Surface": "Shader",
+   "/World/Looks/Contact": "Material",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Physics": "PhysicsScene"
+  },
+  "closure": {
+   "scenes0/SOURCE_CUSTOM/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_CUSTOM/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_CUSTOM/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d",
+   "scenes0/SOURCE_CUSTOM/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_CUSTOM/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "excluded": [
+   "/World/Props/Ground/Proxy",
+   "/World/Props/LightBox/Proxy",
+   "/World/Props/HeavyBox/Proxy",
+   "/World/Physics"
+  ],
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "scenes0/SOURCE_PRISTINE/lit.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Ground": "Xform",
+   "/World/Props/Ground/Visual": "Mesh",
+   "/World/Props/Ground/Proxy": "Cube",
+   "/World/Props/LightBox": "Xform",
+   "/World/Props/LightBox/Visual": "Mesh",
+   "/World/Props/LightBox/Proxy": "Cube",
+   "/World/Props/HeavyBox": "Xform",
+   "/World/Props/HeavyBox/Visual": "Mesh",
+   "/World/Props/HeavyBox/Proxy": "Cube",
+   "/World/Looks": "",
+   "/World/Looks/GroundPaint": "Material",
+   "/World/Looks/GroundPaint/Surface": "Shader",
+   "/World/Looks/LightBoxPaint": "Material",
+   "/World/Looks/LightBoxPaint/Surface": "Shader",
+   "/World/Looks/HeavyBoxPaint": "Material",
+   "/World/Looks/HeavyBoxPaint/Surface": "Shader",
+   "/World/Looks/Contact": "Material",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Physics": "PhysicsScene"
+  },
+  "closure": {
+   "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_PRISTINE/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "excluded": [
+   "/World/Props/Ground/Proxy",
+   "/World/Props/LightBox/Proxy",
+   "/World/Props/HeavyBox/Proxy",
+   "/World/Physics"
+  ],
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "scenes0/SOURCE_PRISTINE/motion.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     false,
+     false
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Ground": "Xform",
+   "/World/Props/Ground/Visual": "Mesh",
+   "/World/Props/Ground/Proxy": "Cube",
+   "/World/Props/LightBox": "Xform",
+   "/World/Props/LightBox/Visual": "Mesh",
+   "/World/Props/LightBox/Proxy": "Cube",
+   "/World/Props/HeavyBox": "Xform",
+   "/World/Props/HeavyBox/Visual": "Mesh",
+   "/World/Props/HeavyBox/Proxy": "Cube",
+   "/World/Looks": "",
+   "/World/Looks/GroundPaint": "Material",
+   "/World/Looks/GroundPaint/Surface": "Shader",
+   "/World/Looks/LightBoxPaint": "Material",
+   "/World/Looks/LightBoxPaint/Surface": "Shader",
+   "/World/Looks/HeavyBoxPaint": "Material",
+   "/World/Looks/HeavyBoxPaint/Surface": "Shader",
+   "/World/Looks/Contact": "Material",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Physics": "PhysicsScene"
+  },
+  "closure": {
+   "scenes0/SOURCE_PRISTINE/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/SOURCE_PRISTINE/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/SOURCE_PRISTINE/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/SOURCE_PRISTINE/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/SOURCE_PRISTINE/motion.usda": "19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "excluded": [
+   "/World/Props/Ground/Proxy",
+   "/World/Props/LightBox/Proxy",
+   "/World/Props/HeavyBox/Proxy",
+   "/World/Physics"
+  ],
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "scenes0/Newton/litsoftstiffdrag.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Ground": "Xform",
+   "/World/Props/Ground/Visual": "Mesh",
+   "/World/Props/Result": "Xform",
+   "/World/Props/Result/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/GroundPaint": "Material",
+   "/World/Looks/GroundPaint/Surface": "Shader",
+   "/World/Looks/LightBoxPaint": "Material",
+   "/World/Looks/LightBoxPaint/Surface": "Shader",
+   "/World/Looks/HeavyBoxPaint": "Material",
+   "/World/Looks/HeavyBoxPaint/Surface": "Shader",
+   "/World/Looks/ResultPaint": "Material",
+   "/World/Looks/ResultPaint/Surface": "Shader",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight"
+  },
+  "closure": {
+   "scenes0/Newton/softstiffdrag.usda": "0525de19ed172e9aff78f342ce56a3f84345957d08227f83dc9c40d0be979802",
+   "scenes0/Newton/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/Newton/litsoftstiffdrag.usda": "5e6ec7addc0c6f388d6ff1b89f639103dd41219df0c84077a781694542611279"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "scenes0/Newton/lit.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Ground": "Xform",
+   "/World/Props/Ground/Visual": "Mesh",
+   "/World/Props/Ground/Proxy": "Cube",
+   "/World/Props/LightBox": "Xform",
+   "/World/Props/LightBox/Visual": "Mesh",
+   "/World/Props/LightBox/Proxy": "Cube",
+   "/World/Props/HeavyBox": "Xform",
+   "/World/Props/HeavyBox/Visual": "Mesh",
+   "/World/Props/HeavyBox/Proxy": "Cube",
+   "/World/Looks": "",
+   "/World/Looks/GroundPaint": "Material",
+   "/World/Looks/GroundPaint/Surface": "Shader",
+   "/World/Looks/LightBoxPaint": "Material",
+   "/World/Looks/LightBoxPaint/Surface": "Shader",
+   "/World/Looks/HeavyBoxPaint": "Material",
+   "/World/Looks/HeavyBoxPaint/Surface": "Shader",
+   "/World/Looks/Contact": "Material",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Physics": "PhysicsScene"
+  },
+  "closure": {
+   "scenes0/Newton/lit.usda": "c21dea24f37baaa87451e0f5dfe14cf7c6c762f76446e49df93b21d21e4bc300",
+   "scenes0/Newton/motion.usda": "e3769d6d76e648a4bb541fd95eec7758c9609d1f07766e840b1fb68427e0241c",
+   "scenes0/Newton/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/Newton/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+   "scenes0/Newton/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/Newton/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "excluded": [
+   "/World/Props/Ground/Proxy",
+   "/World/Props/LightBox/Proxy",
+   "/World/Props/HeavyBox/Proxy",
+   "/World/Physics"
+  ],
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "scenes0/Newton/litclosesoftstiffdrag.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Ground": "Xform",
+   "/World/Props/Ground/Visual": "Mesh",
+   "/World/Props/Result": "Xform",
+   "/World/Props/Result/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/GroundPaint": "Material",
+   "/World/Looks/GroundPaint/Surface": "Shader",
+   "/World/Looks/LightBoxPaint": "Material",
+   "/World/Looks/LightBoxPaint/Surface": "Shader",
+   "/World/Looks/HeavyBoxPaint": "Material",
+   "/World/Looks/HeavyBoxPaint/Surface": "Shader",
+   "/World/Looks/ResultPaint": "Material",
+   "/World/Looks/ResultPaint/Surface": "Shader",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight"
+  },
+  "closure": {
+   "scenes0/Newton/litsoftstiffdrag.usda": "5e6ec7addc0c6f388d6ff1b89f639103dd41219df0c84077a781694542611279",
+   "scenes0/Newton/softstiffdrag.usda": "0525de19ed172e9aff78f342ce56a3f84345957d08227f83dc9c40d0be979802",
+   "scenes0/Newton/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/Newton/litclosesoftstiffdrag.usda": "381fdbc5ed21d48968d4e6ecbbe1b14b15749a51db5b7f6c883c226a9431ed9c"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "scenes0/Newton/litcloth.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Ground": "Xform",
+   "/World/Props/Ground/Visual": "Mesh",
+   "/World/Props/Result": "Xform",
+   "/World/Props/Result/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/GroundPaint": "Material",
+   "/World/Looks/GroundPaint/Surface": "Shader",
+   "/World/Looks/LightBoxPaint": "Material",
+   "/World/Looks/LightBoxPaint/Surface": "Shader",
+   "/World/Looks/HeavyBoxPaint": "Material",
+   "/World/Looks/HeavyBoxPaint/Surface": "Shader",
+   "/World/Looks/ResultPaint": "Material",
+   "/World/Looks/ResultPaint/Surface": "Shader",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight"
+  },
+  "closure": {
+   "scenes0/Newton/litcloth.usda": "15ce446a3bb2ee922bf9013111c2cb414b57df84f3d71386f64e0ae92d0acb7a",
+   "scenes0/Newton/cloth.usda": "1809863e9b36d67d3607e73d1911ecbc07c2346c5ee0eb7b25b1d264ac6a7431",
+   "scenes0/Newton/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "scenes0/Newton/litclosecloth.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Ground": "Xform",
+   "/World/Props/Ground/Visual": "Mesh",
+   "/World/Props/Result": "Xform",
+   "/World/Props/Result/Visual": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/GroundPaint": "Material",
+   "/World/Looks/GroundPaint/Surface": "Shader",
+   "/World/Looks/LightBoxPaint": "Material",
+   "/World/Looks/LightBoxPaint/Surface": "Shader",
+   "/World/Looks/HeavyBoxPaint": "Material",
+   "/World/Looks/HeavyBoxPaint/Surface": "Shader",
+   "/World/Looks/ResultPaint": "Material",
+   "/World/Looks/ResultPaint/Surface": "Shader",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight"
+  },
+  "closure": {
+   "scenes0/Newton/litcloth.usda": "15ce446a3bb2ee922bf9013111c2cb414b57df84f3d71386f64e0ae92d0acb7a",
+   "scenes0/Newton/cloth.usda": "1809863e9b36d67d3607e73d1911ecbc07c2346c5ee0eb7b25b1d264ac6a7431",
+   "scenes0/Newton/litclosecloth.usda": "54d8cc2e055627686a4b41f92fcebbb53f781639f278321adaf1be619c5ace09",
+   "scenes0/Newton/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "scenes0/Newton/motion.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     3.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     false,
+     false
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Ground": "Xform",
+   "/World/Props/Ground/Visual": "Mesh",
+   "/World/Props/Ground/Proxy": "Cube",
+   "/World/Props/LightBox": "Xform",
+   "/World/Props/LightBox/Visual": "Mesh",
+   "/World/Props/LightBox/Proxy": "Cube",
+   "/World/Props/HeavyBox": "Xform",
+   "/World/Props/HeavyBox/Visual": "Mesh",
+   "/World/Props/HeavyBox/Proxy": "Cube",
+   "/World/Looks": "",
+   "/World/Looks/GroundPaint": "Material",
+   "/World/Looks/GroundPaint/Surface": "Shader",
+   "/World/Looks/LightBoxPaint": "Material",
+   "/World/Looks/LightBoxPaint/Surface": "Shader",
+   "/World/Looks/HeavyBoxPaint": "Material",
+   "/World/Looks/HeavyBoxPaint/Surface": "Shader",
+   "/World/Looks/Contact": "Material",
+   "/World/Cameras": "",
+   "/World/Cameras/Front": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight",
+   "/World/Physics": "PhysicsScene"
+  },
+  "closure": {
+   "scenes0/Newton/motion.usda": "e3769d6d76e648a4bb541fd95eec7758c9609d1f07766e840b1fb68427e0241c",
+   "scenes0/Newton/A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+   "scenes0/Newton/APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+   "scenes0/Newton/AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+   "scenes0/Newton/APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "excluded": [
+   "/World/Props/Ground/Proxy",
+   "/World/Props/LightBox/Proxy",
+   "/World/Props/HeavyBox/Proxy",
+   "/World/Physics"
+  ],
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "settings/exec/S2.usdc": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     2.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     false,
+     false
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Patch": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/Surface": "Material",
+   "/World/Looks/Surface/PBR": "Shader",
+   "/World/Cameras": "",
+   "/World/Cameras/Top": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight"
+  },
+  "closure": {
+   "settings/exec/S2.usdc": "0894f9d4ef86a89d0359b4f29cf070e92b745000d9b5366c72e2ed01306381ee"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "settings/exec/S0.usdc": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     2.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     false,
+     false
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Patch": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/Surface": "Material",
+   "/World/Looks/Surface/PBR": "Shader",
+   "/World/Cameras": "",
+   "/World/Cameras/Top": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight"
+  },
+  "closure": {
+   "settings/exec/S0.usdc": "1bea867aa52644797ae512ce4d4c52aca200b9c1de34dee0931670eed89138b1"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "settings/exec/litS2.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     2.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Patch": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/Surface": "Material",
+   "/World/Looks/Surface/PBR": "Shader",
+   "/World/Cameras": "",
+   "/World/Cameras/Top": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight"
+  },
+  "closure": {
+   "settings/exec/S2.usdc": "0894f9d4ef86a89d0359b4f29cf070e92b745000d9b5366c72e2ed01306381ee",
+   "settings/exec/litS2.usda": "a5636783c6b3626592901e47404187259ca6b61ae858b694db9d3f44d449dac9"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "settings/exec/litS0.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     2.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Patch": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/Surface": "Material",
+   "/World/Looks/Surface/PBR": "Shader",
+   "/World/Cameras": "",
+   "/World/Cameras/Top": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight"
+  },
+  "closure": {
+   "settings/exec/S0.usdc": "1bea867aa52644797ae512ce4d4c52aca200b9c1de34dee0931670eed89138b1",
+   "settings/exec/litS0.usda": "708ebf849ef71981625dcbbfeefd20adac96dbf33b47a11af6cca23dda67ecbb"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXPLICIT_ADAPTER"
+ },
+ "regression/mat.00000001/candidate-flat.usda": {
+  "issues": {},
+  "lights": {},
+  "paths": {},
+  "closure": {},
+  "status": "UNSUPPORTED",
+  "reason": "STAGE_COMPOSITION"
+ },
+ "regression/mat.00000001/preview-blue.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     2.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     false,
+     false
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Patch": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/Surface": "Material",
+   "/World/Looks/Surface/PBR": "Shader",
+   "/World/Cameras": "",
+   "/World/Cameras/Top": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight"
+  },
+  "closure": {
+   "regression/mat.00000001/preview-blue.usda": "af71ade45b715d688711af6907b2dc4e760633f0a4a27c889497c478b3a2d245"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "regression/mat.00000001/candidate-red.usda": {
+  "issues": {},
+  "lights": {},
+  "paths": {},
+  "closure": {},
+  "status": "UNSUPPORTED",
+  "reason": "STAGE_COMPOSITION"
+ },
+ "regression/mat.00000001/preview-red.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     2.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     false,
+     false
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Patch": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/Surface": "Material",
+   "/World/Looks/Surface/PBR": "Shader",
+   "/World/Cameras": "",
+   "/World/Cameras/Top": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight"
+  },
+  "closure": {
+   "regression/mat.00000001/preview-red.usda": "8b49d3a9e4af7c578f10e846ba46d0142aef84d10cbd1eea9e2f4f6a6e606de4"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "regression/mat.00000001/lit-red.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     2.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Patch": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/Surface": "Material",
+   "/World/Looks/Surface/PBR": "Shader",
+   "/World/Cameras": "",
+   "/World/Cameras/Top": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight"
+  },
+  "closure": {
+   "regression/mat.00000001/lit-red.usda": "b1797812973bbad9d5b367bfeb942396a817a9ea012957f4987914d92fbdbe52"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ },
+ "regression/mat.00000001/candidate-blue.usda": {
+  "issues": {},
+  "lights": {},
+  "paths": {},
+  "closure": {},
+  "status": "UNSUPPORTED",
+  "reason": "STAGE_COMPOSITION"
+ },
+ "regression/mat.00000001/lit-blue.usda": {
+  "issues": {},
+  "lights": {
+   "/World/Lights/Key": {
+    "intensity": [
+     2.0,
+     true
+    ],
+    "exposure": [
+     0.0,
+     false
+    ],
+    "normalize": [
+     true,
+     true
+    ],
+    "angle": [
+     0.5299999713897705,
+     false
+    ]
+   }
+  },
+  "paths": {
+   "/World": "Xform",
+   "/World/Props": "",
+   "/World/Props/Patch": "Mesh",
+   "/World/Looks": "",
+   "/World/Looks/Surface": "Material",
+   "/World/Looks/Surface/PBR": "Shader",
+   "/World/Cameras": "",
+   "/World/Cameras/Top": "Camera",
+   "/World/Lights": "",
+   "/World/Lights/Key": "DistantLight"
+  },
+  "closure": {
+   "regression/mat.00000001/lit-blue.usda": "be42e7be476d62cb05c7ed6c31ea16b17408227ff1a5f066032ef6ffce1c2f60"
+  },
+  "unit": 1.0,
+  "up": "Y",
+  "fps": 24.0,
+  "status": "EXACT_NATIVE"
+ }
+}

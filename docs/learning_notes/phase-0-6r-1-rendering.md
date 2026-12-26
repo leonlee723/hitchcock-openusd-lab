@@ -15,3 +15,9 @@ src/hydra/material.cpp 可映射 UsdUVTexture。新测试按固定相机投影�
 ## 失败处理
 
 初始配置缺 Xt，改用已有 compute04/xt 头文件和系统 libXt.so.6。源码构建第一次受会话中断影响，Ninja 继续已有空目录的剩余目标。调度器退出后不能仅凭文件存在认定任务完成。第二次通过受控 job 名和完整回执复测。未更换项目 SDK，也不回写旧 worker 环境。复现与原始日志索引见阶段报告。
+
+## 独立候选和采样定位
+
+- MX 链接 E02。FindUSDPixar.cmake 固定请求 MaterialXGenMsl。Linux 的既有 1.39.5 SDK 没有该目标，渲染代码也未引用其 API。独立 linux-mx-link.sh 仅过滤该参数。成功加载后 src/hydra/material.cpp:291 报缺少材质网络。delegate 仅指定 cycles 上下文，另尝试通用网络。不能从这条路径推出整个 Cycles 无法实现任何 MaterialX。
+- 色彩 E08、E09 渲染差异。程序 PNG 对常量参考在原值域误差更小。显式 sRGB 逆传递函数与 8 位线性量化只用于新目录。校准初次断言把 displayColor 也算进目标，改为只统计两个 inputs:diffuseColor。没有修改数值验收标准。
+- 动态深度。平地上表面 y=0，相机 y=1.2，焦距 533.333 px。按像素中心预期 z=640/(row+0.5−90)。默认若干行反推偏移接近 0.875，沿视线欧氏距离解释误差更大。锁定 Genesis 的 ext/pyrender/renderer.py 在 PYTEST_VERSION 存在时选择非多采样路径。诊断仅改隔离子进程，轨迹不变。结果支持采样差异假说，未证明全部驱动采用同一 resolve 机制。

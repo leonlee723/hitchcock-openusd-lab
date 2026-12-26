@@ -46,11 +46,18 @@ bash "$x/protect.sh" "$w" build
 "$py" -B "$x/mx.py" "$w"
 n=$w/second
 PHASE_JOB="$n" .venv/bin/python -B -m pytest -p no:cacheprovider -q "$x/test_contract.py"
+"$p" -B "$x/verify_buffers.py" "$n"
 "$py" -B "$x/resource_test.py" "$n"
 bash "$x/storm.sh" "$n"
 bash "$x/gui.sh" "$n"
 "$py" -B "$x/results.py" "$n" "$w/results"
 "$py" -B "$x/uv_result.py" "$n" "$w/results"
+"$py" -B "$x/calibrate.py" "$n"
+"$py" -B "$x/bake.py" "$n"
+"$py" -B "$x/sensor.py" "$w" "$w/sensor-default.json"
+"$py" -B "$x/sensor.py" "$w" "$w/sensor-single.json" dynamicSingle
+"$py" -B "$x/pair.py" "$w"
+"$py" -B "$x/rebuild_check.py" "$w"
 "$py" -B "$x/metrics.py" "$n"
 bash "$x/protect.sh" "$w" regression
 bash "$x/protect.sh" "$w" exit

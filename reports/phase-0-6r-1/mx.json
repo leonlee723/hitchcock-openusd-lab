@@ -1,0 +1,432 @@
+{
+  "direct-candidate-red": {
+    "elapsed": 0.6657693870074581,
+    "rc": 0,
+    "command": [
+      "taskset",
+      "-c",
+      "0-3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/host",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/regression/mat.00000001/candidate-red.usda",
+      "/World/Cameras/Top",
+      "0",
+      "336",
+      "192",
+      "CPU",
+      "8"
+    ],
+    "source": "20421174489b63f16822c166192ce3619ab5de70e516d202c581d02c8045f4b2",
+    "plugin": "e587ed9e262e096f8e2b92332b1b77478d499c03464ec975fddc3cc4b7fa2842",
+    "environment": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/direct-candidate-red",
+      "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/direct-candidate-red",
+      "PXR_PLUGINPATH_NAME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/install/hydra",
+      "CYCLES_DEVICE": "CPU",
+      "CYCLES_LOGGING": "1",
+      "CYCLES_LOGGING_LEVEL": "info",
+      "PXR_WORK_THREAD_LIMIT": "4",
+      "OMP_NUM_THREADS": "4",
+      "LD_LIBRARY_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/feature/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/zstd/lib"
+    },
+    "color": "821ae162373fe5662300cbdbe1dae7ba105dd28a9f01126ceecc824e0e16e8a9",
+    "mean": [
+      2.168677019653842e-05,
+      2.168677019653842e-05,
+      2.168677019653842e-05
+    ],
+    "roi": [
+      3.981624104199e-05,
+      3.981624104199e-05,
+      3.981624104199e-05
+    ],
+    "peak": 3.984244540333748e-05
+  },
+  "lit-candidate-red": {
+    "elapsed": 0.5654139159887563,
+    "rc": 0,
+    "command": [
+      "taskset",
+      "-c",
+      "0-3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/host",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/lit-candidate-red/lit.usda",
+      "/World/Cameras/Top",
+      "0",
+      "336",
+      "192",
+      "CPU",
+      "8"
+    ],
+    "source": "20421174489b63f16822c166192ce3619ab5de70e516d202c581d02c8045f4b2",
+    "plugin": "e587ed9e262e096f8e2b92332b1b77478d499c03464ec975fddc3cc4b7fa2842",
+    "environment": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/lit-candidate-red",
+      "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/lit-candidate-red",
+      "PXR_PLUGINPATH_NAME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/install/hydra",
+      "CYCLES_DEVICE": "CPU",
+      "CYCLES_LOGGING": "1",
+      "CYCLES_LOGGING_LEVEL": "info",
+      "PXR_WORK_THREAD_LIMIT": "4",
+      "OMP_NUM_THREADS": "4",
+      "LD_LIBRARY_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/feature/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/zstd/lib"
+    },
+    "color": "69ee42b3fd4e80f0ab9601e752d875226df1b6d0ab6245fd49e7478dede195f6",
+    "mean": [
+      0.32270434498786926,
+      0.32270434498786926,
+      0.32270434498786926
+    ],
+    "roi": [
+      0.5924695730209351,
+      0.5924695730209351,
+      0.5924695730209351
+    ],
+    "peak": 0.5928608775138855
+  },
+  "direct-candidate-blue": {
+    "elapsed": 0.5655828700109851,
+    "rc": 0,
+    "command": [
+      "taskset",
+      "-c",
+      "0-3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/host",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/regression/mat.00000001/candidate-blue.usda",
+      "/World/Cameras/Top",
+      "0",
+      "336",
+      "192",
+      "CPU",
+      "8"
+    ],
+    "source": "193f04a093b9bab5826691c07cce01c06cf33d1aad3d186fc9dd7e96d8cccb67",
+    "plugin": "e587ed9e262e096f8e2b92332b1b77478d499c03464ec975fddc3cc4b7fa2842",
+    "environment": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/direct-candidate-blue",
+      "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/direct-candidate-blue",
+      "PXR_PLUGINPATH_NAME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/install/hydra",
+      "CYCLES_DEVICE": "CPU",
+      "CYCLES_LOGGING": "1",
+      "CYCLES_LOGGING_LEVEL": "info",
+      "PXR_WORK_THREAD_LIMIT": "4",
+      "OMP_NUM_THREADS": "4",
+      "LD_LIBRARY_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/feature/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/zstd/lib"
+    },
+    "color": "821ae162373fe5662300cbdbe1dae7ba105dd28a9f01126ceecc824e0e16e8a9",
+    "mean": [
+      2.168677019653842e-05,
+      2.168677019653842e-05,
+      2.168677019653842e-05
+    ],
+    "roi": [
+      3.981624104199e-05,
+      3.981624104199e-05,
+      3.981624104199e-05
+    ],
+    "peak": 3.984244540333748e-05
+  },
+  "lit-candidate-blue": {
+    "elapsed": 0.7157071379770059,
+    "rc": 0,
+    "command": [
+      "taskset",
+      "-c",
+      "0-3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/host",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/lit-candidate-blue/lit.usda",
+      "/World/Cameras/Top",
+      "0",
+      "336",
+      "192",
+      "CPU",
+      "8"
+    ],
+    "source": "193f04a093b9bab5826691c07cce01c06cf33d1aad3d186fc9dd7e96d8cccb67",
+    "plugin": "e587ed9e262e096f8e2b92332b1b77478d499c03464ec975fddc3cc4b7fa2842",
+    "environment": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/lit-candidate-blue",
+      "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/lit-candidate-blue",
+      "PXR_PLUGINPATH_NAME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/install/hydra",
+      "CYCLES_DEVICE": "CPU",
+      "CYCLES_LOGGING": "1",
+      "CYCLES_LOGGING_LEVEL": "info",
+      "PXR_WORK_THREAD_LIMIT": "4",
+      "OMP_NUM_THREADS": "4",
+      "LD_LIBRARY_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/feature/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/zstd/lib"
+    },
+    "color": "69ee42b3fd4e80f0ab9601e752d875226df1b6d0ab6245fd49e7478dede195f6",
+    "mean": [
+      0.32270434498786926,
+      0.32270434498786926,
+      0.32270434498786926
+    ],
+    "roi": [
+      0.5924695730209351,
+      0.5924695730209351,
+      0.5924695730209351
+    ],
+    "peak": 0.5928608775138855
+  },
+  "direct-candidate-flat": {
+    "elapsed": 0.515315444994485,
+    "rc": 0,
+    "command": [
+      "taskset",
+      "-c",
+      "0-3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/host",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/regression/mat.00000001/candidate-flat.usda",
+      "/World/Cameras/Top",
+      "0",
+      "336",
+      "192",
+      "CPU",
+      "8"
+    ],
+    "source": "b2b49bcdc2007fe6831e140ca4740a6224cf4de11300fdeee02701f65e8f3a3b",
+    "plugin": "e587ed9e262e096f8e2b92332b1b77478d499c03464ec975fddc3cc4b7fa2842",
+    "environment": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/direct-candidate-flat",
+      "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/direct-candidate-flat",
+      "PXR_PLUGINPATH_NAME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/install/hydra",
+      "CYCLES_DEVICE": "CPU",
+      "CYCLES_LOGGING": "1",
+      "CYCLES_LOGGING_LEVEL": "info",
+      "PXR_WORK_THREAD_LIMIT": "4",
+      "OMP_NUM_THREADS": "4",
+      "LD_LIBRARY_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/feature/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/zstd/lib"
+    },
+    "color": "821ae162373fe5662300cbdbe1dae7ba105dd28a9f01126ceecc824e0e16e8a9",
+    "mean": [
+      2.168677019653842e-05,
+      2.168677019653842e-05,
+      2.168677019653842e-05
+    ],
+    "roi": [
+      3.981624104199e-05,
+      3.981624104199e-05,
+      3.981624104199e-05
+    ],
+    "peak": 3.984244540333748e-05
+  },
+  "lit-candidate-flat": {
+    "elapsed": 0.5655142620089464,
+    "rc": 0,
+    "command": [
+      "taskset",
+      "-c",
+      "0-3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/host",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/lit-candidate-flat/lit.usda",
+      "/World/Cameras/Top",
+      "0",
+      "336",
+      "192",
+      "CPU",
+      "8"
+    ],
+    "source": "b2b49bcdc2007fe6831e140ca4740a6224cf4de11300fdeee02701f65e8f3a3b",
+    "plugin": "e587ed9e262e096f8e2b92332b1b77478d499c03464ec975fddc3cc4b7fa2842",
+    "environment": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/lit-candidate-flat",
+      "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/lit-candidate-flat",
+      "PXR_PLUGINPATH_NAME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/install/hydra",
+      "CYCLES_DEVICE": "CPU",
+      "CYCLES_LOGGING": "1",
+      "CYCLES_LOGGING_LEVEL": "info",
+      "PXR_WORK_THREAD_LIMIT": "4",
+      "OMP_NUM_THREADS": "4",
+      "LD_LIBRARY_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/feature/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/zstd/lib"
+    },
+    "color": "69ee42b3fd4e80f0ab9601e752d875226df1b6d0ab6245fd49e7478dede195f6",
+    "mean": [
+      0.32270434498786926,
+      0.32270434498786926,
+      0.32270434498786926
+    ],
+    "roi": [
+      0.5924695730209351,
+      0.5924695730209351,
+      0.5924695730209351
+    ],
+    "peak": 0.5928608775138855
+  },
+  "direct-preview-red": {
+    "elapsed": 0.4149578500073403,
+    "rc": 0,
+    "command": [
+      "taskset",
+      "-c",
+      "0-3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/host",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/regression/mat.00000001/preview-red.usda",
+      "/World/Cameras/Top",
+      "0",
+      "336",
+      "192",
+      "CPU",
+      "8"
+    ],
+    "source": "8b49d3a9e4af7c578f10e846ba46d0142aef84d10cbd1eea9e2f4f6a6e606de4",
+    "plugin": "e587ed9e262e096f8e2b92332b1b77478d499c03464ec975fddc3cc4b7fa2842",
+    "environment": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/direct-preview-red",
+      "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/direct-preview-red",
+      "PXR_PLUGINPATH_NAME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/install/hydra",
+      "CYCLES_DEVICE": "CPU",
+      "CYCLES_LOGGING": "1",
+      "CYCLES_LOGGING_LEVEL": "info",
+      "PXR_WORK_THREAD_LIMIT": "4",
+      "OMP_NUM_THREADS": "4",
+      "LD_LIBRARY_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/feature/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/zstd/lib"
+    },
+    "color": "b866db3f1fda4f3bb91651909b44a7a04bdf5a7e16792bf4f7be0a13ca6ffdf7",
+    "mean": [
+      2.3008316929917783e-05,
+      1.8927198652818333e-06,
+      1.5502814676437993e-06
+    ],
+    "roi": [
+      4.178742892690934e-05,
+      3.48069193023548e-06,
+      2.8595056846825173e-06
+    ],
+    "peak": 4.1789840906858444e-05
+  },
+  "lit-preview-red": {
+    "elapsed": 0.41491846399731,
+    "rc": 0,
+    "command": [
+      "taskset",
+      "-c",
+      "0-3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/host",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/lit-preview-red/lit.usda",
+      "/World/Cameras/Top",
+      "0",
+      "336",
+      "192",
+      "CPU",
+      "8"
+    ],
+    "source": "8b49d3a9e4af7c578f10e846ba46d0142aef84d10cbd1eea9e2f4f6a6e606de4",
+    "plugin": "e587ed9e262e096f8e2b92332b1b77478d499c03464ec975fddc3cc4b7fa2842",
+    "environment": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/lit-preview-red",
+      "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/lit-preview-red",
+      "PXR_PLUGINPATH_NAME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/install/hydra",
+      "CYCLES_DEVICE": "CPU",
+      "CYCLES_LOGGING": "1",
+      "CYCLES_LOGGING_LEVEL": "info",
+      "PXR_WORK_THREAD_LIMIT": "4",
+      "OMP_NUM_THREADS": "4",
+      "LD_LIBRARY_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/feature/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/zstd/lib"
+    },
+    "color": "011a6c96793a95dc5852acd45e5684cf786d3d612c1a8532d235ae938f2d646f",
+    "mean": [
+      0.34239768981933594,
+      0.02816394716501236,
+      0.02306840568780899
+    ],
+    "roi": [
+      0.6218008995056152,
+      0.0517931692302227,
+      0.04254977032542229
+    ],
+    "peak": 0.621838390827179
+  },
+  "direct-preview-blue": {
+    "elapsed": 0.4650559109868482,
+    "rc": 0,
+    "command": [
+      "taskset",
+      "-c",
+      "0-3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/host",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/regression/mat.00000001/preview-blue.usda",
+      "/World/Cameras/Top",
+      "0",
+      "336",
+      "192",
+      "CPU",
+      "8"
+    ],
+    "source": "af71ade45b715d688711af6907b2dc4e760633f0a4a27c889497c478b3a2d245",
+    "plugin": "e587ed9e262e096f8e2b92332b1b77478d499c03464ec975fddc3cc4b7fa2842",
+    "environment": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/direct-preview-blue",
+      "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/direct-preview-blue",
+      "PXR_PLUGINPATH_NAME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/install/hydra",
+      "CYCLES_DEVICE": "CPU",
+      "CYCLES_LOGGING": "1",
+      "CYCLES_LOGGING_LEVEL": "info",
+      "PXR_WORK_THREAD_LIMIT": "4",
+      "OMP_NUM_THREADS": "4",
+      "LD_LIBRARY_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/feature/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/zstd/lib"
+    },
+    "color": "9c890cf76d02196f6b47e2632d33134816c2c3bde4f3f83328df0e7a01584ce7",
+    "mean": [
+      1.5502814676437993e-06,
+      2.6917789455183083e-06,
+      2.3008316929917783e-05
+    ],
+    "roi": [
+      2.8595056846825173e-06,
+      4.9301283979730215e-06,
+      4.178742892690934e-05
+    ],
+    "peak": 4.1789840906858444e-05
+  },
+  "lit-preview-blue": {
+    "elapsed": 0.4153443100221921,
+    "rc": 0,
+    "command": [
+      "taskset",
+      "-c",
+      "0-3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/host",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/lit-preview-blue/lit.usda",
+      "/World/Cameras/Top",
+      "0",
+      "336",
+      "192",
+      "CPU",
+      "8"
+    ],
+    "source": "af71ade45b715d688711af6907b2dc4e760633f0a4a27c889497c478b3a2d245",
+    "plugin": "e587ed9e262e096f8e2b92332b1b77478d499c03464ec975fddc3cc4b7fa2842",
+    "environment": {
+      "PATH": "/usr/bin:/bin",
+      "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/lit-preview-blue",
+      "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/lit-preview-blue",
+      "PXR_PLUGINPATH_NAME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/install/hydra",
+      "CYCLES_DEVICE": "CPU",
+      "CYCLES_LOGGING": "1",
+      "CYCLES_LOGGING_LEVEL": "info",
+      "PXR_WORK_THREAD_LIMIT": "4",
+      "OMP_NUM_THREADS": "4",
+      "LD_LIBRARY_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute04/feature/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/mx2/libs/zstd/lib"
+    },
+    "color": "94cd8f254b269d3f6c3d3726041b03b6a8184d921e024574e47d29281e212855",
+    "mean": [
+      0.02306840568780899,
+      0.040054239332675934,
+      0.34239768981933594
+    ],
+    "roi": [
+      0.04254977032542229,
+      0.073360875248909,
+      0.6218008995056152
+    ],
+    "peak": 0.621838390827179
+  }
+}

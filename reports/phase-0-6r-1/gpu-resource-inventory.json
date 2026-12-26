@@ -1,0 +1,14 @@
+{
+ "device": {
+  "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+  "pci": "00000000:01:00.0",
+  "total": 16384,
+  "free": 15761,
+  "util": 0
+ },
+ "driver": "name, driver_version, compute_cap\nNVIDIA GeForce RTX 3080 Laptop GPU, 580.196.07, 8.6",
+ "budgetMiB": 8192,
+ "headroomMiB": 2048,
+ "mode": "serial on one UUID, soft polling, same-process Genesis+Quadrants billed once",
+ "unexpectedExit": "dynamic2 supervisor interrupted, verified child exit=0 and state hash identical; no compute apps; flock free 2026-12-27T01:44:54+08:00\n"
+}

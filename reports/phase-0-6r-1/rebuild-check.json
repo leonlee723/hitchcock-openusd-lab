@@ -1,0 +1,338 @@
+{
+ "CPU_base_0": {
+  "color": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "depth": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "normal": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "primId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "instanceId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "within": true
+ },
+ "CPU_adapt_0": {
+  "color": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "depth": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "normal": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "primId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "instanceId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "within": true
+ },
+ "CPU_complex_0": {
+  "color": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "depth": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "normal": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "primId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "instanceId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "within": true
+ },
+ "CPU_physics_0": {
+  "color": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "depth": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "normal": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "primId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "instanceId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "within": true
+ },
+ "CUDA_base_0": {
+  "color": {
+   "identical": false,
+   "mae": 1.1331965366068175e-09,
+   "max": 9.5367431640625e-07
+  },
+  "depth": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "normal": {
+   "identical": false,
+   "mae": 3.382252811157116e-10,
+   "max": 1.1920928955078125e-07
+  },
+  "primId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "instanceId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "within": true
+ },
+ "CUDA_adapt_0": {
+  "color": {
+   "identical": false,
+   "mae": 1.6063379515429688e-09,
+   "max": 9.5367431640625e-07
+  },
+  "depth": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "normal": {
+   "identical": false,
+   "mae": 8.252806216191289e-10,
+   "max": 1.1920928955078125e-07
+  },
+  "primId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "instanceId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "within": true
+ },
+ "CUDA_complex_0": {
+  "color": {
+   "identical": false,
+   "mae": 2.0997301675151903e-09,
+   "max": 9.5367431640625e-07
+  },
+  "depth": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "normal": {
+   "identical": false,
+   "mae": 8.223804415230518e-10,
+   "max": 1.7881393432617188e-07
+  },
+  "primId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "instanceId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "within": true
+ },
+ "CUDA_physics_0": {
+  "color": {
+   "identical": false,
+   "mae": 1.326614706975704e-09,
+   "max": 1.7881393432617188e-07
+  },
+  "depth": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "normal": {
+   "identical": false,
+   "mae": 2.3449577835066293e-09,
+   "max": 1.7881393432617188e-07
+  },
+  "primId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "instanceId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "within": true
+ },
+ "OPTIX_base_0": {
+  "color": {
+   "identical": false,
+   "mae": 1.1880876282788222e-09,
+   "max": 9.5367431640625e-07
+  },
+  "depth": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "normal": {
+   "identical": false,
+   "mae": 3.7543712583243405e-10,
+   "max": 1.1920928955078125e-07
+  },
+  "primId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "instanceId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "within": true
+ },
+ "OPTIX_adapt_0": {
+  "color": {
+   "identical": false,
+   "mae": 1.5562333643970305e-09,
+   "max": 9.5367431640625e-07
+  },
+  "depth": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "normal": {
+   "identical": false,
+   "mae": 7.955530123560095e-10,
+   "max": 1.1920928955078125e-07
+  },
+  "primId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "instanceId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "within": true
+ },
+ "OPTIX_complex_0": {
+  "color": {
+   "identical": false,
+   "mae": 1.9793837680026627e-09,
+   "max": 9.5367431640625e-07
+  },
+  "depth": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "normal": {
+   "identical": false,
+   "mae": 9.06634323172284e-10,
+   "max": 1.1920928955078125e-07
+  },
+  "primId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "instanceId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "within": true
+ },
+ "OPTIX_physics_0": {
+  "color": {
+   "identical": false,
+   "mae": 1.3144426658229236e-09,
+   "max": 1.1920928955078125e-07
+  },
+  "depth": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "normal": {
+   "identical": false,
+   "mae": 2.446227220787023e-09,
+   "max": 1.1920928955078125e-07
+  },
+  "primId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "instanceId": {
+   "identical": true,
+   "mae": 0.0,
+   "max": 0.0
+  },
+  "within": true
+ }
+}

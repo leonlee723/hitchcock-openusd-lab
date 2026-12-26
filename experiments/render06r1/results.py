@@ -120,3 +120,4 @@ for name in ('base','metal','rough','tex','texflip','texsrgb','lit-red','lit-blu
     colors[name]=dict(mean=a.mean((0,1)).tolist(),center=a[70:104,66:110].mean((0,1)).tolist(),floor=a[155:175,107:215].mean((0,1)).tolist())
 for a,b in [('tex','texflip'),('tex','texsrgb'),('base','rough'),('base','metal')]:colors[a+'-'+b]=diff(a,b)
 save(out/'controls.json',dict(geometry=geom,lights=lights,colors=colors))
+sheet(['close'+part+str(t) for part in ('cloth','softstiffdrag') for t in (0,12,24)],'deformation.png',3)

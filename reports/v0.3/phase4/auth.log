@@ -1,0 +1,4 @@
+Core 2280153 <repo>/.lab/p1/envs/core/bin/python worker loaded before call: false
+Task strands-5048a7f8998d40e697edb346aeed67a0 Worker 2280270
+PASS director 2 requests, openhands 6 requests, distinct endpoints and Bearer keys (TOML replay)
+94 passed in 43.76s

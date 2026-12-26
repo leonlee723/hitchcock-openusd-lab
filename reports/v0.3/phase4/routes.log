@@ -1,0 +1,5 @@
+Core 2128472 <repo>/.lab/p1/envs/core/bin/python worker loaded before call: false
+Task strands-969f1f9036d449dfa7fec4dee9b05800 Worker 2128532
+PASS director 2 requests, openhands 6 requests, distinct endpoints (replay)
+FAILED tests/test_agents.py::test_editor_paths - AssertionError: hitchcock
+93 passed in 48.92s

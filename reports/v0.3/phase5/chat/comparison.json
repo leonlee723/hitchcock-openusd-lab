@@ -1,0 +1,35 @@
+{
+  "rebuild_identical": true,
+  "changes": {
+    "Top": {
+      "before": 1.399999976158142,
+      "after": 1.600000023841858,
+      "expected_delta": 0.2
+    },
+    "Legs/FL": {
+      "before": -0.635,
+      "after": -0.7350000000000001,
+      "expected_delta": -0.1
+    },
+    "Legs/FR": {
+      "before": 0.635,
+      "after": 0.7350000000000001,
+      "expected_delta": 0.1
+    },
+    "Legs/BL": {
+      "before": -0.635,
+      "after": -0.7350000000000001,
+      "expected_delta": -0.1
+    },
+    "Legs/BR": {
+      "before": 0.635,
+      "after": 0.7350000000000001,
+      "expected_delta": 0.1
+    },
+    "Drawer/Front": {
+      "before": 1.190000057220459,
+      "after": 1.3899999856948853,
+      "expected_delta": 0.2
+    }
+  }
+}

@@ -1,0 +1,20 @@
+import unittest
+from solution import volume
+
+
+class TestVolume(unittest.TestCase):
+    def test_integer_dimensions(self):
+        self.assertEqual(volume(2, 3, 4), 24)
+
+    def test_zero_dimension(self):
+        self.assertEqual(volume(0, 3, 4), 0)
+        self.assertEqual(volume(2, 0, 4), 0)
+        self.assertEqual(volume(2, 3, 0), 0)
+
+    def test_fractional_dimensions(self):
+        self.assertEqual(volume(0.5, 2, 3), 3.0)
+        self.assertEqual(volume(1.5, 2.5, 4.0), 15.0)
+
+
+if __name__ == "__main__":
+    unittest.main()

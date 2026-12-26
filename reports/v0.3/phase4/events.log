@@ -1,0 +1,45 @@
+PASS internal lazy factory API [2012142]
+PASS internal lazy factory config [2012142]
+repair invoke coding.openhands e54c2ab4f7ff4c298e8c44f302e749fc
+{"request_id": "e54c2ab4f7ff4c298e8c44f302e749fc", "sequence": 1, "type": "started", "payload": {"pid": 2012250, "environment": "openhands", "task_id": "volume"}}
+<repo>/third_party/openhands-sdk/openhands/sdk/llm/utils/telemetry.py:674: UserWarning: Cost calculation failed: This model isn't mapped yet. model=local-fixture, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+  warnings.warn(f"Cost calculation failed: {e}")
+{"request_id": "e54c2ab4f7ff4c298e8c44f302e749fc", "sequence": 2, "type": "action", "payload": {"tool": "file_editor", "operation": "create", "file": "solution.py"}}
+{"request_id": "e54c2ab4f7ff4c298e8c44f302e749fc", "sequence": 3, "type": "observation", "payload": {"tool": "file_editor", "error": false}}
+{"request_id": "e54c2ab4f7ff4c298e8c44f302e749fc", "sequence": 4, "type": "action", "payload": {"tool": "file_editor", "operation": "create", "file": "test_solution.py"}}
+{"request_id": "e54c2ab4f7ff4c298e8c44f302e749fc", "sequence": 5, "type": "observation", "payload": {"tool": "file_editor", "error": false}}
+{"request_id": "e54c2ab4f7ff4c298e8c44f302e749fc", "sequence": 6, "type": "action", "payload": {"tool": "terminal"}}
+{"request_id": "e54c2ab4f7ff4c298e8c44f302e749fc", "sequence": 7, "type": "observation", "payload": {"tool": "terminal", "error": true, "command": "python -B -m unittest -v test_solution", "exit_code": 1, "passed": false}}
+{"request_id": "e54c2ab4f7ff4c298e8c44f302e749fc", "sequence": 8, "type": "action", "payload": {"tool": "file_editor", "operation": "str_replace", "file": "solution.py"}}
+{"request_id": "e54c2ab4f7ff4c298e8c44f302e749fc", "sequence": 9, "type": "observation", "payload": {"tool": "file_editor", "error": false}}
+{"request_id": "e54c2ab4f7ff4c298e8c44f302e749fc", "sequence": 10, "type": "action", "payload": {"tool": "terminal"}}
+{"request_id": "e54c2ab4f7ff4c298e8c44f302e749fc", "sequence": 11, "type": "observation", "payload": {"tool": "terminal", "error": false, "command": "python -B -m unittest -v test_solution", "exit_code": 0, "passed": true}}
+{"request_id": "e54c2ab4f7ff4c298e8c44f302e749fc", "sequence": 12, "type": "artifacts", "payload": {"files": ["solution.py", "test_solution.py"]}}
+ {"request_id": "e54c2ab4f7ff4c298e8c44f302e749fc", "output_schema": "coding.result.v1", "output": {"summary": "Created solution and unit tests", "tests_passed": true, "test_runs": 2, "edits": 3, "pid": 2012250}, "artifacts": [{"task_id": "volume", "artifact_id": "solution.py", "path": "solution.py", "media_type": "text/x-python", "size": 42, "sha256": "67c6febe14fe2c047c3b8810bf1214364e4e4f9a991807b56cae925ad237cffd"}, {"task_id": "volume", "artifact_id": "test_solution.py", "path": "test_solution.py", "media_type": "text/x-python", "size": 145, "sha256": "a8b56e13af73beced0a680918fe2bb36120dbbb84a14b1886e6ed7365c43d365"}], "task_id": "volume"}
+
+forbidden invoke coding.openhands ef0a7890aebc475f8b8783b7f8d27a28
+{"request_id": "ef0a7890aebc475f8b8783b7f8d27a28", "sequence": 1, "type": "started", "payload": {"pid": 2012844, "environment": "openhands", "task_id": "volume"}}
+<repo>/third_party/openhands-sdk/openhands/sdk/llm/utils/telemetry.py:674: UserWarning: Cost calculation failed: This model isn't mapped yet. model=local-fixture, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+  warnings.warn(f"Cost calculation failed: {e}")
+{"request_id": "ef0a7890aebc475f8b8783b7f8d27a28", "sequence": 2, "type": "action", "payload": {"tool": "terminal"}}
+{"task_id": "volume", "request_id": "ef0a7890aebc475f8b8783b7f8d27a28", "message": "Invalid forbidden", "code": "FORBIDDEN", "retryable": false, "details": {}}
+
+incomplete invoke coding.openhands 083d144bed7d4faca3ac77a238386bf3
+{"request_id": "083d144bed7d4faca3ac77a238386bf3", "sequence": 1, "type": "started", "payload": {"pid": 2013421, "environment": "openhands", "task_id": "volume"}}
+<repo>/third_party/openhands-sdk/openhands/sdk/llm/utils/telemetry.py:674: UserWarning: Cost calculation failed: This model isn't mapped yet. model=local-fixture, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+  warnings.warn(f"Cost calculation failed: {e}")
+{"request_id": "083d144bed7d4faca3ac77a238386bf3", "sequence": 2, "type": "action", "payload": {"tool": "file_editor", "operation": "create", "file": "solution.py"}}
+{"request_id": "083d144bed7d4faca3ac77a238386bf3", "sequence": 3, "type": "observation", "payload": {"tool": "file_editor", "error": false}}
+{"request_id": "083d144bed7d4faca3ac77a238386bf3", "sequence": 4, "type": "action", "payload": {"tool": "file_editor", "operation": "create", "file": "test_solution.py"}}
+{"request_id": "083d144bed7d4faca3ac77a238386bf3", "sequence": 5, "type": "observation", "payload": {"tool": "file_editor", "error": false}}
+{"request_id": "083d144bed7d4faca3ac77a238386bf3", "sequence": 6, "type": "action", "payload": {"tool": "terminal"}}
+{"request_id": "083d144bed7d4faca3ac77a238386bf3", "sequence": 7, "type": "observation", "payload": {"tool": "terminal", "error": true, "command": "python -B -m unittest -v test_solution", "exit_code": 1, "passed": false}}
+{"task_id": "volume", "request_id": "083d144bed7d4faca3ac77a238386bf3", "message": "No verified coding result", "code": "TEST_FAILED", "retryable": false, "details": {"status": "finished", "test_runs": 1, "edits": 2}}
+91 passed in 43.89s
+invoke coding.openhands 2b97006d70e94320bcf2f21503af34e0
+<repo>/third_party/openhands-sdk/openhands/sdk/llm/utils/telemetry.py:674: UserWarning: Cost calculation failed: This model isn't mapped yet. model=local-fixture, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+  warnings.warn(f"Cost calculation failed: {e}")
+Core 2008091 <repo>/.lab/p1/envs/core/bin/python worker loaded before call: false
+Strands tool result {"toolUseId": "delegate", "status": "success", "content": [{"text": "{\"request_id\": \"2b97006d70e94320bcf2f21503af34e0\", \"output_schema\": \"coding.result.v1\", \"output\": {\"summary\": \"Created solution and unit tests\", \"tests_passed\": true, \"test_runs\": 2, \"edits\": 3, \"pid\": 2008209}, \"artifacts\": [{\"task_id\": \"strands-740d19a9b1164626a6a3787bb541af5a\", \"artifact_id\": \"solution.py\", \"path\": \"solution.py\", \"media_type\": \"text/x-python\", \"size\": 42, \"sha256\": \"67c6febe14fe2c047c3b8810bf1214364e4e4f9a991807b56cae925ad237cffd\"}, {\"task_id\": \"strands-740d19a9b1164626a6a3787bb541af5a\", \"artifact_id\": \"test_solution.py\", \"path\": \"test_solution.py\", \"media_type\": \"text/x-python\", \"size\": 145, \"sha256\": \"a8b56e13af73beced0a680918fe2bb36120dbbb84a14b1886e6ed7365c43d365\"}]}"}]}
+PASS Strands -> OpenHands -> repair -> Strands (replay models)
+{"task_id": "e3a892e5f2c9469d99a8aaea9996395d", "request_id": null, "message": "Set HITCHCOCK_MODEL and HITCHCOCK_BASE_URL for a local model", "code": "MODEL_UNAVAILABLE", "retryable": false, "details": {}}

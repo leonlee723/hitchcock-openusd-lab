@@ -1,0 +1,4 @@
+    assert len(results) == 1 and results[0]["status"] == "success"
+AssertionError
+PASS director 2 requests, openhands 6 requests, distinct endpoints and Bearer keys (TOML replay)
+95 passed in 46.50s

@@ -1,0 +1,16 @@
+{
+  "task": "制作一张宽 1.4 米、深 0.7 米、高 0.76 米的胡桃木书桌，四条桌腿，正面一个抽屉，黄铜拉手。",
+  "task_id": "p5-chat-1797843211",
+  "asset": "/Desk",
+  "project": null,
+  "scene": null,
+  "shot": null,
+  "unit": "m",
+  "tolerance": 1e-05,
+  "parameters": {
+    "width": 1.4,
+    "depth": 0.7,
+    "height": 0.76
+  },
+  "plan": "Local metres Y up, ground Y=0, front +Z. One /Desk Xform defaultPrim.\nAll components are axis-aligned UsdGeom.Cube size 1, translate then scale by full dimensions.\nLet w,d,h = width,depth,height. Centers and full sizes in XYZ. Stable paths relative to /Desk:\nTop (0,h-.02,0) size (w,.04,d).\nLegs/FL,FR,BL,BR at x=+-(w/2-.065), z=+-(d/2-.065), y=(h-.04)/2,\nL negative X, F positive Z. size (.055,h-.04,.055).\nFrame/Back (0,h-.10,-d/2+.065) size (w-.185,.12,.03).\nFrame/Left,Right (+-(w/2-.065),h-.10,0) size (.03,.12,d-.185).\nDrawer/Front (0,h-.105,d/2-.045) size (w-.21,.11,.02).\nDrawer/Bottom (0,h-.144,.045) size (w-.24,.012,d-.20).\nDrawer/Left,Right (+-(w/2-.127),h-.098,.045) size (.014,.08,d-.20).\nDrawer/Back (0,h-.098,-d/2+.152) size (w-.268,.08,.014).\nDrawer/Pull (0,h-.105,d/2-.0225) size (.15,.018,.025).\nLooks/Wood UsdShade.Material diffuseColor (.31,.115,.045), roughness .38.\nLooks/Brass diffuseColor (.65,.36,.10), roughness .26, metallic .85 only on Pull.\nUse UsdPreviewSurface shaders with connected surface outputs and explicitly call\nUsdShade.MaterialBindingAPI.Apply(cube.GetPrim()).Bind(material) for each Cube.\nDeclare shader.CreateOutput(\"surface\", Sdf.ValueTypeNames.Token) before connecting it.\nNo external assets, animation or other geometry. 24 fps and timeCodesPerSecond. Single self-contained USDA."
+}

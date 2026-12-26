@@ -1,0 +1,9 @@
+{
+  "pid": 2350640,
+  "python": "<repo>/.lab/p1/envs/core/bin/python",
+  "prefix": "<repo>/.lab/p1/envs/core",
+  "request_id": "d13071ec2a4d48c185cac052eda27c77",
+  "task": "制作一张宽 1.4 米、深 0.7 米、高 0.76 米的胡桃木书桌，四条桌腿，正面一个抽屉，黄铜拉手。",
+  "prop_request": "bc5c9eb0d7ef4557820e1bce51080883",
+  "summary": "已完成（审核通过 PASS）。\n\n书桌已按要求生成：宽 1.4 米、深 0.7 米、高 0.76 米，胡桃木材质，四条桌腿，正面一个抽屉配黄铜拉手。\n\n产出文件包括：\n- 模型：`desk.usda`（另有 `repeat.usda`、`wide.usda` 复核版本）\n- 校验：`desk.validation.json`、`repeat.validation.json`、`wide.validation.json`（均已通过）\n- 数据与脚本：`spec.json`、`solution.py`、`test_solution.py`、`desk.json`、`manifest.json` 等"
+}

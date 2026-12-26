@@ -1,0 +1,16 @@
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK
+prop desk PASS f720df9a56eb96b6c9230280dfcbe35acce5d92ffaf605d33df4dae24e21b6db
+prop repeat PASS f720df9a56eb96b6c9230280dfcbe35acce5d92ffaf605d33df4dae24e21b6db
+prop wide PASS 7f91aed482fbac2268467ba91cabd3612241515523ee67ff50464611309868b2
+prop {"rebuild_identical": true, "changes": {"Top": {"before": 1.399999976158142, "after": 1.600000023841858, "expected_delta": 0.2}, "Legs/FL": {"before": -0.635, "after": -0.7350000000000001, "expected_delta": -0.1}, "Legs/FR": {"before": 0.635, "after": 0.7350000000000001, "expected_delta": 0.1}, "Legs/BL": {"before": -0.635, "after": -0.7350000000000001, "expected_delta": -0.1}, "Legs/BR": {"before": 0.635, "after": 0.7350000000000001, "expected_delta": 0.1}, "Drawer/Front": {"before": 1.190000057220459, "after": 1.3899999856948853, "expected_delta": 0.2}}}
+----------------------------------------------------------------------
+Ran 8 tests in 0.000s
+
+OK
+chat desk PASS 96344c6fbfb1761d17cc91b9987b3216115da6dc0496e44e20749251ddb46709
+chat repeat PASS 96344c6fbfb1761d17cc91b9987b3216115da6dc0496e44e20749251ddb46709
+chat wide PASS 10b7f05ff04200fe60dc73d8241d49214e45e9f92a4d2f6dd13b456fe4b49303
+chat {"rebuild_identical": true, "changes": {"Top": {"before": 1.399999976158142, "after": 1.600000023841858, "expected_delta": 0.2}, "Legs/FL": {"before": -0.635, "after": -0.7350000000000001, "expected_delta": -0.1}, "Legs/FR": {"before": 0.635, "after": 0.7350000000000001, "expected_delta": 0.1}, "Legs/BL": {"before": -0.635, "after": -0.7350000000000001, "expected_delta": -0.1}, "Legs/BR": {"before": 0.635, "after": 0.7350000000000001, "expected_delta": 0.1}, "Drawer/Front": {"before": 1.190000057220459, "after": 1.3899999856948853, "expected_delta": 0.2}}}

@@ -1,0 +1,131 @@
+{
+  "request_id": "d7239a9359264c07ab45f21e7a1226aa",
+  "output_schema": "desk.result.v1",
+  "output": {
+    "status": "PASS",
+    "asset": "desk.usda",
+    "prop": {
+      "pid": 2346515,
+      "python": "<repo>/.lab/p1/envs/core/bin/python",
+      "prefix": "<repo>/.lab/p1/envs/core"
+    },
+    "coding_task": "code-126afff8b9074212ab21dbc739db45a7",
+    "parameters": {
+      "width": 1.4,
+      "depth": 0.7,
+      "height": 0.76
+    },
+    "width_variant": {
+      "width": 1.6,
+      "depth": 0.7,
+      "height": 0.76
+    }
+  },
+  "artifacts": [
+    {
+      "task_id": "p5-prop-1797789942",
+      "artifact_id": "spec.json",
+      "path": "spec.json",
+      "media_type": "application/json",
+      "size": 1723,
+      "sha256": "a3db3bff46b34eac0accaeb9dc348baf775dfe793d6188a40c7209639d8b9d35"
+    },
+    {
+      "task_id": "p5-prop-1797789942",
+      "artifact_id": "solution.py",
+      "path": "solution.py",
+      "media_type": "text/x-python",
+      "size": 5268,
+      "sha256": "a3d72ddc72bb98bad5accd65e4702a25350800cf0f6868a6b8afa6815ca679da"
+    },
+    {
+      "task_id": "p5-prop-1797789942",
+      "artifact_id": "test_solution.py",
+      "path": "test_solution.py.txt",
+      "media_type": "text/x-python",
+      "size": 4550,
+      "sha256": "1a59360e62d8a810019409d764c83ccc2a311b4c30c81a109e143f2d63874d4e"
+    },
+    {
+      "task_id": "p5-prop-1797789942",
+      "artifact_id": "trace.jsonl",
+      "path": "trace.jsonl",
+      "media_type": "text/plain",
+      "size": 13747,
+      "sha256": "970e6a63434ff9bf023d455a74dad3004ddb157d324f4ca4f517560ecbd722a4"
+    },
+    {
+      "task_id": "p5-prop-1797789942",
+      "artifact_id": "desk.json",
+      "path": "desk.json",
+      "media_type": "application/json",
+      "size": 53,
+      "sha256": "0df9068273d5b6d05e25dca996e25627efcbb8aeccd4722955f05b93e2ad8817"
+    },
+    {
+      "task_id": "p5-prop-1797789942",
+      "artifact_id": "desk.usda",
+      "path": "desk.usda",
+      "media_type": "model/vnd.usda",
+      "size": 6562,
+      "sha256": "f720df9a56eb96b6c9230280dfcbe35acce5d92ffaf605d33df4dae24e21b6db"
+    },
+    {
+      "task_id": "p5-prop-1797789942",
+      "artifact_id": "desk.validation.json",
+      "path": "desk.validation.json",
+      "media_type": "application/json",
+      "size": 5667,
+      "sha256": "f4bcca23aaf8d8bf37397e0b5426cc8a30fc0d3e63601fb736d5736dc19154da"
+    },
+    {
+      "task_id": "p5-prop-1797789942",
+      "artifact_id": "repeat.json",
+      "path": "repeat.json",
+      "media_type": "application/json",
+      "size": 53,
+      "sha256": "0df9068273d5b6d05e25dca996e25627efcbb8aeccd4722955f05b93e2ad8817"
+    },
+    {
+      "task_id": "p5-prop-1797789942",
+      "artifact_id": "repeat.usda",
+      "path": "repeat.usda",
+      "media_type": "model/vnd.usda",
+      "size": 6562,
+      "sha256": "f720df9a56eb96b6c9230280dfcbe35acce5d92ffaf605d33df4dae24e21b6db"
+    },
+    {
+      "task_id": "p5-prop-1797789942",
+      "artifact_id": "repeat.validation.json",
+      "path": "repeat.validation.json",
+      "media_type": "application/json",
+      "size": 5667,
+      "sha256": "f4bcca23aaf8d8bf37397e0b5426cc8a30fc0d3e63601fb736d5736dc19154da"
+    },
+    {
+      "task_id": "p5-prop-1797789942",
+      "artifact_id": "wide.json",
+      "path": "wide.json",
+      "media_type": "application/json",
+      "size": 53,
+      "sha256": "36dd94f31898d5f55f2b669da3824e01b9db96cafae452dceef1db19a7b3f9f5"
+    },
+    {
+      "task_id": "p5-prop-1797789942",
+      "artifact_id": "wide.usda",
+      "path": "wide.usda",
+      "media_type": "model/vnd.usda",
+      "size": 6640,
+      "sha256": "7f91aed482fbac2268467ba91cabd3612241515523ee67ff50464611309868b2"
+    },
+    {
+      "task_id": "p5-prop-1797789942",
+      "artifact_id": "wide.validation.json",
+      "path": "wide.validation.json",
+      "media_type": "application/json",
+      "size": 5819,
+      "sha256": "ef8b04028b462998166631a72bf5432f1727dd549cb862654843e096643244b9"
+    }
+  ],
+  "task_id": "p5-prop-1797789942"
+}

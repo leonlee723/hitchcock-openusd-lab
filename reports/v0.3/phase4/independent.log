@@ -1,0 +1,26 @@
+p405-1797789251
+67c6febe14fe2c047c3b8810bf1214364e4e4f9a991807b56cae925ad237cffd  solution.py
+c5efe0233c636abef223c186b4045b960293f7b4552a807d77445a198f443131  test_solution.py
+test_fractional_dimensions (test_solution.TestVolume.test_fractional_dimensions) ... ok
+test_integer_dimensions (test_solution.TestVolume.test_integer_dimensions) ... ok
+test_zero_dimension (test_solution.TestVolume.test_zero_dimension) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+Independent volume checks PASS 216
+strands-68f1b54338f54e918ea2a639c2b2aa58
+67c6febe14fe2c047c3b8810bf1214364e4e4f9a991807b56cae925ad237cffd  solution.py
+a4d62a3d57a1e5c1482bfb30054ba0d52ef15d7d85c760d88878f8e5c72b2245  test_solution.py
+test_floats (test_solution.TestVolume.test_floats) ... ok
+test_order_independent (test_solution.TestVolume.test_order_independent) ... ok
+test_positive_integers (test_solution.TestVolume.test_positive_integers) ... ok
+test_unit_cube (test_solution.TestVolume.test_unit_cube) ... ok
+test_zero_side (test_solution.TestVolume.test_zero_side) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
+Independent volume checks PASS 216

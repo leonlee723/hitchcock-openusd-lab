@@ -1,0 +1,153 @@
+{
+  "request_id": "d13071ec2a4d48c185cac052eda27c77",
+  "output_schema": "desk.result.v1",
+  "output": {
+    "status": "PASS",
+    "asset": "desk.usda",
+    "prop": {
+      "pid": 2350640,
+      "python": "<repo>/.lab/p1/envs/core/bin/python",
+      "prefix": "<repo>/.lab/p1/envs/core"
+    },
+    "coding_task": "code-9b28b56bd36341499c0d9d8c20dc53a2",
+    "parameters": {
+      "width": 1.4,
+      "depth": 0.7,
+      "height": 0.76
+    },
+    "width_variant": {
+      "width": 1.6,
+      "depth": 0.7,
+      "height": 0.76
+    },
+    "director": {
+      "pid": 2350640,
+      "python": "<repo>/.lab/p1/envs/core/bin/python",
+      "prefix": "<repo>/.lab/p1/envs/core"
+    },
+    "summary": "已完成（审核通过 PASS）。\n\n书桌已按要求生成：宽 1.4 米、深 0.7 米、高 0.76 米，胡桃木材质，四条桌腿，正面一个抽屉配黄铜拉手。\n\n产出文件包括：\n- 模型：`desk.usda`（另有 `repeat.usda`、`wide.usda` 复核版本）\n- 校验：`desk.validation.json`、`repeat.validation.json`、`wide.validation.json`（均已通过）\n- 数据与脚本：`spec.json`、`solution.py`、`test_solution.py`、`desk.json`、`manifest.json` 等"
+  },
+  "artifacts": [
+    {
+      "task_id": "p5-chat-1797790032",
+      "artifact_id": "spec.json",
+      "path": "spec.json",
+      "media_type": "application/json",
+      "size": 1723,
+      "sha256": "87f0a6d0fd0e29e5d21dd0b34aa045430f37c9f3334a6c28445529082e69bd47"
+    },
+    {
+      "task_id": "p5-chat-1797790032",
+      "artifact_id": "comparison.json",
+      "path": "comparison.json",
+      "media_type": "application/json",
+      "size": 741,
+      "sha256": "0d42b1afd3e0a92140bf795d1c7014b9cff8f2cdd7f16fc52f48dffa1d6824a9"
+    },
+    {
+      "task_id": "p5-chat-1797790032",
+      "artifact_id": "solution.py",
+      "path": "solution.py",
+      "media_type": "text/x-python",
+      "size": 4735,
+      "sha256": "dd91096c4ca5177ed981e8d3392fe2c141e9dc50b5a99e96c0e5730ab8d859b6"
+    },
+    {
+      "task_id": "p5-chat-1797790032",
+      "artifact_id": "test_solution.py",
+      "path": "test_solution.py.txt",
+      "media_type": "text/x-python",
+      "size": 3691,
+      "sha256": "1686664af8d72509a49cb9d81a62c1c4cdf27a97c453acb9deead00f04147cd5"
+    },
+    {
+      "task_id": "p5-chat-1797790032",
+      "artifact_id": "trace.jsonl",
+      "path": "trace.jsonl",
+      "media_type": "text/plain",
+      "size": 9859,
+      "sha256": "71525af6bd8ea1a2ec887881c4bd6f9298796a9c8eef62134a310a55995b84a5"
+    },
+    {
+      "task_id": "p5-chat-1797790032",
+      "artifact_id": "desk.json",
+      "path": "desk.json",
+      "media_type": "application/json",
+      "size": 53,
+      "sha256": "0df9068273d5b6d05e25dca996e25627efcbb8aeccd4722955f05b93e2ad8817"
+    },
+    {
+      "task_id": "p5-chat-1797790032",
+      "artifact_id": "desk.usda",
+      "path": "desk.usda",
+      "media_type": "model/vnd.usda",
+      "size": 6587,
+      "sha256": "96344c6fbfb1761d17cc91b9987b3216115da6dc0496e44e20749251ddb46709"
+    },
+    {
+      "task_id": "p5-chat-1797790032",
+      "artifact_id": "desk.validation.json",
+      "path": "desk.validation.json",
+      "media_type": "application/json",
+      "size": 5667,
+      "sha256": "f4bcca23aaf8d8bf37397e0b5426cc8a30fc0d3e63601fb736d5736dc19154da"
+    },
+    {
+      "task_id": "p5-chat-1797790032",
+      "artifact_id": "repeat.json",
+      "path": "repeat.json",
+      "media_type": "application/json",
+      "size": 53,
+      "sha256": "0df9068273d5b6d05e25dca996e25627efcbb8aeccd4722955f05b93e2ad8817"
+    },
+    {
+      "task_id": "p5-chat-1797790032",
+      "artifact_id": "repeat.usda",
+      "path": "repeat.usda",
+      "media_type": "model/vnd.usda",
+      "size": 6587,
+      "sha256": "96344c6fbfb1761d17cc91b9987b3216115da6dc0496e44e20749251ddb46709"
+    },
+    {
+      "task_id": "p5-chat-1797790032",
+      "artifact_id": "repeat.validation.json",
+      "path": "repeat.validation.json",
+      "media_type": "application/json",
+      "size": 5667,
+      "sha256": "f4bcca23aaf8d8bf37397e0b5426cc8a30fc0d3e63601fb736d5736dc19154da"
+    },
+    {
+      "task_id": "p5-chat-1797790032",
+      "artifact_id": "wide.json",
+      "path": "wide.json",
+      "media_type": "application/json",
+      "size": 53,
+      "sha256": "36dd94f31898d5f55f2b669da3824e01b9db96cafae452dceef1db19a7b3f9f5"
+    },
+    {
+      "task_id": "p5-chat-1797790032",
+      "artifact_id": "wide.usda",
+      "path": "wide.usda",
+      "media_type": "model/vnd.usda",
+      "size": 6665,
+      "sha256": "10b7f05ff04200fe60dc73d8241d49214e45e9f92a4d2f6dd13b456fe4b49303"
+    },
+    {
+      "task_id": "p5-chat-1797790032",
+      "artifact_id": "wide.validation.json",
+      "path": "wide.validation.json",
+      "media_type": "application/json",
+      "size": 5819,
+      "sha256": "ef8b04028b462998166631a72bf5432f1727dd549cb862654843e096643244b9"
+    },
+    {
+      "task_id": "p5-chat-1797790032",
+      "artifact_id": "director.json",
+      "path": "director.json",
+      "media_type": "application/json",
+      "size": 864,
+      "sha256": "f68c4a7fc099fa3bd0581230aa87b5ebd90038f160fa0add32c69793a1b649c7"
+    }
+  ],
+  "task_id": "p5-chat-1797790032"
+}

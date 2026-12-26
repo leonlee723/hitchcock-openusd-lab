@@ -1,0 +1,2 @@
+[{"path": "/Desk/Drawer/Back.bounds", "expected": [-0.566, 0.622, -0.205, 0.566, 0.702, -0.21899999999999997], "actual": "(-0.5659999847412109, 0.6220000008940697, -0.20500000021606682, 0.5659999847412109, 0.7019999991059304, -0.19099999978393314)"}]
+Warning: in BindingsAtPrim at line 669 of <repo>/.lab/src/usd/pxr/usd/usdShade/materialBindingAPI.cpp -- Found material bindings on prim at path (/Desk/Top) but MaterialBindingAPI is not applied on the prim

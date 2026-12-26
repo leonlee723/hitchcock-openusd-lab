@@ -1050,6 +1050,8 @@ void export_lang(nb::module_ &m) {
 
   m.def("get_commit_hash", get_commit_hash);
   m.def("get_version_string", get_version_string);
+  // Hitchcock 0.6A.1: opt-in diagnostic for the compiled binding.
+  m.def("hitchcock_build_marker", []() { return std::string("hitchcock-qd-diagnostic-v1"); });
   m.def("get_version_major", get_version_major);
   m.def("get_version_minor", get_version_minor);
   m.def("get_version_patch", get_version_patch);

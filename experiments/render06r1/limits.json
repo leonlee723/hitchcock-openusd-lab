@@ -1,0 +1,10 @@
+{
+ "threads":4,"ramGiB":20,"gpuMiB":8192,"gpuFreeMinMiB":10240,"concurrentGPU":1,
+ "diskGiB":80,"reserveGiB":40,"physicsSeconds":600,"renderSeconds":180,
+ "camera":"/World/Cameras/Front","frames":[0,8,24,48],"resolution":[960,540],
+ "testSize":[320,180],"cyclesSamples":8,"seed":0,"exposure":0,"denoise":false,
+ "projectionPx":2,"depthM":0.02,"normalL2":0.02,"sensorStrictMismatch":0,
+ "mask":"pixel centers, exclude 2px silhouette border for interior ID and camera z, zero interior ID errors",
+ "beauty":"finite, max-min>0.02, >100 lit pixels, brightness response >1%, inspect contact sheet",
+ "tests":"real render exit 0 + validated output or blocked. Negative requests must fail closed without artifact. GPU overlap disabled."
+}

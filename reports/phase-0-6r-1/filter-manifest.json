@@ -1,0 +1,5120 @@
+{
+ "allow": [
+  "AUTHORS",
+  "BUILDING.md",
+  "CMakeLists.txt",
+  "GNUmakefile",
+  "LICENSE",
+  "README.md",
+  "make.bat",
+  "src",
+  "third_party",
+  "tools"
+ ],
+ "excluded": {
+  ".clang-format": "100644 blob 7860f4d4d9b868e9dc1d0e4b9f4c3d493cc5bd47",
+  ".gitea/default_merge_message/REBASE_TEMPLATE.md": "100644 blob e899739bd185fbcafe2c1a5d67b8f422ee437485",
+  ".gitea/default_merge_message/SQUASH_TEMPLATE.md": "100644 blob a33e89995577721c90fd71a2f7a4fece1d91cc81",
+  ".github/workflows/ci.yaml": "100644 blob 82607af5e48c3c092b22b7c7c29e0167fc07e5d5",
+  ".gitignore": "100644 blob 4d6cfc428b6681816194f30223499a0ee059a3cc",
+  ".gitmodules": "100644 blob 76f57d8bc2f1f47c11ec1628c5bb9a89b49db71e",
+  "examples/objects/cube.xml": "100644 blob aa8cb0f7c8b399b24cf83119a2202ba298dd9b9f",
+  "examples/objects/sphere.xml": "100644 blob 25a6bbff5c4d0916170c7fbb70ce86b46d1016f3",
+  "examples/objects/suzanne.xml": "100644 blob 5ffe5de2dfcb6304fee7bd14a1f3d6a1b31a81d4",
+  "examples/osl/stripes.osl": "100644 blob e93cc076e62a82c55c8e4c5cd9bb1be979ac5d6c",
+  "examples/scene_caustics.xml": "100644 blob f7cc32990c4f456343f5b5b0508a7af553eae1fe",
+  "examples/scene_cornell_box.xml": "100644 blob 421b47b9032b6e2227a2a540f8e8ce29db4e837b",
+  "examples/scene_cube_surface.xml": "100644 blob 84150584fec48f0d5e8e2ea09cd37af1ad7c007b",
+  "examples/scene_cube_volume.xml": "100644 blob 1ef696b7deb40d8d737aa1959b058d29adee7974",
+  "examples/scene_monkey.xml": "100644 blob d35acadf09f32dad32c4a0490472c3fd01e006fb",
+  "examples/scene_osl_stripes.xml": "100644 blob 30d44835c7bebb690945d21a05742bcd1e76b72c",
+  "examples/scene_sphere_bump.xml": "100644 blob 2fa944a328bc8d68067e59493e229aee0cb74924",
+  "examples/scene_world_volume.xml": "100644 blob 35a8bf74e260c9c7eb586603b0ba15974af59550",
+  "lib/legacy/linux_x64": "160000 commit 2dce3d45c21c9705c6618da154cd3f0d1d58f876",
+  "lib/legacy/macos_arm64": "160000 commit 3f8bcca6fc41ce3e7084dd82ebad0e25b2a7831d",
+  "lib/legacy/macos_x64": "160000 commit e811347c0ad5f033b497ccc8618dd2a991caf417",
+  "lib/legacy/windows_arm64": "160000 commit 920697b3b1cbc83f029037ad0dfb35fa29d8f235",
+  "lib/legacy/windows_x64": "160000 commit 283d5458d373814824e5675d6fcd7a67d7c50cfb",
+  "lib/linux_arm64": "160000 commit a430aec2e47b565acc15e7c879bb67980e732e93",
+  "lib/linux_x64": "160000 commit bd0e2baa6748315282b8b95749d421c4b2ed8b4c",
+  "lib/macos_arm64": "160000 commit 3cc5e2a51c1f8d839b8fcdcd3ef3552950b37da5",
+  "lib/windows_arm64": "160000 commit 41506a7eea58329f080a957b252b75b347e6eb23",
+  "lib/windows_x64": "160000 commit 877c39f494ea17402a1d9ce8cc078bddb754cc74",
+  "web/config.toml": "100644 blob 8998062bc2de55e1bbc45a60ec5c96ccab39ba0a",
+  "web/content/_index.md": "100644 blob a98d4c853f071e4005e1a0ef8c80669011f37632",
+  "web/content/development.md": "100644 blob efb933814a0f3c38d8db5c1ae3089d50b97c382f",
+  "web/content/features.md": "100644 blob 18ccc220215b09c7594d8e2a5622329755952ee2",
+  "web/static/CNAME": "100644 blob 3ab850a602cddd525aceb02c2e3b3cf342728e86",
+  "web/themes/custom/layouts/404.html": "100644 blob e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+  "web/themes/custom/layouts/_default/baseof.html": "100644 blob 5f8e2ec023617e039fca216fbce12e2cf3abc73d",
+  "web/themes/custom/layouts/_default/list.html": "100644 blob bdf41356d67344561d961827a2f2186d3fbdb022",
+  "web/themes/custom/layouts/_default/single.html": "100644 blob 4a27a92188d8480edbfca14f1622b51cd2cb2a7c",
+  "web/themes/custom/layouts/index.html": "100644 blob a2ab11c767a666a48b591d48c047fd3ee34a5ab6",
+  "web/themes/custom/layouts/partials/footer.html": "100644 blob fc5a9c8926038fc9184b28329376bddb7bc0d3d7",
+  "web/themes/custom/layouts/partials/head.html": "100644 blob 32351b10aa55f1fc09dff2a5803a23d688a799ff",
+  "web/themes/custom/layouts/partials/header.html": "100644 blob 8f7098dd3c298aaafee4304755ab696979b92f37",
+  "web/themes/custom/layouts/shortcodes/figure.html": "100644 blob c43d3607220e011431de1d5da0862f8c0ba62e75",
+  "web/themes/custom/layouts/shortcodes/gallery.html": "100644 blob eceb1fa267b66508dd364909af26690298ecac00",
+  "web/themes/custom/layouts/shortcodes/load-photoswipe.html": "100644 blob 32eebf5513eff7f79a075564bef8f3077319c4ad",
+  "web/themes/custom/static/css/photoswipe-gallery.css": "100644 blob 6cadefa44f86f7355d677cb61d6c36ecaeade69a",
+  "web/themes/custom/static/css/style.css": "100644 blob 183ca7cfb6026dd2522018c6605cc5366c506262",
+  "web/themes/custom/static/js/load-photoswipe.js": "100644 blob ee959dbaae7339d8475e476a9e660dfd1b558950",
+  "web/themes/custom/theme.toml": "100644 blob 7357e84e74309647ef29b7b8f859a4d7dc2393c5"
+ },
+ "files": {
+  "AUTHORS": [
+   "100644",
+   "07a70595defda89427c6bb88e76f7fde579c1d74",
+   1958
+  ],
+  "BUILDING.md": [
+   "100644",
+   "7a5f7c4acfee530a1e4dd5673117e5f9541de5e5",
+   3819
+  ],
+  "CMakeLists.txt": [
+   "100644",
+   "7c0d9fd552d801c2874c00357b9cf0b121b3f215",
+   9311
+  ],
+  "GNUmakefile": [
+   "100644",
+   "d5db2d5226c1fb07aa5b3d59244cccf66d348638",
+   1062
+  ],
+  "LICENSE": [
+   "100644",
+   "6b0b1270ff0ca8f03867efcd09ba6ddb6392b1e1",
+   11359
+  ],
+  "README.md": [
+   "100644",
+   "1176b29305afa3434da4e2892f616e43a2525980",
+   837
+  ],
+  "make.bat": [
+   "100644",
+   "35608d526db3a39726908caa6c13684a33fc1d03",
+   1000
+  ],
+  "src/CMakeLists.txt": [
+   "100644",
+   "8ef705e5adbc38aa94364aeef088a1735a1bc13c",
+   12991
+  ],
+  "src/app/CMakeLists.txt": [
+   "100644",
+   "a04fd600941a4a5e89258f6e9e5419ceb359eb9d",
+   3820
+  ],
+  "src/app/cie_d65_luminance_fit.py": [
+   "100644",
+   "a3339325b7531021181d973e69040d055e5ebd1e",
+   13080
+  ],
+  "src/app/cycles_precompute.cpp": [
+   "100644",
+   "dfdbf696efdfb16429f335c01b08509827bd15da",
+   11125
+  ],
+  "src/app/cycles_standalone.cpp": [
+   "100644",
+   "5f3de8409f34ab3563b12efbb3bb13144f7d679e",
+   15757
+  ],
+  "src/app/cycles_xml.cpp": [
+   "100644",
+   "b50d7fd5951de06a30a08a51c4f02c7ba8a87e9e",
+   24285
+  ],
+  "src/app/cycles_xml.h": [
+   "100644",
+   "885ad9333793c914b4ffabb6f3e880484d5e1de2",
+   401
+  ],
+  "src/app/io_export_cycles_xml.py": [
+   "100644",
+   "08c097f1eefbe5617e30e6050e05312e97e5f124",
+   3628
+  ],
+  "src/app/oiio_output_driver.cpp": [
+   "100644",
+   "f6f5548264f0c5c4b01ef007b7467d722d0f1b01",
+   2281
+  ],
+  "src/app/oiio_output_driver.h": [
+   "100644",
+   "311b8d02735ff0d599dfa076a0bd479cf18ca46e",
+   590
+  ],
+  "src/app/opengl/display_driver.cpp": [
+   "100644",
+   "d218abb014a37e7a517c3e098837aaa683d060ff",
+   11568
+  ],
+  "src/app/opengl/display_driver.h": [
+   "100644",
+   "fbeb58c517c9f61ffd9ef1fc2706fca36b428b8a",
+   3841
+  ],
+  "src/app/opengl/shader.cpp": [
+   "100644",
+   "484535f2f42c1c991d6c97f4c35426fd6f9b2849",
+   4828
+  ],
+  "src/app/opengl/shader.h": [
+   "100644",
+   "df44e6e247362bff2c7012713971541148423fab",
+   1250
+  ],
+  "src/app/opengl/window.cpp": [
+   "100644",
+   "d420b7d6deb4058fe4c8bac6ace33f5c22d3c272",
+   7932
+  ],
+  "src/app/opengl/window.h": [
+   "100644",
+   "6e041d4a5a4864de6d0325951c897f38b7d89d5f",
+   1132
+  ],
+  "src/bvh/CMakeLists.txt": [
+   "100644",
+   "ebc8029f1d3b0fde8904b4a90c0158d8c15945c0",
+   992
+  ],
+  "src/bvh/binning.cpp": [
+   "100644",
+   "423ccb87787039b378ca896d8a27121e69bff6bf",
+   8472
+  ],
+  "src/bvh/binning.h": [
+   "100644",
+   "4f42cdfd7f4be71b4942b59c947abf0dffa77c14",
+   3025
+  ],
+  "src/bvh/build.cpp": [
+   "100644",
+   "048daa5122e50db21fce42ee9bc88a555fb047a5",
+   46112
+  ],
+  "src/bvh/build.h": [
+   "100644",
+   "9bf9a82c43da4670c1109c277a7f582a2a14c119",
+   4361
+  ],
+  "src/bvh/bvh.cpp": [
+   "100644",
+   "12466f5703fc8c78ca7c27d58f772e2b340e33de",
+   4131
+  ],
+  "src/bvh/bvh.h": [
+   "100644",
+   "6ce30c81fdcef1388431507fad2f4e13a0f79a17",
+   2332
+  ],
+  "src/bvh/bvh2.cpp": [
+   "100644",
+   "0cc2eebaf243a93d7fa93f5ca7659a90103e2bab",
+   21317
+  ],
+  "src/bvh/bvh2.h": [
+   "100644",
+   "1b03a5b23302aad395d1b04d86105df7bbc0e16d",
+   2740
+  ],
+  "src/bvh/embree.cpp": [
+   "100644",
+   "ed0a87eb936b1687fa123257ddd212458244ac72",
+   27454
+  ],
+  "src/bvh/embree.h": [
+   "100644",
+   "5f87a494db9ff7640774ba668449d773b8bd6120",
+   1846
+  ],
+  "src/bvh/hiprt.cpp": [
+   "100644",
+   "5aa57a6d40fd334744d85a11175b141e56da6455",
+   984
+  ],
+  "src/bvh/hiprt.h": [
+   "100644",
+   "2adb39897e868401396e587022fb7961ec5ac667",
+   939
+  ],
+  "src/bvh/metal.h": [
+   "100644",
+   "a4ce985055eb0b8d851863a0f795ac44da3746e2",
+   499
+  ],
+  "src/bvh/metal.mm": [
+   "100644",
+   "859604f3074e6b76a5dc3c3c0171b9bbbdd62ee1",
+   564
+  ],
+  "src/bvh/multi.cpp": [
+   "100644",
+   "9c30f01aa61a558722d8ecf8ecdda4ebd772e235",
+   594
+  ],
+  "src/bvh/multi.h": [
+   "100644",
+   "f35c146f95bc3ed4678876668da00ddfa274b392",
+   604
+  ],
+  "src/bvh/node.cpp": [
+   "100644",
+   "2633f7563481da4d07020bd6415377c1a19ceefd",
+   4967
+  ],
+  "src/bvh/node.h": [
+   "100644",
+   "e8b9f6d68ab589df63eaf49eb16945d75c66a72b",
+   4557
+  ],
+  "src/bvh/octree.cpp": [
+   "100644",
+   "2dafe28c41b6710ffdf55d125934828d884073a2",
+   15704
+  ],
+  "src/bvh/octree.h": [
+   "100644",
+   "2d869f2c0dba015ca326b467a5a1554035b812bf",
+   4605
+  ],
+  "src/bvh/optix.cpp": [
+   "100644",
+   "8c8259c9722c2a1a65b3235a4ccec42a3030a44d",
+   1024
+  ],
+  "src/bvh/optix.h": [
+   "100644",
+   "07956e2b42875574473b1613308b27527979029a",
+   744
+  ],
+  "src/bvh/params.h": [
+   "100644",
+   "5b7fadfa6008f6ca74e636d274aeaded6d43289e",
+   8020
+  ],
+  "src/bvh/sort.cpp": [
+   "100644",
+   "56b1983dd8f24bf80286aa2240117c2a2fdd2887",
+   5595
+  ],
+  "src/bvh/sort.h": [
+   "100644",
+   "15e4c547e53d4128cac7d806a37cbacec6b80d4b",
+   620
+  ],
+  "src/bvh/split.cpp": [
+   "100644",
+   "b351757f68fdfd4e1dfb7213f22adeebd39aac59",
+   21085
+  ],
+  "src/bvh/split.h": [
+   "100644",
+   "9c4ef3899d24481e6b20fe030db5af43f4e1d527",
+   7764
+  ],
+  "src/bvh/unaligned.cpp": [
+   "100644",
+   "cadbeeafde26738a4db2beb79e8c4d2029a5ffe7",
+   5402
+  ],
+  "src/bvh/unaligned.h": [
+   "100644",
+   "5a52a12e0fafc4144be0bd519e19378b387de192",
+   2076
+  ],
+  "src/cmake/Modules/FindAlembic.cmake": [
+   "100644",
+   "9dfea57ae5b30a9c4b2df22a5115447f176eff58",
+   1561
+  ],
+  "src/cmake/Modules/FindBlosc.cmake": [
+   "100644",
+   "0258a4cd9d8a2c25dde167bb9918cb6d1c8de96b",
+   1567
+  ],
+  "src/cmake/Modules/FindClang.cmake": [
+   "100644",
+   "4578fb3728cb737d865bf3358c4b17fbe3b4ace4",
+   3079
+  ],
+  "src/cmake/Modules/FindEmbree.cmake": [
+   "100644",
+   "9359b7236a5701210b476b092eecb3a32763d36e",
+   3359
+  ],
+  "src/cmake/Modules/FindEpoxy.cmake": [
+   "100644",
+   "f154b6136c07d733fa0475010ee1554ef4bf8b5b",
+   1227
+  ],
+  "src/cmake/Modules/FindGLEW.cmake": [
+   "100644",
+   "33b989ec49e4aed0b8d6dc5e53f72f5242c95a77",
+   1328
+  ],
+  "src/cmake/Modules/FindGflags.cmake": [
+   "100644",
+   "646cf36b4a0019802bad445a96377c976559986b",
+   25701
+  ],
+  "src/cmake/Modules/FindGlog.cmake": [
+   "100644",
+   "bc140027559183ef15149d92ea1ad313c20fc932",
+   7705
+  ],
+  "src/cmake/Modules/FindHIP.cmake": [
+   "100644",
+   "9c45309ceae6ff0b5c833e01db71248567f173c6",
+   2147
+  ],
+  "src/cmake/Modules/FindHIPRT.cmake": [
+   "100644",
+   "341f4e5b654a47bd9fdfdfc1aff0cdf1ef136ab0",
+   3293
+  ],
+  "src/cmake/Modules/FindLLVM.cmake": [
+   "100644",
+   "6bb61f11730b013eada1bc3aff819e09efdbed40",
+   3094
+  ],
+  "src/cmake/Modules/FindLevelZero.cmake": [
+   "100644",
+   "d5a764f5867c01aadce24adf5e5c0c6d0e1528e5",
+   1530
+  ],
+  "src/cmake/Modules/FindLibEpoxy.cmake": [
+   "100644",
+   "9f752f7d8cf04cbb9420b798f8ea57ca1e0489cf",
+   1183
+  ],
+  "src/cmake/Modules/FindNanoVDB.cmake": [
+   "100644",
+   "5ad876e36e1f9120ef70830717f94dd15630b65a",
+   1267
+  ],
+  "src/cmake/Modules/FindOpenImageDenoise.cmake": [
+   "100644",
+   "5e3424fb4224db7544de709fee0c3143a4f4f558",
+   3701
+  ],
+  "src/cmake/Modules/FindOpenSubdiv.cmake": [
+   "100644",
+   "c9c408370bfa29e68a515f6cf8fc8a3679ed0771",
+   2648
+  ],
+  "src/cmake/Modules/FindOpenVDB.cmake": [
+   "100644",
+   "a5f79c3f5e20166ca9476f86f06df17f397fedaa",
+   1998
+  ],
+  "src/cmake/Modules/FindOptiX.cmake": [
+   "100644",
+   "9216046352a2d8705d71751affeb41e6345578b6",
+   1786
+  ],
+  "src/cmake/Modules/FindPugiXML.cmake": [
+   "100644",
+   "928c47d7bf4ee4147351df899f1630937c19f5ec",
+   2005
+  ],
+  "src/cmake/Modules/FindPythonLibsUnix.cmake": [
+   "100644",
+   "3c01d256c0901faffa0333642c69c4097541190f",
+   9119
+  ],
+  "src/cmake/Modules/FindSDL2.cmake": [
+   "100644",
+   "fcb1157686f20415f82e808fd50cefe827c9c1f6",
+   1478
+  ],
+  "src/cmake/Modules/FindSYCL.cmake": [
+   "100644",
+   "9ac6d1d6b95a74a2c68a3657149a93683b00a151",
+   3497
+  ],
+  "src/cmake/Modules/FindTBB.cmake": [
+   "100644",
+   "d4d43ad28ae172bc8ab5df6776e5cd60be8bba9d",
+   1493
+  ],
+  "src/cmake/Modules/FindUSD.cmake": [
+   "100644",
+   "e46b9e915d7701e6c226e19dec8b79ae099c0342",
+   2646
+  ],
+  "src/cmake/Modules/FindUSDHoudini.cmake": [
+   "100644",
+   "6cda5649228ae2dd0645081a6bf9987787dd0a38",
+   8239
+  ],
+  "src/cmake/Modules/FindUSDPixar.cmake": [
+   "100644",
+   "7026a35c6331d2ed3ac78ecee4d8eb83e06ddcb3",
+   5028
+  ],
+  "src/cmake/Modules/FindVulkan.cmake": [
+   "100644",
+   "26ef6d5001adb80fc6419f6659126ed940917470",
+   1481
+  ],
+  "src/cmake/Modules/FindZstd.cmake": [
+   "100644",
+   "0da9da9106280669509018306c62892ed05406c8",
+   1493
+  ],
+  "src/cmake/Modules/Findsse2neon.cmake": [
+   "100644",
+   "5872d040eab6c8111755243eb4ddc539022a73e5",
+   1285
+  ],
+  "src/cmake/compiler_utils.cmake": [
+   "100644",
+   "343619c1cc82f7a50064edd93b719c66b8a05212",
+   3657
+  ],
+  "src/cmake/configure_build.cmake": [
+   "100644",
+   "4f65bdc60ddef5c5d0609a6bea85c56a81bfa4a0",
+   4359
+  ],
+  "src/cmake/dependency_targets.cmake": [
+   "100644",
+   "c9275ec3d0130dab15d97afa61e5c87dff589a33",
+   17493
+  ],
+  "src/cmake/detect_platform.cmake": [
+   "100644",
+   "b7d4c3c1851d07018fdd9b2429c1eca21fd907bf",
+   930
+  ],
+  "src/cmake/external_libs.cmake": [
+   "100644",
+   "505d014b119d221c9df3cebe4db87d39c4317791",
+   37330
+  ],
+  "src/cmake/macros.cmake": [
+   "100644",
+   "ecd07f580f80039ef8912188e7561af6345acd32",
+   7856
+  ],
+  "src/cmake/make_format.py": [
+   "100755",
+   "45bfde02dcb4a78349a2cdba11a988a02bd2685e",
+   1573
+  ],
+  "src/cmake/make_update.py": [
+   "100755",
+   "7002de6573018e9974db376df3c2f49eaf290c76",
+   4996
+  ],
+  "src/cmake/make_utils.py": [
+   "100755",
+   "07ae490f65dcb42948a0f1e3fe323d6b3f655adc",
+   7553
+  ],
+  "src/cmake/msvc_arch_flags.c": [
+   "100644",
+   "5e4adee938b656fea5a5135fea20ff645e15a9b6",
+   475
+  ],
+  "src/cmake/zstd_compress.cpp": [
+   "100644",
+   "a1ada9fc2394a309e3ce9dda9a235ec797b069fc",
+   1087
+  ],
+  "src/device/CMakeLists.txt": [
+   "100644",
+   "fdba8c60baa40579735fe6e45aa95bf4189047c6",
+   5497
+  ],
+  "src/device/cpu/device.cpp": [
+   "100644",
+   "3299dcf32cd9252ece8ea67d70ff3b8fcb37d0e2",
+   1393
+  ],
+  "src/device/cpu/device.h": [
+   "100644",
+   "7731490feff9609074e48e860b1c46088a8449a8",
+   607
+  ],
+  "src/device/cpu/device_impl.cpp": [
+   "100644",
+   "31e29b0c20cf30b65513f85e4bbbe1c8c900fc0e",
+   10081
+  ],
+  "src/device/cpu/device_impl.h": [
+   "100644",
+   "317d3e406497f8b08c83734be7be528305a8bf2c",
+   2997
+  ],
+  "src/device/cpu/kernel.cpp": [
+   "100644",
+   "2c00fa76d02f8c520622e6fd1b7f4a572c9262ba",
+   2190
+  ],
+  "src/device/cpu/kernel.h": [
+   "100644",
+   "2a627b6a7d13198dec1511ea2e8ce0ff1c399edc",
+   5800
+  ],
+  "src/device/cpu/kernel_function.h": [
+   "100644",
+   "f45059a079ef35e70012a0a9d52d492e213fb466",
+   1937
+  ],
+  "src/device/cuda/device.cpp": [
+   "100644",
+   "a2e8dcf7ebb462a6455bbff36b1acb0a5dbfba29",
+   12379
+  ],
+  "src/device/cuda/device.h": [
+   "100644",
+   "be3fcce31f3cb540ec988647935e197871af80d7",
+   639
+  ],
+  "src/device/cuda/device_impl.cpp": [
+   "100644",
+   "4988108fb3d15d7f6694fd8ee6c33a61977afc0a",
+   34104
+  ],
+  "src/device/cuda/device_impl.h": [
+   "100644",
+   "9b7d1962d458df8e8d4dc7e4a359600c60330443",
+   3467
+  ],
+  "src/device/cuda/graphics_interop.cpp": [
+   "100644",
+   "86712d90c7445ec3ce2e2a2199a34d5eb72bb45d",
+   5299
+  ],
+  "src/device/cuda/graphics_interop.h": [
+   "100644",
+   "db60f614e2e63bb2a6b1f50637ceca32a099d942",
+   1528
+  ],
+  "src/device/cuda/kernel.cpp": [
+   "100644",
+   "0ca33d0a190c48d96a92e02f2d38801eddf4ac3c",
+   1457
+  ],
+  "src/device/cuda/kernel.h": [
+   "100644",
+   "ca0945843ca7fe14071be27163c5b23cd1db2bdf",
+   827
+  ],
+  "src/device/cuda/queue.cpp": [
+   "100644",
+   "e7ee2adfb51eff47b3bcaf1babd616c2dee8dc66",
+   8336
+  ],
+  "src/device/cuda/queue.h": [
+   "100644",
+   "fab22be3624478e27d45d1dfee30f7ab23793131",
+   1518
+  ],
+  "src/device/cuda/util.cpp": [
+   "100644",
+   "4d60765cdd17867b953505a7dfea696ef335306e",
+   1083
+  ],
+  "src/device/cuda/util.h": [
+   "100644",
+   "c5ab23b6d8e2d7dba3ee1d7d25ac50f9fafa337b",
+   1488
+  ],
+  "src/device/denoise.cpp": [
+   "100644",
+   "cc89f043699233e0c33eea7c5b86d88f73d0afe9",
+   2329
+  ],
+  "src/device/denoise.h": [
+   "100644",
+   "ccc39106cab3a3fef650629681aafd4b5dc8b124",
+   2713
+  ],
+  "src/device/device.cpp": [
+   "100644",
+   "6e6d93134e8c1e438a0657eaee6a2ee89e22fec0",
+   28113
+  ],
+  "src/device/device.h": [
+   "100644",
+   "863e98e7aa72c398cbd0957b2d687ec8ead69e3d",
+   15832
+  ],
+  "src/device/dummy/device.cpp": [
+   "100644",
+   "f8ff57721982c2771a3c9243e0a197335b0a15fa",
+   1490
+  ],
+  "src/device/dummy/device.h": [
+   "100644",
+   "704701d23746730efbd352d975f24059cd547c1c",
+   478
+  ],
+  "src/device/graphics_interop.cpp": [
+   "100644",
+   "f2bbb14c0b4fcd562eb719150cda50eba0123213",
+   179
+  ],
+  "src/device/graphics_interop.h": [
+   "100644",
+   "da04d5618937b2c5da672cdb61d34a36f650a796",
+   766
+  ],
+  "src/device/hip/device.cpp": [
+   "100644",
+   "febc36489b37ccfa48fdc71f94b8e95d1ceb5eda",
+   9782
+  ],
+  "src/device/hip/device.h": [
+   "100644",
+   "19ada1ae2136130845ed6f073e033e179bf9de6d",
+   674
+  ],
+  "src/device/hip/device_impl.cpp": [
+   "100644",
+   "7a42566b473743c2e11f4b082bc36fec9486f8a6",
+   28831
+  ],
+  "src/device/hip/device_impl.h": [
+   "100644",
+   "a18468924bd1ee94ff76b18edf361c15aa1d7650",
+   3329
+  ],
+  "src/device/hip/graphics_interop.cpp": [
+   "100644",
+   "0aefdf126df7509c63a5702bbe773d7990e9c639",
+   2820
+  ],
+  "src/device/hip/graphics_interop.h": [
+   "100644",
+   "a6217937e66ef2df6e2b25c9eed236c99ddd16f2",
+   1318
+  ],
+  "src/device/hip/kernel.cpp": [
+   "100644",
+   "5495e613c024e66abd27380e30c1abdc7bfa3ecf",
+   2490
+  ],
+  "src/device/hip/kernel.h": [
+   "100644",
+   "d2fb2f41f5884ffb42fbc5c4a9e43cbae20b0e1e",
+   946
+  ],
+  "src/device/hip/queue.cpp": [
+   "100644",
+   "a0970175499434d6cd00b67f0440c68bff70b657",
+   7175
+  ],
+  "src/device/hip/queue.h": [
+   "100644",
+   "f709fddcc6bbffd0b4ab9e73da5d6c04c38bb9ba",
+   1375
+  ],
+  "src/device/hip/util.cpp": [
+   "100644",
+   "a48f8dfd1070ce5e04a243dcb326afad1b65eaeb",
+   1899
+  ],
+  "src/device/hip/util.h": [
+   "100644",
+   "71ce09ac1c706613bbee6ca18abd73a0b92cf4e3",
+   2627
+  ],
+  "src/device/hiprt/device_impl.cpp": [
+   "100644",
+   "e32246876fc33100aa83f6f6685a53a55d42bbf7",
+   29633
+  ],
+  "src/device/hiprt/device_impl.h": [
+   "100644",
+   "be2da3981906037b5ddccd9de289d4b2bfc63f89",
+   5308
+  ],
+  "src/device/hiprt/queue.cpp": [
+   "100644",
+   "703a9253b37deb45a9c74c879d9e7ed6e2af78d4",
+   3528
+  ],
+  "src/device/hiprt/queue.h": [
+   "100644",
+   "9a8a8dc9ec7d6d06169ec28b486a0b82d0b6c291",
+   700
+  ],
+  "src/device/kernel.cpp": [
+   "100644",
+   "d8c82710fa6b17aa5f6a3b80c24848d8dc0baa53",
+   9363
+  ],
+  "src/device/kernel.h": [
+   "100644",
+   "c4ddc9b04ee54fe484ee724787aa08e17235fb8e",
+   844
+  ],
+  "src/device/memory.cpp": [
+   "100644",
+   "ec51b968f4cec90cc312eef2f99098bcd6f6bc98",
+   7626
+  ],
+  "src/device/memory.h": [
+   "100644",
+   "1fa96c73dae584b9b1c25eb0f46a97889d1cbaf3",
+   18264
+  ],
+  "src/device/metal/bvh.h": [
+   "100644",
+   "b9489409920639f4e87d04dad2dfc521a8301572",
+   2115
+  ],
+  "src/device/metal/bvh.mm": [
+   "100644",
+   "262e84dc509eca33f295e5e5a2b17da66d36e2f8",
+   54660
+  ],
+  "src/device/metal/device.h": [
+   "100644",
+   "1de7e3ac3639ef47e9cce090e4402a95347132e6",
+   672
+  ],
+  "src/device/metal/device.mm": [
+   "100644",
+   "531599e3f1e4e91d9f83e189fe5ded0cc952aacd",
+   3947
+  ],
+  "src/device/metal/device_impl.h": [
+   "100644",
+   "74152368408ba93f9e8007a164cf6990e168bf71",
+   6473
+  ],
+  "src/device/metal/device_impl.mm": [
+   "100644",
+   "8f12df315e992f1c6f44f96af4b02ea624bcf2de",
+   47963
+  ],
+  "src/device/metal/graphics_interop.h": [
+   "100644",
+   "dbe6cc7f5e3f95a8e982302d03df0729a2519fc1",
+   1218
+  ],
+  "src/device/metal/graphics_interop.mm": [
+   "100644",
+   "8e747abcf810c0ce497b96bb525461feceb8636d",
+   1515
+  ],
+  "src/device/metal/kernel.h": [
+   "100644",
+   "5812c771ac3a5ef6bd821c097a561768d8575150",
+   3731
+  ],
+  "src/device/metal/kernel.mm": [
+   "100644",
+   "1fd99ceaecd96bb30fdab623873ae6e7dc5ee599",
+   34836
+  ],
+  "src/device/metal/queue.h": [
+   "100644",
+   "975fae4e20cfbe272372ec140174fdbe10243b76",
+   3755
+  ],
+  "src/device/metal/queue.mm": [
+   "100644",
+   "5e606fb6e150d53bd49070c36e5950d6163c89d8",
+   30713
+  ],
+  "src/device/metal/util.h": [
+   "100644",
+   "ea02cfa969d3bfac5faa55998e1bcbed786fbd25",
+   1061
+  ],
+  "src/device/metal/util.mm": [
+   "100644",
+   "9134220bfdad91855cf9c610eac38d987dd4a27a",
+   3379
+  ],
+  "src/device/multi/device.cpp": [
+   "100644",
+   "0a4544bd6410cb1988ef4423335f7613f4a6f2ca",
+   22881
+  ],
+  "src/device/multi/device.h": [
+   "100644",
+   "f5ebbac2ce16c5bd5a93bfcf116acfb934817402",
+   478
+  ],
+  "src/device/oneapi/device.cpp": [
+   "100644",
+   "a09323f65286968ae082f4691ce6c3e7fd56b562",
+   5007
+  ],
+  "src/device/oneapi/device.h": [
+   "100644",
+   "6d0cd1290a8dd7ae9778cf18c398a1e3b3235e3c",
+   653
+  ],
+  "src/device/oneapi/device_impl.cpp": [
+   "100644",
+   "b745fb2d6f6955afe2c81f0ac44afb66dcc861cb",
+   74367
+  ],
+  "src/device/oneapi/device_impl.h": [
+   "100644",
+   "6ac44c59a6498588753349609ec538eb601568fb",
+   6579
+  ],
+  "src/device/oneapi/graphics_interop.cpp": [
+   "100644",
+   "7ca877057bb1f0779f55d9a876fb60fa5f2f0e17",
+   5128
+  ],
+  "src/device/oneapi/graphics_interop.h": [
+   "100644",
+   "db08084dd9721741575a50a6a8b55795043f99f7",
+   1590
+  ],
+  "src/device/oneapi/queue.cpp": [
+   "100644",
+   "2649ec3ca65aacca76c9462f4902c2603dd24b55",
+   6456
+  ],
+  "src/device/oneapi/queue.h": [
+   "100644",
+   "7cee51b41869d639f195bad3350ed9207b24402e",
+   1537
+  ],
+  "src/device/optix/device.cpp": [
+   "100644",
+   "06ad0c2004c2a733179606208d5ca99e9a0e4967",
+   3315
+  ],
+  "src/device/optix/device.h": [
+   "100644",
+   "a461cd718a67b27a6abd9d0634bf72c3d0b1d831",
+   823
+  ],
+  "src/device/optix/device_impl.cpp": [
+   "100644",
+   "3787f5e76be36c9c5cf3a05d24f348d45fb1fe24",
+   86631
+  ],
+  "src/device/optix/device_impl.h": [
+   "100644",
+   "7cc00c6cad2b56ae7048f3f9fd96f5e582cde037",
+   4676
+  ],
+  "src/device/optix/queue.cpp": [
+   "100644",
+   "7eef2a49b42770f3c4f73c763e508770ec82d3fc",
+   9353
+  ],
+  "src/device/optix/queue.h": [
+   "100644",
+   "74b18fde290405457358b90c33c141818ced4d59",
+   559
+  ],
+  "src/device/optix/util.h": [
+   "100644",
+   "3fd66cc25b1842a6e83a49b482ef5de13e311e19",
+   877
+  ],
+  "src/device/queue.cpp": [
+   "100644",
+   "12593102ffe152586a736b9b5b0e72788290e879",
+   5313
+  ],
+  "src/device/queue.h": [
+   "100644",
+   "7c8804aeb32245711bfcc6eb34f738b9d04f4f66",
+   6802
+  ],
+  "src/doc/CMakeLists.txt": [
+   "100644",
+   "fc7d89de23449375ce9b8f911556dba371b16b6b",
+   122
+  ],
+  "src/doc/license/Apache2-license.txt": [
+   "100644",
+   "d645695673349e3947e8e5ae42332d0ac3164cd7",
+   11358
+  ],
+  "src/doc/license/BSD-3-Clause-license.txt": [
+   "100644",
+   "3879237a0a96354e6097b836797641b816ee7a39",
+   1465
+  ],
+  "src/doc/license/CMakeLists.txt": [
+   "100644",
+   "88b5b35dd96aeb5ad12b4dc1d8a217595851b96a",
+   332
+  ],
+  "src/doc/license/MIT-license.txt": [
+   "100644",
+   "8106543a79cde12297a288bd0058e8c870122348",
+   1036
+  ],
+  "src/doc/license/SPDX-license-identifiers.txt": [
+   "100644",
+   "fd8c22adfc7bacdca297c4be9332fcf4999df17f",
+   379
+  ],
+  "src/doc/license/Zlib-license.txt": [
+   "100644",
+   "8466eecacb9ed0c0e79a7a14f8611eeddaa4976e",
+   833
+  ],
+  "src/doc/license/readme.txt": [
+   "100644",
+   "c476b87231c95b73142d9b5d722d54d86ef8bc15",
+   316
+  ],
+  "src/doc/precompute/thin_film_table.py": [
+   "100644",
+   "f280d40bb7287df47f25f117fb7a8dbf6dfc6494",
+   21413
+  ],
+  "src/graph/CMakeLists.txt": [
+   "100644",
+   "62883100aaf2621812d98dd3a4057f7db946dbd6",
+   458
+  ],
+  "src/graph/node.cpp": [
+   "100644",
+   "28865808905287b751cd58eb4b59cb272bf90545",
+   25421
+  ],
+  "src/graph/node.h": [
+   "100644",
+   "a2a78f2017eb9e5d120d1da04d606e07329522cd",
+   8007
+  ],
+  "src/graph/node_enum.h": [
+   "100644",
+   "521bf5e81fd54c167921bafb76666c63c032206d",
+   1099
+  ],
+  "src/graph/node_type.cpp": [
+   "100644",
+   "a9dc31dc0ad9d4554845179787f77f7b4c3824cf",
+   7949
+  ],
+  "src/graph/node_type.h": [
+   "100644",
+   "9f32f154c19d91c7d461d16933f46de9efe8fd4c",
+   15353
+  ],
+  "src/graph/node_xml.cpp": [
+   "100644",
+   "0e414cce15e8408ae227cdd8354e12efa4766bc4",
+   12554
+  ],
+  "src/graph/node_xml.h": [
+   "100644",
+   "8352e53f0262b468480350e79931f3f4b9503a87",
+   487
+  ],
+  "src/hydra/CMakeLists.txt": [
+   "100644",
+   "c6f6236eb08ec39501c1f89f40a46d007bcebf18",
+   6316
+  ],
+  "src/hydra/addon/__init__.py": [
+   "100644",
+   "0a0391c9e33d63c6332d2116aa61815c5a752f20",
+   3240
+  ],
+  "src/hydra/camera.cpp": [
+   "100644",
+   "81fa2ebc372724e3be4509ec2bc249d943351db1",
+   9013
+  ],
+  "src/hydra/camera.h": [
+   "100644",
+   "f46fdbd1b80b8adf9e662109d3f2df1c18beec3f",
+   1652
+  ],
+  "src/hydra/config.h": [
+   "100644",
+   "893cb74c707f20c09e42f4d119645721eb012e54",
+   980
+  ],
+  "src/hydra/curves.cpp": [
+   "100644",
+   "335ea5d5776512281d63809859e55ecb29f64214",
+   7461
+  ],
+  "src/hydra/curves.h": [
+   "100644",
+   "84e716879ac0ecffc332e2d0d1f418bca9db124c",
+   1069
+  ],
+  "src/hydra/display_driver.cpp": [
+   "100644",
+   "cca8c8b0e6b21073dcf9bf5a269260bac3c9e58c",
+   7206
+  ],
+  "src/hydra/display_driver.h": [
+   "100644",
+   "01a27cb5699510747465b8b01b1a291d11da76bd",
+   1771
+  ],
+  "src/hydra/field.cpp": [
+   "100644",
+   "bba1c5b6cf572b6328c299ccd74b3bc8e23d9519",
+   3171
+  ],
+  "src/hydra/field.h": [
+   "100644",
+   "0095746b2b6f46b45785f1ab5863eb02f0df9c7d",
+   822
+  ],
+  "src/hydra/file_reader.cpp": [
+   "100644",
+   "8a26cb4bafcea5cc3b4626940a704d4e18244adf",
+   5853
+  ],
+  "src/hydra/file_reader.h": [
+   "100644",
+   "2477d84871f6aab4303d4e984c0c003f615f6eaf",
+   365
+  ],
+  "src/hydra/geometry.cpp": [
+   "100644",
+   "14bddc607fae5d83b1a9ed879a3e8c783ec9cd16",
+   246
+  ],
+  "src/hydra/geometry.h": [
+   "100644",
+   "3f9b7662531f8d5a21860fce2a29ac428a0a2a92",
+   1487
+  ],
+  "src/hydra/geometry.inl": [
+   "100644",
+   "1b643d93892d9c5afd8498eafec2f229a16fd442",
+   8124
+  ],
+  "src/hydra/instancer.cpp": [
+   "100644",
+   "b9a1050bdbabc77ca2cb85a1ad2f58f10d1c31dc",
+   5754
+  ],
+  "src/hydra/instancer.h": [
+   "100644",
+   "844ca77f1bf3565fdad16437b8424aa8553cd5b1",
+   1040
+  ],
+  "src/hydra/light.cpp": [
+   "100644",
+   "90506ddd16bc6eca3253953678e8751e847e43f2",
+   32095
+  ],
+  "src/hydra/light.h": [
+   "100644",
+   "4444a70bcf69aa3e958ffe21585d432c88b8972a",
+   1079
+  ],
+  "src/hydra/material.cpp": [
+   "100644",
+   "591a8724e4a6c64601dd914aec26ab62203a7475",
+   23009
+  ],
+  "src/hydra/material.h": [
+   "100644",
+   "4897d7ef1a105b8768a8eaff7f3db81dc50357a1",
+   1924
+  ],
+  "src/hydra/mesh.cpp": [
+   "100644",
+   "30c3143f87543bf412ec31bf9b0eabd2e974d0b2",
+   28319
+  ],
+  "src/hydra/mesh.h": [
+   "100644",
+   "ac1b38dc9f14a442004d0ef2188619e5cdc365ff",
+   1254
+  ],
+  "src/hydra/node_util.cpp": [
+   "100644",
+   "9c8606142b0c24bbbc1af3ec31d3a1b3f0b7db88",
+   18902
+  ],
+  "src/hydra/node_util.h": [
+   "100644",
+   "aa62026f24949f6f9bc8b9560037a70e47a39a2a",
+   486
+  ],
+  "src/hydra/output_driver.cpp": [
+   "100644",
+   "f0b40d35f4edb06f9734c02bd0303f8b51204510",
+   3085
+  ],
+  "src/hydra/output_driver.h": [
+   "100644",
+   "2d38231d945d87349a8cce635f5b93a32ede20d8",
+   576
+  ],
+  "src/hydra/plugInfo.json": [
+   "100644",
+   "2e20f3d66a70934cbaaa8b30dc854f85195a945e",
+   39
+  ],
+  "src/hydra/plugin.cpp": [
+   "100644",
+   "c9bef4809b7b76c5bddcc99414c2b8692c763e9a",
+   2173
+  ],
+  "src/hydra/plugin.h": [
+   "100644",
+   "5ca651f06f63c32adbb24c8c6a51f067115728f7",
+   910
+  ],
+  "src/hydra/pointcloud.cpp": [
+   "100644",
+   "3de8958c12fd668ae950caf47f29561b9da0f60f",
+   5516
+  ],
+  "src/hydra/pointcloud.h": [
+   "100644",
+   "491d013c61c06e10350049096d077decf2a513f3",
+   999
+  ],
+  "src/hydra/render_buffer.cpp": [
+   "100644",
+   "afabf57f8bbbe538e7725de0ae8e4afce0f150f4",
+   7286
+  ],
+  "src/hydra/render_buffer.h": [
+   "100644",
+   "3efb57cd4d16b20aff5eb1a0f3dc5b7e97928064",
+   1938
+  ],
+  "src/hydra/render_delegate.cpp": [
+   "100644",
+   "f878d5f923c38249fdb7e0e3be50aa9a78a1fb76",
+   14347
+  ],
+  "src/hydra/render_delegate.h": [
+   "100644",
+   "8898fcbb30f3fb8ad28cce5568ca3d6a6c4c591a",
+   3565
+  ],
+  "src/hydra/render_pass.cpp": [
+   "100644",
+   "7cdfc0b72f5d5ef926df6d67672184263ff25789",
+   6143
+  ],
+  "src/hydra/render_pass.h": [
+   "100644",
+   "fbcb2baaa9d8ae3976e2e0181d710d3af64db250",
+   903
+  ],
+  "src/hydra/resources/apple_symbols.map": [
+   "100644",
+   "85be5ae55fe3db1ae752e96722c33b4223ec9711",
+   6
+  ],
+  "src/hydra/resources/cycles.json.in": [
+   "100644",
+   "5e1636df866fcdf4e02d6bfc039b500cea3c4aee",
+   268
+  ],
+  "src/hydra/resources/linux_symbols.map": [
+   "100644",
+   "397422c98549355b332fa89b6a74655d498be804",
+   162
+  ],
+  "src/hydra/resources/plugInfo.json.in": [
+   "100644",
+   "c17b23b2cf97097daf92c35804522d9e80dd3043",
+   1138
+  ],
+  "src/hydra/session.cpp": [
+   "100644",
+   "9c5c5587fe417aa9ab488851c6dc5f060f1f5374",
+   6611
+  ],
+  "src/hydra/session.h": [
+   "100644",
+   "c3590299f4888817b9671d2c70b8e94f6405118e",
+   2299
+  ],
+  "src/hydra/shader_registry.cpp": [
+   "100644",
+   "d4f94943d6850026f52b34de25f029394c9348a6",
+   10738
+  ],
+  "src/hydra/shader_registry.h": [
+   "100644",
+   "41724daf010a1f26855726c672a6fca06e4207da",
+   1920
+  ],
+  "src/hydra/util.cpp": [
+   "100644",
+   "ecfe5d40b16d54c19e3998b6769127e6c7503e6c",
+   4488
+  ],
+  "src/hydra/util.h": [
+   "100644",
+   "69254c509d5bc432f189513f53da60ec7387c7e9",
+   3785
+  ],
+  "src/hydra/volume.cpp": [
+   "100644",
+   "b451fa3de4db7b54f53de7b54af45732a4c74df8",
+   2412
+  ],
+  "src/hydra/volume.h": [
+   "100644",
+   "9f30813c87e903869b99ba62a19b0672fbdb44b4",
+   717
+  ],
+  "src/integrator/CMakeLists.txt": [
+   "100644",
+   "94101097f02426cd8bf2e28978cb0e2d899de6d5",
+   1587
+  ],
+  "src/integrator/adaptive_sampling.cpp": [
+   "100644",
+   "c2252be0740f545891417e91660f240776db40b6",
+   1360
+  ],
+  "src/integrator/adaptive_sampling.h": [
+   "100644",
+   "1d5d65c5a828d74397086eae11f8aa96629fd0e4",
+   1601
+  ],
+  "src/integrator/denoiser.cpp": [
+   "100644",
+   "7e997daa65eec5753f55a1415401069c21f930bf",
+   9595
+  ],
+  "src/integrator/denoiser.h": [
+   "100644",
+   "0a215a8237beaad9c944569c228a4e1032b8f2ad",
+   5498
+  ],
+  "src/integrator/denoiser_dlss.cpp": [
+   "100644",
+   "7a568ed68503c0399fb4f8095f3978737f3f6ac5",
+   19502
+  ],
+  "src/integrator/denoiser_dlss.h": [
+   "100644",
+   "01cb5049fbafdae85485634b067bc3a7fdaacdb3",
+   1830
+  ],
+  "src/integrator/denoiser_gpu.cpp": [
+   "100644",
+   "4280c3664d9dc250bcfa69b956d4464f231f9036",
+   18445
+  ],
+  "src/integrator/denoiser_gpu.h": [
+   "100644",
+   "d2de81a7d6586820bd8b0fe4dddde131a7763678",
+   5950
+  ],
+  "src/integrator/denoiser_oidn.cpp": [
+   "100644",
+   "8c104a7ae3060716b8b63a73050cf915b1cf11cc",
+   24725
+  ],
+  "src/integrator/denoiser_oidn.h": [
+   "100644",
+   "4cba62c55a0683530bd5cfb002e24c0ec5033f34",
+   1526
+  ],
+  "src/integrator/denoiser_oidn_base.cpp": [
+   "100644",
+   "f89947cef79aaccb6ef5991322e4b05c5b3eb1cd",
+   3460
+  ],
+  "src/integrator/denoiser_oidn_base.h": [
+   "100644",
+   "7d497dfd0b9410c752760b497ea13b65d29d5420",
+   1354
+  ],
+  "src/integrator/denoiser_oidn_gpu.cpp": [
+   "100644",
+   "27bcdf26754f6c94626b7785b0d9acfc2a8bde99",
+   14517
+  ],
+  "src/integrator/denoiser_oidn_gpu.h": [
+   "100644",
+   "6c2a578ae6231bee77f909b0fb7b6b2459df33a0",
+   1885
+  ],
+  "src/integrator/denoiser_optix.cpp": [
+   "100644",
+   "516184cfe0dd8ac20c0117bf99084d6c5c18b9c7",
+   11377
+  ],
+  "src/integrator/denoiser_optix.h": [
+   "100644",
+   "b0bd91c83c58aaa93e94f6cb5ee8772ba6f7c41b",
+   2425
+  ],
+  "src/integrator/guiding.h": [
+   "100644",
+   "c09824f7b51f66c4d6b7f496201b92929fcbb0ea",
+   1173
+  ],
+  "src/integrator/pass_accessor.cpp": [
+   "100644",
+   "1137adbe14fe44f3644cb83c8a39da8d53e7de6f",
+   12530
+  ],
+  "src/integrator/pass_accessor.h": [
+   "100644",
+   "fabdfbf328ce75b2d3731b0a7a79dcfee3197d1f",
+   5385
+  ],
+  "src/integrator/pass_accessor_cpu.cpp": [
+   "100644",
+   "337bf217ae447d47ca188b10b11ae1df37a72abf",
+   4812
+  ],
+  "src/integrator/pass_accessor_cpu.h": [
+   "100644",
+   "048f6103ab55b16204d01907750776c9cf824430",
+   1843
+  ],
+  "src/integrator/pass_accessor_gpu.cpp": [
+   "100644",
+   "5f8e37eced48e466899f7ccedaeb614b14387563",
+   4361
+  ],
+  "src/integrator/pass_accessor_gpu.h": [
+   "100644",
+   "fb6133d951bf0870f95a9d2b3a4b2ff48500bc05",
+   1700
+  ],
+  "src/integrator/path_trace.cpp": [
+   "100644",
+   "99095027404eb0e40aa957ed8e68018de3645ab4",
+   52347
+  ],
+  "src/integrator/path_trace.h": [
+   "100644",
+   "0a47de43bff9797e73497a2c6279251b7ccbea25",
+   14610
+  ],
+  "src/integrator/path_trace_display.cpp": [
+   "100644",
+   "1af9bc8897c5a5afe20707f09d2768e94c73feac",
+   7278
+  ],
+  "src/integrator/path_trace_display.h": [
+   "100644",
+   "ea65b684e99592ef387cdef70e232de3ee534292",
+   7802
+  ],
+  "src/integrator/path_trace_tile.cpp": [
+   "100644",
+   "31b7c48ba6a1a56235e08d8bafc3275a5647292d",
+   3715
+  ],
+  "src/integrator/path_trace_tile.h": [
+   "100644",
+   "5247e89ba1c9e4aa1857648ccd1b13afd24347f3",
+   789
+  ],
+  "src/integrator/path_trace_work.cpp": [
+   "100644",
+   "633155db633007a8ba28a361f8ea63b8401ff26b",
+   9166
+  ],
+  "src/integrator/path_trace_work.h": [
+   "100644",
+   "2e51f643dcaab8d7481d485db06c0507d25f691f",
+   8498
+  ],
+  "src/integrator/path_trace_work_cpu.cpp": [
+   "100644",
+   "23b81c88225b22a7af938804a8718579a6aa727d",
+   16765
+  ],
+  "src/integrator/path_trace_work_cpu.h": [
+   "100644",
+   "edb4906395120e19032b4e9bf6a034b566687740",
+   3303
+  ],
+  "src/integrator/path_trace_work_gpu.cpp": [
+   "100644",
+   "f7414b00dce38413b5b05ceb61200f496fb4e0e6",
+   53187
+  ],
+  "src/integrator/path_trace_work_gpu.h": [
+   "100644",
+   "58dd82a41ad15f6cf2c8a86605cba8caab288531",
+   6907
+  ],
+  "src/integrator/render_scheduler.cpp": [
+   "100644",
+   "8085ea9f6491019f73165cd89933cbdb248729f6",
+   47286
+  ],
+  "src/integrator/render_scheduler.h": [
+   "100644",
+   "1e43f76b21b4faa1960713e2d5d784d3882808c3",
+   20141
+  ],
+  "src/integrator/shader_eval.cpp": [
+   "100644",
+   "58714a9da176e86694404c4f10f7632ebc1400c7",
+   6537
+  ],
+  "src/integrator/shader_eval.h": [
+   "100644",
+   "00538dd116baaaf1acd2f5a2e2e066cbafd8bcd3",
+   1478
+  ],
+  "src/integrator/tile.cpp": [
+   "100644",
+   "b6faabb4482b3d3935b4172b9ea72f16facc7186",
+   3576
+  ],
+  "src/integrator/tile.h": [
+   "100644",
+   "f45e80dcce0ef10d3bfd6c30ef032188937a2292",
+   1353
+  ],
+  "src/integrator/work_balancer.cpp": [
+   "100644",
+   "83f914c14bb625375e02c574a68e99326aec2d2d",
+   2681
+  ],
+  "src/integrator/work_balancer.h": [
+   "100644",
+   "e8329e48c23de8ee9479ddd53b22c597a6320a13",
+   908
+  ],
+  "src/integrator/work_tile_scheduler.cpp": [
+   "100644",
+   "fcf20742d5265ffafc86512a88c86cf93850886b",
+   4702
+  ],
+  "src/integrator/work_tile_scheduler.h": [
+   "100644",
+   "04bff14a2ada6001a56ea0854d8b75ca88a01518",
+   3446
+  ],
+  "src/kernel/CMakeLists.txt": [
+   "100644",
+   "80dbc46c40f85f5dba65edaba7584f11acfeea32",
+   12848
+  ],
+  "src/kernel/bake/bake.h": [
+   "100644",
+   "b47cf7959d3c816a8b01728c08ef3e97adc9bcd9",
+   8716
+  ],
+  "src/kernel/bvh/bvh.h": [
+   "100644",
+   "ead4c5b271691442d346711798b4e67a93c1d597",
+   13706
+  ],
+  "src/kernel/bvh/intersect_filter.h": [
+   "100644",
+   "7473f37d93ceda117dc1d6f0c76a7d86c18c6b0a",
+   12218
+  ],
+  "src/kernel/bvh/local.h": [
+   "100644",
+   "1d25571728cb93074345da9f3c492fd3142c5d38",
+   8292
+  ],
+  "src/kernel/bvh/nodes.h": [
+   "100644",
+   "7063a8bdfa78f022ef4e67d14e8c29a603de9a7f",
+   6475
+  ],
+  "src/kernel/bvh/shadow_all.h": [
+   "100644",
+   "bdafee6621abfae637ea9c2591ae7880dbe773e0",
+   10505
+  ],
+  "src/kernel/bvh/traversal.h": [
+   "100644",
+   "125619eea6f2f9721c43406019497a9f6a7882df",
+   10917
+  ],
+  "src/kernel/bvh/types.h": [
+   "100644",
+   "6600cc6a60fab5b58f2bd13fbfa38e217242538a",
+   885
+  ],
+  "src/kernel/bvh/util.h": [
+   "100644",
+   "1ab3b6a0e3092fa389cebac354b13f94ade8f2cb",
+   11139
+  ],
+  "src/kernel/bvh/volume.h": [
+   "100644",
+   "53a1124cdea4fd915eac90023adc9336758b9e41",
+   8082
+  ],
+  "src/kernel/bvh/volume_all.h": [
+   "100644",
+   "23f5128c8308dfee21c5945d9632c9fb5dbe066b",
+   9309
+  ],
+  "src/kernel/camera/camera.h": [
+   "100644",
+   "dd9ece69341d996563b61f87a62492a154bee137",
+   27976
+  ],
+  "src/kernel/camera/projection.h": [
+   "100644",
+   "7fc769c7b9eb45a1abed441c43b51eb767171e64",
+   12877
+  ],
+  "src/kernel/closure/alloc.h": [
+   "100644",
+   "c8c127b28e7b7a3ac2c2aefed4568b477ace65e8",
+   3711
+  ],
+  "src/kernel/closure/bsdf.h": [
+   "100644",
+   "b8d72a5a575048397470c7a51cb6fbf12bed9d69",
+   27430
+  ],
+  "src/kernel/closure/bsdf_ashikhmin_shirley.h": [
+   "100644",
+   "8b5415d20ec20ae2b1fb36f35a5342784a551116",
+   7336
+  ],
+  "src/kernel/closure/bsdf_ashikhmin_velvet.h": [
+   "100644",
+   "29666ab3101ea921059a5ee368712e4320220539",
+   4037
+  ],
+  "src/kernel/closure/bsdf_burley.h": [
+   "100644",
+   "cfa6c490892e92481e6578c45f5418e79ba58aa9",
+   2693
+  ],
+  "src/kernel/closure/bsdf_diffuse.h": [
+   "100644",
+   "c81ab79067ec44a63ba2925c4d0801c3a58780bc",
+   4056
+  ],
+  "src/kernel/closure/bsdf_diffuse_ramp.h": [
+   "100644",
+   "0b335e05e1e53ec2f21c7431dde1e31fbb239172",
+   2801
+  ],
+  "src/kernel/closure/bsdf_hair.h": [
+   "100644",
+   "9b03e19068e38fba02a86fc43a457579ad1161fd",
+   9250
+  ],
+  "src/kernel/closure/bsdf_microfacet.h": [
+   "100644",
+   "42571d3f17f36311f42d31bee4e8e80564d3fa98",
+   69438
+  ],
+  "src/kernel/closure/bsdf_oren_nayar.h": [
+   "100644",
+   "6350600753d73bd2f9ce355358ba2df6f457d2d9",
+   8784
+  ],
+  "src/kernel/closure/bsdf_phong_ramp.h": [
+   "100644",
+   "c9acc9da47dfb93f3316960c37bdfa1a29fc491b",
+   4110
+  ],
+  "src/kernel/closure/bsdf_principled_hair_chiang.h": [
+   "100644",
+   "b1bfb6605279a850a91aedd4253abcec02348a8c",
+   17206
+  ],
+  "src/kernel/closure/bsdf_principled_hair_huang.h": [
+   "100644",
+   "5571906b12d437aa3742543d40ac2ee75be66b61",
+   34380
+  ],
+  "src/kernel/closure/bsdf_ray_portal.h": [
+   "100644",
+   "17c2b4095b784c77076071cbdd1039abe775bebd",
+   1560
+  ],
+  "src/kernel/closure/bsdf_sheen.h": [
+   "100644",
+   "600a5c81ca67c0c516c8c27e47886ca1e0f38493",
+   4965
+  ],
+  "src/kernel/closure/bsdf_toon.h": [
+   "100644",
+   "d1cfcd04f631205d20eb46f82b15f209c6c89833",
+   5888
+  ],
+  "src/kernel/closure/bsdf_transparent.h": [
+   "100644",
+   "d781ef27beb2bb4f4341cb1df591c9b956bfce2d",
+   2676
+  ],
+  "src/kernel/closure/bsdf_util.h": [
+   "100644",
+   "d5acab9475387999c5395443c7606dc3b0e0863f",
+   23497
+  ],
+  "src/kernel/closure/bssrdf.h": [
+   "100644",
+   "885ee084e3c82c06b815cbca862c1d6ef779c6b4",
+   9679
+  ],
+  "src/kernel/closure/emissive.h": [
+   "100644",
+   "e1cf91bcf7b8ce768ebbb306f39dfb657e945700",
+   1740
+  ],
+  "src/kernel/closure/openpbr_util.h": [
+   "100644",
+   "c6f83a92bfc6bb4d04dfe40be9b62547d40dd408",
+   11922
+  ],
+  "src/kernel/closure/volume.h": [
+   "100644",
+   "5eb20bf0319f18a7d7f0c356368779eaf1581215",
+   6687
+  ],
+  "src/kernel/closure/volume_draine.h": [
+   "100644",
+   "096576f5656e792eda0fff5502686bd669f2a85c",
+   1924
+  ],
+  "src/kernel/closure/volume_fournier_forand.h": [
+   "100644",
+   "bfc1edd07600fdba6422d0dc63d93b39acec82f4",
+   2571
+  ],
+  "src/kernel/closure/volume_henyey_greenstein.h": [
+   "100644",
+   "733985cd047b604d4729bdfb307c9d6dbc62717a",
+   2176
+  ],
+  "src/kernel/closure/volume_rayleigh.h": [
+   "100644",
+   "129bde3716f1897bab6e932ef9b26025075102f1",
+   1468
+  ],
+  "src/kernel/closure/volume_util.h": [
+   "100644",
+   "b1b09bd6b8bd213c59e5751fa775d8e410d1b3a9",
+   14316
+  ],
+  "src/kernel/constants.h": [
+   "100644",
+   "3f7008be4f9814bc63b16e1ad587d9bb1b01036d",
+   745
+  ],
+  "src/kernel/data_arrays.h": [
+   "100644",
+   "82587f153078aac99ef38c15f94f8222e684e984",
+   3285
+  ],
+  "src/kernel/data_template.h": [
+   "100644",
+   "6088415a916a12f3c52e8c03cb220d0e7820d5b0",
+   11351
+  ],
+  "src/kernel/device/cpu/CMakeLists.txt": [
+   "100644",
+   "f2737d4a45e91d40ce98d0d79412fa17a547bcfb",
+   1506
+  ],
+  "src/kernel/device/cpu/bvh.h": [
+   "100644",
+   "aa744cd7e746c966710bf6c0fd2375a88d00f354",
+   27215
+  ],
+  "src/kernel/device/cpu/compat.h": [
+   "100644",
+   "b0ee6a0873689870ff9b4de255988d0b47c364d7",
+   638
+  ],
+  "src/kernel/device/cpu/globals.cpp": [
+   "100644",
+   "953e67511dfc2b12437950f2bcb11975d1d746da",
+   1098
+  ],
+  "src/kernel/device/cpu/globals.h": [
+   "100644",
+   "aa6148cc625263e1270d98e8b815cfc91c4d5ca6",
+   3555
+  ],
+  "src/kernel/device/cpu/kernel.cpp": [
+   "100644",
+   "faf397fef63f4668dfa1a9077236b5752e864f8b",
+   1848
+  ],
+  "src/kernel/device/cpu/kernel.h": [
+   "100644",
+   "c03677d9cd921ce2b1a804f20deee15e7f655960",
+   1132
+  ],
+  "src/kernel/device/cpu/kernel_arch.h": [
+   "100644",
+   "9df0cd1b1e0910d8da0c22f4b538ce7a11585ae2",
+   6949
+  ],
+  "src/kernel/device/cpu/kernel_arch_impl.h": [
+   "100644",
+   "f5c069ffeda6ba5e42675ee6f2a93975a3effc1a",
+   13665
+  ],
+  "src/kernel/device/cpu/kernel_avx2.cpp": [
+   "100644",
+   "0d0894c76072e9bf03a644ef9b80a4d8654431ac",
+   931
+  ],
+  "src/kernel/device/cuda/CMakeLists.txt": [
+   "100644",
+   "406cbde5c4ac12dcd23431c6a352f5d5cf61939f",
+   12172
+  ],
+  "src/kernel/device/cuda/compat.h": [
+   "100644",
+   "8831bbabe32d03b53573cd4da65e893eb94c605f",
+   5065
+  ],
+  "src/kernel/device/cuda/config.h": [
+   "100644",
+   "2fda2a6c4dce43891ab4a2d23a69493fc74865eb",
+   3075
+  ],
+  "src/kernel/device/cuda/globals.h": [
+   "100644",
+   "661f5f010856fe3c5ab4fce09a27b5c142de75fe",
+   1204
+  ],
+  "src/kernel/device/cuda/kernel.cu": [
+   "100644",
+   "2033add259ce63547ab58f30118db6cd45261580",
+   368
+  ],
+  "src/kernel/device/gpu/block_sizes.h": [
+   "100644",
+   "8fe74ef80a60f00290a0acb5cc369c4259553e05",
+   592
+  ],
+  "src/kernel/device/gpu/image.h": [
+   "100644",
+   "1f221a425b99411295fd8d9d3a4a51d3dceead9a",
+   6118
+  ],
+  "src/kernel/device/gpu/kernel.h": [
+   "100644",
+   "0b41a823c3720a036145f2bfd49c945349750d57",
+   59001
+  ],
+  "src/kernel/device/gpu/parallel_active_index.h": [
+   "100644",
+   "23f2b894e243f227d61d1336ff35b27648039b31",
+   4590
+  ],
+  "src/kernel/device/gpu/parallel_prefix_sum.h": [
+   "100644",
+   "989ae77e7ff4fdbf9077f11b7066414eaef9c96f",
+   1633
+  ],
+  "src/kernel/device/gpu/parallel_sorted_index.h": [
+   "100644",
+   "a80d7eead4322a1f7d1a86db82bf8534524f695e",
+   14195
+  ],
+  "src/kernel/device/gpu/work_stealing.h": [
+   "100644",
+   "ab3d25fa4ef97e5620b1d938c57d7faccaadc5b9",
+   1379
+  ],
+  "src/kernel/device/hip/CMakeLists.txt": [
+   "100644",
+   "8a12aa6d5c4eb622ecec17fa1b018adfec47e6ea",
+   3573
+  ],
+  "src/kernel/device/hip/compat.h": [
+   "100644",
+   "635d7f5e4204c48b59226c431f7512e676511e09",
+   4536
+  ],
+  "src/kernel/device/hip/config.h": [
+   "100644",
+   "739520cce155138512d51e0acc41af28a9e696ec",
+   2541
+  ],
+  "src/kernel/device/hip/globals.h": [
+   "100644",
+   "42c816405cd79c193572519b43581b3cf612031e",
+   1202
+  ],
+  "src/kernel/device/hip/kernel.cpp": [
+   "100644",
+   "ab124b1f239f55ffcdff203939cf7250e0cd09cc",
+   373
+  ],
+  "src/kernel/device/hiprt/CMakeLists.txt": [
+   "100644",
+   "9f48fb9be3f84d03c89257c3e472d0cce9b6de2a",
+   4069
+  ],
+  "src/kernel/device/hiprt/bvh.h": [
+   "100644",
+   "4a987e3d35fc185eb75471c7f87c4d34cd3e8cce",
+   24233
+  ],
+  "src/kernel/device/hiprt/globals.h": [
+   "100644",
+   "16c57c093834d0ce0bfe8059d781daca9cb7fc51",
+   6180
+  ],
+  "src/kernel/device/hiprt/kernel.cpp": [
+   "100644",
+   "ce777176b2cfb229100877e5132f2307f48fac9d",
+   5391
+  ],
+  "src/kernel/device/metal/CMakeLists.txt": [
+   "100644",
+   "0e65b1388211dfa4f412082c0cbddb259f5155a1",
+   986
+  ],
+  "src/kernel/device/metal/bvh.h": [
+   "100644",
+   "76bd5e12a4e5def021a14b4f46f477d50243096c",
+   21792
+  ],
+  "src/kernel/device/metal/compat.h": [
+   "100644",
+   "10497c66045372f3228cb049971379a6d179eab5",
+   18683
+  ],
+  "src/kernel/device/metal/context_begin.h": [
+   "100644",
+   "ad46c9d218b4e9fce8a0e49d4f4d165eaa9d47f5",
+   1884
+  ],
+  "src/kernel/device/metal/context_end.h": [
+   "100644",
+   "9eb5acd27679ab37e9ee369d25e8aae1c592d224",
+   469
+  ],
+  "src/kernel/device/metal/function_constants.h": [
+   "100644",
+   "2f138147a25377190fabfbe74c19cfbb801e1825",
+   608
+  ],
+  "src/kernel/device/metal/globals.h": [
+   "100644",
+   "0127de35d4c370da8e4b8bf06b84df83e7b6111f",
+   978
+  ],
+  "src/kernel/device/metal/kernel.metal": [
+   "100644",
+   "4077f62fbd613e25a79644bd6c70cb201d1e9c49",
+   27531
+  ],
+  "src/kernel/device/oneapi/CMakeLists.txt": [
+   "100644",
+   "51477186b73fa72ba23379b6bea82e3ac56c3bc9",
+   11576
+  ],
+  "src/kernel/device/oneapi/compat.h": [
+   "100644",
+   "dfe75852453f28f26f58d7f7c8994e6198fe35c8",
+   11931
+  ],
+  "src/kernel/device/oneapi/context_begin.h": [
+   "100644",
+   "dcc55243fabb176954ca137d978045d08fd0da8f",
+   384
+  ],
+  "src/kernel/device/oneapi/context_end.h": [
+   "100644",
+   "f130a028b9510b530776b21097641e483e6157d5",
+   314
+  ],
+  "src/kernel/device/oneapi/context_intersect_begin.h": [
+   "100644",
+   "405b7b03c4dc01022e11f52c9e0656bbbc77bb11",
+   1112
+  ],
+  "src/kernel/device/oneapi/context_intersect_end.h": [
+   "100644",
+   "c24d526f4276e670c8a4bf03145652ccb71ce09a",
+   291
+  ],
+  "src/kernel/device/oneapi/globals.h": [
+   "100644",
+   "74d913063d8f44fc923f1ec9615450724a0f775e",
+   1093
+  ],
+  "src/kernel/device/oneapi/kernel.cpp": [
+   "100644",
+   "ff3976c73e1dde883c8f0127b650f8246d8f109f",
+   33413
+  ],
+  "src/kernel/device/oneapi/kernel.h": [
+   "100644",
+   "d9bb60ec9f08e58ccab9f321de23794a3d817e0b",
+   2878
+  ],
+  "src/kernel/device/oneapi/kernel_templates.h": [
+   "100644",
+   "07380f245c8d557948d08538cab2efdef3d1749e",
+   5450
+  ],
+  "src/kernel/device/optix/CMakeLists.txt": [
+   "100644",
+   "4095d8eb3796f897bda11c45d4d6933998081db6",
+   5363
+  ],
+  "src/kernel/device/optix/bvh.h": [
+   "100644",
+   "a9d8faf384baf930588f7753c19fc6df2f68f1b8",
+   20018
+  ],
+  "src/kernel/device/optix/compat.h": [
+   "100644",
+   "7a0589819be6f737c7a1fb2cbea6a889e4105c58",
+   2711
+  ],
+  "src/kernel/device/optix/globals.h": [
+   "100644",
+   "4888f8f996b6246e1131ec0543dfcbfd838c82b7",
+   1521
+  ],
+  "src/kernel/device/optix/kernel.cu": [
+   "100644",
+   "efc9d16b4be34c98fbd19843f684dfd8a55cb89d",
+   2683
+  ],
+  "src/kernel/device/optix/kernel_mnee.cu": [
+   "100644",
+   "d11e2d42ceb470e79f6c06679c7683ce36683d9a",
+   682
+  ],
+  "src/kernel/device/optix/kernel_osl.cu": [
+   "100644",
+   "bb092df2ff001b849b21e569b37da9149fee833e",
+   3877
+  ],
+  "src/kernel/device/optix/kernel_osl_camera.cu": [
+   "100644",
+   "d7bc1e418861210615fd3b21698af07738759e1f",
+   1053
+  ],
+  "src/kernel/device/optix/kernel_osl_mnee.cu": [
+   "100644",
+   "a4afe859de749069b624ca95c810f37da1b5de87",
+   683
+  ],
+  "src/kernel/device/optix/kernel_osl_shader_raytrace.cu": [
+   "100644",
+   "3a802009cc6df452e9a3a9a9017eb40c642e3b22",
+   656
+  ],
+  "src/kernel/device/optix/kernel_osl_shadow.cu": [
+   "100644",
+   "00c939d2038061fa42217d48dad86eb0fa9bfcfb",
+   811
+  ],
+  "src/kernel/device/optix/kernel_osl_shadow_curve.cu": [
+   "100644",
+   "da05093b56cccd8f3abd82fab13e074d0565fcce",
+   899
+  ],
+  "src/kernel/device/optix/kernel_osl_volume.cu": [
+   "100644",
+   "5d575b42e59dba57357a3ae9a462db6dcb986d77",
+   1268
+  ],
+  "src/kernel/device/optix/kernel_shader_raytrace.cu": [
+   "100644",
+   "4b5815b4f1ed3a95022aede8564077010b190a56",
+   838
+  ],
+  "src/kernel/features.h": [
+   "100644",
+   "8d4cf08d15eca7e7a2ba0669902037f252bafc80",
+   7990
+  ],
+  "src/kernel/film/adaptive_sampling.h": [
+   "100644",
+   "07b9e68d6591739ae51d69a698116fe1233ca00f",
+   6349
+  ],
+  "src/kernel/film/aov_passes.h": [
+   "100644",
+   "ad5bb33d1f8d137c36976618f92d8937c45af033",
+   1329
+  ],
+  "src/kernel/film/cryptomatte_passes.h": [
+   "100644",
+   "5ed12a6161e3b659ae66d2420e1f13f200ffa87d",
+   3524
+  ],
+  "src/kernel/film/data_passes.h": [
+   "100644",
+   "3d1339baea4ffccde5df9bdda33e90bbf026abf6",
+   8363
+  ],
+  "src/kernel/film/denoising_passes.h": [
+   "100644",
+   "0d62bcae66ef54f3d7e39e2639be8c66528e06e4",
+   18429
+  ],
+  "src/kernel/film/light_passes.h": [
+   "100644",
+   "7e76c4e68fdef79b85d52ec9d10a3b4f5f6983d3",
+   28192
+  ],
+  "src/kernel/film/read.h": [
+   "100644",
+   "d458c03dd1016f3dac124165b4ee64e21ebe4f5b",
+   22157
+  ],
+  "src/kernel/film/volume_guiding_denoise.h": [
+   "100644",
+   "e5454c89b342baf3ce78e2897fe0444165a58735",
+   6700
+  ],
+  "src/kernel/film/write.h": [
+   "100644",
+   "8c9b70ba3d1986ea04b0bd01f2fc80898d881cfa",
+   4738
+  ],
+  "src/kernel/geom/attribute.h": [
+   "100644",
+   "5c53a701b3257b3c500a504ba84eba838e90ea4b",
+   10191
+  ],
+  "src/kernel/geom/curve.h": [
+   "100644",
+   "7d68a98ad3c8e0cbff3ae849fd8f8e55a069580e",
+   7069
+  ],
+  "src/kernel/geom/curve_intersect.h": [
+   "100644",
+   "264be685fcbc5875aca2260f059379d92a689bfc",
+   32538
+  ],
+  "src/kernel/geom/geom_intersect.h": [
+   "100644",
+   "d626eab57843efd21efb5aaa7bd0200a73c6079b",
+   2005
+  ],
+  "src/kernel/geom/gsplat.h": [
+   "100644",
+   "39f8a587d1d7b5fbb11968297ee760f4ae74070c",
+   6478
+  ],
+  "src/kernel/geom/gsplat_intersect.h": [
+   "100644",
+   "39d3dda3742f00cfc0e05a11296ce02e2d34df6c",
+   9900
+  ],
+  "src/kernel/geom/motion_curve.h": [
+   "100644",
+   "de7caa43cfb14ca42d99290d54a38d8fc385f602",
+   5464
+  ],
+  "src/kernel/geom/motion_gsplat.h": [
+   "100644",
+   "1c14164066c4f76135c4686b2546ff3fa2317c54",
+   13255
+  ],
+  "src/kernel/geom/motion_point.h": [
+   "100644",
+   "db4ff4a93b09c031533eadcb132721a4b966f42d",
+   2391
+  ],
+  "src/kernel/geom/motion_triangle.h": [
+   "100644",
+   "600fc12052386cbc5bc93c730ffef792c4218ec0",
+   11035
+  ],
+  "src/kernel/geom/motion_triangle_intersect.h": [
+   "100644",
+   "c4fac7253952073f6f7f1f5e5aedf87647730ab2",
+   4703
+  ],
+  "src/kernel/geom/motion_triangle_shader.h": [
+   "100644",
+   "c1a9ea9046d6bb96586697d22866d348c1aae867",
+   2311
+  ],
+  "src/kernel/geom/object.h": [
+   "100644",
+   "16db9680e5ff1764e4c4d55410348ddc638e129d",
+   16000
+  ],
+  "src/kernel/geom/point.h": [
+   "100644",
+   "5e16131a5ca2e0810e2e8fa6f73825f147599e3a",
+   2845
+  ],
+  "src/kernel/geom/point_intersect.h": [
+   "100644",
+   "08704ca939eac7bb8000464e642d5bff3689970a",
+   4522
+  ],
+  "src/kernel/geom/primitive.h": [
+   "100644",
+   "603b8086b9540e5ee33ed5e132f9f4c98280c24a",
+   12433
+  ],
+  "src/kernel/geom/shader_data.h": [
+   "100644",
+   "ed9525fd13430607aeea71494ab689edd41ce82b",
+   15074
+  ],
+  "src/kernel/geom/triangle.h": [
+   "100644",
+   "fd0cc963274efe238e63efbbbe360f27fc066774",
+   12959
+  ],
+  "src/kernel/geom/triangle_intersect.h": [
+   "100644",
+   "fe30fc8399b3415f480131a8a2f32abda77b99b8",
+   7000
+  ],
+  "src/kernel/geom/volume.h": [
+   "100644",
+   "4b7fbef65b42e119ed8cb9f0f86e29ab3be6883f",
+   4325
+  ],
+  "src/kernel/globals.h": [
+   "100644",
+   "a4591b49d2ca4d45bdd02b0ff94d7c965db3dd7e",
+   423
+  ],
+  "src/kernel/image.h": [
+   "100644",
+   "36f30ef5798c4b699aff3d842b4d7678bd55160f",
+   434
+  ],
+  "src/kernel/integrator/displacement_shader.h": [
+   "100644",
+   "b118647d70798ed0f3861d162fe8cbfb13fb9297",
+   1108
+  ],
+  "src/kernel/integrator/guiding.h": [
+   "100644",
+   "8e6ffdb7298791391cd7dda0a794d260331f3d7a",
+   31068
+  ],
+  "src/kernel/integrator/init_from_bake.h": [
+   "100644",
+   "4e19dc0f2fcb1e3da290a640642e4868ea73c177",
+   12546
+  ],
+  "src/kernel/integrator/init_from_camera.h": [
+   "100644",
+   "1cd50dab20adeaa6391cb9c2126c66608e936441",
+   5900
+  ],
+  "src/kernel/integrator/intersect_closest.h": [
+   "100644",
+   "b9ca69f66605fdaff0af5de16f3dc3298b387872",
+   18104
+  ],
+  "src/kernel/integrator/intersect_dedicated_light.h": [
+   "100644",
+   "0058ccffdf4d3eccb8bd60f6ade3e257e8815a49",
+   9154
+  ],
+  "src/kernel/integrator/intersect_mnee.h": [
+   "100644",
+   "9cf054ac8f1a813e0ebd8e8092f3e235d7b27a45",
+   4055
+  ],
+  "src/kernel/integrator/intersect_shadow.h": [
+   "100644",
+   "42be035b343b2d6409b6bcd989ec1da1465bb2aa",
+   7034
+  ],
+  "src/kernel/integrator/intersect_subsurface.h": [
+   "100644",
+   "b1e58d7aab1d623839bc58dfc130c6b6fc4304bb",
+   528
+  ],
+  "src/kernel/integrator/intersect_volume_stack.h": [
+   "100644",
+   "40c72b9f53c5207d5592d778f42642f6b3151c48",
+   9107
+  ],
+  "src/kernel/integrator/megakernel.h": [
+   "100644",
+   "25b9710736e3811ce73f1677fe5c157c1de38cb7",
+   4603
+  ],
+  "src/kernel/integrator/mnee.h": [
+   "100644",
+   "61b79abe8cf8ab00ca77932d870ebb9331eabbb7",
+   43387
+  ],
+  "src/kernel/integrator/path_state.h": [
+   "100644",
+   "2585b2375f6699f033db16439c2914014b2b3b79",
+   18251
+  ],
+  "src/kernel/integrator/shade_background.h": [
+   "100644",
+   "22eec66bf9647288f7da000ddca039e9e5831a26",
+   10600
+  ],
+  "src/kernel/integrator/shade_dedicated_light.h": [
+   "100644",
+   "695cb2bd097a0ccf3c60776aa925efc712bc8e22",
+   9713
+  ],
+  "src/kernel/integrator/shade_light.h": [
+   "100644",
+   "473fecbc52f56ccf6a16bb05e96b6098b9545dda",
+   10701
+  ],
+  "src/kernel/integrator/shade_shadow.h": [
+   "100644",
+   "b793ce3de7a9206665733cea226576750532fb76",
+   11037
+  ],
+  "src/kernel/integrator/shade_surface.h": [
+   "100644",
+   "d1a32921dfd5511f7200ab46e151ebe5cf6d08a8",
+   37450
+  ],
+  "src/kernel/integrator/shade_volume.h": [
+   "100644",
+   "7579ecf809b17ec4d8668a67c96d69bbeb0a524b",
+   124266
+  ],
+  "src/kernel/integrator/shadow_catcher.h": [
+   "100644",
+   "3293d6d250d244392a98c30d9eafd33fc3511f6f",
+   2145
+  ],
+  "src/kernel/integrator/shadow_linking.h": [
+   "100644",
+   "88ba5745b5aa58b56a01a0a3d023d3873cc3cb4c",
+   2492
+  ],
+  "src/kernel/integrator/shadow_state_template.h": [
+   "100644",
+   "3f071aee69dbef57aad5d114643cbda431bf05c4",
+   6694
+  ],
+  "src/kernel/integrator/state.h": [
+   "100644",
+   "2e107b4775a148863346675bb06afce12dab861d",
+   10765
+  ],
+  "src/kernel/integrator/state_flow.h": [
+   "100644",
+   "c8939b2a9292bce41f8d9b3b8a170ad4f6b2db67",
+   12664
+  ],
+  "src/kernel/integrator/state_template.h": [
+   "100644",
+   "eeeca4d8d70c7ac76809c2ec7c5403f831f48789",
+   9934
+  ],
+  "src/kernel/integrator/state_util.h": [
+   "100644",
+   "04774ff59eb374988a4812c85c726a8cd1861b13",
+   31697
+  ],
+  "src/kernel/integrator/subsurface.h": [
+   "100644",
+   "0a92c279fb96cb9612da8ad6a06b39eed56394f3",
+   9374
+  ],
+  "src/kernel/integrator/subsurface_disk.h": [
+   "100644",
+   "c2073ed5c04725ad0b2265ff0e80c3ba2c3454a3",
+   7018
+  ],
+  "src/kernel/integrator/subsurface_random_walk.h": [
+   "100644",
+   "fba906a3ad49013dc25b3a8fd6439dc816592510",
+   21096
+  ],
+  "src/kernel/integrator/surface_shader.h": [
+   "100644",
+   "43b8662d0669e011cb7da01694099b5d728b45c8",
+   48154
+  ],
+  "src/kernel/integrator/volume_shader.h": [
+   "100644",
+   "f8b30474152e2b0513afe4fd8a2429c5a75d2031",
+   19623
+  ],
+  "src/kernel/integrator/volume_stack.h": [
+   "100644",
+   "cb0c5efbad9521e9e56274fc311a4941df37d7d1",
+   8347
+  ],
+  "src/kernel/light/area.h": [
+   "100644",
+   "e52dc9490147e875179af43578b7e19d0bdcfe87",
+   21745
+  ],
+  "src/kernel/light/background.h": [
+   "100644",
+   "c54bb92ee58233910b583810763faefbc8016933",
+   16802
+  ],
+  "src/kernel/light/common.h": [
+   "100644",
+   "c327f20adf2b8f625f50c1fb778a1f28bc2d9e8b",
+   3209
+  ],
+  "src/kernel/light/distribution.h": [
+   "100644",
+   "82900abc235899ea93e8cea7024abd84db96a336",
+   1774
+  ],
+  "src/kernel/light/light.h": [
+   "100644",
+   "47a52f50bb5f51b3378f66a1ab197f3862433af0",
+   16576
+  ],
+  "src/kernel/light/point.h": [
+   "100644",
+   "7ad0494d851b79869973d86ad844a1fe80657b92",
+   7519
+  ],
+  "src/kernel/light/sample.h": [
+   "100644",
+   "a077f612e381ba6b6b9b2e85a48266b91d019993",
+   21259
+  ],
+  "src/kernel/light/spot.h": [
+   "100644",
+   "1084761ac9d5b1bdb36e92cd5234a5b7f1348e31",
+   12026
+  ],
+  "src/kernel/light/sun.h": [
+   "100644",
+   "5dfe9baff3163e4f97d2e7174a2fec63ba5e4fa9",
+   3819
+  ],
+  "src/kernel/light/tree.h": [
+   "100644",
+   "e20208a65c1c52a85f985cdce29d45c278c952e4",
+   38456
+  ],
+  "src/kernel/light/triangle.h": [
+   "100644",
+   "89da4886f779a83b8293e7a56189a91161611a98",
+   12539
+  ],
+  "src/kernel/osl/CMakeLists.txt": [
+   "100644",
+   "5f90992c4a15902ec432815e86f523fc876a2729",
+   616
+  ],
+  "src/kernel/osl/camera.h": [
+   "100644",
+   "c220933471f91016c66b83df0e4fca2a745ce81c",
+   3542
+  ],
+  "src/kernel/osl/closures.cpp": [
+   "100644",
+   "2d14bd51a1c0ff2ba6219913fcc2d10e73696390",
+   14902
+  ],
+  "src/kernel/osl/closures_setup.h": [
+   "100644",
+   "01926df445bb4603548852a6affd99bc55c9780c",
+   52810
+  ],
+  "src/kernel/osl/closures_template.h": [
+   "100644",
+   "f279332d009d2c2c5f609c5aed604b8d766cc228",
+   18296
+  ],
+  "src/kernel/osl/compat.h": [
+   "100644",
+   "97e241a6aa0107f92a8953f58fe50af79b765d24",
+   460
+  ],
+  "src/kernel/osl/globals.cpp": [
+   "100644",
+   "652c6cdc369b271f11560845aa088cb2d4dc0465",
+   1683
+  ],
+  "src/kernel/osl/globals.h": [
+   "100644",
+   "01b05d3a22ed8f27ea6004c525c8b683fdc69189",
+   2226
+  ],
+  "src/kernel/osl/osl.h": [
+   "100644",
+   "b4ca06fddd54d92d85b42c19f0bd34803e1a1433",
+   10166
+  ],
+  "src/kernel/osl/services.cpp": [
+   "100644",
+   "ab5db8ab2f521b348aa298fe870d59f9fa9d4646",
+   28712
+  ],
+  "src/kernel/osl/services.h": [
+   "100644",
+   "bc59c26d9a5e335ea842dc90fed6decc952abcf6",
+   12893
+  ],
+  "src/kernel/osl/services_gpu.h": [
+   "100644",
+   "dba93e9ca8174fad34a6102df16430226be25853",
+   21599
+  ],
+  "src/kernel/osl/services_optix.cu": [
+   "100644",
+   "32c092678a106417fa3fa1d95e6502aedc3bce4d",
+   435
+  ],
+  "src/kernel/osl/services_shared.h": [
+   "100644",
+   "6c0def95ecff3bb1f63b02b618637d17734dd857",
+   44631
+  ],
+  "src/kernel/osl/shaders/CMakeLists.txt": [
+   "100644",
+   "0868874ff6f2a9a181453ede5277bf79b5eea48a",
+   5071
+  ],
+  "src/kernel/osl/shaders/int_vector_types.h": [
+   "100644",
+   "d8f989a97dbef5eaccaeb0895548ddfef6003127",
+   2635
+  ],
+  "src/kernel/osl/shaders/node_absorption_volume.osl": [
+   "100644",
+   "9ab57e6b725c0da69bb898547a27be5136677d09",
+   390
+  ],
+  "src/kernel/osl/shaders/node_add_closure.osl": [
+   "100644",
+   "8daefb506d0e3aad14d2318c6662e834344f2b10",
+   325
+  ],
+  "src/kernel/osl/shaders/node_ambient_occlusion.osl": [
+   "100644",
+   "e3a8f6f7b3ebaecdafddf7df6f604832d8f537a7",
+   1078
+  ],
+  "src/kernel/osl/shaders/node_attribute.osl": [
+   "100644",
+   "8a8a0e82d00e2ba830fcc0e121da3885216a12f7",
+   1504
+  ],
+  "src/kernel/osl/shaders/node_background.osl": [
+   "100644",
+   "d4508f33229fa1616c9c9b0b8d8c2d441f6bb3ac",
+   325
+  ],
+  "src/kernel/osl/shaders/node_bevel.osl": [
+   "100644",
+   "89b4f2b811c9d7cb8f0f6964f42349305bf8cef3",
+   497
+  ],
+  "src/kernel/osl/shaders/node_blackbody.osl": [
+   "100644",
+   "355510109a7864267d89380dd1fe75bf8357754a",
+   345
+  ],
+  "src/kernel/osl/shaders/node_boolean_math.osl": [
+   "100644",
+   "4ee91ceb6f7533d7c56a83e182d9c543733d20d0",
+   863
+  ],
+  "src/kernel/osl/shaders/node_brick_texture.osl": [
+   "100644",
+   "77177f85808ff3b2aaee92fa094500950c502716",
+   3049
+  ],
+  "src/kernel/osl/shaders/node_brightness.osl": [
+   "100644",
+   "ed26865c5b5412b54381bc92a6d0af73bd69ee6b",
+   518
+  ],
+  "src/kernel/osl/shaders/node_bump.osl": [
+   "100644",
+   "c1d8b0eb59693ffc55173946c9f7ae6d31c60a5b",
+   1567
+  ],
+  "src/kernel/osl/shaders/node_camera.osl": [
+   "100644",
+   "68791b95cfa9767b3fdca87576630b14052a97d3",
+   464
+  ],
+  "src/kernel/osl/shaders/node_checker_texture.osl": [
+   "100644",
+   "999175edd5e67c2bd2ba1150cf0b9cf9e7824ed9",
+   960
+  ],
+  "src/kernel/osl/shaders/node_clamp.osl": [
+   "100644",
+   "b0deabfc6d150267a45c924d734c197306b882e8",
+   483
+  ],
+  "src/kernel/osl/shaders/node_color.h": [
+   "100644",
+   "9d0d2ea44e7ec446b01043183d46a01d688774e0",
+   3986
+  ],
+  "src/kernel/osl/shaders/node_color_blend.h": [
+   "100644",
+   "4dc0a5f18b483cf8c9e1c6bb54a3cd5568c06b3f",
+   5789
+  ],
+  "src/kernel/osl/shaders/node_combine_color.osl": [
+   "100644",
+   "89ad7fce985f4459d2a4045e7ef017c8c3dcdb9d",
+   539
+  ],
+  "src/kernel/osl/shaders/node_combine_xyz.osl": [
+   "100644",
+   "ff2544099d43fb90308bbd875b8a0c8dcdcab4cb",
+   255
+  ],
+  "src/kernel/osl/shaders/node_convert_from_color.osl": [
+   "100644",
+   "11ccda550043ad2b2f7668bf7c7422600295881b",
+   1024
+  ],
+  "src/kernel/osl/shaders/node_convert_from_float.osl": [
+   "100644",
+   "71730c08ded5e441a703d7a405ac091292d2c7bd",
+   900
+  ],
+  "src/kernel/osl/shaders/node_convert_from_int.osl": [
+   "100644",
+   "86aeff74337cb8d871d53db51c70315b6cf2a8fa",
+   783
+  ],
+  "src/kernel/osl/shaders/node_convert_from_normal.osl": [
+   "100644",
+   "ab9cf731eac35980de4b68d1ccc4728980a10ee2",
+   1022
+  ],
+  "src/kernel/osl/shaders/node_convert_from_point.osl": [
+   "100644",
+   "72b53a206eecf77ec1c72cd9ef3019aa69843965",
+   1005
+  ],
+  "src/kernel/osl/shaders/node_convert_from_string.osl": [
+   "100644",
+   "0bc8d02dd3c9236ee901ab17613d44cce7a11849",
+   640
+  ],
+  "src/kernel/osl/shaders/node_convert_from_vector.osl": [
+   "100644",
+   "51fbb1ac20c2d5ad82bfb1080313eed8491698b3",
+   1039
+  ],
+  "src/kernel/osl/shaders/node_diffuse_bsdf.osl": [
+   "100644",
+   "392f56361651a3659349116fb63127cce8ef070d",
+   468
+  ],
+  "src/kernel/osl/shaders/node_displacement.osl": [
+   "100644",
+   "ac6c62270bf34f3df5d28f0102b06dfbe72f6975",
+   715
+  ],
+  "src/kernel/osl/shaders/node_emission.osl": [
+   "100644",
+   "12c2d5228384678d2722aeffadedb5466486ac1c",
+   273
+  ],
+  "src/kernel/osl/shaders/node_environment_texture.osl": [
+   "100644",
+   "aa44df9b48f525bef936eb7773b426be760308cf",
+   2199
+  ],
+  "src/kernel/osl/shaders/node_float_curve.osl": [
+   "100644",
+   "a605b3cda98df2a3498215fe7f7468cd0fac7272",
+   629
+  ],
+  "src/kernel/osl/shaders/node_fractal_voronoi.h": [
+   "100644",
+   "934e9cd22e6900ee7c82b7ee2515fae7b665f5d8",
+   4589
+  ],
+  "src/kernel/osl/shaders/node_fresnel.h": [
+   "100644",
+   "c0af4fc81c8209bb330bc88bb2553672606c8608",
+   1339
+  ],
+  "src/kernel/osl/shaders/node_fresnel.osl": [
+   "100644",
+   "42a3ae802cfc97c67c133b0129d0a4485cdf4290",
+   381
+  ],
+  "src/kernel/osl/shaders/node_gabor_texture.osl": [
+   "100644",
+   "856d1055f8421f60b070f0ff72aa092c09b94a94",
+   15756
+  ],
+  "src/kernel/osl/shaders/node_gamma.osl": [
+   "100644",
+   "f8e7bd6a5d3ebf6e177b362b9e463f5f1984c36e",
+   251
+  ],
+  "src/kernel/osl/shaders/node_geometry.osl": [
+   "100644",
+   "08acb4dcbd505bbf325abbbc611a831a045676c1",
+   2146
+  ],
+  "src/kernel/osl/shaders/node_get_vector_component.osl": [
+   "100644",
+   "4a0f2a26925ef28c0a90cbb3d7b0e7bf39bbc9f6",
+   315
+  ],
+  "src/kernel/osl/shaders/node_glass_bsdf.osl": [
+   "100644",
+   "036891f2b4b09b34bd1e650bf86ba7cd684873b7",
+   2034
+  ],
+  "src/kernel/osl/shaders/node_glossy_bsdf.osl": [
+   "100644",
+   "44376115f225cd0c21370b3b7730c9c013783e0e",
+   1428
+  ],
+  "src/kernel/osl/shaders/node_gradient_texture.osl": [
+   "100644",
+   "f701dda0c2699c8011da480cba26cf4f5d972769",
+   1276
+  ],
+  "src/kernel/osl/shaders/node_hair_bsdf.osl": [
+   "100644",
+   "8e300307d33a113f66fdae9b1b9553a7ac9753a5",
+   1110
+  ],
+  "src/kernel/osl/shaders/node_hair_info.osl": [
+   "100644",
+   "ec8909aae5ae9fa95305254a989eb9822ef0fe0e",
+   731
+  ],
+  "src/kernel/osl/shaders/node_hash.h": [
+   "100644",
+   "2d661823a96049dd24c4f0becab6ae636ddd0cf9",
+   4782
+  ],
+  "src/kernel/osl/shaders/node_holdout.osl": [
+   "100644",
+   "1abd412307dc38f1a8733da38a34123ac571cd95",
+   191
+  ],
+  "src/kernel/osl/shaders/node_hsv.osl": [
+   "100644",
+   "56ec3bba68e7142a2e11c67ba3bb83923db32cd7",
+   794
+  ],
+  "src/kernel/osl/shaders/node_ies_light.osl": [
+   "100644",
+   "a09226b19acad2681f0c75e29c9f94e6e788885c",
+   698
+  ],
+  "src/kernel/osl/shaders/node_image_texture.osl": [
+   "100644",
+   "28521136fff72c8b54554468e41a02517b7c60e5",
+   10406
+  ],
+  "src/kernel/osl/shaders/node_integer_math.osl": [
+   "100644",
+   "9550d9e7e446d6a4c153871c575a168d3ae8e7ca",
+   2731
+  ],
+  "src/kernel/osl/shaders/node_invert.osl": [
+   "100644",
+   "bd60c793910262ff56305df1933be62795ccab6f",
+   299
+  ],
+  "src/kernel/osl/shaders/node_layer_weight.osl": [
+   "100644",
+   "7ce0bda5f16fc98f86b2a9e622fb13d24717f1b7",
+   777
+  ],
+  "src/kernel/osl/shaders/node_light_falloff.osl": [
+   "100644",
+   "d5da772a2eaf5c1d97850755bd79a7e47c55821a",
+   1023
+  ],
+  "src/kernel/osl/shaders/node_light_path.osl": [
+   "100644",
+   "475fc6a4ca823228c57f23f7a1feb8bdd3fb9383",
+   2071
+  ],
+  "src/kernel/osl/shaders/node_magic_texture.osl": [
+   "100644",
+   "0d74c1aa7620867cf3c7fa9dd4b5beb723272399",
+   2197
+  ],
+  "src/kernel/osl/shaders/node_map_range.osl": [
+   "100644",
+   "1df8538eeff856605b71b1a438eaa3b1f3cdb423",
+   1503
+  ],
+  "src/kernel/osl/shaders/node_mapping.osl": [
+   "100644",
+   "0ae3ce8161885ad0df10917cb3cda01e279241ac",
+   1804
+  ],
+  "src/kernel/osl/shaders/node_math.h": [
+   "100644",
+   "85b46ef52521866487cc419ca572bf8ede0d5fea",
+   5429
+  ],
+  "src/kernel/osl/shaders/node_math.osl": [
+   "100644",
+   "b1c5db5c8d344a4e9b2457c110d028324ffc9b12",
+   3285
+  ],
+  "src/kernel/osl/shaders/node_metallic_bsdf.osl": [
+   "100644",
+   "07dc4f29cdc3fb3bb737fad6e5425d270ca3b543",
+   2392
+  ],
+  "src/kernel/osl/shaders/node_mix.osl": [
+   "100644",
+   "4664929e6cc3ce5193f6bf98046b1520aaa341b1",
+   7314
+  ],
+  "src/kernel/osl/shaders/node_mix_closure.osl": [
+   "100644",
+   "c1da52f1efa8195397e3d1c20b6dd72f4542d24b",
+   416
+  ],
+  "src/kernel/osl/shaders/node_mix_color.osl": [
+   "100644",
+   "b31e4addef1c79c828e7b7f5d8a9dc18be2c4468",
+   1906
+  ],
+  "src/kernel/osl/shaders/node_mix_float.osl": [
+   "100644",
+   "3d4766919841b433925331b6ba684eb4ee0bd75a",
+   358
+  ],
+  "src/kernel/osl/shaders/node_mix_vector.osl": [
+   "100644",
+   "39a275a5d6d618ec16d9ac5dbe1a3dc643981670",
+   449
+  ],
+  "src/kernel/osl/shaders/node_mix_vector_non_uniform.osl": [
+   "100644",
+   "628572b427e675914edabaaf10ba51ee5407fb2d",
+   511
+  ],
+  "src/kernel/osl/shaders/node_noise.h": [
+   "100644",
+   "5384a37c7b17812bc19667f0b43bfde9f53e05bc",
+   8735
+  ],
+  "src/kernel/osl/shaders/node_noise_texture.osl": [
+   "100644",
+   "d77a9c21aac0394d2d8cb949bbbdd978cbf82d6c",
+   10619
+  ],
+  "src/kernel/osl/shaders/node_normal.osl": [
+   "100644",
+   "5340698197bb0115cfc67628699d7e3df50e6b66",
+   443
+  ],
+  "src/kernel/osl/shaders/node_normal_map.osl": [
+   "100644",
+   "abbfa0e7fcd82100f75d7d351d874713faa49674",
+   3047
+  ],
+  "src/kernel/osl/shaders/node_object_info.osl": [
+   "100644",
+   "72e31c50f80828b74b41992c5a8adcd6c87d6856",
+   740
+  ],
+  "src/kernel/osl/shaders/node_open_pbr_bsdf.osl": [
+   "100644",
+   "2fcc0d2b4aa54993cd73bc7cd6e748329a58ed14",
+   18772
+  ],
+  "src/kernel/osl/shaders/node_output_displacement.osl": [
+   "100644",
+   "65adf6ef5202a517b498b09a9879acfe2e5c48ff",
+   216
+  ],
+  "src/kernel/osl/shaders/node_output_surface.osl": [
+   "100644",
+   "5b0a7083541acf2d13977dc29f6cf5e09d12a218",
+   201
+  ],
+  "src/kernel/osl/shaders/node_output_volume.osl": [
+   "100644",
+   "444981c43f5b49fdb60743a7128c52a096bae037",
+   197
+  ],
+  "src/kernel/osl/shaders/node_particle_info.osl": [
+   "100644",
+   "8573390049f2d1f139e82bc9a4861979f1350269",
+   979
+  ],
+  "src/kernel/osl/shaders/node_point_info.osl": [
+   "100644",
+   "a30e18246a1ae12420eb2b92fb0a19c6323a1fac",
+   438
+  ],
+  "src/kernel/osl/shaders/node_principled_bsdf.osl": [
+   "100644",
+   "e258eeb68c82b1a39595e02f4d83ae850b69a88b",
+   9802
+  ],
+  "src/kernel/osl/shaders/node_principled_hair_bsdf.osl": [
+   "100644",
+   "0dbcde4be83c744caf3b9c90de171939c009b5ec",
+   3957
+  ],
+  "src/kernel/osl/shaders/node_principled_volume.osl": [
+   "100644",
+   "74fdc027b3e28525b6495a696f0b9fe1645ba3ae",
+   2763
+  ],
+  "src/kernel/osl/shaders/node_radial_tiling.osl": [
+   "100644",
+   "295313ccc7de6e22c5db1d1bccb733dfb3ddd2eb",
+   2164
+  ],
+  "src/kernel/osl/shaders/node_radial_tiling_shared.h": [
+   "100644",
+   "8d25b56eefc13ae50d67621a782da28488b1db71",
+   57388
+  ],
+  "src/kernel/osl/shaders/node_ramp_util.h": [
+   "100644",
+   "286226be36dd8d9af17ea8718e47837c2c0f9693",
+   1764
+  ],
+  "src/kernel/osl/shaders/node_ray_portal_bsdf.osl": [
+   "100644",
+   "09a2fa2fb7af683e50e2051769b26b23b0dc902f",
+   430
+  ],
+  "src/kernel/osl/shaders/node_raycast.osl": [
+   "100644",
+   "f6d1dacc955cd69ed8df61cd453d7d72dffeaf13",
+   2570
+  ],
+  "src/kernel/osl/shaders/node_raycast_attr_float.osl": [
+   "100644",
+   "38ce20e1c096352c0e7793882380577be4edf91f",
+   352
+  ],
+  "src/kernel/osl/shaders/node_raycast_attr_vector.osl": [
+   "100644",
+   "fcc0debd8fcc592377a151010abebf6061141270",
+   374
+  ],
+  "src/kernel/osl/shaders/node_refraction_bsdf.osl": [
+   "100644",
+   "5bd62b6041b2f67d266e4115f86c3fd4e7e55abf",
+   581
+  ],
+  "src/kernel/osl/shaders/node_rgb_curves.osl": [
+   "100644",
+   "5588ded904bbb61d71b1dd1f7991b4777424a1d9",
+   820
+  ],
+  "src/kernel/osl/shaders/node_rgb_ramp.osl": [
+   "100644",
+   "f4228a64fab2e8f220ef53bea34989663d110afe",
+   551
+  ],
+  "src/kernel/osl/shaders/node_rgb_to_bw.osl": [
+   "100644",
+   "11db14c1628e2bc122671bc5eb5229ed948b5282",
+   262
+  ],
+  "src/kernel/osl/shaders/node_scatter.h": [
+   "100644",
+   "d256e6e6d58f8957ff3dbb0497dd1355b70f5c02",
+   2229
+  ],
+  "src/kernel/osl/shaders/node_scatter_volume.osl": [
+   "100644",
+   "61cadff06f56d3496a67b0b15fdb2d91f21be3ba",
+   767
+  ],
+  "src/kernel/osl/shaders/node_scene_time.osl": [
+   "100644",
+   "0fe5dd7b59986605a502374c6779c34fdc03aa01",
+   279
+  ],
+  "src/kernel/osl/shaders/node_separate_color.osl": [
+   "100644",
+   "c85c83b38e0f6ee9d106f414bb242aa00a5cf4a9",
+   691
+  ],
+  "src/kernel/osl/shaders/node_separate_xyz.osl": [
+   "100644",
+   "48247f6a4a1d43d6601de720b3a5477d9c44217a",
+   368
+  ],
+  "src/kernel/osl/shaders/node_set_normal.osl": [
+   "100644",
+   "4387ebab6d37560b8184f1a8f153464375e34460",
+   241
+  ],
+  "src/kernel/osl/shaders/node_sheen_bsdf.osl": [
+   "100644",
+   "e07adf46a4055eb9ee6b9f81c8999069a011d09f",
+   696
+  ],
+  "src/kernel/osl/shaders/node_sky_texture.osl": [
+   "100644",
+   "e32371080af968e6836771c884b2526c3bed00e7",
+   6828
+  ],
+  "src/kernel/osl/shaders/node_subsurface_scattering.osl": [
+   "100644",
+   "1a6f07ccfaa085744f3039603fc868b89d96d9e2",
+   1139
+  ],
+  "src/kernel/osl/shaders/node_tangent.osl": [
+   "100644",
+   "16275877c7ba292ff40b5841f4f251cad1a49c59",
+   935
+  ],
+  "src/kernel/osl/shaders/node_texture_coordinate.osl": [
+   "100644",
+   "b9652bbca5e95ed6a27a8acea98e58ed355a7ffc",
+   2962
+  ],
+  "src/kernel/osl/shaders/node_toon_bsdf.osl": [
+   "100644",
+   "94d6e2c10dbe162ce03819eb70ffc4012b53d054",
+   572
+  ],
+  "src/kernel/osl/shaders/node_translucent_bsdf.osl": [
+   "100644",
+   "a24693330bc8f38afbe52379604c44fef7b87c3e",
+   266
+  ],
+  "src/kernel/osl/shaders/node_transparent_bsdf.osl": [
+   "100644",
+   "ae3e8a9b6d8576ff29121b0909a3a8570d8471ad",
+   260
+  ],
+  "src/kernel/osl/shaders/node_uv_map.osl": [
+   "100644",
+   "fd4e439878f49100f91031d34c8cc837a7913f8c",
+   774
+  ],
+  "src/kernel/osl/shaders/node_value.osl": [
+   "100644",
+   "4f41eca6a916f6d8f22909d6e9fb63bae50eabd2",
+   502
+  ],
+  "src/kernel/osl/shaders/node_vector_curves.osl": [
+   "100644",
+   "7a0bda203620c3a005a6810cd716513058f2046f",
+   890
+  ],
+  "src/kernel/osl/shaders/node_vector_displacement.osl": [
+   "100644",
+   "8c7213f9033135db8213e6ffc61fffb809a399f1",
+   1398
+  ],
+  "src/kernel/osl/shaders/node_vector_map_range.osl": [
+   "100644",
+   "753ee9d353ab76ce602c4014b0f3b8e68d428371",
+   2617
+  ],
+  "src/kernel/osl/shaders/node_vector_math.osl": [
+   "100644",
+   "8bd2fa31b6f1b5d9ad2d4444aa2f5e272d626a6f",
+   3437
+  ],
+  "src/kernel/osl/shaders/node_vector_rotate.osl": [
+   "100644",
+   "4d92ba268c83fafe0a958369d11b17d8c242b38a",
+   1459
+  ],
+  "src/kernel/osl/shaders/node_vector_transform.osl": [
+   "100644",
+   "30eefd6d19d99fc849040c8f590945b3070c1397",
+   808
+  ],
+  "src/kernel/osl/shaders/node_volume_coefficients.osl": [
+   "100644",
+   "8c15e0936d80e9496dcb69aaa03920b5cdf13040",
+   1133
+  ],
+  "src/kernel/osl/shaders/node_voronoi.h": [
+   "100644",
+   "41fd6687a424fb76b431f67a76dfffe5e07c47d8",
+   32527
+  ],
+  "src/kernel/osl/shaders/node_voronoi_texture.osl": [
+   "100644",
+   "c47a7a03e791264beb0857454d84837ca52f9712",
+   5098
+  ],
+  "src/kernel/osl/shaders/node_wave_texture.osl": [
+   "100644",
+   "27f822ce5ef79ee30885079a5a428045e0d1c980",
+   2721
+  ],
+  "src/kernel/osl/shaders/node_wavelength.osl": [
+   "100644",
+   "fac88fe5430c76bd71ead7b0b3ef58a68c5d3f1a",
+   245
+  ],
+  "src/kernel/osl/shaders/node_white_noise_texture.osl": [
+   "100644",
+   "758bd617eff1dc3be518cc13c2cf286e971bf50d",
+   1116
+  ],
+  "src/kernel/osl/shaders/node_wireframe.osl": [
+   "100644",
+   "bec86b2e6b5327313bcbdf22f8d70e7791e70e5a",
+   602
+  ],
+  "src/kernel/osl/shaders/stdcycles.h": [
+   "100644",
+   "78528d9f9f69fe55b4306d2cddebd4270a9897d8",
+   3843
+  ],
+  "src/kernel/osl/strings.h": [
+   "100644",
+   "bfc8a3a61e3f07eae1a1c12619628bf0717e3493",
+   7851
+  ],
+  "src/kernel/osl/types.h": [
+   "100644",
+   "931dbcd57c4cdaeea2bc98ca9878074570c7edfe",
+   6863
+  ],
+  "src/kernel/sample/lcg.h": [
+   "100644",
+   "298dfdfe609c8fe59b87cffe113133dbcfbd8b5d",
+   1381
+  ],
+  "src/kernel/sample/mapping.h": [
+   "100644",
+   "181f45b19f33bf4d39716343a044b1c221517414",
+   9235
+  ],
+  "src/kernel/sample/mis.h": [
+   "100644",
+   "eb48036221f51374b4e9cf4b0f84222b33f6573a",
+   902
+  ],
+  "src/kernel/sample/pattern.h": [
+   "100644",
+   "79d3b1b15a6dbbd7e3e458d41432848729fa60bc",
+   7686
+  ],
+  "src/kernel/sample/sobol_burley.h": [
+   "100644",
+   "b88d52e667d85fa8bbdcff5d0eefc61e664585c2",
+   7565
+  ],
+  "src/kernel/sample/tabulated_sobol.h": [
+   "100644",
+   "4ccf315a83f81bf90b9852841216b9f14a4e18b7",
+   7351
+  ],
+  "src/kernel/sample/util.h": [
+   "100644",
+   "c724538a788e9ff03a674eacc9be5df0f52bf7cd",
+   1877
+  ],
+  "src/kernel/svm/ao.h": [
+   "100644",
+   "e32d42cc0d4e6f6508f9aa5c893a6acfc8059245",
+   3545
+  ],
+  "src/kernel/svm/aov.h": [
+   "100644",
+   "af5926664eb956ea83252188bfaec9b50c065319",
+   2252
+  ],
+  "src/kernel/svm/attribute.h": [
+   "100644",
+   "b3dcd75565efce3dd3ca4b946b43b2a9c042afb7",
+   10384
+  ],
+  "src/kernel/svm/bevel.h": [
+   "100644",
+   "0e4989dad532765577312b7de57784a5bfaf72c8",
+   10099
+  ],
+  "src/kernel/svm/blackbody.h": [
+   "100644",
+   "2685f940f3c87ea8252d1e7d90f214c3c7047211",
+   1006
+  ],
+  "src/kernel/svm/boolean_math.h": [
+   "100644",
+   "2bb8a9e25699eb355a720825ea867d53a21a6207",
+   1476
+  ],
+  "src/kernel/svm/brick.h": [
+   "100644",
+   "0e5ee7f344a9aeceecd324105fda836f3c8db6e3",
+   3685
+  ],
+  "src/kernel/svm/brightness.h": [
+   "100644",
+   "c69b9b4960f03f74daa90bc3cd7b1ab482ce596d",
+   826
+  ],
+  "src/kernel/svm/bump.h": [
+   "100644",
+   "4e44ff462c3d2d264953dfecb437d947900fd96e",
+   2050
+  ],
+  "src/kernel/svm/camera.h": [
+   "100644",
+   "e4e13f42bae1aca98d40d3e18b7798db8643747a",
+   1064
+  ],
+  "src/kernel/svm/checker.h": [
+   "100644",
+   "0979469aa56233e8766f2e2add60afdbd1ff5e88",
+   1285
+  ],
+  "src/kernel/svm/clamp.h": [
+   "100644",
+   "7b028a36d8b44dde3246222552f0ed9145107718",
+   789
+  ],
+  "src/kernel/svm/closure.h": [
+   "100644",
+   "766e3aaba3648ddc08d916594127de7d21e418db",
+   70302
+  ],
+  "src/kernel/svm/color_util.h": [
+   "100644",
+   "b8f069ee7953959b880d9b246be4a91cba88c25c",
+   9295
+  ],
+  "src/kernel/svm/convert.h": [
+   "100644",
+   "0c165587d8e29afa806291b7fcd972659def7395",
+   2333
+  ],
+  "src/kernel/svm/displace.h": [
+   "100644",
+   "0f5414ff0fa1e99c64f78387dd5336540e3e5ef0",
+   6368
+  ],
+  "src/kernel/svm/fractal_noise.h": [
+   "100644",
+   "ced8e5630d73b95a9449d9a58e06a66b272dea31",
+   16525
+  ],
+  "src/kernel/svm/fresnel.h": [
+   "100644",
+   "9025ac0a6b8437473fc7b87d44b1b1bf0d02725c",
+   1891
+  ],
+  "src/kernel/svm/gabor.h": [
+   "100644",
+   "a76f8252941d175a1abae6f334f324536054e226",
+   17134
+  ],
+  "src/kernel/svm/gamma.h": [
+   "100644",
+   "6e14a72a8361141377d17de0e1df4adc30c450d2",
+   674
+  ],
+  "src/kernel/svm/geometry.h": [
+   "100644",
+   "2a9b7f83818a37d4044a3a1fc3bff64b7655589b",
+   8091
+  ],
+  "src/kernel/svm/gradient.h": [
+   "100644",
+   "2a47c491541fd9a2eb2b47b44391ab1854718cef",
+   1695
+  ],
+  "src/kernel/svm/hsv.h": [
+   "100644",
+   "e5138b00fc8ad1121516154b7d88dcfe593d89d0",
+   1300
+  ],
+  "src/kernel/svm/ies.h": [
+   "100644",
+   "c20d60d523bf3974fa0badecad1c6d1e93a1d320",
+   973
+  ],
+  "src/kernel/svm/image.h": [
+   "100644",
+   "66981b72adaa899df586a5c79e19bd8b5ad9efde",
+   7650
+  ],
+  "src/kernel/svm/integer_math.h": [
+   "100644",
+   "0f0cc80b3cd65af9c41b226f17196de991d0b944",
+   3206
+  ],
+  "src/kernel/svm/invert.h": [
+   "100644",
+   "8b2d6571d31544bd89bf687d7891b34ba264da74",
+   835
+  ],
+  "src/kernel/svm/light_path.h": [
+   "100644",
+   "c5f690a58839e513273a4d51e59fd8c39ce53dcd",
+   4781
+  ],
+  "src/kernel/svm/magic.h": [
+   "100644",
+   "65b775d605e3dcf06c803a31ecbab839c5e4cd25",
+   3290
+  ],
+  "src/kernel/svm/map_range.h": [
+   "100644",
+   "6c16af42f82407355ef6e18302c948bb469acece",
+   4568
+  ],
+  "src/kernel/svm/mapping.h": [
+   "100644",
+   "d297a19885c6265465a91121495b398f60dae907",
+   1697
+  ],
+  "src/kernel/svm/mapping_util.h": [
+   "100644",
+   "01ef32106b298754b114159ed2a76c204db69aa6",
+   1244
+  ],
+  "src/kernel/svm/math.h": [
+   "100644",
+   "aa53f232cf44c482b9072571815924d1cd062d14",
+   1527
+  ],
+  "src/kernel/svm/math_util.h": [
+   "100644",
+   "ada6091ae91bf048367e63a68ea17c17ec1ba459",
+   7992
+  ],
+  "src/kernel/svm/mix.h": [
+   "100644",
+   "a6b759e2030475cddcddcf109734306edcd549e1",
+   2712
+  ],
+  "src/kernel/svm/node_types.h": [
+   "100644",
+   "99624eebfd9f07f4330017ad48580e3517c0e494",
+   40063
+  ],
+  "src/kernel/svm/node_types_template.h": [
+   "100644",
+   "fe2ea3e89bd13ed502f21389408b8548a8706c0a",
+   4096
+  ],
+  "src/kernel/svm/noise.h": [
+   "100644",
+   "e38e330baccb43f2b26cff6af990e3a50d8da382",
+   25585
+  ],
+  "src/kernel/svm/noisetex.h": [
+   "100644",
+   "2527c4fd4371085ca0ae2af0a08ac7ace27dd336",
+   13245
+  ],
+  "src/kernel/svm/normal.h": [
+   "100644",
+   "62febf89f1df5dd944a3f3025e4bcc9225b0a522",
+   830
+  ],
+  "src/kernel/svm/radial_tiling.h": [
+   "100644",
+   "a68876fdaa33b688378bfff573934c7bea91eb26",
+   2514
+  ],
+  "src/kernel/svm/radial_tiling_shared.h": [
+   "100644",
+   "8d25b56eefc13ae50d67621a782da28488b1db71",
+   57388
+  ],
+  "src/kernel/svm/ramp.h": [
+   "100644",
+   "fb24677c70d33d6cac2866564db691725dc50ff7",
+   5034
+  ],
+  "src/kernel/svm/ramp_util.h": [
+   "100644",
+   "76c9cc1ea7536a72b270acb9e2a0170f1ca1c292",
+   1815
+  ],
+  "src/kernel/svm/raycast.h": [
+   "100644",
+   "fb34caa0110326f797e0cce27e48607c5d308c01",
+   5919
+  ],
+  "src/kernel/svm/scene_time.h": [
+   "100644",
+   "aa264db44f7b0120f10305ebf158abc88befbf58",
+   732
+  ],
+  "src/kernel/svm/sepcomb_color.h": [
+   "100644",
+   "53a31b68ed9301c518b0c897438bac9509119379",
+   1370
+  ],
+  "src/kernel/svm/sepcomb_vector.h": [
+   "100644",
+   "44ea8d64eb8bf8f260bb42e6d4742cb491aad0f1",
+   3068
+  ],
+  "src/kernel/svm/sky.h": [
+   "100644",
+   "308a06d255e38824657245cdebb7df9529e0b072",
+   10656
+  ],
+  "src/kernel/svm/svm.h": [
+   "100644",
+   "fb05240841e9f4692b31bd7b2c7022191f3ee3a4",
+   25453
+  ],
+  "src/kernel/svm/tex_coord.h": [
+   "100644",
+   "073b658a03b10d731b408fd0007e2f048eb56738",
+   13817
+  ],
+  "src/kernel/svm/types.h": [
+   "100644",
+   "f11a9df6b2f16d6410ae43768c51bccb52691144",
+   15734
+  ],
+  "src/kernel/svm/util.h": [
+   "100644",
+   "a2d7771a6a0dc57f1828aeb02e59f3c5f9eb64e7",
+   8057
+  ],
+  "src/kernel/svm/value.h": [
+   "100644",
+   "da1b4ae1cb13a5a60c9acc26a53fb55b81a81841",
+   829
+  ],
+  "src/kernel/svm/vector_rotate.h": [
+   "100644",
+   "135515375205f91ffe80bd1d2221c8325837602d",
+   2019
+  ],
+  "src/kernel/svm/vector_transform.h": [
+   "100644",
+   "c23820c59841b0821d7496f32c449bef38f6dea0",
+   3592
+  ],
+  "src/kernel/svm/voronoi.h": [
+   "100644",
+   "7a34f7f7369e292263f9644104db685f9ad873b9",
+   44710
+  ],
+  "src/kernel/svm/wave.h": [
+   "100644",
+   "bf3057c652ca94644f2c382c64b4c52f32d10803",
+   3433
+  ],
+  "src/kernel/svm/wavelength.h": [
+   "100644",
+   "92cb4eb818f19181cfb6b6eca16b8172e1021ac4",
+   1098
+  ],
+  "src/kernel/svm/white_noise.h": [
+   "100644",
+   "1faa5a4563497cbb0b3fa296aa151c5c748efa85",
+   1672
+  ],
+  "src/kernel/svm/wireframe.h": [
+   "100644",
+   "abbe161bd043d8cff9fe7abd3aafdf3ec9d16c67",
+   3528
+  ],
+  "src/kernel/tables.h": [
+   "100644",
+   "d4b9d3b84e50c222c4ce4fcb00544221146dc74b",
+   7999
+  ],
+  "src/kernel/types.h": [
+   "100644",
+   "a32a2d79c7c7078c1a5d3b0342ab7e6054c7b333",
+   56511
+  ],
+  "src/kernel/util/colorspace.h": [
+   "100644",
+   "19cb2f14e8ddede11eb3b5f43373f371ac26f805",
+   3050
+  ],
+  "src/kernel/util/differential.h": [
+   "100644",
+   "b41d17b71b237d51e883593beb1747ff475a47d0",
+   4880
+  ],
+  "src/kernel/util/ies.h": [
+   "100644",
+   "8642082c0a39fe877c4d413f85303550196993f6",
+   5378
+  ],
+  "src/kernel/util/image.h": [
+   "100644",
+   "1fac4bcc0035ffaaa3abb2c47cc31698d790fd82",
+   12757
+  ],
+  "src/kernel/util/image_2d.h": [
+   "100644",
+   "af37086e471eda610b96f6995746d63eb32bb24c",
+   7356
+  ],
+  "src/kernel/util/image_3d.h": [
+   "100644",
+   "d316c23e0b44c168c26d6d81b5734d591778e797",
+   8837
+  ],
+  "src/kernel/util/lookup_table.h": [
+   "100644",
+   "f0eb5c7e95f365fe2d0d828a2446a8aee2b3feb8",
+   2176
+  ],
+  "src/kernel/util/nanovdb.h": [
+   "100644",
+   "824df5d2ab0c8d7fc2a611e2397e4f9ef598255b",
+   12499
+  ],
+  "src/kernel/util/profiler.h": [
+   "100644",
+   "341e31993821b87e225534155688ff4c9cf07643",
+   886
+  ],
+  "src/scene/CMakeLists.txt": [
+   "100644",
+   "a4377db5c173f311d029dd0eb3903c18318f5c10",
+   1928
+  ],
+  "src/scene/attribute.cpp": [
+   "100644",
+   "6116f3aa1118f7a6e1cbaf58985889946fb6dba5",
+   35361
+  ],
+  "src/scene/attribute.h": [
+   "100644",
+   "41ddb1e31fc2012981577e1ed79d0d9eb155d8d3",
+   9819
+  ],
+  "src/scene/background.cpp": [
+   "100644",
+   "997afd6b5591416d5448c574006a373c14f73b2c",
+   4013
+  ],
+  "src/scene/background.h": [
+   "100644",
+   "ba2f4713ea20028f2ccc9f22d0ee6d4b39e3fa55",
+   867
+  ],
+  "src/scene/bake.cpp": [
+   "100644",
+   "dc380c7de2cecbe7e690d7a3755612961f3faffc",
+   2145
+  ],
+  "src/scene/bake.h": [
+   "100644",
+   "58cff0136e5e0d04d3823974b093fe0d824c046d",
+   831
+  ],
+  "src/scene/camera.cpp": [
+   "100644",
+   "4b28d92df0e95f7b605945ac6fb37a8b0b4991ec",
+   39403
+  ],
+  "src/scene/camera.h": [
+   "100644",
+   "48660ee497ab521645eadfbaaa3498109e22b5f7",
+   7574
+  ],
+  "src/scene/constant_fold.cpp": [
+   "100644",
+   "2ca279af52746644ab0164eef0f5775bf2333ac1",
+   16500
+  ],
+  "src/scene/constant_fold.h": [
+   "100644",
+   "4dd7503bab53a970701956b1baf7ab975deebc03",
+   1849
+  ],
+  "src/scene/curves.cpp": [
+   "100644",
+   "0b1620112b3af6bc99dae28cd7cd1144dd49dcf4",
+   1631
+  ],
+  "src/scene/curves.h": [
+   "100644",
+   "2d572636b8588c4fe6d61c3b818fee8317380b00",
+   832
+  ],
+  "src/scene/devicescene.cpp": [
+   "100644",
+   "56a0956b7ba8e8b0907aa73436f9050a8b2ed7a1",
+   4190
+  ],
+  "src/scene/devicescene.h": [
+   "100644",
+   "0979d0280b9d70281a862574aeef166e2e8c8fe6",
+   3039
+  ],
+  "src/scene/film.cpp": [
+   "100644",
+   "0cac88b6f974974825dcb7631440b1b3165e9c95",
+   27428
+  ],
+  "src/scene/film.h": [
+   "100644",
+   "44fa1a99133c869246570b1c4da1a674043543f8",
+   2306
+  ],
+  "src/scene/geometry.cpp": [
+   "100644",
+   "09d55ef1f37b95cd641bdc36df3420723c9986a0",
+   41936
+  ],
+  "src/scene/geometry.h": [
+   "100644",
+   "7daabeecdae3c64d59be84e09b6fe4396f645890",
+   9258
+  ],
+  "src/scene/geometry_attributes.cpp": [
+   "100644",
+   "142216c578da64cb34bfa42131679742697fe04c",
+   26586
+  ],
+  "src/scene/geometry_bvh.cpp": [
+   "100644",
+   "326aa94991b6eda004f309c183daeae3ad063076",
+   6444
+  ],
+  "src/scene/geometry_mesh.cpp": [
+   "100644",
+   "a5620b627511472c1bbe828f789555803c06dc26",
+   4183
+  ],
+  "src/scene/hair.cpp": [
+   "100644",
+   "8ec0da941804f091e091d4d072e66a22dbaa5897",
+   18757
+  ],
+  "src/scene/hair.h": [
+   "100644",
+   "c82597a4a9d3da7f8582ecb12984ddb39a62fcee",
+   4009
+  ],
+  "src/scene/image.cpp": [
+   "100644",
+   "97e86e97b803773e3071a677fd3236c53698bded",
+   28530
+  ],
+  "src/scene/image.h": [
+   "100644",
+   "666bcf255b725a2d90936a2bc5fd8b2dc62e890e",
+   6844
+  ],
+  "src/scene/image_cache.cpp": [
+   "100644",
+   "44172430e37037d2af4194acc237307f63fb54ba",
+   38974
+  ],
+  "src/scene/image_cache.h": [
+   "100644",
+   "2d1114a413e6596764b120c578d92d4262c5ad82",
+   7303
+  ],
+  "src/scene/image_loader.cpp": [
+   "100644",
+   "269ce63d5adc1a94e816aeb42ee2bf17f4ce3167",
+   549
+  ],
+  "src/scene/image_loader.h": [
+   "100644",
+   "fc6a3b61242a47b3c33820d053b546dfc8c01f9a",
+   2716
+  ],
+  "src/scene/image_oiio.cpp": [
+   "100644",
+   "e397d706eb4657095b6042d2d7c50405652c0545",
+   18907
+  ],
+  "src/scene/image_oiio.h": [
+   "100644",
+   "97ac254e80827fe58e666ed635a2064b7118127d",
+   1505
+  ],
+  "src/scene/image_sky.cpp": [
+   "100644",
+   "9fdad5667beb0434a20fe6b2d63deb6a1b9cbc63",
+   2989
+  ],
+  "src/scene/image_sky.h": [
+   "100644",
+   "c8dc86b60ec95207f3e337216cc0fa120e2dc169",
+   966
+  ],
+  "src/scene/image_vdb.cpp": [
+   "100644",
+   "82f2de8f4193d6d0a38a82f6569d6976da84f5da",
+   7385
+  ],
+  "src/scene/image_vdb.h": [
+   "100644",
+   "e9e01bec4478d1a8e6ec07a6bb1ba07ea9e329cc",
+   1911
+  ],
+  "src/scene/integrator.cpp": [
+   "100644",
+   "a6b330617f027101a957205fca58e4b89149e9a4",
+   21958
+  ],
+  "src/scene/integrator.h": [
+   "100644",
+   "8be21ebf9ee89b627b3aaba84a5c18ecdfd72306",
+   4607
+  ],
+  "src/scene/light.cpp": [
+   "100644",
+   "8ebfb7afeddd9a9998c159aef058795823651415",
+   55853
+  ],
+  "src/scene/light.h": [
+   "100644",
+   "3d612aa6ee7d7099156c102c061c2c1eddf8056a",
+   6728
+  ],
+  "src/scene/light_tree.cpp": [
+   "100644",
+   "177b7f10751c679f5e332bd92ebccf0c76bf07ce",
+   23907
+  ],
+  "src/scene/light_tree.h": [
+   "100644",
+   "84b781d6ff68abdc77caef449b40558da8fec1f5",
+   11905
+  ],
+  "src/scene/light_tree_debug.cpp": [
+   "100644",
+   "f3c7b24d8aa0ce9dda8e24548d0da0ab9f4fe94a",
+   10640
+  ],
+  "src/scene/light_tree_debug.h": [
+   "100644",
+   "9c8636261bc1ede4157c9edd197ff2bf5ac6dabf",
+   676
+  ],
+  "src/scene/mesh.cpp": [
+   "100644",
+   "6e1ad6e57e25f6e64a6a4dc67e1379a129e622d8",
+   30917
+  ],
+  "src/scene/mesh.h": [
+   "100644",
+   "3af56904968d7fe1d52317d7918f18ebc65183aa",
+   5976
+  ],
+  "src/scene/mesh_displace.cpp": [
+   "100644",
+   "5d1536d4c8797679c7a991921e43ae9b50ce744c",
+   16092
+  ],
+  "src/scene/mesh_subdivision.cpp": [
+   "100644",
+   "46e02cf9c9ee55a3a599a327b2a491d65436c38b",
+   5058
+  ],
+  "src/scene/object.cpp": [
+   "100644",
+   "51bddb3059f2226729928fb3de5ee96d58e30adf",
+   46762
+  ],
+  "src/scene/object.h": [
+   "100644",
+   "68f8bbefa29ce1411bc665fd3e1abd9f1b9dc965",
+   6304
+  ],
+  "src/scene/osl.cpp": [
+   "100644",
+   "a5f36715e835ed434a3519f74275459d0aa555ca",
+   56869
+  ],
+  "src/scene/osl.h": [
+   "100644",
+   "d0c297214ffdc78ca3e3e4827847f8b0383f4567",
+   7175
+  ],
+  "src/scene/particles.cpp": [
+   "100644",
+   "d9ff637cabf30cd5063100f7abc6c9d72a2f1497",
+   3401
+  ],
+  "src/scene/particles.h": [
+   "100644",
+   "9075404f1f6d46c1c1afd1fa28be4bf82c5f7363",
+   1219
+  ],
+  "src/scene/pass.cpp": [
+   "100644",
+   "924f139a6008a3e1b9bc14231d46834c07edab1d",
+   15421
+  ],
+  "src/scene/pass.h": [
+   "100644",
+   "46f0a1169d0e44d6c3267d40558b18ce2e653dda",
+   3030
+  ],
+  "src/scene/pointcloud.cpp": [
+   "100644",
+   "b40320f0e1b58f199261365a9fd7a965e5de1776",
+   13808
+  ],
+  "src/scene/pointcloud.h": [
+   "100644",
+   "01c40aa41d0bf45eaaaa063361cb22ae6b29e37a",
+   3414
+  ],
+  "src/scene/procedural.cpp": [
+   "100644",
+   "b8224f820644bc743cb7344503aa10b45689efd4",
+   1285
+  ],
+  "src/scene/procedural.h": [
+   "100644",
+   "f1199057890a77b9178b41cd5dc0804e18a6ebd5",
+   1624
+  ],
+  "src/scene/scene.cpp": [
+   "100644",
+   "fe56ce4fec4e91089fd9ff403733cb3fd56bac38",
+   36357
+  ],
+  "src/scene/scene.h": [
+   "100644",
+   "4fae2b1751436be8922a66aa0526e22c933b75c1",
+   10397
+  ],
+  "src/scene/scene_attributes.cpp": [
+   "100644",
+   "ed76a4b349bed7f8cb42358fdac0fed4239705b1",
+   1150
+  ],
+  "src/scene/scene_attributes.h": [
+   "100644",
+   "69f24ec37bfd3aea11889bab030ecbce8d8c908e",
+   828
+  ],
+  "src/scene/shader.cpp": [
+   "100644",
+   "18640a70bfd0d880c71c453ae8c349154c7e7615",
+   37671
+  ],
+  "src/scene/shader.h": [
+   "100644",
+   "731b50f0177f9080e383a3876460596cb521e4b4",
+   7916
+  ],
+  "src/scene/shader.tables": [
+   "100644",
+   "efc7f6a25cc6b0fcbd5d438b9fed43a070073658",
+   1572137
+  ],
+  "src/scene/shader_graph.cpp": [
+   "100644",
+   "9ad4a7e96202caa18d9bae2f2f7981a15c82c6ae",
+   39290
+  ],
+  "src/scene/shader_graph.h": [
+   "100644",
+   "c397841f61aaf03e32f92f37f30f6191d0f521f2",
+   11481
+  ],
+  "src/scene/shader_nodes.cpp": [
+   "100644",
+   "62ba377583f36a28224df8cd280df2987dd3f007",
+   299148
+  ],
+  "src/scene/shader_nodes.h": [
+   "100644",
+   "d2a03bc0381ec44af378687b1eae0b60942a58ba",
+   52444
+  ],
+  "src/scene/stats.cpp": [
+   "100644",
+   "35bbac7a3a56039e1202f42b201f61aac1538f3b",
+   16356
+  ],
+  "src/scene/stats.h": [
+   "100644",
+   "d0cb24f4c42535ae68a12c4f15b82c614d4fd774",
+   6192
+  ],
+  "src/scene/svm.cpp": [
+   "100644",
+   "3a8c56aa26d7fde2d349433b64e280055a7bc0d8",
+   43316
+  ],
+  "src/scene/svm.h": [
+   "100644",
+   "01e1c6599660e270aa17a362159d83f118dab403",
+   8941
+  ],
+  "src/scene/tables.cpp": [
+   "100644",
+   "28c5e4159608dc303414b756bf48f6a3ed0e90ef",
+   2659
+  ],
+  "src/scene/tables.h": [
+   "100644",
+   "d0c3cb8e646580c0781a12bd8a824b8cc24f9d8f",
+   763
+  ],
+  "src/scene/tabulated_sobol.cpp": [
+   "100644",
+   "b39e26363f9917ff00e31f0c42ec3aa721066df0",
+   3618
+  ],
+  "src/scene/tabulated_sobol.h": [
+   "100644",
+   "d9f6a6796c6edf72fbe4a104b00214b704a8c6b2",
+   268
+  ],
+  "src/scene/volume.cpp": [
+   "100644",
+   "81451521258c2e87e2ece912f2259971ac4e96c0",
+   41628
+  ],
+  "src/scene/volume.h": [
+   "100644",
+   "07bac0be0631ce48616c7ee9520a141794dfff9a",
+   3266
+  ],
+  "src/session/CMakeLists.txt": [
+   "100644",
+   "2778dda57591a5d829e8bf9c8ffa50434aa85d67",
+   595
+  ],
+  "src/session/buffers.cpp": [
+   "100644",
+   "f0e26584e4062cedeb5efa01a6f7ea0ca7c53a76",
+   9743
+  ],
+  "src/session/buffers.h": [
+   "100644",
+   "39b71d1e754275a81d2284be4567be0763d1053a",
+   5629
+  ],
+  "src/session/cache_eviction.cpp": [
+   "100644",
+   "fe5c29dd782066ea623c5eca56ac530b1fe6f884",
+   2288
+  ],
+  "src/session/cache_eviction.h": [
+   "100644",
+   "ca550827c45a83c99312b3f298ef526a284f1b34",
+   1134
+  ],
+  "src/session/denoising.cpp": [
+   "100644",
+   "b44097c8a81751b3b9582cd42439057d9a946da6",
+   20831
+  ],
+  "src/session/denoising.h": [
+   "100644",
+   "16c4acb9d901ae90c84b4ae24929e26bc746943d",
+   4706
+  ],
+  "src/session/display_driver.cpp": [
+   "100644",
+   "8340fe725a7b536b630a72386634150dc87cabb8",
+   1423
+  ],
+  "src/session/display_driver.h": [
+   "100644",
+   "ebef400cd5129c207de786874f7ba6a73beb36a1",
+   6497
+  ],
+  "src/session/merge.cpp": [
+   "100644",
+   "ab69dfa64b6f769c4b4f92710ed0ab153a049160",
+   19129
+  ],
+  "src/session/merge.h": [
+   "100644",
+   "11109354c5f79fc12549a11e91fb4ebe86709890",
+   495
+  ],
+  "src/session/output_driver.h": [
+   "100644",
+   "e326bb521191d0138546e2b6c71735256d17060d",
+   2059
+  ],
+  "src/session/session.cpp": [
+   "100644",
+   "26b4501d8896676508e95df71e19af3c24b284bc",
+   22906
+  ],
+  "src/session/session.h": [
+   "100644",
+   "f86f1264620110c7cf4d71c166c48557abb46a53",
+   7435
+  ],
+  "src/session/tile.cpp": [
+   "100644",
+   "de0a544fc73c62fcdc3c451b8318b36e6ec7ce0b",
+   22331
+  ],
+  "src/session/tile.h": [
+   "100644",
+   "66e38b7cb0d9f96f666f626240030f600925ac19",
+   5183
+  ],
+  "src/subd/CMakeLists.txt": [
+   "100644",
+   "e44726d3527bb5ed76b7728cbf6ba433a7271cf0",
+   543
+  ],
+  "src/subd/dice.cpp": [
+   "100644",
+   "7e3a992bba7c91459b8433f72fc2162466055000",
+   22946
+  ],
+  "src/subd/dice.h": [
+   "100644",
+   "1d3dda9623678afa9a2c62839311b3ca344a4352",
+   2471
+  ],
+  "src/subd/interpolation.cpp": [
+   "100644",
+   "e29499ab13255008d34a92c83eba2cc5683b0aa9",
+   24083
+  ],
+  "src/subd/interpolation.h": [
+   "100644",
+   "a37dbe141c79bd757c236c3eb48ba31a396a2d7c",
+   2144
+  ],
+  "src/subd/osd.cpp": [
+   "100644",
+   "8845b879e0eaa3ef5b12b66851b92b253f3a7e26",
+   13792
+  ],
+  "src/subd/osd.h": [
+   "100644",
+   "68b385a32f671505ab84a50a0fb992fb4c05983c",
+   2499
+  ],
+  "src/subd/patch.cpp": [
+   "100644",
+   "8acbcb4a241a1f14813b9fe8d85271e3d4c83fb6",
+   2475
+  ],
+  "src/subd/patch.h": [
+   "100644",
+   "c2b4c70927d9d3f7e7f16d55d19d25f81ca4ef14",
+   944
+  ],
+  "src/subd/split.cpp": [
+   "100644",
+   "421f72304d988052d1bf89fc09b13fa65be37fb9",
+   24571
+  ],
+  "src/subd/split.h": [
+   "100644",
+   "514d5c3249daa5a003551d808fa80f46ab2fe937",
+   3229
+  ],
+  "src/subd/subpatch.h": [
+   "100644",
+   "d5e90da3fd5e9714ef90c3a7a89c29e6b60376b3",
+   8055
+  ],
+  "src/test/CMakeLists.txt": [
+   "100644",
+   "5f33f96c299a9a4286351cfbb4d015c902abd4d7",
+   1874
+  ],
+  "src/test/integrator_adaptive_sampling_test.cpp": [
+   "100644",
+   "a538e8380e30b4b22c45f475447582a29de6dba1",
+   3960
+  ],
+  "src/test/integrator_render_scheduler_test.cpp": [
+   "100644",
+   "5eabce499460161d9c4714561bd094ddd64fe502",
+   799
+  ],
+  "src/test/integrator_tile_test.cpp": [
+   "100644",
+   "fb375ef9d5a73ae569fcdc1f34da3ebd6a08b32d",
+   1404
+  ],
+  "src/test/kernel_camera_projection_test.cpp": [
+   "100644",
+   "576969ab60fefe9865cad2a33d146dc325f6d9bb",
+   15479
+  ],
+  "src/test/render_graph_finalize_test.cpp": [
+   "100644",
+   "85d88021d6077860742a3dd637defbdfd9d4372c",
+   54141
+  ],
+  "src/test/util_aligned_malloc_test.cpp": [
+   "100644",
+   "15ede31293bba99605c23f024ddeae4f8de1e221",
+   724
+  ],
+  "src/test/util_boundbox_test.cpp": [
+   "100644",
+   "ef895da42be72994a50d2832cd09c9be756200a6",
+   850
+  ],
+  "src/test/util_cache_limiter_test.cpp": [
+   "100644",
+   "ce8370f1f3d59e663139f4a1483efca687014e60",
+   3152
+  ],
+  "src/test/util_colorspace_test.cpp": [
+   "100644",
+   "97df67d077a4ee0b8537821bc17e1613348a120e",
+   1553
+  ],
+  "src/test/util_float8_avx2_test.cpp": [
+   "100644",
+   "524ca9d7c949252602ef12d64262bec105b81297",
+   359
+  ],
+  "src/test/util_float8_avx_test.cpp": [
+   "100644",
+   "9faf779a89ecc97cfaa9bad441ed696995713ec5",
+   333
+  ],
+  "src/test/util_float8_sse2_test.cpp": [
+   "100644",
+   "42194c5ddb6d2c797898f12ec8042e06a8eacadb",
+   336
+  ],
+  "src/test/util_float8_test.h": [
+   "100644",
+   "81611ee0a8893195b31ceefe0f81ffd80d599777",
+   3689
+  ],
+  "src/test/util_half_avx2_test.cpp": [
+   "100644",
+   "87dd1c027f9b936e4c23b1420543d345bf80b65d",
+   357
+  ],
+  "src/test/util_half_test.cpp": [
+   "100644",
+   "af1a50c07bcf6bb3eb706b201c232a2ae2ad09b8",
+   162
+  ],
+  "src/test/util_half_test.h": [
+   "100644",
+   "b00f699c53e27e2c02d4bfae1a4e9b209165f328",
+   7256
+  ],
+  "src/test/util_ies_test.cpp": [
+   "100644",
+   "52c0a1ede2d60ec4e32667434f6343a4ec413144",
+   288
+  ],
+  "src/test/util_math_fast_test.cpp": [
+   "100644",
+   "6889634ae7cead174026259bde07ecb344cd6297",
+   1767
+  ],
+  "src/test/util_math_float3_test.cpp": [
+   "100644",
+   "1e315376efbf759924f8cc96c76a54fd46409bd6",
+   1696
+  ],
+  "src/test/util_math_float3x3_test.cpp": [
+   "100644",
+   "c483bad58bb284eab4feef137ca3a3447c387f33",
+   12533
+  ],
+  "src/test/util_math_float4_test.cpp": [
+   "100644",
+   "40272a625aeceb90dc7da20aaf988fd89aaef8d6",
+   1802
+  ],
+  "src/test/util_math_quaternion_test.cpp": [
+   "100644",
+   "9cb8a88bfb83ba13d63d44ca575355c0ddaad7f5",
+   4320
+  ],
+  "src/test/util_math_test.cpp": [
+   "100644",
+   "c446ad6c9b30f4653642f78bee046afd7f22ce86",
+   1351
+  ],
+  "src/test/util_md5_test.cpp": [
+   "100644",
+   "6c8d16636d9dfdf48a1c3a509d2fcba1635acbfd",
+   406
+  ],
+  "src/test/util_path_test.cpp": [
+   "100644",
+   "c28289b25a00a76700aa7bb797ed8e91d840810c",
+   8169
+  ],
+  "src/test/util_rgbe_test.cpp": [
+   "100644",
+   "68e2ab21a4cc0307cc62311ef4f0905710bfea43",
+   1685
+  ],
+  "src/test/util_simd_test.cpp": [
+   "100644",
+   "4800e582e8f0622552ff06fbb67998970343ea63",
+   1993
+  ],
+  "src/test/util_string_test.cpp": [
+   "100644",
+   "88f8f42a1514bb098ca4fbec0417c965855a17b2",
+   7449
+  ],
+  "src/test/util_task_limiter_test.cpp": [
+   "100644",
+   "59574a7ca8b32ec0aba8bbe99538fbcb14cdffbe",
+   4381
+  ],
+  "src/test/util_task_test.cpp": [
+   "100644",
+   "0f2f2813554616094d4ac7d110e7b1584249b21c",
+   849
+  ],
+  "src/test/util_time_test.cpp": [
+   "100644",
+   "37c7d9dc3dc572b88c742ab927ec9f82c9435343",
+   2055
+  ],
+  "src/test/util_transform_test.cpp": [
+   "100644",
+   "359fb9b3d87f133ad1199e6d9f41ee3f11ffa75e",
+   1351
+  ],
+  "src/test/util_types_base_test.cpp": [
+   "100644",
+   "fa9dc2855c40c98df8c9d4a60bcf75ab6f0c2303",
+   3293
+  ],
+  "src/test/util_types_spherical_harmonics_test.cpp": [
+   "100644",
+   "1377969de65fb8e267811cd6920812f48409dfbd",
+   1631
+  ],
+  "src/util/CMakeLists.txt": [
+   "100644",
+   "01052dd2baa305f58806d293e6409d1f1c77c956",
+   3066
+  ],
+  "src/util/algorithm.h": [
+   "100644",
+   "6d551fdddd6e5b0bacfa90fbe7885f3f08ce837f",
+   303
+  ],
+  "src/util/aligned_malloc.cpp": [
+   "100644",
+   "c4b35f5a18398f594f75bcef1b3b101fb8245b17",
+   3166
+  ],
+  "src/util/aligned_malloc.h": [
+   "100644",
+   "4bc0869bfbc102c377607ef2a9f344ce8de4348e",
+   1069
+  ],
+  "src/util/args.h": [
+   "100644",
+   "8d100291372bbae458de7395e21a7489cebf8b9b",
+   331
+  ],
+  "src/util/array.h": [
+   "100644",
+   "4027d0941ec68f1fe32f13162556d31f81cbf12a",
+   5881
+  ],
+  "src/util/atomic.h": [
+   "100644",
+   "7d8c14e4369832d61ca5769e07b7a9601644f991",
+   12469
+  ],
+  "src/util/boundbox.h": [
+   "100644",
+   "c3f35ed2f49ef2b67a24c1f3caa16e12f55a7922",
+   6940
+  ],
+  "src/util/cache_limiter.h": [
+   "100644",
+   "e08d251b3cdb7fabd8431616998cea2fcadcc7e2",
+   5660
+  ],
+  "src/util/color.h": [
+   "100644",
+   "aaa73e9150ebc7dce59afc865c68783620dabb6d",
+   9512
+  ],
+  "src/util/colorspace.cpp": [
+   "100644",
+   "fa540c9d5171ac3e68b133fa7132bcd6752c25b2",
+   33183
+  ],
+  "src/util/colorspace.h": [
+   "100644",
+   "983ca7d2f1f823124cabeabf0dfe507eab1df7b7",
+   3035
+  ],
+  "src/util/concurrent_set.h": [
+   "100644",
+   "c4bc03093f129f817ec2a27552b87d493f8ab291",
+   394
+  ],
+  "src/util/concurrent_vector.h": [
+   "100644",
+   "1002687dfa737ca468cde44d3611219eb1c7526a",
+   400
+  ],
+  "src/util/debug.cpp": [
+   "100644",
+   "eb3f5cef556d993edd95f773db96526acd44859d",
+   2214
+  ],
+  "src/util/debug.h": [
+   "100644",
+   "71c2c09a4eb25ad94284c845e25c8feb9e7f183a",
+   4130
+  ],
+  "src/util/defines.h": [
+   "100644",
+   "4a434a1b00fb04fc39e8853763e142929183b502",
+   5101
+  ],
+  "src/util/deque.h": [
+   "100644",
+   "8c2b269380c0b6b60b0e5e77035b4a8b250529ed",
+   192
+  ],
+  "src/util/disjoint_set.h": [
+   "100644",
+   "bd4afd3d4248f8e225b38398b263220053e204b5",
+   1055
+  ],
+  "src/util/guarded_allocator.cpp": [
+   "100644",
+   "cf5591bcce8358a7a386d9c891da141475eae391",
+   582
+  ],
+  "src/util/guarded_allocator.h": [
+   "100644",
+   "2483bc5b9e8ee9d52d8df185151178a3fd4f2852",
+   4329
+  ],
+  "src/util/guiding.h": [
+   "100644",
+   "cce80de83dc0f393b481f463ff5fe1068e32884a",
+   704
+  ],
+  "src/util/half.h": [
+   "100644",
+   "b0777502cf90d9c8167165ea8510ac2a1e39eeb9",
+   11433
+  ],
+  "src/util/hash.h": [
+   "100644",
+   "f4bea789ae8fc83bca4850b4dd054fd5b3e373ec",
+   15352
+  ],
+  "src/util/ies.cpp": [
+   "100644",
+   "5831bd66b557f7fe0a484ed3a0120f7fcca8f83b",
+   13360
+  ],
+  "src/util/ies.h": [
+   "100644",
+   "e2b8bf6d995cbef84899c276f911501840cadc79",
+   1147
+  ],
+  "src/util/image.h": [
+   "100644",
+   "65be849c667965a656cb79ed37c9fab5d0c82dca",
+   3289
+  ],
+  "src/util/image_impl.h": [
+   "100644",
+   "e67497a44952fca39456ff42e743864f44a7eaad",
+   5034
+  ],
+  "src/util/image_maketx.cpp": [
+   "100644",
+   "b5660a87c337977d0f77159ce699a4f4ba13e334",
+   36780
+  ],
+  "src/util/image_maketx.h": [
+   "100644",
+   "b02b0bea837cbd14789bb6f67d09f8c24a0a14f0",
+   1191
+  ],
+  "src/util/image_metadata.cpp": [
+   "100644",
+   "6ba7763a5accc7ae1ee14470d3b418b247915dc3",
+   26107
+  ],
+  "src/util/image_metadata.h": [
+   "100644",
+   "08d17193cbec5ecaefe2bfc05cf4e80470a5544c",
+   2984
+  ],
+  "src/util/implicit_sharing.cpp": [
+   "100644",
+   "9086fb50080d2c8f87c14ef416487a749eafc502",
+   503
+  ],
+  "src/util/implicit_sharing.h": [
+   "100644",
+   "3875f1c98d80b62c94e5ad63b3c9de564b3533bc",
+   853
+  ],
+  "src/util/list.h": [
+   "100644",
+   "e9db08d036b50c6c0461a3d458cc2193e66cd5fa",
+   190
+  ],
+  "src/util/log.cpp": [
+   "100644",
+   "f8f0d87e9b094b9f2b4338bf17b15b3c044ff257",
+   3303
+  ],
+  "src/util/log.h": [
+   "100644",
+   "ac580fe40f213f8fed2930c419c53696b2c9b6d2",
+   5831
+  ],
+  "src/util/map.h": [
+   "100644",
+   "ac36c4c8e84297e877449091119de6b899bef64d",
+   454
+  ],
+  "src/util/math.h": [
+   "100644",
+   "845be215ed6c9fa38c6d234b2f4aa85845e96e40",
+   929
+  ],
+  "src/util/math_base.h": [
+   "100644",
+   "c6df7489bf74aba05ce05360b39ec74ae539ebd8",
+   25010
+  ],
+  "src/util/math_cdf.cpp": [
+   "100644",
+   "c276bbf849df446963046e6a34168cbb37d146b4",
+   1776
+  ],
+  "src/util/math_cdf.h": [
+   "100644",
+   "072e6608e62db43f954a15464960911d5495d45e",
+   1987
+  ],
+  "src/util/math_dual.h": [
+   "100644",
+   "715ef4c6313228e15fbbef6dd89d8340994f8692",
+   12514
+  ],
+  "src/util/math_fast.h": [
+   "100644",
+   "0acdc49e10f182bcc1a1aedf672ad6f85fe77d0c",
+   21435
+  ],
+  "src/util/math_float2.h": [
+   "100644",
+   "e36d6fa2f571407fe938da90edb1093d416ea185",
+   5610
+  ],
+  "src/util/math_float3.h": [
+   "100644",
+   "2bd25a95cbd83377b9f7b64a437cba41433369c0",
+   21357
+  ],
+  "src/util/math_float3x3.h": [
+   "100644",
+   "628df3fbde8947f92b72e7224c9fcde4bc520e84",
+   5389
+  ],
+  "src/util/math_float4.h": [
+   "100644",
+   "e5b42f341cebc9d1e1db822a0810a9900e4652cd",
+   16633
+  ],
+  "src/util/math_float8.h": [
+   "100644",
+   "88649948af8061e09e3a246cb766ee2f6484e3fc",
+   12568
+  ],
+  "src/util/math_int2.h": [
+   "100644",
+   "e1e8804a12647a3f86030444928614fe2bb59f8c",
+   1222
+  ],
+  "src/util/math_int3.h": [
+   "100644",
+   "807419581794d89b49513eb4035414a939257049",
+   2715
+  ],
+  "src/util/math_int4.h": [
+   "100644",
+   "2e88bc99ae24ac8bd0c6c91f2418bb899aa610c5",
+   7229
+  ],
+  "src/util/math_int8.h": [
+   "100644",
+   "144d28de2c78e9b09b0018a6e6e06d16d935ee29",
+   9284
+  ],
+  "src/util/math_intersect.h": [
+   "100644",
+   "328f85959bedd15552efca12046e8d660f5d9554",
+   16755
+  ],
+  "src/util/math_quaternion.h": [
+   "100644",
+   "6e59249ba96233872397d11c0a76678bc44362c9",
+   3126
+  ],
+  "src/util/math_spherical_harmonics.h": [
+   "100644",
+   "e12d69c1a4d3a6ac1ca367a06f8656049e581a16",
+   6674
+  ],
+  "src/util/md5.cpp": [
+   "100644",
+   "12b4dd3ff6c6aeaa0a0c0e657e031067b2bf4ceb",
+   11062
+  ],
+  "src/util/md5.h": [
+   "100644",
+   "7135a7c23d09820068be78c2d80f2b3f759520c1",
+   919
+  ],
+  "src/util/murmurhash.cpp": [
+   "100644",
+   "60e70696118087fd0ef167b19b0227cbb5857d30",
+   2688
+  ],
+  "src/util/murmurhash.h": [
+   "100644",
+   "1d09ed23460c78c603530029a4af2bbde2d939f9",
+   304
+  ],
+  "src/util/nanovdb.cpp": [
+   "100644",
+   "5569ca1cfe369d948feea9f5af7b5d6fc9272512",
+   11008
+  ],
+  "src/util/nanovdb.h": [
+   "100644",
+   "cd2673e97854a9c3a8d88053ae466a2647e8df3a",
+   1444
+  ],
+  "src/util/openimagedenoise.h": [
+   "100644",
+   "c69d28b8ca327c88350b58e79121773097a36214",
+   694
+  ],
+  "src/util/openvdb.cpp": [
+   "100644",
+   "2da3e4da0952e48b23f7803f6288d92de89fb65e",
+   2455
+  ],
+  "src/util/openvdb.h": [
+   "100644",
+   "97530eb6a1eb52f0ea03553f7cd1666acdaac126",
+   1359
+  ],
+  "src/util/optimization.h": [
+   "100644",
+   "f10f468b551aa584b82d84adac77d153298593ff",
+   1108
+  ],
+  "src/util/param.h": [
+   "100644",
+   "1746940f7b88deddee60365ec2fe7699506cf8df",
+   1484
+  ],
+  "src/util/path.cpp": [
+   "100644",
+   "e60791828e35380461374291a1d4f87ad13f3865",
+   26758
+  ],
+  "src/util/path.h": [
+   "100644",
+   "b9ca809bacc256026f823a01cd873c68478d1c75",
+   2804
+  ],
+  "src/util/profiling.cpp": [
+   "100644",
+   "1bd2670c7c1a5a3f4527c06231d6361f809eff9b",
+   4473
+  ],
+  "src/util/profiling.h": [
+   "100644",
+   "8398f52662bb8e4643a1eb65ce904feb2e42cb75",
+   4232
+  ],
+  "src/util/progress.h": [
+   "100644",
+   "5d2b9155ef77b6e5a6f1e830f28f9173119d2fc9",
+   8017
+  ],
+  "src/util/projection.h": [
+   "100644",
+   "a898fb9a329a08024342f5eeffba660ff40782ee",
+   8279
+  ],
+  "src/util/projection_inverse.h": [
+   "100644",
+   "404f0664517ed0dafc24a579f2f9fa03ac3c9774",
+   1843
+  ],
+  "src/util/queue.h": [
+   "100644",
+   "680b242b39fc5bd58cd5b6d711f61bb4eb9038b0",
+   192
+  ],
+  "src/util/random_access_iterator_mixin.h": [
+   "100644",
+   "bb0c99c841e5d1456cd8eb0ed45f6a0f0650fdc4",
+   3336
+  ],
+  "src/util/rect.h": [
+   "100644",
+   "40eb5c5376c5b62655b799591fdb133e7df253f9",
+   1757
+  ],
+  "src/util/scoped_defer.h": [
+   "100644",
+   "80555ce5ea1dc5797bdd6b39fddba4e9390865e8",
+   873
+  ],
+  "src/util/semaphore.h": [
+   "100644",
+   "86185fdd93771bb11c138543fb346166397e0550",
+   864
+  ],
+  "src/util/set.h": [
+   "100644",
+   "bd86aaab78838296a5252ba0059e2de8f70a76ef",
+   313
+  ],
+  "src/util/simd.h": [
+   "100644",
+   "ee68df8a47aacb04ac80566890a341f504bf271a",
+   13191
+  ],
+  "src/util/stack_allocator.h": [
+   "100644",
+   "7f9ee9258b028edeb2ed2e0404092a903795dfb4",
+   2900
+  ],
+  "src/util/static_assert.h": [
+   "100644",
+   "74ae829d2867211e28dc16464c12c6737f8cb34e",
+   533
+  ],
+  "src/util/stats.h": [
+   "100644",
+   "4bc3d880d18253a5c2d9c8c12be59cdb66532d03",
+   661
+  ],
+  "src/util/string.cpp": [
+   "100644",
+   "a289e77dd3b6cbbdc63e601781d3dd4a3638769d",
+   8359
+  ],
+  "src/util/string.h": [
+   "100644",
+   "f82b364c9e3d63577ed5bd5f373a165cb08769b1",
+   2381
+  ],
+  "src/util/system.cpp": [
+   "100644",
+   "9d7a0e8d29b9499adad21aa3b3c4ce70d8ac8fcf",
+   8015
+  ],
+  "src/util/system.h": [
+   "100644",
+   "b2a0b8f3d724118ac1d232d3a2285968dcc2bbe8",
+   765
+  ],
+  "src/util/task.cpp": [
+   "100644",
+   "fe0d01966916b9cfb04c135368c158e69e99745a",
+   4451
+  ],
+  "src/util/task.h": [
+   "100644",
+   "b804e42bad40b26b5f02fff21d66ab5ed402b9ad",
+   3093
+  ],
+  "src/util/task_limiter.cpp": [
+   "100644",
+   "ecc71c58eaac658b36dde63d518af8d2a525f29b",
+   3862
+  ],
+  "src/util/task_limiter.h": [
+   "100644",
+   "c73f730771ecc76c5f842191ca13eb078807568b",
+   906
+  ],
+  "src/util/tbb.h": [
+   "100644",
+   "5df5791fb5fc7309fe311bc9b86a77ffeb6a304a",
+   1624
+  ],
+  "src/util/thread.cpp": [
+   "100644",
+   "e01c40298dc7b068fa244f53e1f90025784b762c",
+   1384
+  ],
+  "src/util/thread.h": [
+   "100644",
+   "be44bed354a337ed16454d902afd9ed892dd9c57",
+   1504
+  ],
+  "src/util/time.cpp": [
+   "100644",
+   "e508b5c016d1b3e9d87967f6650b10efb5f2a8a7",
+   4806
+  ],
+  "src/util/time.h": [
+   "100644",
+   "b07d6620c5e64317337bf7bd208a830091103c85",
+   2313
+  ],
+  "src/util/transform.cpp": [
+   "100644",
+   "fb1903945d06f3907bf41c13e5f7c71d806e03b2",
+   5402
+  ],
+  "src/util/transform.h": [
+   "100644",
+   "881c2c3837ae4ef3b6182b82a8b61bed4d4728e6",
+   22036
+  ],
+  "src/util/transform_avx2.cpp": [
+   "100644",
+   "86279fce907e069520b07d772629cc2ba4b473fb",
+   284
+  ],
+  "src/util/types.h": [
+   "100644",
+   "b169e27e5eb7fb075e44c0513afdfdb0aa1b7c69",
+   1465
+  ],
+  "src/util/types_base.h": [
+   "100644",
+   "5ff31d23f90bc9d3c8cf2812dbb27c12a01173db",
+   2655
+  ],
+  "src/util/types_dual.h": [
+   "100644",
+   "ca464d170050b1118e2363456f4369312f6e4b08",
+   6077
+  ],
+  "src/util/types_float2.h": [
+   "100644",
+   "aec8b85a1930607e7fc159dfda81e299ea358c32",
+   1431
+  ],
+  "src/util/types_float3.h": [
+   "100644",
+   "21989b0234bf982c35279b347d49dfe15c5f584f",
+   4351
+  ],
+  "src/util/types_float3x3.h": [
+   "100644",
+   "3206b0ed2272789c7b7a3952f1bc563ddc4009f7",
+   3150
+  ],
+  "src/util/types_float4.h": [
+   "100644",
+   "cdda932fb1ee7e6e3ef0f9bb65b2bf4d2b8fe6ee",
+   3659
+  ],
+  "src/util/types_float8.h": [
+   "100644",
+   "3aa0749b83e76a9a026004c2466327479717226f",
+   3074
+  ],
+  "src/util/types_gpu_compressed.h": [
+   "100644",
+   "ebdb023a228f659d6714113d4cadfe34aac6d538",
+   3685
+  ],
+  "src/util/types_image.h": [
+   "100644",
+   "9eeb102221421b0c00d1601be3027b79eb67c6fe",
+   7266
+  ],
+  "src/util/types_int2.h": [
+   "100644",
+   "616a65aca3a151a20668530e7d87d54a7aa67253",
+   738
+  ],
+  "src/util/types_int3.h": [
+   "100644",
+   "b89257949fda552c9202d6f169397b79443b2236",
+   3226
+  ],
+  "src/util/types_int4.h": [
+   "100644",
+   "31520957cf720467c6b5f1b5d9f6d2002d21996e",
+   1710
+  ],
+  "src/util/types_int8.h": [
+   "100644",
+   "d8d09ba7710e9b8fc3170fdef46d5801bcd447ef",
+   1835
+  ],
+  "src/util/types_normal.h": [
+   "100644",
+   "358d16f700b7bfbbdaa32ed7e7caa1e49516e514",
+   2965
+  ],
+  "src/util/types_quaternion.h": [
+   "100644",
+   "c751ad4962be6a4563ca30f48147b29b74b0f878",
+   603
+  ],
+  "src/util/types_rgbe.h": [
+   "100644",
+   "a691777f0dfcb9d562d1cc45217184621610e296",
+   3365
+  ],
+  "src/util/types_spectrum.h": [
+   "100644",
+   "f886760e7ec3368fcf876eb33606e7a795f0bec8",
+   648
+  ],
+  "src/util/types_spherical_harmonics.h": [
+   "100644",
+   "f3a611c4f52ed86ec0f2e532e74111db3581d53d",
+   8274
+  ],
+  "src/util/types_uchar2.h": [
+   "100644",
+   "7d6b683724a885efe2ee2f25ace539ca887443d2",
+   688
+  ],
+  "src/util/types_uchar3.h": [
+   "100644",
+   "9058da802383a90a2114f90c668bd8da214f4f0c",
+   703
+  ],
+  "src/util/types_uchar4.h": [
+   "100644",
+   "4d430ed2e530f962e68b4afe65863e5f16df5efd",
+   861
+  ],
+  "src/util/types_uint2.h": [
+   "100644",
+   "e0a53856144c58bd7eb5ca0c3291ea16c0e3a997",
+   631
+  ],
+  "src/util/types_uint3.h": [
+   "100644",
+   "1198ce2b6d1911d908ffa97632bf7535a03d5b2b",
+   1924
+  ],
+  "src/util/types_uint4.h": [
+   "100644",
+   "19700969f6c0f0429ebaaa59fdb1d33727532875",
+   665
+  ],
+  "src/util/types_ushort4.h": [
+   "100644",
+   "4aa0dc66bbee67c0a850915ba920244c4ac1ef1d",
+   277
+  ],
+  "src/util/unique_ptr.h": [
+   "100644",
+   "499734a6d72c6aa4a766a136b67da2c28857ad37",
+   222
+  ],
+  "src/util/unique_ptr_vector.h": [
+   "100644",
+   "a1a3c4a95169af8dc307a2313e3af628f4e2b839",
+   5352
+  ],
+  "src/util/vector.h": [
+   "100644",
+   "69eabd0aef9a7d6cd117b9509f00cb502194ffb5",
+   1055
+  ],
+  "src/util/version.h": [
+   "100644",
+   "7ad8d083ac3a6cfb8cd371875071fa5675a05af1",
+   577
+  ],
+  "src/util/windows.cpp": [
+   "100644",
+   "1239bdaee1fbdd5d0333533053a8b6baa2ed117f",
+   998
+  ],
+  "src/util/windows.h": [
+   "100644",
+   "d78e405bcf217e45e947fa55c508ea62a3689321",
+   403
+  ],
+  "src/util/xml.h": [
+   "100644",
+   "5c08ab5e8af332e6b7c80dea1faf390474f08c50",
+   541
+  ],
+  "third_party/CMakeLists.txt": [
+   "100644",
+   "e5a1afaf629a8d93d2ed347c9c7a04c0102420d3",
+   132
+  ],
+  "third_party/atomic/atomic_ops.h": [
+   "100644",
+   "fc0db070d701c3172dbfb3612b83c944cf27c288",
+   7701
+  ],
+  "third_party/atomic/intern/atomic_ops_ext.h": [
+   "100644",
+   "28ed7ffe19250bead1325429a5f28192b2e5215c",
+   8772
+  ],
+  "third_party/atomic/intern/atomic_ops_msvc.h": [
+   "100644",
+   "635251bdbb94812268be975b837800d82c543b71",
+   7987
+  ],
+  "third_party/atomic/intern/atomic_ops_unix.h": [
+   "100644",
+   "99b4007867e33bff231696d83515dbe88f006b33",
+   19546
+  ],
+  "third_party/atomic/intern/atomic_ops_utils.h": [
+   "100644",
+   "f3849ef3922dc916dcc5f22b0f4f07c463729a48",
+   5152
+  ],
+  "third_party/cuew/CMakeLists.txt": [
+   "100644",
+   "cf187ab8a7362baa954a00cc5aa544a78d0b849b",
+   141
+  ],
+  "third_party/cuew/LICENSE": [
+   "100644",
+   "c7533090bbe8747c1e9f3e50fb7f30e1ad07be17",
+   10038
+  ],
+  "third_party/cuew/README": [
+   "100644",
+   "2fab76015e6127bcbb5aa829da16089ffbe795c3",
+   485
+  ],
+  "third_party/cuew/auto/cuda_errors.py": [
+   "100644",
+   "464b7765234cdc3b4fe83fc97a903e7774edb4cb",
+   1833
+  ],
+  "third_party/cuew/auto/cuda_extra.py": [
+   "100644",
+   "5fd2c17933972e39c5e62adb310094d361b1b676",
+   2889
+  ],
+  "third_party/cuew/auto/cuew.template.c": [
+   "100644",
+   "a9d212d17c39f2f3fcc97e24e0008ce8a1b50872",
+   8628
+  ],
+  "third_party/cuew/auto/cuew.template.h": [
+   "100644",
+   "3948157006f03f6effc6a325758a14fffc038289",
+   1926
+  ],
+  "third_party/cuew/auto/cuew_gen.py": [
+   "100644",
+   "9dc03e4eb5f0550d86d1e8ff5cd7c9728848998a",
+   14318
+  ],
+  "third_party/cuew/auto/cuew_gen.sh": [
+   "100755",
+   "861a711d3241b4cacdf456ea1d83f0fd665e06b0",
+   269
+  ],
+  "third_party/cuew/auto/stdint.h": [
+   "100644",
+   "8623be17d3b16e4846133fe2667f7640e82f9a1f",
+   143
+  ],
+  "third_party/cuew/auto/stdlib.h": [
+   "100644",
+   "75976c8574fef85c10c3d5be53e31999eb275850",
+   97
+  ],
+  "third_party/cuew/include/cuew.h": [
+   "100644",
+   "5d254287672f5128ffb96a02ad830012fedc4490",
+   79388
+  ],
+  "third_party/cuew/src/cuew.c": [
+   "100644",
+   "e1109b5ef6fc2bc506a96c85eb1df0c2a6428d51",
+   34289
+  ],
+  "third_party/hipew/CMakeLists.txt": [
+   "100644",
+   "aa1161cca2c7f8d9cd25ca23554720ecf61964a5",
+   352
+  ],
+  "third_party/hipew/LICENSE": [
+   "100644",
+   "c7533090bbe8747c1e9f3e50fb7f30e1ad07be17",
+   10038
+  ],
+  "third_party/hipew/README": [
+   "100644",
+   "cdb34f9a359053378c9f8db7874071591528cf42",
+   402
+  ],
+  "third_party/hipew/include/hipew.h": [
+   "100644",
+   "963c5092f0be79f3b40da184e27a82a967f23ae8",
+   50754
+  ],
+  "third_party/hipew/include/hipew5.h": [
+   "100644",
+   "84bcf753e19b521587b99a89932ae1135bc2b2d2",
+   21231
+  ],
+  "third_party/hipew/include/hipew6.h": [
+   "100644",
+   "7bf7f465ae7087d48db8a0e0ac7fe05adcd8909e",
+   30982
+  ],
+  "third_party/hipew/include/hiprtew.h": [
+   "100644",
+   "d245cb76ebfef42b7c2bb905cd56d668f9208f05",
+   8647
+  ],
+  "third_party/hipew/src/hipew.c": [
+   "100644",
+   "4a5efa4c026c876ef0b3ee8e2cc2de020f3b2006",
+   22892
+  ],
+  "third_party/hipew/src/hiprtew.cc": [
+   "100644",
+   "f7c8241cc5a561b2f1f6851054d12f12f5d8a392",
+   3511
+  ],
+  "third_party/hipew/src/util.h": [
+   "100644",
+   "0887aa57becf607d49a5724e8ec8e20eb7bed3ac",
+   1486
+  ],
+  "third_party/libc_compat/CMakeLists.txt": [
+   "100644",
+   "9819485f46572d2c38ded8bebc9b7dad45b7fe4e",
+   794
+  ],
+  "third_party/libc_compat/libc_compat.c": [
+   "100644",
+   "7bd3eb76f13bb28b43bed0eeb592fc47f53f9dad",
+   3120
+  ],
+  "third_party/mikktspace/README.md": [
+   "100644",
+   "9fda1559e44a1c4293cc1309a50323c3dec4e49f",
+   156
+  ],
+  "third_party/mikktspace/mikk_atomic_hash_set.hh": [
+   "100644",
+   "bf68a8befb66b471af8189b44098642e36345315",
+   5638
+  ],
+  "third_party/mikktspace/mikk_float3.hh": [
+   "100644",
+   "ca627f405611f6958381013073fa1fced9b633a0",
+   2297
+  ],
+  "third_party/mikktspace/mikk_util.hh": [
+   "100644",
+   "6a7844b1e16dc8e6e9137a050864b98815b864db",
+   4352
+  ],
+  "third_party/mikktspace/mikktspace.hh": [
+   "100644",
+   "d722695c5a6f1710c59dd05dd2676e51671bdbb8",
+   26018
+  ],
+  "third_party/sky/CMakeLists.txt": [
+   "100644",
+   "808ae3dc5f13e6bfdd5fb958d849bec12eb62a05",
+   451
+  ],
+  "third_party/sky/include/sky_hosek.h": [
+   "100644",
+   "4acc400190612ca395f8251abed84b7672b91c92",
+   18383
+  ],
+  "third_party/sky/include/sky_nishita.h": [
+   "100644",
+   "4d097a036f5eefd1b1843448f31f82db1fd935a4",
+   2332
+  ],
+  "third_party/sky/source/sky_hosek.cpp": [
+   "100644",
+   "516b3d626cbdef113b4be1dfd488d0a894ff393a",
+   13097
+  ],
+  "third_party/sky/source/sky_hosek_data.h": [
+   "100644",
+   "27a680b6bbd3bf0f929d9ddec930e7534f248da9",
+   76687
+  ],
+  "third_party/sky/source/sky_math.h": [
+   "100644",
+   "4e211af91bfb84e780f6f52ceef26e5012dae43d",
+   9293
+  ],
+  "third_party/sky/source/sky_multiple_scattering.cpp": [
+   "100644",
+   "a29a2b1acba70a9e6a6922a0acf2f5a2e4b74390",
+   18304
+  ],
+  "third_party/sky/source/sky_single_scattering.cpp": [
+   "100644",
+   "aa24dc5bf70148e2143272fd9f7d4ab931e0910b",
+   19117
+  ],
+  "tools/sync_blender_commits.py": [
+   "100755",
+   "ec4b896f9bbd1374178d6c38766c9348b69b5ff8",
+   6649
+  ],
+  "tools/sync_git_am.py": [
+   "100755",
+   "9ecffc067b3b057f82ffdb0abc3d536ea6123f6f",
+   918
+  ],
+  "tools/update_lib_submodules.py": [
+   "100755",
+   "a7a6963d4fc2b3e93bba154fa61bb84c7ec2db94",
+   5048
+  ]
+ },
+ "filtered": "a49d75fa71bb6098167a43b95c487e88ab2b0c2a",
+ "ref": "f0c7505d412a3f717578b4d553247356f9733b39",
+ "tree": "48714ef36b944c2f5a9cdddf58036c31fc0d798f",
+ "upstream": "7c48cb71e997a022595910549ab6c5a8bb6c0e8d"
+}

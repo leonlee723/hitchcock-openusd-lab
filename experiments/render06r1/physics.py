@@ -15,7 +15,7 @@ def command(root,lab,v,device,task,args):
     env.update(HOME=str(home),TMPDIR=str(home),XDG_CACHE_HOME=str(home/'xdg'),NUMBA_CACHE_DIR=str(home/'numba'),
                CUDA_CACHE_PATH=str(home/'cuda'),TORCH_HOME=str(home/'torch'),PYTHONPYCACHEPREFIX=str(home/'pycache'),
                __GL_SHADER_DISK_CACHE_PATH=str(home/'gl'))
-    if name=='noMSAA' and task=='camera':env['PYTEST_VERSION']='06R-explicit-single-sample-control'
+    if (name,task) in [('noMSAA','camera'),('dynamicSingle','sim')]:env['PYTEST_VERSION']='06R-explicit-single-sample-control'
     return cmd,env
 launch.command=command
 root=Path.cwd()

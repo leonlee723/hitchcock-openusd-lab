@@ -20,7 +20,7 @@ bash "$x/protect.sh" "$w" entry >"$w/audit/protection.log"
 "$p" -B "$x/../render06r/history.py"
 bash "$x/restore.sh" "$w" >"$w/restore.log" 2>&1
 touch "$w/approved"
-"$p" -B "$x/jobs.py" "$w" dynamic3 q1 interop camera1 noMSAA >"$w/jobs.log" 2>&1
+"$p" -B "$x/jobs.py" "$w" dynamic3 q1 interop camera1 noMSAA dynamicSingle >"$w/jobs.log" 2>&1
 for i in dynamic3 q1 camera1 noMSAA;do grep -qx "$i 0" "$w/jobs.log";done
 test -s "$w/interop/interop.json"
 bash "$x/prepare.sh" "$w" "$o"

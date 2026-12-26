@@ -18,7 +18,7 @@ export HOME=$w/home TMPDIR=$w/tmp PATH=$PWD/.venv/bin:/usr/local/cuda-12.8/bin:/
 cd "$w"
 args=()
 for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_HIP DEVICE_ONEAPI; do args+=("-DWITH_CYCLES_$flag=OFF"); done
-"$cmake" -G Ninja -S "$repo/third_party/cycles" -B build -DX11_Xt_INCLUDE_PATH="$LAB_ROOT/.lab/compute04/xt/usr/include" -DX11_Xt_LIB=/usr/lib/x86_64-linux-gnu/libXt.so.6 -DPXR_ROOT="$sdk" -DCMAKE_PREFIX_PATH="$sdk;$w/libs/imath;$w/libs/openexr;$w/libs/openimageio;$w/libs/opencolorio;$w/libs/openjph;$w/libs/pugixml;$w/libs/fmt;$w/libs/zstd" \
+"$cmake" -G Ninja -S "$repo/third_party/cycles" -B build -DCMAKE_CXX_LINKER_LAUNCHER="$x/linux-mx-link.sh" -DX11_Xt_INCLUDE_PATH="$LAB_ROOT/.lab/compute04/xt/usr/include" -DX11_Xt_LIB=/usr/lib/x86_64-linux-gnu/libXt.so.6 -DPXR_ROOT="$sdk" -DCMAKE_PREFIX_PATH="$sdk;$w/libs/imath;$w/libs/openexr;$w/libs/openimageio;$w/libs/opencolorio;$w/libs/openjph;$w/libs/pugixml;$w/libs/fmt;$w/libs/zstd" \
  -DCMAKE_INSTALL_PREFIX="$w/install" -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_BUILD_TYPE=Release \
  -DPYTHON_VERSION=3.12 -DPYTHON_ROOT_DIR="$py" -DWITH_LIBS_PRECOMPILED=OFF \
  -DWITH_CYCLES_NATIVE_ONLY=ON -DWITH_CYCLES_HYDRA_RENDER_DELEGATE=ON \

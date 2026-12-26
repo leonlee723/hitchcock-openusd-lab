@@ -1,6 +1,6 @@
 # 物理后端源码集成边界 · 0.6A.1
 
-候选代码在 phase-0.6a1-source-integration。原分支只冻结 Phase 0.6A。第三方目录保留上游布局，自有入口在 experiments/physical06a1。原有 Strands、OpenHands、OpenDCC 注册和版本均不变。
+`integration/opendcc-phase0` 已在 `30663d4` 合入 [Quadrants](../../third_party/quadrants/) 和 [Genesis World](../../third_party/genesis-world/)。当前两棵源码树包含诊断补丁，未定制基线可从 `1816ff6` 导出。合并不会自动安装 wheel 或改变产品默认运行时。第三方目录保留上游布局，自有入口在 experiments/physical06a1。原有 Strands、OpenHands、OpenDCC 注册和版本均不变。
 
 ## 从 tag 到进程
 

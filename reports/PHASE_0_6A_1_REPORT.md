@@ -1,14 +1,29 @@
-# Phase 0.6A.1 · Genesis World 与 Quadrants 源码候选评审
+# Phase 0.6A.1 · Genesis World 与 Quadrants 源码集成
 
-**建议 Limited。** 两个本地 wheel 已在独立环境真实执行。三套环境、两种设备、同一组输入的 10 个刚体工况，两个源码版本相对官方对照的状态数组最大差均为 0。编译和装载证据支持继续评估本地原版。不要据此切换正式 solver、承诺性能等价或批准商业发布。
+**源码已合入研发分支，运行时评估仍为 Limited。** 用户批准后，`integration/opendcc-phase0` 通过双父提交 `30663d40421544fa5e55001f892226e2c14ec07b` 合入 `phase-0.6a1-source-integration`。直接从仓库根访问以下源码，无需切换工作树。
 
-**保护偏差。** 官方 Rasterizer 的 Numba 生成了旧环境内的缓存写入。phase-0.6A 交付及登记对象的哈希未变。旧目录完全只读这一要求没有满足，详细范围见下。正式分支未合入候选，没有推送或开始 0.6R、0.6B。
+| 已合入目录 | Git 跟踪文件 | 当前只读诊断补丁 |
+|---|---:|---|
+| [Quadrants](../third_party/quadrants/) | 1,349 | [export_lang.cpp](../third_party/quadrants/quadrants/python/export_lang.cpp) · `hitchcock_build_marker()` |
+| [Genesis World](../third_party/genesis-world/) | 424 | [scene.py](../third_party/genesis-world/genesis/engine/scene.py) · `Scene.hitchcock_step_count()` |
+
+合并的第一父提交是冻结基线 `802acab`，第二父提交是实验交付 `b9c0fbd`。合并提交与第二父提交的 Git tree 相同。两次 Subtree 导入和两次定制提交均保留，演练分支的合成变更没有纳入。正式运行依赖和 solver 选择不变。下列性能和物理数据来自合并前的同一份源码，合并复验单独记录。
+
+**实验结论。** 两个本地 wheel 已在独立环境真实执行。三套环境、两种设备、同一组输入的 10 个刚体工况，两个源码版本相对官方对照的状态数组最大差均为 0。编译和装载证据支持继续评估本地原版。不要据此切换正式 solver、承诺性能等价或批准商业发布。
+
+**保护偏差。** 官方 Rasterizer 的 Numba 生成了旧环境内的缓存写入。phase-0.6A 交付及登记对象的哈希未变。旧目录完全只读这一要求没有满足，详细范围见下。本次合并未改变这项历史记录。未推送，未启动 0.6R 或 0.6B。
 
 阅读入口为 [实验命令](../experiments/physical06a1/README.md)、[补丁目录](../experiments/physical06a1/PATCH_CATALOG.md)、[决策](../docs/decisions/phase06a1-physical-source-integration.md)、[架构](../docs/architecture/PHYSICAL_AI_SOURCE_INTEGRATION.md)、[身份合同](../docs/architecture/PHYSICAL_BACKEND_BUILD_AND_RUNTIME_IDENTITY.md) 和 [失败与学习记录](../docs/learning_notes/phase-0-6a-1-source-integration.md)。证据目录为 [phase-0-6a-1](phase-0-6a-1/)，其内部路径以下直接写相对名称。
 
+### 合并后复验
+
+在研发分支运行 `bash environments/core.sh python -B -m pytest -q -p no:cacheprovider -ra tests`，**222 项通过**，包含原项目 202 项和本期 20 项。已核对两棵物理源码树、10 个原生依赖、三个既有 SDK Subtree、历史交付及 1,676 个本地证据文件。详见[复验记录](phase-0-6a-1/regression/merge.log)。本次没有重编 wheel 或重复 GPU 性能实验，6 项 PASS、3 项 PARTIAL 的阶段裁决维持不变。
+
+当前版 `delivery` 和 `checksums.sha256` 覆盖更新后的文档及合并复验记录。原交付清单保存在 `b9c0fbd`。历史 `inputs.sha256`、`entry`、`post` 和 `regression/history.sh` 记录合并前状态，其中第三方目录说明的输入摘要对应 `phase-0.6A:third_party/README.md`。当前检验步骤见[重放手册](../experiments/physical06a1/README.md)。
+
 ## 基线与版本
 
-原根为 Hitchcock 项目，`.lab/physical061/candidate` 是独立 worktree，分支 `phase-0.6a1-source-integration`。`.lab/physical06a1` 是同一实验目录的本机别名。获批后 integration/opendcc-phase0 由 1e58d86 前进到 802acabfd19e3e77734f7910ed9e389a0cd3db95，仅提交原 402 条白名单，tree b6fee2fb7401c95c4a1c69339a981ffaabb384ab，本地 annotated tag phase-0.6A 对象 95452192616c5db5f799b462b9285902d0c21afd。phase-0.5 及既有 refs 保留。entry、dirty、post、refs、freeze、resource-plan.json 和 inputs.sha256 是原项目根视角。第三方源码由独立 Git tree 管理，交付清单不重复收录。
+合并前的构建与试验使用 `.lab/physical061/candidate` 独立 worktree，分支 `phase-0.6a1-source-integration`。`.lab/physical06a1` 是同一实验目录的本机别名。获批后 integration/opendcc-phase0 由 1e58d86 前进到 802acabfd19e3e77734f7910ed9e389a0cd3db95，仅提交原 402 条白名单，tree b6fee2fb7401c95c4a1c69339a981ffaabb384ab，本地 annotated tag phase-0.6A 对象 95452192616c5db5f799b462b9285902d0c21afd。phase-0.5 及既有 refs 保留。entry、dirty、post、refs、freeze、resource-plan.json 和 inputs.sha256 是原项目根视角。第三方源码由独立 Git tree 管理，交付清单不重复收录。
 
 | 组件 | 官方仓库、锁定 tag 与 commit | 原始 tree → 过滤 tree | filtered split · squash 合并 | 定制提交 · 定制 tree |
 |---|---|---|---|---|
@@ -98,13 +113,13 @@ CUDA 万点首轮两种源码版 p50 均超过官方的 1.2 倍复查线。因�
 
 | 路线 | 本期结论 | 后续责任 |
 |---|---|---|
-| 主线 | PARTIAL / Limited，核心物理、来源及 USD 小闭环通过，旧目录保护有偏差 | 环境维护者提供只读挂载或一次性完整副本，评审是否接受已发生的旧缓存偏差。物理负责人进一步确认生产场景误差和性能预算。用户决定候选合入及后续 solver。 |
+| 主线 | PARTIAL / Limited，核心物理、来源及 USD 小闭环通过，旧目录保护有偏差 | 环境维护者提供只读挂载或一次性完整副本，评审是否接受已发生的旧缓存偏差。物理负责人进一步确认生产场景误差和性能预算。源码合入已获批并完成，正式 solver 仍待后续决策。 |
 | OpenExec | 文件 worker 组合 PASS，整体 Limited。C++ 直接调用 BLOCKED | 维护者保留 0.5 活值路线，直接回调、C-API 与共享 buffer 延期。 |
 | Cycles | NOT_RUN，RTX 同样未运行 | 渲染负责人在获准的 0.6R 用本次快照与独立 Stage 对齐，检查动态可见性和深度，不能以 Storm 替代。 |
 | 运行时 | 正式 Provider/Registry NOT_RUN | 获准后 0.6B 再验证只读来源、任务租约、进程故障和事务发布，当前不得标 product READY。 |
 
 直接导入非米制惯量、布料、软体、关节、IMU、ray、Nyx、复杂控制、跨平台和商业授权仍是缺口。实验没有重写求解器、JIT 或恢复 C-API。保留所有临时 worktree、失败日志和构建环境供本机复查。原始文件在原项目的 .lab/physical061，Git 中只收小型证据与索引；本次无外部资产新增、无发布与推送。
 
-4ea2a0c 收入复测与专用缓存修复。delivery 以候选根为准，包含清单自身及 checksums.sha256；后者只排除自身。local-files.json 按原项目根定位本地大型产物及运行证据，实际运行日志中的绝对路径不作为重建输入。
+4ea2a0c 收入复测与专用缓存修复。delivery 以当前研发仓库根为准，包含清单自身及 checksums.sha256；后者只排除自身。local-files.json 按原项目根定位本地大型产物及运行证据，实际运行日志中的绝对路径不作为重建输入。
 
 修复后的独立相机复跑 3/3，指定缓存下各有 13 份 jit_render .nbc，RGB 和深度/ID 归档与本轮正式结果摘要一致。复跑前后对旧目录 108174 条路径比较大小与 mtime，变化 0 项。退出时检查旧目录中晚于入场时间的文件清单，仍只有此前六个缓存文件，相关摘要未再变化。详情见 regression/isolated-camera.json。新目录总占用约 46 GiB，local-files.json 索引 1676 项、2338479865 字节，是证据子集，不含完整环境和所有中间物。汇集脚本首次缺少 json 导入，保留 collection-first.log，49373ca 修复后重新汇集。报告副本的 .conflict 用 JSON 逐行保留 Git 空白及换行，拼接解码得到原始批准摘要；其余展示日志可裁剪行尾空白，完整原日志留在本机。

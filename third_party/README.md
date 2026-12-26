@@ -1,4 +1,23 @@
-# Python SDK 的 Git Subtree 管理
+# 第三方源码管理
+
+## 物理后端 · Phase 0.6A.1
+
+合并提交 `30663d4` 已将两个筛选后的 Subtree 和独立诊断补丁纳入 `integration/opendcc-phase0`。源码由 Git 管理，构建环境、LLVM、wheel 和实验缓存继续保存在本机。
+
+| 目录 | 上游版本 | 诊断补丁 | 锁与筛选记录 |
+|---|---|---|---|
+| [quadrants](quadrants/) | v1.6.0 | 50d198e | [quadrants.json](../experiments/physical06a1/locks/quadrants.json) |
+| [genesis-world](genesis-world/) | v1.7.0 | c2fb93f | [genesis-world.json](../experiments/physical06a1/locks/genesis-world.json) |
+
+从仓库根运行以下命令，校验当前两棵定制树。需要完整的本地 Git 历史。原生依赖按 gitlink 与筛选树另验。
+
+```bash
+.lab/p1/envs/core/bin/python -B experiments/physical06a1/verify_source.py "$PWD" custom
+```
+
+更新前按[重放手册](../experiments/physical06a1/README.md)审查路径、许可和本地补丁，在隔离工作树演练。参见[阶段报告](../reports/PHASE_0_6A_1_REPORT.md)与[补丁目录](../experiments/physical06a1/PATCH_CATALOG.md)。下方的 Python SDK 脚本只管理原有三个 Agent SDK 目录。
+
+## Python SDK 的 Git Subtree 管理
 
 三个目录均由 `git subtree --squash` 管理。日常定制直接在 Hitchcock 仓库中提交。脚本只从上游读取，不配置主仓库远端，也不向上游推送。版本依据见 [upstreams.json](upstreams.json)，迁移证据见 [P3-07](../reports/v0.3/phase3/subtrees.md)。
 
@@ -63,7 +82,3 @@ git commit -m "Restore previous SDK pins"
 python3 scripts/subtrees.py sync
 python3 scripts/subtrees.py verify
 ```
-
-## Physical source candidates
-
-Genesis World and Quadrants use the dedicated locks under experiments/physical06a1/locks. The original SDK registry remains unchanged. Each component JSON records upstream SHA, tag version, original and filtered trees, split and every retained or excluded object. Gitlinks are handled separately through deps.py. No asset submodule is checked out. See experiments/physical06a1/README.md before building or updating.

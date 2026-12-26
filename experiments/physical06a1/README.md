@@ -6,7 +6,7 @@
 set -euo pipefail
 R=$PWD
 w=$R/.lab/physical061
-c=$w/candidate
+c=$R
 x=$c/experiments/physical06a1
 p=$R/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12
 u=$R/.lab/p1/uv
@@ -16,13 +16,15 @@ git -C "$c" status --short
 (cd "$c" && sha256sum --quiet -c reports/phase-0-6a-1/checksums.sha256)
 ```
 
+上述只读检查针对合入后的研发分支。若本机没有已准备好的原生依赖缓存，省略 verify_source.py 的最后一个参数 `"$w"`即可只核对两个 Subtree。源码位置见 [Quadrants](../../third_party/quadrants/) 和 [Genesis World](../../third_party/genesis-world/)。历史 `.lab/physical061/candidate` 用于复核合并前的交付，查看源码不需要进入它。下文会为重放另设一套目录。
+
 ## 恢复与更新
 
-从候选 Git 历史恢复原版和打补丁的完整 tree，不需要远端或个人源码缓存。另建空工作目录后执行以下步骤。开发重建时使用独立可写候选分支，新 pin 经人审，不改已冻结清单。lab 的 envs、jobs、home、manifests、builder、abi 都不得链接回旧环境。
+从合入后的 Git 历史恢复原版和打补丁的完整 tree，不需要远端或个人源码缓存。另建空工作目录后执行以下步骤。开发重建时使用独立可写候选分支，新 pin 经人审，不改已冻结清单。lab 的 envs、jobs、home、manifests、builder、abi 都不得链接回旧环境。
 
 ```bash
 w=$(mktemp -d "$R/.lab/replay061.XXXXXXXX")
-git worktree add -b "review-$(basename "$w")" "$w/candidate" phase-0.6a1-source-integration
+git worktree add -b "review-$(basename "$w")" "$w/candidate" 30663d40421544fa5e55001f892226e2c14ec07b
 c=$w/candidate; x=$c/experiments/physical06a1
 mkdir "$w"/{home,manifests,regenerated,home-usd,previous-pins}
 git rev-parse 1816ff6 >"$w/pristine"
@@ -138,4 +140,4 @@ bash "$x/usd.sh" "$x/reject_snapshot.py" "$w/jobs/SOURCE_CUSTOM"
 
 本次第一轮和正式相机触发了旧环境内 Numba 写缓存。修复版 launcher 和 worker 显式设置 NUMBA_CACHE_DIR 与 NUMBA_CACHE_LOCATOR_CLASSES，避免 UserProvidedCacheLocator 失败后落回源码目录。重放时建议以只读挂载的原始环境测试，不能把 -IB 当作文件系统权限控制。camera_retest.py 只比较复测前后，不能逆转首轮偏差。
 
-原实验还使用原项目的绝对位置作为运行证据。归档中的工作区路径是测量结果，不能用于发现依赖。local-files.json 相对原主项目根解析；checksums.sha256 相对候选 worktree 解析。运行 collect.py 时传原项目根、新实验根和本次空报告根，预先创建 build-manifests、runtime-manifests、build-logs、comparison、negative-tests。不要在历史报告上直接调用收集器。
+原实验还使用原项目的绝对位置作为运行证据。归档中的工作区路径是测量结果，不能用于发现依赖。local-files.json 相对原主项目根解析；checksums.sha256 相对该版报告所在的仓库根解析。运行 collect.py 时传原项目根、新实验根和本次空报告根，预先创建 build-manifests、runtime-manifests、build-logs、comparison、negative-tests。不要在历史报告上直接调用收集器。

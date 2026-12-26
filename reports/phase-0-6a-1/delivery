@@ -125,6 +125,7 @@ reports/phase-0-6a-1/regression/gui-3.log
 reports/phase-0-6a-1/regression/gui-4.log
 reports/phase-0-6a-1/regression/history.sh
 reports/phase-0-6a-1/regression/isolated-camera.json
+reports/phase-0-6a-1/regression/merge.log
 reports/phase-0-6a-1/regression/native.exit
 reports/phase-0-6a-1/regression/paths.sh
 reports/phase-0-6a-1/regression/preexit.log

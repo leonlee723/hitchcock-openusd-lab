@@ -124,3 +124,18 @@ bash environments/core.sh python -B -m pytest -q -p no:cacheprovider "$c/tests/t
 重放在不同根目录运行时，viewport.sh 只允许经过验证的本次定制 job。独立 SDK 由原项目根定位。既有项目的全量回归从原根运行 `bash experiments/compute05/recheck.sh`；其输出来自新的 recheck、studio 等工作目录。不要重复使用旧 job。失败后保留该目录及日志，用新目录重试。正式 compare 在新进程导入冻结的 validate、contract，按相同阈值检查。旧 Newton 的 nt4 仅用于历史记录，没有参与本期交接。
 
 Q2 只用于冲突恢复，复用已经完整构建的 Q1 **临时导出**，对比 Git tree 后仅替换两个已审路径，产生新提交、重新编译、链接、打包并安装到 UPDATE。Q1 的 wheel、主工程 worktree、原证据和 pristine 均不动。若要完全隔离可另用 buildone Q2 update quadrants。回退用原版 wheel SHA 和 fresh venv。negative.py 会临时挪动 ROLLBACK 内单个文件，限定于本次独立拷贝，禁止指向其它环境。
+
+## 复核
+
+选用已通过的独立仿真和更新执行记录，继续执行以下验证。重建时平台、锁、旧缓存内容及裸机安装位置可能不同，新的来源摘要须独立审阅。
+
+```bash
+env -i PATH=/usr/bin:/bin HOME="$w/home" OPENBLAS_NUM_THREADS=1 "$w/envs/SOURCE_PRISTINE/bin/python" -Bs "$x/check_recovery.py" "$w"
+bash "$x/usd.sh" "$x/reject_snapshot.py" "$w/jobs/SOURCE_CUSTOM"
+"$p" -B "$x/repeat.py" "$R" "$w" cuda
+"$p" -B "$x/camera_retest.py" "$R" "$w" isolated-camera
+```
+
+本次第一轮和正式相机触发了旧环境内 Numba 写缓存。修复版 launcher 和 worker 显式设置 NUMBA_CACHE_DIR 与 NUMBA_CACHE_LOCATOR_CLASSES，避免 UserProvidedCacheLocator 失败后落回源码目录。重放时建议以只读挂载的原始环境测试，不能把 -IB 当作文件系统权限控制。camera_retest.py 只比较复测前后，不能逆转首轮偏差。
+
+原实验还使用原项目的绝对位置作为运行证据。归档中的工作区路径是测量结果，不能用于发现依赖。local-files.json 相对原主项目根解析；checksums.sha256 相对候选 worktree 解析。运行 collect.py 时传原项目根、新实验根和本次空报告根，预先创建 build-manifests、runtime-manifests、build-logs、comparison、negative-tests。不要在历史报告上直接调用收集器。

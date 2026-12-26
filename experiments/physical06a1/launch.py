@@ -19,6 +19,7 @@ def command(root,lab,v,device,task,args):
         CUDA_PATH=cuda,CUDA_HOME=cuda,LD_LIBRARY_PATH=cuda+'/lib64',CUDA_VISIBLE_DEVICES='0',
         PXR_WORK_THREAD_LIMIT='4',OMP_NUM_THREADS='4',OPENBLAS_NUM_THREADS='1',NUMBA_NUM_THREADS='4',
         PYOPENGL_PLATFORM='egl',MPLBACKEND='Agg',__NV_PRIME_RENDER_OFFLOAD='1')
+    env.update(NUMBA_CACHE_DIR=str(cache/'numba'),NUMBA_CACHE_LOCATOR_CLASSES='UserProvidedCacheLocator')
     if variant!='WHEEL_REF':env['LD_LIBRARY_PATH']+=':'+str(lab/'abi')
     prefix=runtime(root,lab,v)
     return list(map(str,[prefix/'bin/python','-IB',HERE/'guard.py',manifest,digest,variant,device,prefix,lab,task,*args])),env

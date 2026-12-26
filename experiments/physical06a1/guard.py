@@ -66,6 +66,7 @@ def main():
     check(sha(Path(fn))==digest,'WRONG_BUILD')
     data=load(Path(fn))
     site=preflight(data,variant,device,Path(expected),lab,cache)
+    os.environ.update(NUMBA_CACHE_DIR=str(cache/'numba'),NUMBA_CACHE_LOCATOR_CLASSES='UserProvidedCacheLocator')
     first=libraries()
     save(Path('startup.json'),dict(build=data['build_id'],python=sys.executable,device=device,
         cache=str(cache),maps=first,check_s=time.monotonic()-start))

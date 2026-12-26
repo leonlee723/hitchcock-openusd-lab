@@ -51,7 +51,10 @@ def test_patch_is_disjoint(name):
     assert paths==['third_party/'+name+'/'+('quadrants/python/export_lang.cpp' if name=='quadrants' else 'genesis/engine/scene.py')]
 
 def test_manifest_catalog():
-    for fn in (ROOT/'reports/phase-0-6a-1/build-manifests').glob('*.json'):
+    files=list((ROOT/'reports/phase-0-6a-1/build-manifests').glob('*.json'))
+    assert {p.stem for p in files}=={'SOURCE_CUSTOM','SOURCE_PRISTINE','UPDATE','WHEEL_REF'}
+    assert len({load(p)['build_id'] for p in files})==4
+    for fn in files:
         row=load(fn)
         assert key(row['inputs'])==row['build_id']
         assert sha(fn)==(LOCK/(fn.stem+'.sha256')).read_text().strip()

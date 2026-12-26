@@ -1,0 +1,2 @@
+name, driver_version, memory.used [MiB], pstate, temperature.gpu, utilization.gpu [%]
+NVIDIA GeForce RTX 3080 Laptop GPU, 580.196.07, 222 MiB, P8, 49, 37 %

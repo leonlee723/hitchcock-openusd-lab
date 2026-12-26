@@ -1,0 +1,24 @@
+{
+ "variants": {
+  "WHEEL_REF": {
+   "cache": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/home/99cae47ef06bb445e9ee48d85b16e533ab63f2160a43d93ad8eccc786ae6526e/cpu/numba",
+   "files": 13,
+   "rgb": "34dd61eb9d6b943ffcf0600f39b6b29309f21451a1e82e23b8c2545a23ab538a",
+   "npz": "9d2dacbc85945ec8bc7e41ff5ccb99bf724b795c8c773812524e5dc9227b5db6"
+  },
+  "SOURCE_PRISTINE": {
+   "cache": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/home/5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f/cpu/numba",
+   "files": 13,
+   "rgb": "34dd61eb9d6b943ffcf0600f39b6b29309f21451a1e82e23b8c2545a23ab538a",
+   "npz": "9d2dacbc85945ec8bc7e41ff5ccb99bf724b795c8c773812524e5dc9227b5db6"
+  },
+  "SOURCE_CUSTOM": {
+   "cache": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/home/16776615241558588a20366da513b6644d1a1142cca08dd8b00984d49c56d2d0/cpu/numba",
+   "files": 13,
+   "rgb": "34dd61eb9d6b943ffcf0600f39b6b29309f21451a1e82e23b8c2545a23ab538a",
+   "npz": "9d2dacbc85945ec8bc7e41ff5ccb99bf724b795c8c773812524e5dc9227b5db6"
+  }
+ },
+ "checked_paths": 108174,
+ "changes": []
+}

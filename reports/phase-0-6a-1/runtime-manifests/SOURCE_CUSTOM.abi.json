@@ -1,0 +1,1081 @@
+{
+ "site": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/SOURCE_CUSTOM/lib/python3.12/site-packages",
+ "metadata": {
+  "annotated-types": {
+   "version": "0.8.0",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d"
+   },
+   "record": "03564494bdca4ba9de127d78cef7c2a721c45cfaf096e6fa9e8cfa1b4ccc62cf",
+   "metadata": "614985b278f601b8ef863f82783b991cc3ada4b89f592eb71c7c48c5f2ef2298"
+  },
+  "av": {
+   "version": "19.1.0",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE.txt": "76af0461ffb92e19f1c14449e95557d83a2dfaa1baf202d49e5f1d8746c0da19"
+   },
+   "record": "95b78c81d6598fdd6087dadb8b457bdfdaa3992d9e68d33498bc0467cb2915e0",
+   "metadata": "c88e1a7a9221f3524f4c5af25f7767a9780592da7dd6a26534655a6fd731d5b7"
+  },
+  "cffi": {
+   "version": "2.1.1",
+   "license_hint": "MIT-0",
+   "notices": {
+    "licenses/LICENSE": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+   },
+   "record": "11f0409d3e660294880b074d0e88a1260300c0d87f4045c343b6ce43b01ba7cb",
+   "metadata": "558bafb9093a8e790175d9ecff9688382981d744877dad86fd6770db0f4dc918"
+  },
+  "coacd": {
+   "version": "1.0.14",
+   "license_hint": "MIT",
+   "notices": {
+    "LICENSE": "fd83ade9f5c639a5562d1bd07d65e3fca125cf89427599b3281a694bdcb9d04a"
+   },
+   "record": "b0e8b2c095d9e1715b0311ef51af969f712f0f838c849a112c727e9dd1be9572",
+   "metadata": "61bed3274e6b93a52bd62ad7e03016284db292cb519ad12b663545786b55c054"
+  },
+  "colorama": {
+   "version": "0.4.6",
+   "license_hint": "License :: OSI Approved :: BSD License",
+   "notices": {
+    "licenses/LICENSE.txt": "cac35c02686e5d04a5a7140bfb3b36e73aed496656e891102e428886d7930318"
+   },
+   "record": "3b03a3bdb5ab404c14afe8aeda9f8fdb2339d8896c6e723e346bc9d5b989c133",
+   "metadata": "7baed29eb50c3b29bdb33ff84e3177bf1bc05784f7685ecdcaa4471c7dd810cc"
+  },
+  "dataclasses-json": {
+   "version": "0.6.7",
+   "license_hint": "MIT",
+   "notices": {
+    "LICENSE": "52321b55695e8919b7c654b1e8083c57cf212b885f42871bd6c3cdd2dd267f0f"
+   },
+   "record": "cb27dccd0c85d6c285dc0318bc2931594b4a78a4185c8f3ed963c18e0c849958",
+   "metadata": "a17272f0265de32980d0466298ae30f9a6f6d31d3446df119c5a5ab7ef35aaba"
+  },
+  "Deprecated": {
+   "version": "3.0.1",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE.md": "a210fe0b9e9f2c0123e873f5347e9091f51cfd12863aebbe8da71f24cf804fd2"
+   },
+   "record": "0b0b5c92299ed497be495ac525e3ee57ee40498a6fb87802878edff710eaeeae",
+   "metadata": "f51c5aff754a4becbc9ab9739829c5914de430644c325acf02ad77c4102ca009"
+  },
+  "dill": {
+   "version": "0.4.1",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "LICENSE": "f669d63bebf765baaa0b20d8b0c1193296a7e0ea0c22c50a308b74d76ab3939c"
+   },
+   "record": "6659870b14827b0e2b40280256d15d97030f9def99bf62537a1bd4cd29832850",
+   "metadata": "040d6c84eddf29c8c14dc2aef214962a919803f557243824dd4f8aa3b49e3868"
+  },
+  "DracoPy": {
+   "version": "2.2.0",
+   "license_hint": "Apache-2.0",
+   "notices": {
+    "licenses/LICENSE": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+   },
+   "record": "4fd72946a5d4b1d5f49bf43e70e5ddec90bbb97e4d9e5c8f20808acec9372858",
+   "metadata": "353152babf5628fc6ce2402369cc7c777c4c1ab39d89147734ccaa4e24c22f72"
+  },
+  "fast_simplification": {
+   "version": "0.2.0",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "8585978ddf4e1ce39a5bfe67f525dc0aa0008c107fe2c6de4d03ab739ecd5a84"
+   },
+   "record": "b76b30374ad7c5b036506c3b79b8cb37363cb8cfc2f9145c9f17c61c7b56f10d",
+   "metadata": "c6e5e85011e39865b81aadfac8bca731c267b4aff1cbd9be0af30a450b8b8e03"
+  },
+  "filelock": {
+   "version": "4.7.0",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "608c89d5060ae9921adccf3236695bc654a9946e12323ef6c021dfa04e294d48"
+   },
+   "record": "887ac04b2c5c8c21cf025558fa6d07fc32d3372a599319674c5090b2d2b99535",
+   "metadata": "a8416d1474eaa52640d6972ffddee54f4963c03ab5f1593894b426b4f3165985"
+  },
+  "freetype-py": {
+   "version": "2.5.1",
+   "license_hint": "License :: OSI Approved :: BSD License",
+   "notices": {
+    "LICENSE.txt": "60386caf4d85fb57b5cc5470f1a00de1692fb28e8b731f7f9187f64451dbe641"
+   },
+   "record": "a584715118e8ae001a038bdd2949916011e37226f0455171892a9c6ba73d9686",
+   "metadata": "b4f89f738588fd0aed895c612068c41cdde93f79f1832b80dbd11c07cae26c1c"
+  },
+  "frozendict": {
+   "version": "2.5.1",
+   "license_hint": "LGPL-3.0-only",
+   "notices": {
+    "licenses/LICENSE.txt": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+   },
+   "record": "026854ab9ab8ff149f990802f20cfd79a87c229c869e47273b559f926fe40f75",
+   "metadata": "36aed395b7c370388cbd69d217ece8b4230e26e524472dbfa2e084b20765e4f1"
+  },
+  "fsspec": {
+   "version": "2026.9.0",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE": "2dc35496ce53a7307915c008a844aad53e772b49b34cdd00445067691407ec94"
+   },
+   "record": "c88d053634364638a9ce13d87d23350feb05a6e2bd52018e97751d1f8c6442a0",
+   "metadata": "68f5a262767510638e9b1933b1493f2baadc9616fe1e696f62aedd59c8c0a37c"
+  },
+  "genesis-world": {
+   "version": "1.7.0",
+   "license_hint": "unknown",
+   "notices": {
+    "licenses/LICENSE": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+   },
+   "record": "5c57fef531c1aa3a1866535bf68be19dbcb920a7246e19ebbf45fa02a9e573ec",
+   "metadata": "7cef9ffaf9bcb149c387e91494e34b2db869bb35c3b8ee44df4c02b6741bcdb8"
+  },
+  "glfw": {
+   "version": "2.11.1",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE.txt": "83e675a7714eb01db1ed75cedcf349ab9dd9630782f81c08161cb58cc67ca1ca"
+   },
+   "record": "c3f4b9c96a761fc00b61d16602d680799236877cf504865399b970657e2f3d5f",
+   "metadata": "7c68301c7d25ee4ce8b3f0c5535ade3a9f7e0e84250f4b0d9a47c382d64e50a2"
+  },
+  "gs-madrona": {
+   "version": "0.0.10",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "931f34f9a33e6d01f5eabc148400f41732f167730503062af3f51cb4f7ed5353"
+   },
+   "record": "bb81ce0c4e462f1b2ac59199fe399336739427557f8dcdb50099822980a05b56",
+   "metadata": "b149805d14e7886a3804d214e23981124ef0f38e118a6bf2d6bedf8ee8c02abf"
+  },
+  "ImageIO": {
+   "version": "2.39.0",
+   "license_hint": "BSD-2-Clause",
+   "notices": {
+    "licenses/LICENSE": "c453cf1368bb9e009e4d7e5334fc78511e665316a612ef54ee4fe1245678fe2c"
+   },
+   "record": "86dcbee7cf841bd3a6073d0579b005bb8c241d93c27d4d9e28dbb8a8280e4dc9",
+   "metadata": "efbddb28617abee80bbc48f98f6b9623dbdbf0612c53e7ef55e08b8b9fa743f8"
+  },
+  "Jinja2": {
+   "version": "3.1.6",
+   "license_hint": "License :: OSI Approved :: BSD License",
+   "notices": {
+    "licenses/LICENSE.txt": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
+   },
+   "record": "caa0efd183dd5bdc36e72b9eea182d258cfe406950343cbb1c2b2a7f9d1bc9df",
+   "metadata": "68c5548fb67c4132a13898d9b31ec50c6bea2abdd915d921f214355c3a6499c8"
+  },
+  "lazy-loader": {
+   "version": "0.6",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE.md": "797b6937a4f976836efbbbb3ae333d7866ddc3eb3cb152972b2be348d3529372"
+   },
+   "record": "a4e7e028df22b7b92bbb7a9dd3048b508eb6c68e2ff01a552afbe1a912abc1d9",
+   "metadata": "9cd369edae6bf499af0c1acee15d0389361036907742690ac504f9b3b84d56b3"
+  },
+  "libigl": {
+   "version": "2.6.3",
+   "license_hint": "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)",
+   "notices": {
+    "licenses/LICENSE.GPL": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+    "licenses/LICENSE.MPL2": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+   },
+   "record": "51b87d578382a29dcb1954e1ac4d0d9eaa089bc1dbad29940b207d5c18358570",
+   "metadata": "8add261deb91b33560178076d92889ade5286f9cd198c413efad55f68ae021c4"
+  },
+  "llvmlite": {
+   "version": "0.50.0",
+   "license_hint": "BSD-2-Clause AND Apache-2.0 WITH LLVM-exception",
+   "notices": {
+    "licenses/LICENSE": "5d0772f4dc4cb16e6bee2419bfa57c0a129808400e341b87fd9f87cbe6a5963d",
+    "licenses/LICENSE.thirdparty": "dc527293cfc2e4b4d59042e0b204667162845d8548651932f5a9d2f4adfc928b"
+   },
+   "record": "b6cfae16ab8d35dc16598ebc66c702abe82759386acbfa80f56d4db6fa17a8bb",
+   "metadata": "8f1269fc707c42d99b010322f95da3fc46a9ad3c542080fa0bc6d9deab6a9c05"
+  },
+  "manifold3d": {
+   "version": "4.0.0",
+   "license_hint": "License :: OSI Approved :: Apache Software License",
+   "notices": {
+    "licenses/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+   },
+   "record": "0850d61682ac51573b53f77ca28816a1d08899cc413863a1533143a36764fe9d",
+   "metadata": "9d82eea95c4e16b26544250fd0d8cc0b4e651e5c984854f6df363709f1d9bd06"
+  },
+  "markdown-it-py": {
+   "version": "4.4.0",
+   "license_hint": "License :: OSI Approved :: MIT License",
+   "notices": {
+    "licenses/LICENSE": "4a2260d6e2cd0f5a151a1e86dbfe7d3ed552b1e2beabf9941c1ba5c49cbce484",
+    "licenses/LICENSE.markdown-it": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473"
+   },
+   "record": "2f901c01bafc9a0cad2c1b8b4e2d84a4af43fee482876b9e9402c591ac7b92f3",
+   "metadata": "6d6998affd79e1e66d2f9c625bdaecd16dd1092ac3d415420bafc7a2ce981761"
+  },
+  "MarkupSafe": {
+   "version": "3.0.4",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE.txt": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
+   },
+   "record": "5131133d972b8ef6f4d0c071afcce591205d8531ed6d4ec6cae4293ad9ddb64c",
+   "metadata": "66767d76388ece15d49d50dafb655891ef5d868715e7128e7f7d737a70b353c4"
+  },
+  "marshmallow": {
+   "version": "3.26.2",
+   "license_hint": "License :: OSI Approved :: MIT License",
+   "notices": {
+    "licenses/LICENSE": "906b5d9051e426144cb173ad911667b8ebd05a9c584c2c26c135b32a3ed12001"
+   },
+   "record": "7146267951204beb3f0de3dcebbb2a33da8e04cdae199cbb88e3b4e30106fa51",
+   "metadata": "e04cd3661f121ae652ed8f82278902111fff1a9a56be2a575b3e7db53fd66b1b"
+  },
+  "mdurl": {
+   "version": "0.1.2",
+   "license_hint": "License :: OSI Approved :: MIT License",
+   "notices": {
+    "LICENSE": "7c605df6e28667a9603118e98274f64a49ce3eed0d26fccce9534a345e0ef955"
+   },
+   "record": "3ef9fba52863355785be6a1109bab26234ebbe20403ef9d2beca912a2f3320ee",
+   "metadata": "b53b29d48f499367053fda3c81e7ce27d2558380ebbf83e66023b02eb7ddd25d"
+  },
+  "mpmath": {
+   "version": "1.3.0",
+   "license_hint": "BSD",
+   "notices": {
+    "LICENSE": "c26cae81da4508e5e249985777a33821f183223ebb74d7f8cfbf90fe7eef2fb7"
+   },
+   "record": "5973a2168f4970a422c09b8bfba3c2ee6678297b1c8dd13e83a1d2b40bd33106",
+   "metadata": "44b66ea444b9c0d19ae94815d356bf047ae6b680c19268b5c265687cd6a81406"
+  },
+  "mujoco": {
+   "version": "4.2.0",
+   "license_hint": "Apache-2.0",
+   "notices": {
+    "licenses/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/LICENSES_THIRD_PARTY.md": "aec5167579b94d6926340175b4f764b5159f4933657556d89bbfb8238d3b3eb8"
+   },
+   "record": "3bc06203bd3ff09968fd23e54105a5c9b9190152a57ef6f47def42199bf64cbd",
+   "metadata": "52e82ef7a287be31e2f4a0cc381e4bdc24cab3d4d1e3af69a1300c31e40fe3e1"
+  },
+  "mujoco-core": {
+   "version": "4.2.0",
+   "license_hint": "Apache-2.0",
+   "notices": {
+    "licenses/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/LICENSES_THIRD_PARTY.md": "aec5167579b94d6926340175b4f764b5159f4933657556d89bbfb8238d3b3eb8"
+   },
+   "record": "8646aba3e1601ca7c3107cc68158bd8da4654fce4ec9a6327ce8146ba08dc063",
+   "metadata": "b67182581f3fecd0cd858f35fc3e85cfadc38a9292962d72ae77e4b2bf61efd7"
+  },
+  "mujoco-studio": {
+   "version": "4.2.0",
+   "license_hint": "Apache-2.0",
+   "notices": {
+    "licenses/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/LICENSES_THIRD_PARTY.md": "aec5167579b94d6926340175b4f764b5159f4933657556d89bbfb8238d3b3eb8"
+   },
+   "record": "316147bb0b3d955e80dd0268fc067069300272e1b189a456d17e065ef6158c0d",
+   "metadata": "24449f5c79ea6effbcd2d9d191f8a1bb2f5a246ab992752d5998c53d7e093478"
+  },
+  "mujoco-studio-wasm": {
+   "version": "4.2.0",
+   "license_hint": "Apache-2.0",
+   "notices": {
+    "licenses/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/LICENSES_THIRD_PARTY.md": "aec5167579b94d6926340175b4f764b5159f4933657556d89bbfb8238d3b3eb8"
+   },
+   "record": "dc91219543f45f28072a4221fb072c2bbe4c16d124a39fc53a17fa8f07d345e6",
+   "metadata": "7e1bd93dff44df87fc4d479198cdf960cdfd25e0df6a4611093e4b54c4d2c138"
+  },
+  "mypy_extensions": {
+   "version": "1.2.0",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "a50450da1d53cd777b80ced77c58ff96abe0ccd879706bd142c3ec20e245f0b4"
+   },
+   "record": "a1e7b96ecf6559bff7bab8d492f9de6db958fb9ecb387310c75f48b55932f1c0",
+   "metadata": "491d57350e1e7ee6b8afea5e3f7df616b9e8ed224331fb002f7ce377b80e5e10"
+  },
+  "networkx": {
+   "version": "3.7",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE.txt": "6025f323ea29dc2f0ee0abd9523bf910186f55b0e148e6ebf646c55566278e2e"
+   },
+   "record": "6115420cc09dc1a9c1a0d65c4a6321d90c2357d7e4f13b0db09c7ff73ea59fcf",
+   "metadata": "ffcf42a343af6ffc54ff9cc4c09cf9638cd73b131370f395abd11b630186c90c"
+  },
+  "numba": {
+   "version": "0.68.1",
+   "license_hint": "BSD",
+   "notices": {
+    "licenses/LICENSE": "3a70e0a21cad03147246f6363d07bf76fae216c72779707f4ae5db06bcacf067",
+    "licenses/LICENSES.third-party": "fdc60ca21d827beb3835ffc6b7a99bda14a5cfcb379d0c82c05e3c1ff4a482f2"
+   },
+   "record": "8f632848d763fc5f7487f72aef6861ef1501a19c9f960c88746b4a73e3787244",
+   "metadata": "03180342d0a32eeed6a7ae09124b5c73d4d3acd8208cfe3fd039f4f440088b0b"
+  },
+  "numpy": {
+   "version": "2.3.5",
+   "license_hint": "Copyright (c) 2005-2025, NumPy Developers.\n         All rights reserved.\n         \n         Redistribution and use in so",
+   "notices": {
+    "LICENSE.txt": "2046a3130e50b11c01659b3a0d963e6ae0b7436ff8e89cbcfd9e87bc6112d595"
+   },
+   "record": "93cd9cc911211a94840ca9d6fb94a4c117feb7a03215162218264204dec35b8c",
+   "metadata": "6002f29765e5bc1a3be4a1b92ed56b64968a0fecba73e7f81cd536d0c40f4fa3"
+  },
+  "nvidia-cublas-cu12": {
+   "version": "12.8.4.1",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "a5228d4f1712dc0b76a2835491916d1db9b09f6c4daca86f09bd48b66ce8c874",
+   "metadata": "310556f1c2c31ec517d4b049eaf12374081d1c52c8ef4d8eceab2aaf1edff2df"
+  },
+  "nvidia-cuda-cupti-cu12": {
+   "version": "12.8.90",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "7f65ddf756f075c9c449990c84df21db28aed6b8be094cf3dc727b91d0e048e6",
+   "metadata": "6df7fa2fcdfa046eb952f3f8c172f524b2e19a654ec037da3dbb32e93d9671d1"
+  },
+  "nvidia-cuda-nvrtc-cu12": {
+   "version": "12.8.93",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "8103da210621164e3fca8f34b95829cd00498df29ed0b99945b4aeeeae9f0e1d",
+   "metadata": "376458a22054b4a36e110dfab570df4bc658c037a2fb47184bdc4dff7ab90d23"
+  },
+  "nvidia-cuda-runtime-cu12": {
+   "version": "12.8.90",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "0846e56f3ce296bdc514dee37a5dd09903ba759f561e9356e8df9fcdde4b76b6",
+   "metadata": "00431338ea983d4be2f46f9fd29cec2fd9bfa39553933ca59fd37192e7d0f82f"
+  },
+  "nvidia-cudnn-cu12": {
+   "version": "9.10.2.21",
+   "license_hint": "LicenseRef-NVIDIA-Proprietary",
+   "notices": {
+    "licenses/License.txt": "49cf79bdb35734b52fe6203013b3bd759f81e998cd32aa2c65c51db9a88c61d2"
+   },
+   "record": "68f015b30f11f0094e772f27549b4016c3a86a614f6a877376eaba3d3df640f8",
+   "metadata": "7dc7ea3541119ddea15ed9a68e9f01e4a160b164607abad22f9dec54e2937266"
+  },
+  "nvidia-cufft-cu12": {
+   "version": "11.3.3.83",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "f1fdd6fb714ed0ecda1056d33ca48f7321008cfa036a5a000b9ab510dc94823b",
+   "metadata": "ed11d2273b98e3897dc87ae88fcd7a0661b8a4c96529b93a5d22799fd4898de5"
+  },
+  "nvidia-cufile-cu12": {
+   "version": "1.13.1.3",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "c3d10e4ff30179c57ab49e5f3935c07c74a19027579a9dc814547eaec187a63c",
+   "metadata": "df713a26389a8052d17fee3c1521563e060b24a037983b3889fff54f906ef288"
+  },
+  "nvidia-curand-cu12": {
+   "version": "10.3.9.90",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "1bf6ff094b49388ab68d72a0707088fb83931ac29b1cf6591811a1f2fbf58399",
+   "metadata": "7d4df14884c3de2ec922c546d995cee62f9a0e5225b3eaf2d8951520212cbf6f"
+  },
+  "nvidia-cusolver-cu12": {
+   "version": "11.7.3.90",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "809415da05e4ac23a1dd283a695698832c1ba346b3db7ad9577a80001d844330",
+   "metadata": "1f06a55dc8f2aef9eb20f018044bfa7731124698ba7b435d11c250c62eaf4dc3"
+  },
+  "nvidia-cusparse-cu12": {
+   "version": "12.5.8.93",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "181ee728c9ac75d81da06bd24eabeb0039420efe05936e3b2526bc20aef8a544",
+   "metadata": "e83b3bf81e6a2c1dc4d4ddcd73b283a88e6f7f9d20385d280ec030dbf5384f22"
+  },
+  "nvidia-cusparselt-cu12": {
+   "version": "0.7.1",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {},
+   "record": "07ef8e341cde840549c4ad24ed92d422faa37538e29bbbd3673307bad53f31a2",
+   "metadata": "b264cea6951b70b52a3fd2ffaa88f9109eaf379633aa8d6e0832ecc92ddf6fba"
+  },
+  "nvidia-nccl-cu12": {
+   "version": "2.27.3",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/License.txt": "0f0174a6b4e0b33ac26375bf729533075b32f4c51a5b6802a3d742d7dcdc9a76"
+   },
+   "record": "0175654b9cb9ce640620ef7007e50e0cc98a771ea2710543728f070e27f5032e",
+   "metadata": "87ee999c55a3181761f4b7758a385539776b0cba3cda4fd0f8bff4da26c6e355"
+  },
+  "nvidia-nvjitlink-cu12": {
+   "version": "12.8.93",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "c78347e402f84ccaa740b7e37d2220effcf2e0a77b2bb9612a852dbe93dabdb1",
+   "metadata": "776feab012c1f3efce8918975dc08aa01793aa33832d87b377caa0448cad4435"
+  },
+  "nvidia-nvtx-cu12": {
+   "version": "12.8.90",
+   "license_hint": "Apache 2.0",
+   "notices": {
+    "License.txt": "9e45e856bedccee9f67254082ca11851d954de2fed7448c4bed19ad9aab99a91"
+   },
+   "record": "88145f7f00022b7b1589454507328f5ccb5baf3711629df4d315b954318cb784",
+   "metadata": "c63c23e04e8cf04143721ff718cba87a2ae5630a50451b77f8357a0d26133cf1"
+  },
+  "opencv-python": {
+   "version": "5.1.0.95",
+   "license_hint": "Apache 2.0",
+   "notices": {
+    "LICENSE-3RD-PARTY.txt": "62e642873f509a614458665c9e75522545bc6120ff45bda27617958725e22ff3",
+    "LICENSE.txt": "09d719058e782ac7bc71ba21c944e1136cde2bb957c0e888121f0218d6b5f02c"
+   },
+   "record": "5f7230f241d466df8996e23a0f4b2e539040fdd0721f1e632415073e41f009ca",
+   "metadata": "8a4bd2571cbdeb02167afe3768223bcc0e1e8d63eab059a16f2f0648ee46c36f"
+  },
+  "OpenEXR": {
+   "version": "3.5.5",
+   "license_hint": "unknown",
+   "notices": {
+    "licenses/LICENSE.md": "84853c91d4c2e0310741d4773469d98bb93e61029608e0ba0882a3fffdf330bd"
+   },
+   "record": "11342d29484380e976ccf8c17b7aac24cedd3745a0e52e1e90ba0032d62d76d1",
+   "metadata": "95ee17fff0ca315eb4a1bb6f59fa6a4c3e04106460518f0b0b46b8d59f916838"
+  },
+  "packaging": {
+   "version": "26.4",
+   "license_hint": "Apache-2.0 OR BSD-2-Clause",
+   "notices": {
+    "licenses/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+    "licenses/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "licenses/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+   },
+   "record": "d9fffb629e0a0e89cd4ced14e31894ae053227504ea86f6397399276554304b2",
+   "metadata": "f2fe7a3440ed0e67f703ec9cf0275c9f9b27be0eae3844258606caa7b0c56d62"
+  },
+  "pillow": {
+   "version": "13.0.0",
+   "license_hint": "MIT-CMU",
+   "notices": {
+    "licenses/LICENSE": "dda12a98c1979cf3d94df1cff45d27a4cb3f04a60c76f76902ac54cac03ec0ce"
+   },
+   "record": "5492fda40df65a6d14ac7099ef60a286625b5724a0a617bd734c1882934c6534",
+   "metadata": "dba7fdfe24e302f46bae562f55d66cc367c0618abae9894a1ebec93dc8f0e511"
+  },
+  "plotly": {
+   "version": "5.24.1",
+   "license_hint": "MIT",
+   "notices": {
+    "LICENSE.txt": "8be31ef43f091ec4449b1ef2e238d009672fc30555a5193331bd095a4fa836a6"
+   },
+   "record": "f6f191795d410d70e6f9e51ab9853cbe3ec1da80140a01c848910156386f72b0",
+   "metadata": "8f7ef33c0cd5d1532d8cec0eff848a8d15cedd8c86155795734a99ec6c02852d"
+  },
+  "psutil": {
+   "version": "7.2.2",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "LICENSE": "b89c063b3786e28e0c0a38f1931db61fed35e69dd2a2966fbecffee0f46c8d10"
+   },
+   "record": "2fd1dcc18bec98a49cfff23fe40c4f4ff8f9aefd4ec0e503ee5c12687eebc743",
+   "metadata": "525f8ba78523cf7bc3759d62a105e7c57fd679ea702402b9449fb0746aa0217f"
+  },
+  "py-cpuinfo": {
+   "version": "9.0.0",
+   "license_hint": "MIT",
+   "notices": {
+    "LICENSE": "ddbaf76396bf5c7aa45975a21eafe2e22eecb7da5aa0db7cb0e6152faafef34d"
+   },
+   "record": "b4e7fb31cd2435fae545b5c8dae9008e1dc9cb4cf464dfc396ff9c66c421d50a",
+   "metadata": "ad115e96f84576861c5e75d760301b81d23143cfe25546b99541e01265379dc1"
+  },
+  "pycollada": {
+   "version": "0.9.3",
+   "license_hint": "BSD",
+   "notices": {
+    "licenses/COPYING": "101982d97d9bb81911191b76d8e2c99f49bc1c4ee43c596dda03225aa7346b89"
+   },
+   "record": "efac1bba3b2f11d82ef86e8d3a45128e58d3a54b62054efccf339b4d7586cfae",
+   "metadata": "7cc3630886283cd6610b713d90647b3679e38798b6d2fa136a49a0e104c4fafb"
+  },
+  "pycparser": {
+   "version": "3.12",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE": "0a9e78156ae8b96caf1b4f11ac2df424b83de29736f9e757630548a6272fdf90"
+   },
+   "record": "5dc28edab3f5329438258004e1b4407d30074264c6b29c443a34509b9d74175a",
+   "metadata": "ad8db5fe2b0e0a3b0e8419fe5041b80be92470a40b06bd9c1462a0a8bb637c92"
+  },
+  "pydantic": {
+   "version": "2.14.4",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3"
+   },
+   "record": "e1d256ebdf6e2ef297042e50932c2c556202e5b5e24c50992abff21e832ba8e3",
+   "metadata": "8f5e54d1880bfcdd9a002ae23f584484f73347b8e67b9c0697fd2a450dc2baae"
+  },
+  "pydantic_core": {
+   "version": "2.50.5",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "2afdd30d54b4d62b6f488a6bcc1546e84ec5061f13f4209c03d012348783795a"
+   },
+   "record": "9258efe0abccea39c52d04ae12e7925ceeb32f3173f3ded0cd5ab5856c4df640",
+   "metadata": "e2974df53f117ed0aa9af6b0ca3de6ee75ec50e774cf8a7499c8f80eaca07b75"
+  },
+  "PyGEL3D": {
+   "version": "0.8.2",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE.md": "cac8b2bee460ab079c950a7a40ba0927c6ac9f2928add0f42e290fc9e8c7a0cb"
+   },
+   "record": "117d4772c19bfcab904b378cfbc6261c6e9cd865a4fbbc06b329b3480c594121",
+   "metadata": "53110530eee1b4a68b68bfec8124c25f670c6e250cc6e811cf19e5507e313e42"
+  },
+  "pyglet": {
+   "version": "2.1.19",
+   "license_hint": "unknown",
+   "notices": {
+    "licenses/LICENSE": "57e7eecb673c8d40cf3192633c4807fba8c81685329a37e1b763e1556d5ded34"
+   },
+   "record": "69c8db7e017f4a23a5da9cf15336941b6b567bf096999f78fb80c2ce295a8117",
+   "metadata": "711e8af18ece67326453a7a3f73b3979c16d017ba5a058ae0abd264c5d51858e"
+  },
+  "pygltflib": {
+   "version": "1.16.5",
+   "license_hint": "License :: OSI Approved :: MIT License",
+   "notices": {
+    "licenses/LICENSE": "d8559cc854e956ee3e134756a93ba49c2fe8c2c9e5960d798ee2fdc4b8d33abc"
+   },
+   "record": "fec44705ea143effaddd58e577e1be0ca21955037f5ec08efd1faaef4659ec2c",
+   "metadata": "e867e781ff4caf96d9ea7fe0fa61764d45a22ffb187e7b5dd3ccc1abdf4d74a3"
+  },
+  "Pygments": {
+   "version": "2.21.1",
+   "license_hint": "BSD-2-Clause",
+   "notices": {
+    "licenses/LICENSE": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17"
+   },
+   "record": "66251de5fb77104cf22fd3ce486de0b059877999b1380c7588ae9aef4e3c7ca7",
+   "metadata": "8246351f9f81c8f9e122e8e253d87f5710533b442d3f24e22d06ab2aacc230f7"
+  },
+  "pymeshlab": {
+   "version": "2025.7.post1",
+   "license_hint": "GPL3",
+   "notices": {
+    "licenses/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+   },
+   "record": "2fe750aba54beaca98261b966a24ae088488353a58b4acfb25635cbd7625fc14",
+   "metadata": "0b241fadd012bb25e7d661001d6d2541ed41ad6123867fbd4abaa1f7d934fd9a"
+  },
+  "PyOpenGL": {
+   "version": "4.0.0",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/license.txt": "ca2e126953c397b0246fe7c3df5526633e52c0fa5303238946b1c533a4ac0611"
+   },
+   "record": "2f8c1daf791b9371a8b3ba4aab0b847b6b49c10eacbbfbe18b49a84ea033cc12",
+   "metadata": "a8706955cc12cecf66357ed0cb1f365aa000e04ec4822a6e2d36a11847e2c0b2"
+  },
+  "pysplashsurf": {
+   "version": "0.14.2.0",
+   "license_hint": "MIT",
+   "notices": {},
+   "record": "576521584f29852879e33dfaf246d07eaddd50169f31a99354db88ce5957c631",
+   "metadata": "415b6c9c8b8dd0686a6ffd97d62bd30feed66d6f0f2bc0b9f1c3a31d82e958ce"
+  },
+  "python-dateutil": {
+   "version": "4.0.0",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e"
+   },
+   "record": "72c280e0071cf0d36ae4b735f2bfb52f7425246db619dc408a5713bf56c0b1f9",
+   "metadata": "39adffb0c736bb6b6839f89fd158bb9b9ad54a3a795e0ea2ea53e79e1f821907"
+  },
+  "PyYAML": {
+   "version": "6.0.5",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+   },
+   "record": "3b76cac975011f8ea810bcf23383805c919efd5226fc281f4753f497940fc536",
+   "metadata": "a1784fe204710a47f24ede2e0416a0a809f65d254aa8ed3b21cd125cbab5164a"
+  },
+  "quadrants": {
+   "version": "1.6.0",
+   "license_hint": "Apache-2.0",
+   "notices": {
+    "licenses/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+   },
+   "record": "c8cbf3617f1eb40af199c8d4426c2f7ab033dca84378440e412774320b24158c",
+   "metadata": "417b9c984a2b63d8123004c0558203c3f228767871797e0bc07c6e3376b1a9bd"
+  },
+  "rich": {
+   "version": "15.0.0",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "deed7c17a4318158190a3ea239cc879a5a50271cebb98ae7025f48fbe58dca15"
+   },
+   "record": "c8a7b0ad615cd6e261e7f6ababe65f04ee4120dcca1957c5529639a5d8bcaf08",
+   "metadata": "fad34fc603fac4481bf81f8dd629492fc302c0ec31909c86644751512afb2e3b"
+  },
+  "rtree": {
+   "version": "1.4.1",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE.txt": "2e3e6e756da9258484bdd0e81dcd57c9094a58ca23c37c79b14cc23eeb6b7b21"
+   },
+   "record": "41dd9b5ef7ff3810ecfd9ce4ba7ea0ed2eba6a2a24467c7e95377c75be8a1054",
+   "metadata": "bdca97d6c73966af4a00c7b285720bc39a988f7b611eb84bc3cd14e5bfd98228"
+  },
+  "scikit-image": {
+   "version": "0.26.0",
+   "license_hint": "Files: *\n         Copyright: 2009-2022 the scikit-image team\n         License: BSD-3-Clause\n         \n         Files: do",
+   "notices": {
+    "LICENSE.txt": "611d3207504dcb4a808df209d2e7c9b4f2e89fe690f84735c0d548160966b527"
+   },
+   "record": "ececa01d2cac61ae909b60f849d93e09c278a70eff69fdbe42fb305884e3c588",
+   "metadata": "cf5dcb3e5b9a815b4327c02225afcd85edd56b90fbbddde5be944352a5986571"
+  },
+  "scipy": {
+   "version": "1.18.1",
+   "license_hint": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.\n         All rights reserved.\n         \n         Redistr",
+   "notices": {
+    "LICENSE.txt": "17e7db9ffa4913121fa2df484633a362456a482da736c99db4711a98473770ea"
+   },
+   "record": "4f19cfea25a31187317d23c136417bb35d6e758941a9336fe04fe19e52d701f5",
+   "metadata": "6d1ebfbce110009e25e8249fea05e21c0449735144e9bd8df1a52931f957c1ea"
+  },
+  "setuptools": {
+   "version": "84.2.1",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+   },
+   "record": "c1aec44816e6955910da8c5a4e7efb244c1c15936933e6793d2d8033e1ae9ca5",
+   "metadata": "24939b84ead30ff4581918c8d5a95aafd377f6a8afc61f30ea18358a8786bfa4"
+  },
+  "sympy": {
+   "version": "1.14.0",
+   "license_hint": "BSD",
+   "notices": {
+    "licenses/LICENSE": "07a5e9819f727b4986ad2829c7a29a6320d42575f720eb24d71b7fef573a0286"
+   },
+   "record": "3959f6abf49432f191c892c83fc8bc02546d308f0569b0ebab5a5bd493858e92",
+   "metadata": "b756c2fbfd5be05ac5bdb0ebca61f55618f30f633ed92d88a5687429313a7595"
+  },
+  "tenacity": {
+   "version": "9.2.1",
+   "license_hint": "Apache-2.0",
+   "notices": {
+    "licenses/LICENSE": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+   },
+   "record": "e9b1c9b3e74a66a5d3040a652ab3558795f30939889f452d86d2329de018b49d",
+   "metadata": "1d30f0b4cd3cf1ad585400f9ea9c424e64c630ea63e57209a1f16fce72e68eb7"
+  },
+  "tetgen": {
+   "version": "0.8.4",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "ef781b94ef972e69777b03022520150b77ae9bd1c6e0225c452a14e82251e9e5"
+   },
+   "record": "dacb4f8e8a0e88dc9f9c9f12ed33b15b82ee079047ee23748130758b2e0fd55f",
+   "metadata": "d4db3032ec9c0107b07c292b3d1c8f006613feb313f43d4aff1a773b84de33de"
+  },
+  "tifffile": {
+   "version": "2026.12.12",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE": "3cf196b1625812d2d119518294043e71017fe858355a58eb48e1e35b61213ce9"
+   },
+   "record": "4771b584fd247e4325febe34e49d37e0319178167e4d79a4f01b490aa8204896",
+   "metadata": "7fc779dde1e4b8d862998042f78102da7c6a079ff79aba140d8b87bb2b5d73de"
+  },
+  "torch": {
+   "version": "2.8.0+cu128",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE": "3994910182010c5641a62d98bf6e549a1f59dffad6325536ff1dd46b48bcbdd5",
+    "licenses/NOTICE": "c2cc7bf0caec7652c2b460a8a470bea1677f241e4ab8e431df34cf17f5a9fec0"
+   },
+   "record": "2002865c79218a9fe15f14886c99eb23a7dfbd64f05fafea1d63612da0c40c97",
+   "metadata": "aad6db3dd1aeb1e9a59ab1143a372adba214646e6e8eb91c9e594d25b34c858c"
+  },
+  "trimesh": {
+   "version": "5.2.6",
+   "license_hint": "The MIT License (MIT)\n        \n        Copyright (c) 2023 Michael Dawson-Haggerty\n        \n        Permission is hereby ",
+   "notices": {
+    "licenses/LICENSE.md": "fe27b5ef8710676cc85255da28a32f394e2ef3f4ce47075a1c732a9ea1d7bd03"
+   },
+   "record": "db78c4285ac174a22f284bed4d29e17e361dac33890d155b4fc6ee9f82db0625",
+   "metadata": "7bb519b2bfd9fc401a0740a0471b0b40b19c905fe214cb1b7b351a76d9bc169d"
+  },
+  "triton": {
+   "version": "3.4.0",
+   "license_hint": "License :: OSI Approved :: MIT License",
+   "notices": {
+    "licenses/LICENSE": "92640fb97222fd0a698ff28ce0c3782c172623f8d6c609b557636a80f28fb946"
+   },
+   "record": "a702ed39e85efbc3dd9702684f10edfa76898b899ad41298e6d26570e1b3d343",
+   "metadata": "8496b57becd6f0fe732bf81570330383f25e2bc572a54bdec45671a23e1db189"
+  },
+  "typing_extensions": {
+   "version": "4.16.0",
+   "license_hint": "PSF-2.0",
+   "notices": {
+    "licenses/LICENSE": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+   },
+   "record": "df3ed04303cdbdb1b6eb147a22aef81b0270d1358ba9cb131b29f0121a4c6c0b",
+   "metadata": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46"
+  },
+  "typing-inspect": {
+   "version": "0.9.0",
+   "license_hint": "MIT",
+   "notices": {
+    "LICENSE": "f9d3567d00ca2337f769fb28c553cc590213ecefed4ed599110c10ded2ea0117"
+   },
+   "record": "4ddb5a7ab5eca9d148102584eae9cdf3d2dec5b7841b36bbfe3fbb30d80f6a53",
+   "metadata": "f74e005a3101f911eb941189f181aa5ec0be75f3a800dde2b9fb1097a56a57d9"
+  },
+  "typing-inspection": {
+   "version": "0.4.5",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3"
+   },
+   "record": "612e21deafbfa09d0fb94e12bd57e379ad0bbc7c23405e5284c369862845c9ff",
+   "metadata": "7306933907768b0098784e56dfd678242f52383ff3e35c10a4c150539393d6ec"
+  },
+  "tzdata": {
+   "version": "2026.6",
+   "license_hint": "Apache-2.0",
+   "notices": {
+    "licenses/LICENSE": "df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46",
+    "licenses/licenses/LICENSE_APACHE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+   },
+   "record": "cf470cbfb01235ba36adc54a77b732104589f35eea7c1cd1d40761cdad0934fa",
+   "metadata": "8173da8700dd125e60c9caf7663d02ee3318851ee60d387b2b080f23a74a86a8"
+  },
+  "usd-core": {
+   "version": "26.11",
+   "license_hint": "LicenseRef-TOST-1.0",
+   "notices": {
+    "licenses/LICENSE.txt": "4d6e8e3a9bd0104e10c48e3bc6af2f0976448a70a377d20cef674740f96f4452"
+   },
+   "record": "e7fefeaaabff8dca0cc7d748c3bbbc3796545027609fbf026cddd690aebfc5c7",
+   "metadata": "63ce80855d35f4f6ceabdf69fb17d36ddbd7ba5681c5a25621c0ab3666698d81"
+  },
+  "websockets": {
+   "version": "17.4",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE": "3d6a0c050d8bec52fabad502e45fb25bd02bcadbd70dea34d447b6a0ff4e6da8"
+   },
+   "record": "eb07407747ad5071adddd032d2569894e6603c6b96d951e45fba331ca24caab3",
+   "metadata": "09b83a3c9da174e7f309c9052c45c06907b8011be1f22bdf58b4a1e26221d669"
+  },
+  "wrapt": {
+   "version": "2.5.2",
+   "license_hint": "BSD-2-Clause",
+   "notices": {
+    "licenses/LICENSE": "d4f66854a24dda2f2a5282912aedebe6b18186b86284510a433d78fadcd88e5d"
+   },
+   "record": "f068eff19a364bece92b5b4346dff38bb5394100902573e134626dec6cbbfced",
+   "metadata": "ceab6c052af5f2dfe7d70e4e57521a9556c0f106a327aa897d66fd0c26e9db89"
+  },
+  "xacro": {
+   "version": "2.2.0",
+   "license_hint": "Copyright Robert Haschke, Bielefeld University\n        \n        Redistribution and use in source and binary forms, with ",
+   "notices": {
+    "licenses/LICENSE": "692eb740a356974c2cf68cec331ed6ec1137041e6e85f9709ef98d5f56d19607"
+   },
+   "record": "5db079ac4883f27b46bcff9b287c024d4de4312a135ab788063d71f6459fc9b3",
+   "metadata": "c7d4537e092af8d55aefae115af0e40524019acb251b02b8667ed0a1b4cc4071"
+  },
+  "zstandard": {
+   "version": "0.26.0",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE": "788fe85e53724a40b299051c4abc9cf74d42b27e7968325b80891c25f79adb4b"
+   },
+   "record": "7d96edcb8e5a95b11120738d06dfa965b45b6cd073f93146bc6d8d8a5f0081df",
+   "metadata": "1e9271fd7ae1177bc6ee4e27e8de786b1f43bc12273cad8c1e1b5695ee1c856b"
+  }
+ },
+ "native": {
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/abi/libz3.so.4": {
+   "sha256": "110399eb5b056236772889505fce7a9e862a81653f941e20da2d213d2a02d8a5",
+   "elf": [
+    "0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+    "0x000000000000000e (SONAME)             Library soname: [libz3.so.4]",
+    "Build ID: b71c2c26f544ec9a4547fd2e7d3e18c7fb727b05"
+   ]
+  },
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/SOURCE_CUSTOM/lib/python3.12/site-packages/nvidia/cudnn/lib/libcudnn.so.9": {
+   "sha256": "3b68ea689be647bce63cb3c2d9edb589add415405a7e9f296d69ca029cae0b8b",
+   "elf": [
+    "0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]",
+    "0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+    "0x000000000000000e (SONAME)             Library soname: [libcudnn.so.9]",
+    "0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN]",
+    "Build ID: 989afd40d5f56a848608b792eda320d3c4067d4c"
+   ]
+  },
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/SOURCE_CUSTOM/lib/python3.12/site-packages/quadrants/_lib/core/quadrants_python.cpython-312-x86_64-linux-gnu.so": {
+   "sha256": "8cebd86da448c676175de4304f5c5aaa95488af0567354dacbcd905957e11b38",
+   "elf": [
+    "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libz3.so.4]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libz.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libzstd.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+    "Build ID: df1f3ec2cafa32abf5697ac6de363f9f55f65ce2"
+   ]
+  },
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/SOURCE_CUSTOM/lib/python3.12/site-packages/torch/lib/libtorch_cuda.so": {
+   "sha256": "e371cd8f07cb7ecb2b5eaa47a18bcdadddaec5a4e39364d05f3ceea2db1dcf7f",
+   "elf": [
+    "0x0000000000000001 (NEEDED)             Shared library: [libc10_cuda.so]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libcudart.so.12]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libcusparse.so.12]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libcufft.so.11]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libcufile.so.0]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libcusparseLt.so.0]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libnccl.so.2]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libcurand.so.10]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libcublas.so.12]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libcublasLt.so.12]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libcudnn.so.9]",
+    "0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libc10.so]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libtorch_cpu.so]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libstdc++.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+    "0x000000000000000e (SONAME)             Library soname: [libtorch_cuda.so]",
+    "0x000000000000000f (RPATH)              Library rpath: [$ORIGIN/../../nvidia/cublas/lib:$ORIGIN/../../nvidia/cuda_cupti/lib:$ORIGIN/../../nvidia/cuda_nvrtc/lib:$ORIGIN/../../nvidia/cuda_runtime/lib:$ORIGIN/../../nvidia/cudnn/lib:$ORIGIN/../../nvidia/cufft/lib:$ORIGIN/../../nvidia/curand/lib:$ORIGIN/../../nvidia/cusolver/lib:$ORIGIN/../../nvidia/cusparse/lib:$ORIGIN/../../nvidia/cusparselt/lib:$ORIGIN/../../cusparselt/lib:$ORIGIN/../../nvidia/nccl/lib:$ORIGIN/../../nvidia/nvtx/lib:$ORIGIN/../../nvidia/cufile/lib:$ORIGIN]",
+    "Build ID: fa5baecb4867e34fb4d0dc65c363c9fef766f64e"
+   ]
+  },
+  "/usr/lib/x86_64-linux-gnu/libcuda.so.580.196.07": {
+   "sha256": "a5c77bf2de83c0ec06ecd368d224c3e0d653d658d6f99319921e976f21867b14",
+   "elf": [
+    "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]",
+    "0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]",
+    "0x000000000000000e (SONAME)             Library soname: [libcuda.so.1]",
+    "Build ID: 5069f257e0f767cc016c1251eb9b9933135d4145"
+   ]
+  },
+  "/usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.35": {
+   "sha256": "7d03c9686574bad9ee3590450fc441481b2ee01c97ee13647a72cad0637143c8",
+   "elf": [
+    "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]",
+    "0x000000000000000e (SONAME)             Library soname: [libstdc++.so.6]",
+    "Build ID: 110d46b888a9f02658a881fbb351212cc7458220"
+   ]
+  },
+  "/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcublas.so.12.8.4.1": {
+   "sha256": "031ce6c2cbfbb9468f040527cab5c599069ce5609e73e28f87503881063eac21",
+   "elf": [
+    "0x0000000000000001 (NEEDED)             Shared library: [libcublasLt.so.12]",
+    "0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+    "0x000000000000000e (SONAME)             Library soname: [libcublas.so.12]",
+    "0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN]",
+    "Build ID: 5e55acca5801194444c2174413f89fedbeb27af5"
+   ]
+  },
+  "/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcublasLt.so.12.8.4.1": {
+   "sha256": "10b5e6631cf8115c661eb895ed1533826308b58f7956466f53d236a40c9b622c",
+   "elf": [
+    "0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+    "0x000000000000000e (SONAME)             Library soname: [libcublasLt.so.12]",
+    "0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN]",
+    "Build ID: 5cb86fffb7901ec53dc3f3d2c93aaa8004b82045"
+   ]
+  },
+  "/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcudart.so.12.8.90": {
+   "sha256": "c3a75b33af334a3486d197dbd1584a2985183ba4688d237a2be5f2f679329920",
+   "elf": [
+    "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]",
+    "0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]",
+    "0x000000000000000e (SONAME)             Library soname: [libcudart.so.12]",
+    "Build ID: 7b1714ea2d766ca35afe1e3dd34a75b41b78999f"
+   ]
+  },
+  "/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcufft.so.11.3.3.83": {
+   "sha256": "db7a606984097fdb7ad04f4bd09ade30b493e7cb360bb400037ff634dc208425",
+   "elf": [
+    "0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]",
+    "0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+    "0x000000000000000e (SONAME)             Library soname: [libcufft.so.11]",
+    "0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN]",
+    "Build ID: 67d254e8f5069b30be52fba8dd464d4b47e8b883"
+   ]
+  },
+  "/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcurand.so.10.3.9.90": {
+   "sha256": "f9bea038a2703b721571fd45a299a898141fd8cb264a5912635c95116f5960fe",
+   "elf": [
+    "0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+    "0x000000000000000e (SONAME)             Library soname: [libcurand.so.10]",
+    "0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN]",
+    "Build ID: dd4f7c8923626f5576441b6ac7f0485241dfda9f"
+   ]
+  },
+  "/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcusolver.so.11.7.3.90": {
+   "sha256": "6e8b369baedbd20064e35fa3da5b3e0254959b0f81f9b1d6ee595199d5493b61",
+   "elf": [
+    "0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libnvJitLink.so.12]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libcusparse.so.12]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libcublas.so.12]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libcublasLt.so.12]",
+    "0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+    "0x000000000000000e (SONAME)             Library soname: [libcusolver.so.11]",
+    "0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN]",
+    "Build ID: 2b74f95f1bc6ee70738b413554c3ca67d39f337c"
+   ]
+  },
+  "/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcusparse.so.12.5.8.93": {
+   "sha256": "10bf811463c0c67bfe6f1016878392687664bc77fbfeed3130f3a0ecf2b0559f",
+   "elf": [
+    "0x0000000000000001 (NEEDED)             Shared library: [libnvJitLink.so.12]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]",
+    "0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libgcc_s.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+    "0x000000000000000e (SONAME)             Library soname: [libcusparse.so.12]",
+    "0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN]",
+    "Build ID: eed796d56da1ed16055268946781754ac17df382"
+   ]
+  },
+  "/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvJitLink.so.12.8.93": {
+   "sha256": "0369e6867d44b800437de4e146d72c65afc6c75adf677a15c2ecd8e6a7ac135f",
+   "elf": [
+    "0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]",
+    "0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+    "0x000000000000000e (SONAME)             Library soname: [libnvJitLink.so.12]",
+    "Build ID: b0bfe4683c1ba16ce8567efc4e71d85f85446ee9"
+   ]
+  },
+  "/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvrtc.so.12.8.93": {
+   "sha256": "2bb82d1a34b9fefa46aca357299aed66763d4d6613d015d5a591224c00fa7e5a",
+   "elf": [
+    "0x0000000000000001 (NEEDED)             Shared library: [libpthread.so.0]",
+    "0x0000000000000001 (NEEDED)             Shared library: [librt.so.1]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libdl.so.2]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libm.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]",
+    "0x0000000000000001 (NEEDED)             Shared library: [ld-linux-x86-64.so.2]",
+    "0x000000000000000e (SONAME)             Library soname: [libnvrtc.so.12]",
+    "Build ID: e8aa7fe4c51d74fcd7466b47635d35d16b70f39f"
+   ]
+  }
+ },
+ "so": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/SOURCE_CUSTOM/lib/python3.12/site-packages/quadrants/_lib/core/quadrants_python.cpython-312-x86_64-linux-gnu.so",
+ "ldd": [
+  "\tlinux-vdso.so.1 (0x00007fffecacc000)",
+  "\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007efe60919000)",
+  "\tlibz3.so.4 => /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/abi/libz3.so.4 (0x00007efe5f800000)",
+  "\tlibz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x00007efe63c04000)",
+  "\tlibzstd.so.1 => /lib/x86_64-linux-gnu/libzstd.so.1 (0x00007efe6084a000)",
+  "\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007efe5f400000)",
+  "\t/lib64/ld-linux-x86-64.so.2 (0x00007efe63c3d000)",
+  "\tlibstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007efe5f000000)",
+  "\tlibgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007efe63be2000)"
+ ]
+}

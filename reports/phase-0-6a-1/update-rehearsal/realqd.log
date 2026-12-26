@@ -1,0 +1,47 @@
+REAL 9cc776610609a5cdea8a1f2f49b9568c03f482f0 20ac4fb1b1e21cfc2146028e056311242f07d236 a62ff850ac5c384cd187887f4acaf95372c87ed6 -> fbf1db63b12f6e25b5e8dd16d911b907c1ceebcc d8e70db689ececc0f3c6b375d3f649a29f956ae8 493820a0720905b8a11dc0bcf52419f461d268a9
+准备工作区（新分支 'rehearse-realqd'）
+正在更新文件:   2% (100/4894)正在更新文件:   3% (147/4894)正在更新文件:   4% (196/4894)正在更新文件:   5% (245/4894)正在更新文件:   6% (294/4894)正在更新文件:   7% (343/4894)正在更新文件:   8% (392/4894)正在更新文件:   9% (441/4894)正在更新文件:  10% (490/4894)正在更新文件:  11% (539/4894)正在更新文件:  12% (588/4894)正在更新文件:  13% (637/4894)正在更新文件:  14% (686/4894)正在更新文件:  15% (735/4894)正在更新文件:  16% (784/4894)正在更新文件:  17% (832/4894)正在更新文件:  18% (881/4894)正在更新文件:  19% (930/4894)正在更新文件:  20% (979/4894)正在更新文件:  21% (1028/4894)正在更新文件:  22% (1077/4894)正在更新文件:  23% (1126/4894)正在更新文件:  24% (1175/4894)正在更新文件:  25% (1224/4894)正在更新文件:  26% (1273/4894)正在更新文件:  27% (1322/4894)正在更新文件:  28% (1371/4894)正在更新文件:  29% (1420/4894)正在更新文件:  30% (1469/4894)正在更新文件:  31% (1518/4894)正在更新文件:  32% (1567/4894)正在更新文件:  33% (1616/4894)正在更新文件:  34% (1664/4894)正在更新文件:  35% (1713/4894)正在更新文件:  36% (1762/4894)正在更新文件:  37% (1811/4894)正在更新文件:  38% (1860/4894)正在更新文件:  39% (1909/4894)正在更新文件:  40% (1958/4894)正在更新文件:  41% (2007/4894)正在更新文件:  42% (2056/4894)正在更新文件:  43% (2105/4894)正在更新文件:  44% (2154/4894)正在更新文件:  45% (2203/4894)正在更新文件:  46% (2252/4894)正在更新文件:  47% (2301/4894)正在更新文件:  48% (2350/4894)正在更新文件:  49% (2399/4894)正在更新文件:  50% (2447/4894)正在更新文件:  51% (2496/4894)正在更新文件:  52% (2545/4894)正在更新文件:  52% (2568/4894)正在更新文件:  53% (2594/4894)正在更新文件:  54% (2643/4894)正在更新文件:  55% (2692/4894)正在更新文件:  56% (2741/4894)正在更新文件:  57% (2790/4894)正在更新文件:  58% (2839/4894)正在更新文件:  59% (2888/4894)正在更新文件:  60% (2937/4894)正在更新文件:  61% (2986/4894)正在更新文件:  62% (3035/4894)正在更新文件:  63% (3084/4894)正在更新文件:  64% (3133/4894)正在更新文件:  65% (3182/4894)正在更新文件:  66% (3231/4894)正在更新文件:  67% (3279/4894)正在更新文件:  68% (3328/4894)正在更新文件:  69% (3377/4894)正在更新文件:  70% (3426/4894)正在更新文件:  71% (3475/4894)正在更新文件:  72% (3524/4894)正在更新文件:  73% (3573/4894)正在更新文件:  74% (3622/4894)正在更新文件:  75% (3671/4894)正在更新文件:  76% (3720/4894)正在更新文件:  76% (3751/4894)正在更新文件:  77% (3769/4894)正在更新文件:  78% (3818/4894)正在更新文件:  79% (3867/4894)正在更新文件:  80% (3916/4894)正在更新文件:  81% (3965/4894)正在更新文件:  82% (4014/4894)正在更新文件:  83% (4063/4894)正在更新文件:  84% (4111/4894)正在更新文件:  85% (4160/4894)正在更新文件:  86% (4209/4894)正在更新文件:  87% (4258/4894)正在更新文件:  88% (4307/4894)正在更新文件:  89% (4356/4894)正在更新文件:  90% (4405/4894)正在更新文件:  91% (4454/4894)正在更新文件:  92% (4503/4894)正在更新文件:  93% (4552/4894)正在更新文件:  94% (4601/4894)正在更新文件:  95% (4650/4894)正在更新文件:  96% (4699/4894)正在更新文件:  97% (4748/4894)正在更新文件:  98% (4797/4894)正在更新文件:  99% (4846/4894)正在更新文件: 100% (4894/4894)正在更新文件: 100% (4894/4894), 完成.
+HEAD 现在位于 802acab chore: freeze reviewed Phase 0.6A physical backend assessment
+来自 /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/quadrants
+ * branch            release-realqd -> FETCH_HEAD
+Added dir 'third_party/quadrants'
+自动合并 third_party/quadrants/quadrants/python/export_lang.cpp
+[rehearse-realqd acef7e7] quadrants: expose a read-only native diagnostic for local integration tests
+ Date: Sat Dec 26 20:56:10 2026 +0800
+ 1 file changed, 2 insertions(+)
+自动合并 third_party/quadrants/quadrants/python/export_lang.cpp
+Merge made by the 'ort' strategy.
+ .../quadrants/docs/source/user_guide/atomics.md    |  55 ---------
+ .../quadrants/docs/source/user_guide/grid.md       |  11 +-
+ third_party/quadrants/python/quadrants/lang/ops.py |  51 --------
+ .../quadrants/analysis/gen_ir_keyed_cache_key.cpp  |   5 -
+ .../quadrants/codegen/amdgpu/codegen_amdgpu.cpp    |  13 +-
+ .../quadrants/codegen/cuda/codegen_cuda.cpp        |   8 +-
+ .../quadrants/codegen/llvm/codegen_llvm.cpp        |  19 +--
+ .../quadrants/codegen/spirv/detail/spirv_codegen.h |   2 +-
+ .../quadrants/codegen/spirv/spirv_codegen.cpp      |  12 +-
+ .../quadrants/codegen/spirv/spirv_ir_builder.cpp   |  22 ----
+ .../quadrants/codegen/spirv/spirv_ir_builder.h     |   4 -
+ .../quadrants/quadrants/inc/expressions.inc.h      |   1 -
+ .../quadrants/quadrants/ir/expression_printer.h    |   6 -
+ third_party/quadrants/quadrants/ir/frontend_ir.cpp |  25 ----
+ third_party/quadrants/quadrants/ir/frontend_ir.h   |  20 ---
+ third_party/quadrants/quadrants/ir/statements.h    |  16 +--
+ .../quadrants/quadrants/python/export_lang.cpp     |   2 -
+ .../cache_loop_invariant_global_vars.cpp           |   4 -
+ .../quadrants/quadrants/transforms/ir_printer.cpp  |   3 +-
+ .../quadrants/quadrants/transforms/simplify.cpp    |   7 --
+ third_party/quadrants/tests/python/test_api.py     |   1 -
+ .../quadrants/tests/python/test_volatile_load.py   | 135 ---------------------
+ 22 files changed, 13 insertions(+), 409 deletions(-)
+ delete mode 100644 third_party/quadrants/tests/python/test_volatile_load.py
+*   978469e Merge commit '97829f3a6113a1da69c1617537c9113b6fea2719' into rehearse-realqd
+|\
+| * 97829f3 Squashed 'third_party/quadrants/' changes from a62ff85..493820a
+* | acef7e7 quadrants: expose a read-only native diagnostic for local integration tests
+* | 11cc951 Merge commit 'd7d7e5df58e868505db8ae78b6b26af4632d95ca' as 'third_party/quadrants'
+|\|
+| * d7d7e5d Squashed 'third_party/quadrants/' content from commit a62ff85
+* 802acab chore: freeze reviewed Phase 0.6A physical backend assessment
+* 1e58d86 chore: freeze reviewed Phase 0.5 OpenExec experiments and evidence
+3793db8d6c4d7ac07726f2ad382d18baf0091709

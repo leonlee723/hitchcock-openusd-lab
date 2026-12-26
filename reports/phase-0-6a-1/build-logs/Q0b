@@ -1,0 +1,5 @@
+rc=1
+* Building wheel...
+-- The CXX compiler identification is Clang 22.1.8
+CMake Error at external/SPIRV-Tools/examples/CMakeLists.txt:35 (add_subdirectory):
+CMake Error at quadrants/codegen/spirv/CMakeLists.txt:5 (message):

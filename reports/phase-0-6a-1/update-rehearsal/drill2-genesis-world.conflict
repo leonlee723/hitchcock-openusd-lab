@@ -1,0 +1,21 @@
+[
+ "diff --cc third_party/genesis-world/genesis/engine/scene.py\n",
+ "index 31c0d6f,87a5746..0000000\n",
+ "--- a/third_party/genesis-world/genesis/engine/scene.py\n",
+ "+++ b/third_party/genesis-world/genesis/engine/scene.py\n",
+ "@@@ -2167,10 -2167,7 +2167,14 @@@ class Scene(BuildableMixin, RBC)\n",
+ "          \"\"\"The scene's top-level simulator.\"\"\"\n",
+ "          return self._sim\n",
+ "  \n",
+ "++<<<<<<< HEAD\n",
+ " +    def hitchcock_step_count(self) -> int:\n",
+ " +        \"\"\"Hitchcock 0.6A.1 diagnostic. Return the current batch step without advancing it.\"\"\"\n",
+ " +        return self.sim.cur_step_global\n",
+ " +\n",
+ "++=======\n",
+ "+     # SYNTHETIC upstream annotation.\n",
+ "++>>>>>>> 3af1b439db4417ed0b5d6a4b3db1507c4a4a8fc8\n",
+ "      @property\n",
+ "      def solvers(self):\n",
+ "          \"\"\"All the solvers managed by the scene's simulator.\"\"\"\n"
+]

@@ -1,0 +1,4 @@
+UPDATE restore-cpu
+UPDATE solve-cpu
+UPDATE restore-cuda
+UPDATE solve-cuda

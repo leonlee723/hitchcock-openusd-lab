@@ -1,0 +1,1207 @@
+{
+ "quadrants": {
+  "url": "https://github.com/Genesis-Embodied-AI/quadrants.git",
+  "version": "1.6.0",
+  "commit": "fbf1db63b12f6e25b5e8dd16d911b907c1ceebcc",
+  "upstream_tree": "d5c1cdf976f8161ccd73494cd8f17dbdd8353740",
+  "selected_tree": "d8e70db689ececc0f3c6b375d3f649a29f956ae8",
+  "split": "23fb923092da854d05938be480aba39d721a2b2f",
+  "tag": "v1.6.0",
+  "import_commit": "8d57bc550c50aabf230d97b514381b9428e3170f",
+  "patch": "50d198e44b0ffe4c5ffe7950da0a05e77b7a60e4",
+  "license": "Apache-2.0",
+  "selected": 1349,
+  "total": 1456,
+  "lock": "b96894d671fee2a28387f01aa9be6b39a5d013322e304adfe573e2577479409d",
+  "notices": {
+   "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+   "misc/copyright.py": "156bd8a01fc7aced73396bd6ad7d76bd78e474a8da7c49a978598c23827cbe2e"
+  },
+  "gitlinks": [
+   {
+    "path": "external/FP16",
+    "mode": "160000",
+    "oid": "0a92994d729ff76a58f692d3028ca1b64b145d91",
+    "excluded": "gitlink: separately locked"
+   },
+   {
+    "path": "external/PicoSHA2",
+    "mode": "160000",
+    "oid": "1677374f23352716fc52183255a40c1b8e1d53eb",
+    "excluded": "gitlink: separately locked"
+   },
+   {
+    "path": "external/SPIRV-Cross",
+    "mode": "160000",
+    "oid": "f11ba9f0b21ba8fc15153d50a2a1ae31ab1cf8f7",
+    "excluded": "gitlink: separately locked"
+   },
+   {
+    "path": "external/SPIRV-Headers",
+    "mode": "160000",
+    "oid": "2a611a970fdbc41ac2e3e328802aed9985352dca",
+    "excluded": "gitlink: separately locked"
+   },
+   {
+    "path": "external/SPIRV-Reflect",
+    "mode": "160000",
+    "oid": "e55086b044225f9b511ae44dbf9b079d3625943f",
+    "excluded": "gitlink: separately locked"
+   },
+   {
+    "path": "external/SPIRV-Tools",
+    "mode": "160000",
+    "oid": "33e02568181e3312f49a3cf33df470bf96ef293a",
+    "excluded": "gitlink: separately locked"
+   },
+   {
+    "path": "external/Vulkan-Headers",
+    "mode": "160000",
+    "oid": "409c16be502e39fe70dd6fe2d9ad4842ef2c9a53",
+    "excluded": "gitlink: separately locked"
+   },
+   {
+    "path": "external/VulkanMemoryAllocator",
+    "mode": "160000",
+    "oid": "539c0a8d8e3733c9f25ea9a184c85c77504f1653",
+    "excluded": "gitlink: separately locked"
+   },
+   {
+    "path": "external/assets",
+    "mode": "160000",
+    "oid": "2905391325512f58adb3f8684bafc06ef29f8e47",
+    "excluded": "gitlink: separately locked"
+   },
+   {
+    "path": "external/backward_cpp",
+    "mode": "160000",
+    "oid": "51f0700452cf71c57d43c2d028277b24cde32502",
+    "excluded": "gitlink: separately locked"
+   },
+   {
+    "path": "external/dlpack",
+    "mode": "160000",
+    "oid": "93c8f2a3c774b84af6f652b1992c48164fae60fc",
+    "excluded": "gitlink: separately locked"
+   },
+   {
+    "path": "external/eigen",
+    "mode": "160000",
+    "oid": "70d8d99d0df9fd967b135efd8d12ed20fc48d007",
+    "excluded": "gitlink: separately locked"
+   },
+   {
+    "path": "external/glad",
+    "mode": "160000",
+    "oid": "23685e3caeb249de6e082ae513bc1402e68b0643",
+    "excluded": "gitlink: separately locked"
+   },
+   {
+    "path": "external/googletest",
+    "mode": "160000",
+    "oid": "52eb8108c5bdec04579160ae17225d66034bd723",
+    "excluded": "gitlink: separately locked"
+   },
+   {
+    "path": "external/spdlog",
+    "mode": "160000",
+    "oid": "c3aed4b68373955e1cc94307683d44dca1515d2b",
+    "excluded": "gitlink: separately locked"
+   },
+   {
+    "path": "external/volk",
+    "mode": "160000",
+    "oid": "a8da8ef3368482b0ee9b0ec0c6079a16a89c6924",
+    "excluded": "gitlink: separately locked"
+   }
+  ],
+  "lfs_pointers_selected": 0
+ },
+ "genesis-world": {
+  "url": "https://github.com/Genesis-Embodied-AI/genesis-world.git",
+  "version": "1.7.0",
+  "commit": "1b0fa6340ec76f0b711b880cb9fc2cf4925807a6",
+  "upstream_tree": "11056c2280fdec0df1ff86f09ea7eb2ee492fd8f",
+  "selected_tree": "ddeac3b5e3f459f3dd3b53b7a5610ce5f8ab2e93",
+  "split": "0175f1841b1d8d16bc2664bc02a614119a351875",
+  "tag": "v1.7.0",
+  "import_commit": "1816ff6e11d1ae09da854d452439160d150baab6",
+  "patch": "c2fb93fca5234540373baba56e34421079a42c79",
+  "license": "Apache-2.0",
+  "selected": 424,
+  "total": 1066,
+  "lock": "5e1105a9a953b8cdac1eaa04b67c53af7ddf81bcbdf02db83e5c6258558a00a5",
+  "notices": {
+   "LICENSE": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+   "genesis/ext/pyrender/LICENSE": "53afcfa244e268b059a4ee34c9df5802a191059efbfde5774435ce8e0cdbc0c7"
+  },
+  "gitlinks": [
+   {
+    "path": "genesis/ext/LuisaRender",
+    "mode": "160000",
+    "oid": "ac034080af1f537f4243bfa4914dd27adbca3589",
+    "excluded": "gitlink: separately locked"
+   }
+  ],
+  "lfs_pointers_selected": 0
+ },
+ "native": {
+  "FP16": {
+   "commit": "0a92994d729ff76a58f692d3028ca1b64b145d91",
+   "tree": "3d289db2b43a36298c30c3e0d981338cc041f178",
+   "url": "https://github.com/Maratyszcza/FP16",
+   "notices": {
+    "LICENSE": "17e4f539024be2749ee729d1e2f01d24cef12ece8c9bf18e91a4349be29c80bf"
+   }
+  },
+  "PicoSHA2": {
+   "commit": "1677374f23352716fc52183255a40c1b8e1d53eb",
+   "tree": "31821f180986407f4d1d4871270a552d862c99e7",
+   "url": "https://github.com/okdshin/PicoSHA2.git",
+   "notices": {
+    "LICENSE": "6c30eb1f37554ec4199cb82a8c86d9e7a852da78a757832bebb03ac9ddc44ff1"
+   }
+  },
+  "SPIRV-Headers": {
+   "commit": "2a611a970fdbc41ac2e3e328802aed9985352dca",
+   "tree": "7e31ca89da878e2d309cd74c687fd1866f2580a6",
+   "url": "https://github.com/KhronosGroup/SPIRV-Headers",
+   "notices": {
+    "LICENSE": "ea43b1de38a6f90c488800d66dec1ed671e68cda530266bc96951fb5b6307613"
+   }
+  },
+  "SPIRV-Tools": {
+   "commit": "33e02568181e3312f49a3cf33df470bf96ef293a",
+   "tree": "2f1f5b8db87d40ded489ae4056917bc32c0fe0c2",
+   "url": "https://github.com/KhronosGroup/SPIRV-Tools",
+   "notices": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "utils/vscode/src/lsp/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+   }
+  },
+  "Vulkan-Headers": {
+   "commit": "409c16be502e39fe70dd6fe2d9ad4842ef2c9a53",
+   "tree": "01f7a20b73ab06e6fab6047d67a9060965ae7ef7",
+   "url": "https://github.com/KhronosGroup/Vulkan-Headers",
+   "notices": {
+    "LICENSE.md": "ac24e5ea920e4318e4d02c4086ae51f53cfb03feed06c18df1019e7ada1ec7bc"
+   }
+  },
+  "VulkanMemoryAllocator": {
+   "commit": "539c0a8d8e3733c9f25ea9a184c85c77504f1653",
+   "tree": "21a7e2537f1f379984a40ab5adf1d9c560dee1aa",
+   "url": "https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator",
+   "notices": {
+    "LICENSE.txt": "8d70e4cf2a9941f6454da71cd60e38484dd3e34810c824760d550e982af6d97a"
+   }
+  },
+  "dlpack": {
+   "commit": "93c8f2a3c774b84af6f652b1992c48164fae60fc",
+   "tree": "c1f027d001d1a2b0046882c4271be0f545c1ce68",
+   "url": "https://github.com/dmlc/dlpack.git",
+   "notices": {
+    "LICENSE": "3e8f6bc39276a586d60c8c5aaece2ff989262181cf2b3d2a128db58f97a9300c"
+   }
+  },
+  "eigen": {
+   "commit": "70d8d99d0df9fd967b135efd8d12ed20fc48d007",
+   "tree": "abe714485671f70826a968794a618cd73da7a811",
+   "url": "https://github.com/Genesis-Embodied-AI/eigen.git",
+   "notices": {
+    "COPYING.APACHE": "03379001a7b12a2ec997a25554247d985270b353c10d5bafee9ac8d6519820b7",
+    "COPYING.BSD": "51928dce36213c5333ba3172e847d735d4c6e9b7ff2722a326c49067155b82eb",
+    "COPYING.MINPACK": "c87b7f8ee88f6195e91743820c00354833583aef091b72e2d4a49c8e28e798a0",
+    "COPYING.MPL2": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+    "COPYING.README": "db640ff2bd90c6abd6a4d3fbb351e0ee4d555417cf840492054d1cbb2ea85644",
+    "LICENSE": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
+    "bench/btl/COPYING": "b8d0e2bcbf36f6af3cdbf94055ad2ea675d5a19fc623eb0ec82febb2b08e719b",
+    "unsupported/Eigen/src/LevenbergMarquardt/CopyrightMINPACK.txt": "8887036b1039e299ebcc8b95a73ea1538df548393fb8462361c80bea605a4fbe"
+   }
+  },
+  "spdlog": {
+   "commit": "c3aed4b68373955e1cc94307683d44dca1515d2b",
+   "tree": "8f243f0d411475e6fc809312dcd5381f02b38ed8",
+   "url": "https://github.com/gabime/spdlog",
+   "notices": {
+    "LICENSE": "4ccecab18d1ff0b61174fe3d6c430541625d3ddb865b0d5887db296f883c76e7"
+   }
+  },
+  "volk": {
+   "commit": "a8da8ef3368482b0ee9b0ec0c6079a16a89c6924",
+   "tree": "bd50ec6fef111db7bf22cf5a12b5efeabc7880f5",
+   "url": "https://github.com/zeux/volk.git",
+   "notices": {
+    "LICENSE.md": "33c831f76b79501665e66c23ac8f876020457c216d44526a8f747da897999b35"
+   }
+  }
+ },
+ "builder": {
+  "build": {
+   "version": "1.6.1",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "aaf9a29ca5907971ccf07de025375db34539a8d5eeebce20b46099805722106f"
+   },
+   "record": "ad30a3198064af4ac3d7a56ee38539c9b2bd11a2bc2e286e2536904eda9abc3b",
+   "metadata": "f3623590844a25dcf308a71a988c73e293b7ef779a1f43acb83ad1be218d61a0"
+  },
+  "Cython": {
+   "version": "3.3.2",
+   "license_hint": "Apache-2.0",
+   "notices": {},
+   "record": "2f36ccf5ac1623b51ce57606596f0f9eba939858ad2bbf487bddf498f8e59446",
+   "metadata": "eadb8c127f40b8c368c29209fd01f0f08db0316f9b0bdd0a6bc5bd19f0b381f0"
+  },
+  "nanobind": {
+   "version": "2.13.0",
+   "license_hint": "License :: OSI Approved :: BSD License",
+   "notices": {
+    "licenses/LICENSE": "f305091a4e57805870b217a28ea4b1f16610eece8457d2370f822a9696b75836"
+   },
+   "record": "ae9b75017525f96b1ca60e2acc236aab6f3f2af8e6b063a46d02a8e78b7a7eda",
+   "metadata": "e28683ca6ece653c1ab7e7605313e5fd44b577a35c631084e2ebf71259b29570"
+  },
+  "numpy": {
+   "version": "2.3.5",
+   "license_hint": "Copyright (c) 2005-2025, NumPy Developers.\n         All rights reserved.\n         \n         Redistribution and use in so",
+   "notices": {
+    "LICENSE.txt": "2046a3130e50b11c01659b3a0d963e6ae0b7436ff8e89cbcfd9e87bc6112d595"
+   },
+   "record": "56381dec4aaaf8a0dff1a33fef1b72d4c6ba4e34546006d5993c96f699305575",
+   "metadata": "6002f29765e5bc1a3be4a1b92ed56b64968a0fecba73e7f81cd536d0c40f4fa3"
+  },
+  "packaging": {
+   "version": "26.4",
+   "license_hint": "Apache-2.0 OR BSD-2-Clause",
+   "notices": {
+    "licenses/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+    "licenses/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "licenses/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+   },
+   "record": "f126cfa5a988ba4ff9640e4bf3fd39c0f42fc05a83924b1cbd8e0e81fc2b0a55",
+   "metadata": "f2fe7a3440ed0e67f703ec9cf0275c9f9b27be0eae3844258606caa7b0c56d62"
+  },
+  "pathspec": {
+   "version": "1.1.1",
+   "license_hint": "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)",
+   "notices": {
+    "licenses/LICENSE": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+   },
+   "record": "f9531bc29d0c741f02f975537a1bcc4c0aa091c2b1a7d2cbf4bcb31a6316eaf4",
+   "metadata": "68de3f158b6592f086e78754c962092f32a761944ab66a660c0d62ad79c4b69b"
+  },
+  "pyproject_hooks": {
+   "version": "1.3.3",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "1b22b049b5267d6dfc23a67bf4a84d8ec04b9fdfb1a51d360e42b4342c8b4154"
+   },
+   "record": "86adcee4c250c3b18b913f21545e2d735b780b382fbf67ac27816d04c908be8e",
+   "metadata": "844e375bb28dcbe42a0502fbd9428d9ba4669db25028ee7a7afaa8dd7ada2e00"
+  },
+  "scikit_build_core": {
+   "version": "1.2.1",
+   "license_hint": "Apache-2.0",
+   "notices": {
+    "licenses/LICENSE": "203fb4d261f202242333928424e101de19abf5bf166620124418fb6dd6b279b5"
+   },
+   "record": "5d1f3c34fd2ce0b718cb3b3fe321ff6d3074c3ab35fdf592fc4b849eb39f0e4d",
+   "metadata": "371c6e1aa6790820a3681ffdc36df9e8e51651d9bbbc8414285cdda1cd718e2a"
+  },
+  "setuptools": {
+   "version": "84.2.1",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+   },
+   "record": "03f770e022ed5af62052917e3441590b97d7f58ee66e514c343861cc38866d47",
+   "metadata": "24939b84ead30ff4581918c8d5a95aafd377f6a8afc61f30ea18358a8786bfa4"
+  },
+  "setuptools-scm": {
+   "version": "10.3.4",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "89807acf2309bd285f033404ee78581602f3cd9b819a16ac2f0e5f60ff4a473e"
+   },
+   "record": "6f8fc2af5987f2fbec6fd010a548162398ac00362e1da2579f9ed44d5414be14",
+   "metadata": "cd44047af046cbb74c19c0b250bc6eb7ad9233d2bb18ccdb37e36e42770d5dd6"
+  },
+  "vcs-versioning": {
+   "version": "2.6.0",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE.txt": "f52f6085a2f4acdb7f425fac78d4bb013b2d723616792fb173a9f8aea191d8f0"
+   },
+   "record": "fabb137e3b16d4f99266bba0367ba6bd8fd46317be9c0edf1a4af08167dcd5a5",
+   "metadata": "10bc8293fc925b604592c40dacc5d10ae6b1767ce5e0479e42a182d6ebfb55f4"
+  },
+  "wheel": {
+   "version": "0.48.0",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE.txt": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654"
+   },
+   "record": "4cd1a76c792a286bb72156a4564d11fa4c6fa2ede6f561bc595969ebb61e4faf",
+   "metadata": "e702fede719fefbb8accad64c01c78efe8d7efea27a7dcef3423f83ffaadfc48"
+  }
+ },
+ "reference": {
+  "annotated-types": {
+   "version": "0.8.0",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "fe1049884b1a0d9342901e88e07f32925d24b3121d9972b6a6805fb9824b095d"
+   },
+   "record": "8191d3aa1ac93480688819b4db2385606219a3f7a453b85e086646134ded4f96",
+   "metadata": "614985b278f601b8ef863f82783b991cc3ada4b89f592eb71c7c48c5f2ef2298"
+  },
+  "av": {
+   "version": "19.1.0",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE.txt": "76af0461ffb92e19f1c14449e95557d83a2dfaa1baf202d49e5f1d8746c0da19"
+   },
+   "record": "a6e4f9fa4e68a6d8dfe2567cbf478e3c8a445b2fd839b8c3e254c61f6f4f70fc",
+   "metadata": "c88e1a7a9221f3524f4c5af25f7767a9780592da7dd6a26534655a6fd731d5b7"
+  },
+  "cffi": {
+   "version": "2.1.1",
+   "license_hint": "MIT-0",
+   "notices": {
+    "licenses/LICENSE": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+   },
+   "record": "a742d8d71df8487474e353bb197ec089864984020d3667f45a257b372b1d78df",
+   "metadata": "558bafb9093a8e790175d9ecff9688382981d744877dad86fd6770db0f4dc918"
+  },
+  "coacd": {
+   "version": "1.0.14",
+   "license_hint": "MIT",
+   "notices": {
+    "LICENSE": "fd83ade9f5c639a5562d1bd07d65e3fca125cf89427599b3281a694bdcb9d04a"
+   },
+   "record": "fd7f00595efc0942bba70f31cb59f2097ab3c66a2587291dcfd8e1c2f6463b2b",
+   "metadata": "61bed3274e6b93a52bd62ad7e03016284db292cb519ad12b663545786b55c054"
+  },
+  "colorama": {
+   "version": "0.4.6",
+   "license_hint": "License :: OSI Approved :: BSD License",
+   "notices": {
+    "licenses/LICENSE.txt": "cac35c02686e5d04a5a7140bfb3b36e73aed496656e891102e428886d7930318"
+   },
+   "record": "88413e126edc8a81419b409279ef89424081f27bccd4aeec0140d6f03f1ade7f",
+   "metadata": "7baed29eb50c3b29bdb33ff84e3177bf1bc05784f7685ecdcaa4471c7dd810cc"
+  },
+  "dataclasses-json": {
+   "version": "0.6.7",
+   "license_hint": "MIT",
+   "notices": {
+    "LICENSE": "52321b55695e8919b7c654b1e8083c57cf212b885f42871bd6c3cdd2dd267f0f"
+   },
+   "record": "49f4791822f53838b2525ffe27cdadec9a94606181416917729ca1de4d55b08b",
+   "metadata": "a17272f0265de32980d0466298ae30f9a6f6d31d3446df119c5a5ab7ef35aaba"
+  },
+  "Deprecated": {
+   "version": "3.0.1",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE.md": "a210fe0b9e9f2c0123e873f5347e9091f51cfd12863aebbe8da71f24cf804fd2"
+   },
+   "record": "c71c49f4f46be8fea835c2095dcea3d4feb3ffccc417014b6222c0c7cc224d83",
+   "metadata": "f51c5aff754a4becbc9ab9739829c5914de430644c325acf02ad77c4102ca009"
+  },
+  "dill": {
+   "version": "0.4.1",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "LICENSE": "f669d63bebf765baaa0b20d8b0c1193296a7e0ea0c22c50a308b74d76ab3939c"
+   },
+   "record": "7796af8dc4a82e73d105be460f0db30dac941322961293e03fae7347b08c731f",
+   "metadata": "040d6c84eddf29c8c14dc2aef214962a919803f557243824dd4f8aa3b49e3868"
+  },
+  "DracoPy": {
+   "version": "2.2.0",
+   "license_hint": "Apache-2.0",
+   "notices": {
+    "licenses/LICENSE": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+   },
+   "record": "21c90eca2382a57dc062d34b342d7f4a38ee4729defc80421487b4b22ee79294",
+   "metadata": "353152babf5628fc6ce2402369cc7c777c4c1ab39d89147734ccaa4e24c22f72"
+  },
+  "fast_simplification": {
+   "version": "0.2.0",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "8585978ddf4e1ce39a5bfe67f525dc0aa0008c107fe2c6de4d03ab739ecd5a84"
+   },
+   "record": "b94bb2f3fe9d397df7a093c01d75e856d674ae1d86c635051c57f80013039d59",
+   "metadata": "c6e5e85011e39865b81aadfac8bca731c267b4aff1cbd9be0af30a450b8b8e03"
+  },
+  "filelock": {
+   "version": "4.7.0",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "608c89d5060ae9921adccf3236695bc654a9946e12323ef6c021dfa04e294d48"
+   },
+   "record": "1120b06f9f7d208d0cb6eed1a32a6c7812667072a8ee55189c001376b9de0c52",
+   "metadata": "a8416d1474eaa52640d6972ffddee54f4963c03ab5f1593894b426b4f3165985"
+  },
+  "freetype-py": {
+   "version": "2.5.1",
+   "license_hint": "License :: OSI Approved :: BSD License",
+   "notices": {
+    "LICENSE.txt": "60386caf4d85fb57b5cc5470f1a00de1692fb28e8b731f7f9187f64451dbe641"
+   },
+   "record": "b68254252ce098fd63690dd2487851356734d5586ec0c0ebda63a51c14d03ee3",
+   "metadata": "b4f89f738588fd0aed895c612068c41cdde93f79f1832b80dbd11c07cae26c1c"
+  },
+  "frozendict": {
+   "version": "2.5.1",
+   "license_hint": "LGPL-3.0-only",
+   "notices": {
+    "licenses/LICENSE.txt": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+   },
+   "record": "ee83bf4fc18ff83d8686ded4870b0d6e02cce8959ba0767637ea01f17b0e3a07",
+   "metadata": "36aed395b7c370388cbd69d217ece8b4230e26e524472dbfa2e084b20765e4f1"
+  },
+  "fsspec": {
+   "version": "2026.9.0",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE": "2dc35496ce53a7307915c008a844aad53e772b49b34cdd00445067691407ec94"
+   },
+   "record": "f7b3713c1750221155b0601147f3b68a24f11e342dca818b5fd551f5ef88a74b",
+   "metadata": "68f5a262767510638e9b1933b1493f2baadc9616fe1e696f62aedd59c8c0a37c"
+  },
+  "genesis-world": {
+   "version": "1.7.0",
+   "license_hint": "unknown",
+   "notices": {
+    "licenses/LICENSE": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+   },
+   "record": "4fae65a8439acaf521953840ff102cc77fe1a2e413900004eda5745ffa809c76",
+   "metadata": "7cef9ffaf9bcb149c387e91494e34b2db869bb35c3b8ee44df4c02b6741bcdb8"
+  },
+  "glfw": {
+   "version": "2.11.1",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE.txt": "83e675a7714eb01db1ed75cedcf349ab9dd9630782f81c08161cb58cc67ca1ca"
+   },
+   "record": "25434ced2a002ede6f2ddfa6bf4c5a098b969786879f6d9e739a4e3c3e8296c4",
+   "metadata": "7c68301c7d25ee4ce8b3f0c5535ade3a9f7e0e84250f4b0d9a47c382d64e50a2"
+  },
+  "gs-madrona": {
+   "version": "0.0.10",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "931f34f9a33e6d01f5eabc148400f41732f167730503062af3f51cb4f7ed5353"
+   },
+   "record": "8ed477bb8268ffb426addcbecee352f0e866c06f262c2acaa51a68f451af7dae",
+   "metadata": "b149805d14e7886a3804d214e23981124ef0f38e118a6bf2d6bedf8ee8c02abf"
+  },
+  "ImageIO": {
+   "version": "2.39.0",
+   "license_hint": "BSD-2-Clause",
+   "notices": {
+    "licenses/LICENSE": "c453cf1368bb9e009e4d7e5334fc78511e665316a612ef54ee4fe1245678fe2c"
+   },
+   "record": "2f6770b98ec9ac76992b81444afd097f35824effcf0846a4f036a285548d7828",
+   "metadata": "efbddb28617abee80bbc48f98f6b9623dbdbf0612c53e7ef55e08b8b9fa743f8"
+  },
+  "Jinja2": {
+   "version": "3.1.6",
+   "license_hint": "License :: OSI Approved :: BSD License",
+   "notices": {
+    "licenses/LICENSE.txt": "3b49dcee4105eb37bac10faf1be260408fe85d252b8e9df2e0979fc1e094437b"
+   },
+   "record": "4551b3fb657b85a9f01e961c0f8a235da65d758149b619400211964b3ac02bdc",
+   "metadata": "68c5548fb67c4132a13898d9b31ec50c6bea2abdd915d921f214355c3a6499c8"
+  },
+  "lazy-loader": {
+   "version": "0.6",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE.md": "797b6937a4f976836efbbbb3ae333d7866ddc3eb3cb152972b2be348d3529372"
+   },
+   "record": "fe635a4b213c271fc498fecab243e34fc7f0a0c73326ff5a3accef2cf710aaf1",
+   "metadata": "9cd369edae6bf499af0c1acee15d0389361036907742690ac504f9b3b84d56b3"
+  },
+  "libigl": {
+   "version": "2.6.3",
+   "license_hint": "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)",
+   "notices": {
+    "licenses/LICENSE.GPL": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+    "licenses/LICENSE.MPL2": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+   },
+   "record": "c2232515680234209aa687555ffc07359c8dad727ac0aa368b06e48b6cb28b82",
+   "metadata": "8add261deb91b33560178076d92889ade5286f9cd198c413efad55f68ae021c4"
+  },
+  "llvmlite": {
+   "version": "0.50.0",
+   "license_hint": "BSD-2-Clause AND Apache-2.0 WITH LLVM-exception",
+   "notices": {
+    "licenses/LICENSE": "5d0772f4dc4cb16e6bee2419bfa57c0a129808400e341b87fd9f87cbe6a5963d",
+    "licenses/LICENSE.thirdparty": "dc527293cfc2e4b4d59042e0b204667162845d8548651932f5a9d2f4adfc928b"
+   },
+   "record": "5cb616a56c067d3c221452ffd394beea592e77aff735f161b3ee4e979ebbca43",
+   "metadata": "8f1269fc707c42d99b010322f95da3fc46a9ad3c542080fa0bc6d9deab6a9c05"
+  },
+  "manifold3d": {
+   "version": "4.0.0",
+   "license_hint": "License :: OSI Approved :: Apache Software License",
+   "notices": {
+    "licenses/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+   },
+   "record": "dd4d4f3dc46b41f03118f4246dd3dc2137511882ac4dda727368f227a7ce2e5d",
+   "metadata": "9d82eea95c4e16b26544250fd0d8cc0b4e651e5c984854f6df363709f1d9bd06"
+  },
+  "markdown-it-py": {
+   "version": "4.4.0",
+   "license_hint": "License :: OSI Approved :: MIT License",
+   "notices": {
+    "licenses/LICENSE": "4a2260d6e2cd0f5a151a1e86dbfe7d3ed552b1e2beabf9941c1ba5c49cbce484",
+    "licenses/LICENSE.markdown-it": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473"
+   },
+   "record": "e34917cab457a3745aca5851643665853c4d254c2f3de0641d201718c5d981b6",
+   "metadata": "6d6998affd79e1e66d2f9c625bdaecd16dd1092ac3d415420bafc7a2ce981761"
+  },
+  "MarkupSafe": {
+   "version": "3.0.4",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE.txt": "489a8e1108509ed98a37bb983e11e0f7e1d31f0bd8f99a79c8448e7ff37d07ea"
+   },
+   "record": "ed48a71a5e151245a69cf5eded7adf5df093703a9cacd8df268042fce69ad544",
+   "metadata": "66767d76388ece15d49d50dafb655891ef5d868715e7128e7f7d737a70b353c4"
+  },
+  "marshmallow": {
+   "version": "3.26.2",
+   "license_hint": "License :: OSI Approved :: MIT License",
+   "notices": {
+    "licenses/LICENSE": "906b5d9051e426144cb173ad911667b8ebd05a9c584c2c26c135b32a3ed12001"
+   },
+   "record": "9846a35536401bde49c59a98dece39ef5abf452771956276bfdb450f16460859",
+   "metadata": "e04cd3661f121ae652ed8f82278902111fff1a9a56be2a575b3e7db53fd66b1b"
+  },
+  "mdurl": {
+   "version": "0.1.2",
+   "license_hint": "License :: OSI Approved :: MIT License",
+   "notices": {
+    "LICENSE": "7c605df6e28667a9603118e98274f64a49ce3eed0d26fccce9534a345e0ef955"
+   },
+   "record": "9a1b05128e711beabd7684e116fcf408ce8cff7ef10e7e8b359b248924fe529c",
+   "metadata": "b53b29d48f499367053fda3c81e7ce27d2558380ebbf83e66023b02eb7ddd25d"
+  },
+  "mpmath": {
+   "version": "1.3.0",
+   "license_hint": "BSD",
+   "notices": {
+    "LICENSE": "c26cae81da4508e5e249985777a33821f183223ebb74d7f8cfbf90fe7eef2fb7"
+   },
+   "record": "09cbd04e87d0c5ab64aab08291b31883e4ea27e8d2c640710e0beb1995e86b9b",
+   "metadata": "44b66ea444b9c0d19ae94815d356bf047ae6b680c19268b5c265687cd6a81406"
+  },
+  "mujoco": {
+   "version": "4.2.0",
+   "license_hint": "Apache-2.0",
+   "notices": {
+    "licenses/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/LICENSES_THIRD_PARTY.md": "aec5167579b94d6926340175b4f764b5159f4933657556d89bbfb8238d3b3eb8"
+   },
+   "record": "a82cfc433867bbf58f31db36286940d4c780f9239fdc9a133d426517e5403852",
+   "metadata": "52e82ef7a287be31e2f4a0cc381e4bdc24cab3d4d1e3af69a1300c31e40fe3e1"
+  },
+  "mujoco-core": {
+   "version": "4.2.0",
+   "license_hint": "Apache-2.0",
+   "notices": {
+    "licenses/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/LICENSES_THIRD_PARTY.md": "aec5167579b94d6926340175b4f764b5159f4933657556d89bbfb8238d3b3eb8"
+   },
+   "record": "b332a9b281c6a9839720db3684d611286e8ca096820f6c56323a808759f654f9",
+   "metadata": "b67182581f3fecd0cd858f35fc3e85cfadc38a9292962d72ae77e4b2bf61efd7"
+  },
+  "mujoco-studio": {
+   "version": "4.2.0",
+   "license_hint": "Apache-2.0",
+   "notices": {
+    "licenses/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/LICENSES_THIRD_PARTY.md": "aec5167579b94d6926340175b4f764b5159f4933657556d89bbfb8238d3b3eb8"
+   },
+   "record": "bc49d4773d7309d6348e5e8b2e1e2d2e1f69ed8566967073b4a9211174dc862d",
+   "metadata": "24449f5c79ea6effbcd2d9d191f8a1bb2f5a246ab992752d5998c53d7e093478"
+  },
+  "mujoco-studio-wasm": {
+   "version": "4.2.0",
+   "license_hint": "Apache-2.0",
+   "notices": {
+    "licenses/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/LICENSES_THIRD_PARTY.md": "aec5167579b94d6926340175b4f764b5159f4933657556d89bbfb8238d3b3eb8"
+   },
+   "record": "5c3708348ff556dbbcf485b55c574f6d1adb4ce09ee458b7f73dbc4a26166fda",
+   "metadata": "7e1bd93dff44df87fc4d479198cdf960cdfd25e0df6a4611093e4b54c4d2c138"
+  },
+  "mypy_extensions": {
+   "version": "1.2.0",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "a50450da1d53cd777b80ced77c58ff96abe0ccd879706bd142c3ec20e245f0b4"
+   },
+   "record": "5720dc48c6b55f736fc1b38d2e7b4bacb1a757b22b95414cc693c1946459148d",
+   "metadata": "491d57350e1e7ee6b8afea5e3f7df616b9e8ed224331fb002f7ce377b80e5e10"
+  },
+  "networkx": {
+   "version": "3.7",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE.txt": "6025f323ea29dc2f0ee0abd9523bf910186f55b0e148e6ebf646c55566278e2e"
+   },
+   "record": "0403c7ac1516dc6dc03a4f0d8256c3b5d333c5721e6ab116c9f2b37fdeb6eb30",
+   "metadata": "ffcf42a343af6ffc54ff9cc4c09cf9638cd73b131370f395abd11b630186c90c"
+  },
+  "numba": {
+   "version": "0.68.1",
+   "license_hint": "BSD",
+   "notices": {
+    "licenses/LICENSE": "3a70e0a21cad03147246f6363d07bf76fae216c72779707f4ae5db06bcacf067",
+    "licenses/LICENSES.third-party": "fdc60ca21d827beb3835ffc6b7a99bda14a5cfcb379d0c82c05e3c1ff4a482f2"
+   },
+   "record": "577ed01e9da2e708a83f44a3550ad2ecd0cd59f0febbce5771ecc1cd039101e1",
+   "metadata": "03180342d0a32eeed6a7ae09124b5c73d4d3acd8208cfe3fd039f4f440088b0b"
+  },
+  "numpy": {
+   "version": "2.3.5",
+   "license_hint": "Copyright (c) 2005-2025, NumPy Developers.\n         All rights reserved.\n         \n         Redistribution and use in so",
+   "notices": {
+    "LICENSE.txt": "2046a3130e50b11c01659b3a0d963e6ae0b7436ff8e89cbcfd9e87bc6112d595"
+   },
+   "record": "61738a8a42df624ac1c4703b61e44282831a430cb8fe07a67343c554c347c8df",
+   "metadata": "6002f29765e5bc1a3be4a1b92ed56b64968a0fecba73e7f81cd536d0c40f4fa3"
+  },
+  "nvidia-cublas-cu12": {
+   "version": "12.8.4.1",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "af9d3e05ffaae9786560403fd85e8296e5417038cf8b0093987acbce10b2e5f0",
+   "metadata": "310556f1c2c31ec517d4b049eaf12374081d1c52c8ef4d8eceab2aaf1edff2df"
+  },
+  "nvidia-cuda-cupti-cu12": {
+   "version": "12.8.90",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "47a727574ea8d48b2238dc8623bde6790fa8539a84987e7e9607fe4304255583",
+   "metadata": "6df7fa2fcdfa046eb952f3f8c172f524b2e19a654ec037da3dbb32e93d9671d1"
+  },
+  "nvidia-cuda-nvrtc-cu12": {
+   "version": "12.8.93",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "320082cdce4478ff56223869ca762f6de935ce850ad66d237cda4d18eba9aa5b",
+   "metadata": "376458a22054b4a36e110dfab570df4bc658c037a2fb47184bdc4dff7ab90d23"
+  },
+  "nvidia-cuda-runtime-cu12": {
+   "version": "12.8.90",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "4887606e072fe56b41c1bbcb75bb9d4ed00ac5799e994a763d4007ecb45dc1af",
+   "metadata": "00431338ea983d4be2f46f9fd29cec2fd9bfa39553933ca59fd37192e7d0f82f"
+  },
+  "nvidia-cudnn-cu12": {
+   "version": "9.10.2.21",
+   "license_hint": "LicenseRef-NVIDIA-Proprietary",
+   "notices": {
+    "licenses/License.txt": "49cf79bdb35734b52fe6203013b3bd759f81e998cd32aa2c65c51db9a88c61d2"
+   },
+   "record": "6eba40e8958d7d09fb54ef2c610f764a0df56371eba3e1d53d7cc020f4f0cc52",
+   "metadata": "7dc7ea3541119ddea15ed9a68e9f01e4a160b164607abad22f9dec54e2937266"
+  },
+  "nvidia-cufft-cu12": {
+   "version": "11.3.3.83",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "6dc40ad616cccc1101b377a8f188f94d1707dc76e6de660366d5aa68de4ee0c1",
+   "metadata": "ed11d2273b98e3897dc87ae88fcd7a0661b8a4c96529b93a5d22799fd4898de5"
+  },
+  "nvidia-cufile-cu12": {
+   "version": "1.13.1.3",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "1a1447cec76614791e4c6a098d95a0b89b979ac7ef82bf5ea7f5074a7608ec79",
+   "metadata": "df713a26389a8052d17fee3c1521563e060b24a037983b3889fff54f906ef288"
+  },
+  "nvidia-curand-cu12": {
+   "version": "10.3.9.90",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "fe2a259add18e8dbe9afc9307f82444fbc338bd804b7e8d06294adefbef5351a",
+   "metadata": "7d4df14884c3de2ec922c546d995cee62f9a0e5225b3eaf2d8951520212cbf6f"
+  },
+  "nvidia-cusolver-cu12": {
+   "version": "11.7.3.90",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "e0ee004cc0079faac917b22979b5f314e70383f9e9f2c5809b23c2607a2092f2",
+   "metadata": "1f06a55dc8f2aef9eb20f018044bfa7731124698ba7b435d11c250c62eaf4dc3"
+  },
+  "nvidia-cusparse-cu12": {
+   "version": "12.5.8.93",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "28871cde7a76942eafe02ae828bcee94bf49fb2fdde08a4d873a681b17d6fd6a",
+   "metadata": "e83b3bf81e6a2c1dc4d4ddcd73b283a88e6f7f9d20385d280ec030dbf5384f22"
+  },
+  "nvidia-cusparselt-cu12": {
+   "version": "0.7.1",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {},
+   "record": "d1dc88c24c89160ffeba93fd7f98d607845da2105d0c6cbd31c66771af7f59be",
+   "metadata": "b264cea6951b70b52a3fd2ffaa88f9109eaf379633aa8d6e0832ecc92ddf6fba"
+  },
+  "nvidia-nccl-cu12": {
+   "version": "2.27.3",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/License.txt": "0f0174a6b4e0b33ac26375bf729533075b32f4c51a5b6802a3d742d7dcdc9a76"
+   },
+   "record": "59dbb034f6888d986db2706e437b5def66812f714b5eb573355bf1e8b8ba9a2d",
+   "metadata": "87ee999c55a3181761f4b7758a385539776b0cba3cda4fd0f8bff4da26c6e355"
+  },
+  "nvidia-nvjitlink-cu12": {
+   "version": "12.8.93",
+   "license_hint": "NVIDIA Proprietary Software",
+   "notices": {
+    "License.txt": "ad6f5853fba0ca0d159d0f58d49ae49830c2f8c93f7a92648b9ce90adb4c6ccd"
+   },
+   "record": "9049b7cf79d3125ab54261fe525b940bfe546f4f64dd104981beb7ba58405bc4",
+   "metadata": "776feab012c1f3efce8918975dc08aa01793aa33832d87b377caa0448cad4435"
+  },
+  "nvidia-nvtx-cu12": {
+   "version": "12.8.90",
+   "license_hint": "Apache 2.0",
+   "notices": {
+    "License.txt": "9e45e856bedccee9f67254082ca11851d954de2fed7448c4bed19ad9aab99a91"
+   },
+   "record": "1f65b7240936ebf683dedddddaeb69880de76abab40c26dbfeec6683cea7df32",
+   "metadata": "c63c23e04e8cf04143721ff718cba87a2ae5630a50451b77f8357a0d26133cf1"
+  },
+  "opencv-python": {
+   "version": "5.1.0.95",
+   "license_hint": "Apache 2.0",
+   "notices": {
+    "LICENSE-3RD-PARTY.txt": "62e642873f509a614458665c9e75522545bc6120ff45bda27617958725e22ff3",
+    "LICENSE.txt": "09d719058e782ac7bc71ba21c944e1136cde2bb957c0e888121f0218d6b5f02c"
+   },
+   "record": "23128e71650c47b0bdc56056b74be600233e32b6f630872f2288d158e52c2379",
+   "metadata": "8a4bd2571cbdeb02167afe3768223bcc0e1e8d63eab059a16f2f0648ee46c36f"
+  },
+  "OpenEXR": {
+   "version": "3.5.5",
+   "license_hint": "unknown",
+   "notices": {
+    "licenses/LICENSE.md": "84853c91d4c2e0310741d4773469d98bb93e61029608e0ba0882a3fffdf330bd"
+   },
+   "record": "2dc9b8ac55990902a49551e296383f6aa45c54c86719768d6292f1d89e40d6af",
+   "metadata": "95ee17fff0ca315eb4a1bb6f59fa6a4c3e04106460518f0b0b46b8d59f916838"
+  },
+  "packaging": {
+   "version": "26.4",
+   "license_hint": "Apache-2.0 OR BSD-2-Clause",
+   "notices": {
+    "licenses/LICENSE": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+    "licenses/LICENSE.APACHE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "licenses/LICENSE.BSD": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+   },
+   "record": "f126cfa5a988ba4ff9640e4bf3fd39c0f42fc05a83924b1cbd8e0e81fc2b0a55",
+   "metadata": "f2fe7a3440ed0e67f703ec9cf0275c9f9b27be0eae3844258606caa7b0c56d62"
+  },
+  "pillow": {
+   "version": "13.0.0",
+   "license_hint": "MIT-CMU",
+   "notices": {
+    "licenses/LICENSE": "dda12a98c1979cf3d94df1cff45d27a4cb3f04a60c76f76902ac54cac03ec0ce"
+   },
+   "record": "d705d6da4b04472eff0ac5d774ced9600934aaedcc61824c37e23b26c7d01871",
+   "metadata": "dba7fdfe24e302f46bae562f55d66cc367c0618abae9894a1ebec93dc8f0e511"
+  },
+  "plotly": {
+   "version": "5.24.1",
+   "license_hint": "MIT",
+   "notices": {
+    "LICENSE.txt": "8be31ef43f091ec4449b1ef2e238d009672fc30555a5193331bd095a4fa836a6"
+   },
+   "record": "d4de02510b09e8e58e55f22c3d56f55a81821f4e509ab96314c7ab85850a1109",
+   "metadata": "8f7ef33c0cd5d1532d8cec0eff848a8d15cedd8c86155795734a99ec6c02852d"
+  },
+  "psutil": {
+   "version": "7.2.2",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "LICENSE": "b89c063b3786e28e0c0a38f1931db61fed35e69dd2a2966fbecffee0f46c8d10"
+   },
+   "record": "2af7e87b12ad6542c1eaaf20a299c109fa09b9dc5d69faf745219bd61e8cfca6",
+   "metadata": "525f8ba78523cf7bc3759d62a105e7c57fd679ea702402b9449fb0746aa0217f"
+  },
+  "py-cpuinfo": {
+   "version": "9.0.0",
+   "license_hint": "MIT",
+   "notices": {
+    "LICENSE": "ddbaf76396bf5c7aa45975a21eafe2e22eecb7da5aa0db7cb0e6152faafef34d"
+   },
+   "record": "9fcf2ef7dd8b79c1b4974dae73a9ec146c535a1ecb7ca1f52e87537ddfd7fe0d",
+   "metadata": "ad115e96f84576861c5e75d760301b81d23143cfe25546b99541e01265379dc1"
+  },
+  "pycollada": {
+   "version": "0.9.3",
+   "license_hint": "BSD",
+   "notices": {
+    "licenses/COPYING": "101982d97d9bb81911191b76d8e2c99f49bc1c4ee43c596dda03225aa7346b89"
+   },
+   "record": "51e0b52a972a028e47e81c07b2b360ed526d8dd9e8fb1a8f7d25657afb3d255e",
+   "metadata": "7cc3630886283cd6610b713d90647b3679e38798b6d2fa136a49a0e104c4fafb"
+  },
+  "pycparser": {
+   "version": "3.12",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE": "0a9e78156ae8b96caf1b4f11ac2df424b83de29736f9e757630548a6272fdf90"
+   },
+   "record": "82e22bb4a55fcfb3e999c69dcbf31cadd864bfdb818b530dbef6e4d9528bb1f7",
+   "metadata": "ad8db5fe2b0e0a3b0e8419fe5041b80be92470a40b06bd9c1462a0a8bb637c92"
+  },
+  "pydantic": {
+   "version": "2.14.4",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "a9e186f3ca16b5eef84318e7a701721351a00cb7b8ae3a4394b67b49e3529ef3"
+   },
+   "record": "2895cd5a7abc4cef227f8f4b4a0463638f3b38933070dd22f965d95f14ad2d8b",
+   "metadata": "8f5e54d1880bfcdd9a002ae23f584484f73347b8e67b9c0697fd2a450dc2baae"
+  },
+  "pydantic_core": {
+   "version": "2.50.5",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "2afdd30d54b4d62b6f488a6bcc1546e84ec5061f13f4209c03d012348783795a"
+   },
+   "record": "6778ac18a5e5ad00f6b96ff8d303773f6cc8121032032f5f57c0efa06ff07b2b",
+   "metadata": "e2974df53f117ed0aa9af6b0ca3de6ee75ec50e774cf8a7499c8f80eaca07b75"
+  },
+  "PyGEL3D": {
+   "version": "0.8.2",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE.md": "cac8b2bee460ab079c950a7a40ba0927c6ac9f2928add0f42e290fc9e8c7a0cb"
+   },
+   "record": "fc020dfb7bdbf53f7140c22a227dfe923ff24f0a9bd649813959b54358ad763b",
+   "metadata": "53110530eee1b4a68b68bfec8124c25f670c6e250cc6e811cf19e5507e313e42"
+  },
+  "pyglet": {
+   "version": "2.1.19",
+   "license_hint": "unknown",
+   "notices": {
+    "licenses/LICENSE": "57e7eecb673c8d40cf3192633c4807fba8c81685329a37e1b763e1556d5ded34"
+   },
+   "record": "d9457241b2451e61f9fab954a48953650c301ecc49bb57df51d6e6fc665b3c34",
+   "metadata": "711e8af18ece67326453a7a3f73b3979c16d017ba5a058ae0abd264c5d51858e"
+  },
+  "pygltflib": {
+   "version": "1.16.5",
+   "license_hint": "License :: OSI Approved :: MIT License",
+   "notices": {
+    "licenses/LICENSE": "d8559cc854e956ee3e134756a93ba49c2fe8c2c9e5960d798ee2fdc4b8d33abc"
+   },
+   "record": "33c7244912df5f7d9484a0e4500777a6b126e3aed1b6c7a78409bb29e85c323b",
+   "metadata": "e867e781ff4caf96d9ea7fe0fa61764d45a22ffb187e7b5dd3ccc1abdf4d74a3"
+  },
+  "Pygments": {
+   "version": "2.21.1",
+   "license_hint": "BSD-2-Clause",
+   "notices": {
+    "licenses/LICENSE": "a9d66f1d526df02e29dce73436d34e56e8632f46c275bbdffc70569e882f9f17"
+   },
+   "record": "54df31286926bd0efafb44b090d61cc7f75b11b0cfa7db49254e7c9042fdee9c",
+   "metadata": "8246351f9f81c8f9e122e8e253d87f5710533b442d3f24e22d06ab2aacc230f7"
+  },
+  "pymeshlab": {
+   "version": "2025.7.post1",
+   "license_hint": "GPL3",
+   "notices": {
+    "licenses/LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+   },
+   "record": "6fd7b06eb2a26b0f20a18eabc4b09b7a7bf97954de82a0e12527200ec83c2d58",
+   "metadata": "0b241fadd012bb25e7d661001d6d2541ed41ad6123867fbd4abaa1f7d934fd9a"
+  },
+  "PyOpenGL": {
+   "version": "4.0.0",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/license.txt": "ca2e126953c397b0246fe7c3df5526633e52c0fa5303238946b1c533a4ac0611"
+   },
+   "record": "cad6127ab165ce4f1b16481e851e5419edb5a1daac87c8917b02db11fae706b5",
+   "metadata": "a8706955cc12cecf66357ed0cb1f365aa000e04ec4822a6e2d36a11847e2c0b2"
+  },
+  "pysplashsurf": {
+   "version": "0.14.2.0",
+   "license_hint": "MIT",
+   "notices": {},
+   "record": "42e569d413a57c47507cc893961e64e5d4a18c090fa7402486beafef75e5888b",
+   "metadata": "415b6c9c8b8dd0686a6ffd97d62bd30feed66d6f0f2bc0b9f1c3a31d82e958ce"
+  },
+  "python-dateutil": {
+   "version": "4.0.0",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE": "ba00f51a0d92823b5a1cde27d8b5b9d2321e67ed8da9bc163eff96d5e17e577e"
+   },
+   "record": "8eb8af9b580133411716fcc5be769bb547e537bc127a4a6ebf2d92e182e80cfd",
+   "metadata": "39adffb0c736bb6b6839f89fd158bb9b9ad54a3a795e0ea2ea53e79e1f821907"
+  },
+  "PyYAML": {
+   "version": "6.0.5",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "8d3928f9dc4490fd635707cb88eb26bd764102a7282954307d3e5167a577e8a4"
+   },
+   "record": "031fec791d1772c8de1f8f2469eba81e32c67e546e6508b5bbcde9b7576296da",
+   "metadata": "a1784fe204710a47f24ede2e0416a0a809f65d254aa8ed3b21cd125cbab5164a"
+  },
+  "quadrants": {
+   "version": "1.6.0",
+   "license_hint": "Apache-2.0",
+   "notices": {
+    "licenses/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+   },
+   "record": "012bf6fa10bb2fd9270c9cfb4c800ce35aa6777e035fd63f8fddbf99e2437486",
+   "metadata": "417b9c984a2b63d8123004c0558203c3f228767871797e0bc07c6e3376b1a9bd"
+  },
+  "rich": {
+   "version": "15.0.0",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "deed7c17a4318158190a3ea239cc879a5a50271cebb98ae7025f48fbe58dca15"
+   },
+   "record": "1b725253b1bd316b53169a3a0b35d03d6c81bad9009ddae73d8645fb3cd3f292",
+   "metadata": "fad34fc603fac4481bf81f8dd629492fc302c0ec31909c86644751512afb2e3b"
+  },
+  "rtree": {
+   "version": "1.4.1",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE.txt": "2e3e6e756da9258484bdd0e81dcd57c9094a58ca23c37c79b14cc23eeb6b7b21"
+   },
+   "record": "4f403d1bc1ece611674a80978e1df3e4e7763f8b8e0e4d129f71b7d31df9e8f9",
+   "metadata": "bdca97d6c73966af4a00c7b285720bc39a988f7b611eb84bc3cd14e5bfd98228"
+  },
+  "scikit-image": {
+   "version": "0.26.0",
+   "license_hint": "Files: *\n         Copyright: 2009-2022 the scikit-image team\n         License: BSD-3-Clause\n         \n         Files: do",
+   "notices": {
+    "LICENSE.txt": "611d3207504dcb4a808df209d2e7c9b4f2e89fe690f84735c0d548160966b527"
+   },
+   "record": "8dd0d6c9fa72c6d2b4e4b2579bf9215960d3ffd51a87541874f34aa5adb8ba83",
+   "metadata": "cf5dcb3e5b9a815b4327c02225afcd85edd56b90fbbddde5be944352a5986571"
+  },
+  "scipy": {
+   "version": "1.18.1",
+   "license_hint": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.\n         All rights reserved.\n         \n         Redistr",
+   "notices": {
+    "LICENSE.txt": "17e7db9ffa4913121fa2df484633a362456a482da736c99db4711a98473770ea"
+   },
+   "record": "cda958e21648ffe0b8528473532ef59f89db82bf1fa7d4a9a47161785046e979",
+   "metadata": "6d1ebfbce110009e25e8249fea05e21c0449735144e9bd8df1a52931f957c1ea"
+  },
+  "setuptools": {
+   "version": "84.2.1",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741"
+   },
+   "record": "03f770e022ed5af62052917e3441590b97d7f58ee66e514c343861cc38866d47",
+   "metadata": "24939b84ead30ff4581918c8d5a95aafd377f6a8afc61f30ea18358a8786bfa4"
+  },
+  "sympy": {
+   "version": "1.14.0",
+   "license_hint": "BSD",
+   "notices": {
+    "licenses/LICENSE": "07a5e9819f727b4986ad2829c7a29a6320d42575f720eb24d71b7fef573a0286"
+   },
+   "record": "cc06e5e2ce799efc4a9718eeb37130ef550511005a425e55742a3e35021f27fe",
+   "metadata": "b756c2fbfd5be05ac5bdb0ebca61f55618f30f633ed92d88a5687429313a7595"
+  },
+  "tenacity": {
+   "version": "9.2.1",
+   "license_hint": "Apache-2.0",
+   "notices": {
+    "licenses/LICENSE": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+   },
+   "record": "785b805d4f6503c91678815902fb0e900df8ba3fa6a070993493441b4aee2936",
+   "metadata": "1d30f0b4cd3cf1ad585400f9ea9c424e64c630ea63e57209a1f16fce72e68eb7"
+  },
+  "tetgen": {
+   "version": "0.8.4",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "ef781b94ef972e69777b03022520150b77ae9bd1c6e0225c452a14e82251e9e5"
+   },
+   "record": "074f02b25d8c11b87e554ace9e8ba0d618b351b095f496b2c5bc00952bb056f2",
+   "metadata": "d4db3032ec9c0107b07c292b3d1c8f006613feb313f43d4aff1a773b84de33de"
+  },
+  "tifffile": {
+   "version": "2026.12.12",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE": "3cf196b1625812d2d119518294043e71017fe858355a58eb48e1e35b61213ce9"
+   },
+   "record": "1dada6b0921c036eabd9f98eba38ee34b8024e003930caa3dcb87a287af9c33a",
+   "metadata": "7fc779dde1e4b8d862998042f78102da7c6a079ff79aba140d8b87bb2b5d73de"
+  },
+  "torch": {
+   "version": "2.8.0+cu128",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE": "3994910182010c5641a62d98bf6e549a1f59dffad6325536ff1dd46b48bcbdd5",
+    "licenses/NOTICE": "c2cc7bf0caec7652c2b460a8a470bea1677f241e4ab8e431df34cf17f5a9fec0"
+   },
+   "record": "99ae9401f694fb70f2ed37ccf3795466decf0c86166fd89a4518b8c1eb5a652c",
+   "metadata": "aad6db3dd1aeb1e9a59ab1143a372adba214646e6e8eb91c9e594d25b34c858c"
+  },
+  "trimesh": {
+   "version": "5.2.6",
+   "license_hint": "The MIT License (MIT)\n        \n        Copyright (c) 2023 Michael Dawson-Haggerty\n        \n        Permission is hereby ",
+   "notices": {
+    "licenses/LICENSE.md": "fe27b5ef8710676cc85255da28a32f394e2ef3f4ce47075a1c732a9ea1d7bd03"
+   },
+   "record": "a09f91b0399549de115958a1d7a9b3cbbd7e04c909f6b6af7f542890c8f88f46",
+   "metadata": "7bb519b2bfd9fc401a0740a0471b0b40b19c905fe214cb1b7b351a76d9bc169d"
+  },
+  "triton": {
+   "version": "3.4.0",
+   "license_hint": "License :: OSI Approved :: MIT License",
+   "notices": {
+    "licenses/LICENSE": "92640fb97222fd0a698ff28ce0c3782c172623f8d6c609b557636a80f28fb946"
+   },
+   "record": "67ae4cddc38ce5ed3fe32ab317db88d6225f3fde029f5eb7ff6b041d6e0e4393",
+   "metadata": "8496b57becd6f0fe732bf81570330383f25e2bc572a54bdec45671a23e1db189"
+  },
+  "typing_extensions": {
+   "version": "4.16.0",
+   "license_hint": "PSF-2.0",
+   "notices": {
+    "licenses/LICENSE": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+   },
+   "record": "9e07fea845cac76293d927afa7157a14ecba39b318bc8af236b8de530b7656c1",
+   "metadata": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46"
+  },
+  "typing-inspect": {
+   "version": "0.9.0",
+   "license_hint": "MIT",
+   "notices": {
+    "LICENSE": "f9d3567d00ca2337f769fb28c553cc590213ecefed4ed599110c10ded2ea0117"
+   },
+   "record": "1ca026790596e68932dbc97101cdff844e40c70d9e68c1a522b7172ee2cebdc2",
+   "metadata": "f74e005a3101f911eb941189f181aa5ec0be75f3a800dde2b9fb1097a56a57d9"
+  },
+  "typing-inspection": {
+   "version": "0.4.5",
+   "license_hint": "MIT",
+   "notices": {
+    "licenses/LICENSE": "804b59b25f2c31bd278f9202a19ae49a3945aa2664387e2d0a128c7cacc61ec3"
+   },
+   "record": "8fdad294a7b5fa8c5e09bf85e4f22f9b3e140611b46e8a4d71d551cffde6e0fb",
+   "metadata": "7306933907768b0098784e56dfd678242f52383ff3e35c10a4c150539393d6ec"
+  },
+  "tzdata": {
+   "version": "2026.6",
+   "license_hint": "Apache-2.0",
+   "notices": {
+    "licenses/LICENSE": "df58f69ea88683035d720b5375bcef0cf5aeaa98a1d098d572e0992c378deb46",
+    "licenses/licenses/LICENSE_APACHE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+   },
+   "record": "7264b3a15cf0a62ca4fe8429e35ae78fe380d58878647cefc95c42f19210ad1e",
+   "metadata": "8173da8700dd125e60c9caf7663d02ee3318851ee60d387b2b080f23a74a86a8"
+  },
+  "usd-core": {
+   "version": "26.11",
+   "license_hint": "LicenseRef-TOST-1.0",
+   "notices": {
+    "licenses/LICENSE.txt": "4d6e8e3a9bd0104e10c48e3bc6af2f0976448a70a377d20cef674740f96f4452"
+   },
+   "record": "ccb87920eef70d2af1edaaae08b71110d04ee103bcb6fcf106e9487d49c86211",
+   "metadata": "63ce80855d35f4f6ceabdf69fb17d36ddbd7ba5681c5a25621c0ab3666698d81"
+  },
+  "websockets": {
+   "version": "17.4",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE": "3d6a0c050d8bec52fabad502e45fb25bd02bcadbd70dea34d447b6a0ff4e6da8"
+   },
+   "record": "52a918ff26c0f0b4d5153395d34c2aae766d2d2bc90f9d383e6f641921b30231",
+   "metadata": "09b83a3c9da174e7f309c9052c45c06907b8011be1f22bdf58b4a1e26221d669"
+  },
+  "wrapt": {
+   "version": "2.5.2",
+   "license_hint": "BSD-2-Clause",
+   "notices": {
+    "licenses/LICENSE": "d4f66854a24dda2f2a5282912aedebe6b18186b86284510a433d78fadcd88e5d"
+   },
+   "record": "6554a2bde890e4e8b555f08aed9a5a5f56d6b5f34226f90adc47fe06a6b3715b",
+   "metadata": "ceab6c052af5f2dfe7d70e4e57521a9556c0f106a327aa897d66fd0c26e9db89"
+  },
+  "xacro": {
+   "version": "2.2.0",
+   "license_hint": "Copyright Robert Haschke, Bielefeld University\n        \n        Redistribution and use in source and binary forms, with ",
+   "notices": {
+    "licenses/LICENSE": "692eb740a356974c2cf68cec331ed6ec1137041e6e85f9709ef98d5f56d19607"
+   },
+   "record": "9f56ad876f59225d6ee3e065f90f68021c21271b4ca3a8c09666be385bc09530",
+   "metadata": "c7d4537e092af8d55aefae115af0e40524019acb251b02b8667ed0a1b4cc4071"
+  },
+  "zstandard": {
+   "version": "0.26.0",
+   "license_hint": "BSD-3-Clause",
+   "notices": {
+    "licenses/LICENSE": "788fe85e53724a40b299051c4abc9cf74d42b27e7968325b80891c25f79adb4b"
+   },
+   "record": "5e50cbf8b40d9de02fc4e6ee76767c8f46c0aa83d8c4f9b9f13bf5ca21c30ebd",
+   "metadata": "1e9271fd7ae1177bc6ee4e27e8de786b1f43bc12273cad8c1e1b5695ee1c856b"
+  }
+ },
+ "toolchain": {
+  "llvm_lock": "29253d1c95ccd87136e30937ab5c4b75ca446cd977e19278ceafafd16182e0cc",
+  "glslang": {},
+  "z3": "d83fda4b2e58d9b30f0f85b02a3eb48ca7d33ca88e9d4584249e698bc2e451cf",
+  "deb_copyright": {
+   "llvm-22": "b2ed2fd344e8ddbf2e0c83113bd40fa1853438be61a0ff20af5acd187c07cbf6",
+   "libz3-4": "807f874c81a0dbce7d4e32b1a4e1ef1e094b9a3fe8579f34e60fda4f2077289c",
+   "libclang-cpp22": "b2ed2fd344e8ddbf2e0c83113bd40fa1853438be61a0ff20af5acd187c07cbf6",
+   "libllvm22": "b2ed2fd344e8ddbf2e0c83113bd40fa1853438be61a0ff20af5acd187c07cbf6",
+   "clang-22": "b2ed2fd344e8ddbf2e0c83113bd40fa1853438be61a0ff20af5acd187c07cbf6",
+   "llvm-22-tools": "b2ed2fd344e8ddbf2e0c83113bd40fa1853438be61a0ff20af5acd187c07cbf6",
+   "llvm-22-runtime": "b2ed2fd344e8ddbf2e0c83113bd40fa1853438be61a0ff20af5acd187c07cbf6",
+   "libclang-rt-22-dev": "b2ed2fd344e8ddbf2e0c83113bd40fa1853438be61a0ff20af5acd187c07cbf6",
+   "llvm-22-linker-tools": "b2ed2fd344e8ddbf2e0c83113bd40fa1853438be61a0ff20af5acd187c07cbf6",
+   "lld-22": "b2ed2fd344e8ddbf2e0c83113bd40fa1853438be61a0ff20af5acd187c07cbf6",
+   "libclang-common-22-dev": "b2ed2fd344e8ddbf2e0c83113bd40fa1853438be61a0ff20af5acd187c07cbf6",
+   "llvm-22-dev": "b2ed2fd344e8ddbf2e0c83113bd40fa1853438be61a0ff20af5acd187c07cbf6"
+  }
+ },
+ "distribution": "NOT_RUN; license metadata is descriptive, not redistribution approval"
+}

@@ -1,0 +1,305 @@
+gs1 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.019921213388442993, "last_height_error": 4.380941390991211e-06, "last_speed": 2.095496483889292e-06, "slide": [0.024586200714111328, 0.008198857307434082], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+gs2 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.019921213388442993, "last_height_error": 4.380941390991211e-06, "last_speed": 2.095496483889292e-06, "slide": [0.024586200714111328, 0.008198857307434082], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+gs3 {"fall_max": 0.0038317394256592863, "velocity_max": 3.0612945556285354e-06, "vx": [0.599999725818634, 0.19999997317790985], "response_error": 2.741813660556147e-07, "contact_s": 0.5166666666666666, "penetration": 0.013569563627243042, "last_height_error": 4.4405460357666016e-06, "last_speed": 4.72185865874053e-06, "slide": [0.023320317268371582, 0.007734775543212891], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+gs4 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.01992127299308777, "last_height_error": 4.380941390991211e-06, "last_speed": 2.3305087779590394e-06, "slide": [0.024586200714111328, 0.008194446563720703], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+gs5 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.01992127299308777, "last_height_error": 4.380941390991211e-06, "last_speed": 2.3305087779590394e-06, "slide": [0.024586200714111328, 0.008194446563720703], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+ga0 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.019921213388442993, "last_height_error": 4.380941390991211e-06, "last_speed": 2.095496483889292e-06, "slide": [0.024586200714111328, 0.008198857307434082], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+ge0 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.019921213388442993, "last_height_error": 4.380941390991211e-06, "last_speed": 2.095496483889292e-06, "slide": [0.024586200714111328, 0.008198857307434082], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+ge2 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.019921213388442993, "last_height_error": 4.380941390991211e-06, "last_speed": 1.75518164269306e-06, "slide": [0.02458786964416504, 0.008198857307434082], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+ge3 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.019921213388442993, "last_height_error": 4.380941390991211e-06, "last_speed": 1.75518164269306e-06, "slide": [0.02458786964416504, 0.008198857307434082], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+gs1 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.019921213388442993, "last_height_error": 4.380941390991211e-06, "last_speed": 2.095496483889292e-06, "slide": [0.024586200714111328, 0.008198857307434082], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+gs2 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.019921213388442993, "last_height_error": 4.380941390991211e-06, "last_speed": 2.095496483889292e-06, "slide": [0.024586200714111328, 0.008198857307434082], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+gs3 {"fall_max": 0.0038317394256592863, "velocity_max": 3.0612945556285354e-06, "vx": [0.599999725818634, 0.19999997317790985], "response_error": 2.741813660556147e-07, "contact_s": 0.5166666666666666, "penetration": 0.013569563627243042, "last_height_error": 4.4405460357666016e-06, "last_speed": 4.72185865874053e-06, "slide": [0.023320317268371582, 0.007734775543212891], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+gs4 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.01992127299308777, "last_height_error": 4.380941390991211e-06, "last_speed": 2.3305087779590394e-06, "slide": [0.024586200714111328, 0.008194446563720703], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+gs5 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.01992127299308777, "last_height_error": 4.380941390991211e-06, "last_speed": 2.3305087779590394e-06, "slide": [0.024586200714111328, 0.008194446563720703], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+ga0 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.019921213388442993, "last_height_error": 4.380941390991211e-06, "last_speed": 2.095496483889292e-06, "slide": [0.024586200714111328, 0.008198857307434082], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+ge0 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.019921213388442993, "last_height_error": 4.380941390991211e-06, "last_speed": 2.095496483889292e-06, "slide": [0.024586200714111328, 0.008198857307434082], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+ge2 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.019921213388442993, "last_height_error": 4.380941390991211e-06, "last_speed": 1.75518164269306e-06, "slide": [0.02458786964416504, 0.008198857307434082], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+ge3 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.019921213388442993, "last_height_error": 4.380941390991211e-06, "last_speed": 1.75518164269306e-06, "slide": [0.02458786964416504, 0.008198857307434082], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+gs1 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.019921213388442993, "last_height_error": 4.380941390991211e-06, "last_speed": 2.095496483889292e-06, "slide": [0.024586200714111328, 0.008198857307434082], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+gs2 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.019921213388442993, "last_height_error": 4.380941390991211e-06, "last_speed": 2.095496483889292e-06, "slide": [0.024586200714111328, 0.008198857307434082], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+gs3 {"fall_max": 0.0038317394256592863, "velocity_max": 3.0612945556285354e-06, "vx": [0.599999725818634, 0.19999997317790985], "response_error": 2.741813660556147e-07, "contact_s": 0.5166666666666666, "penetration": 0.013569563627243042, "last_height_error": 4.4405460357666016e-06, "last_speed": 4.72185865874053e-06, "slide": [0.023320317268371582, 0.007734775543212891], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+gs4 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.01992127299308777, "last_height_error": 4.380941390991211e-06, "last_speed": 2.3305087779590394e-06, "slide": [0.024586200714111328, 0.008194446563720703], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+gs5 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.01992127299308777, "last_height_error": 4.380941390991211e-06, "last_speed": 2.3305087779590394e-06, "slide": [0.024586200714111328, 0.008194446563720703], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+ga0 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.019921213388442993, "last_height_error": 4.380941390991211e-06, "last_speed": 2.095496483889292e-06, "slide": [0.024586200714111328, 0.008198857307434082], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+ge0 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.019921213388442993, "last_height_error": 4.380941390991211e-06, "last_speed": 2.095496483889292e-06, "slide": [0.024586200714111328, 0.008198857307434082], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+ge2 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.019921213388442993, "last_height_error": 4.380941390991211e-06, "last_speed": 1.75518164269306e-06, "slide": [0.02458786964416504, 0.008198857307434082], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+ge3 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.019921213388442993, "last_height_error": 4.380941390991211e-06, "last_speed": 1.75518164269306e-06, "slide": [0.02458786964416504, 0.008198857307434082], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+readelf: Warning: Gap in build notes detected from 0xb896ca to 0x385c15f
+readelf: Warning: Gap in build notes detected from 0xa25ff0 to 0xb89607
+gs4 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.01992127299308777, "last_height_error": 4.380941390991211e-06, "last_speed": 2.3305087779590394e-06, "slide": [0.024586200714111328, 0.008194446563720703], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+24 bridge results and 49 samples
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+PASS SI 24fps 49 x 2 composed poses and velocity pairs 19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d
+A
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+
+Validation Result with no explicit variants set
+Success!
+B
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+
+Validation Result with no explicit variants set
+Success!
+motion
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+
+Validation Result with no explicit variants set
+Success!
+readelf: Warning: Gap in build notes detected from 0xb896ca to 0x385c15f
+readelf: Warning: Gap in build notes detected from 0xa25ff0 to 0xb89607
+gs4 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.01992127299308777, "last_height_error": 4.380941390991211e-06, "last_speed": 2.3305087779590394e-06, "slide": [0.024586200714111328, 0.008194446563720703], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+24 bridge results and 49 samples
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+PASS SI 24fps 49 x 2 composed poses and velocity pairs 19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d
+A
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+
+Validation Result with no explicit variants set
+Success!
+B
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+
+Validation Result with no explicit variants set
+Success!
+motion
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+
+Validation Result with no explicit variants set
+Success!
+readelf: Warning: Gap in build notes detected from 0xb896ca to 0x385c15f
+readelf: Warning: Gap in build notes detected from 0xa25ff0 to 0xb89607
+gs4 {"fall_max": 0.0076638412475587, "velocity_max": 2.346038818323848e-06, "vx": [0.5999999642372131, 0.20000006258487701], "response_error": 6.258487697530235e-08, "contact_s": 0.5208333333333334, "penetration": 0.01992127299308777, "last_height_error": 4.380941390991211e-06, "last_speed": 2.3305087779590394e-06, "slide": [0.024586200714111328, 0.008194446563720703], "max_contacts": 8} {'F01': True, 'F02': True, 'F03': True, 'F04': True}
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+24 bridge results and 49 samples
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+PASS SI 24fps 49 x 2 composed poses and velocity pairs 19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d
+A
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+
+Validation Result with no explicit variants set
+Success!
+B
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+
+Validation Result with no explicit variants set
+Success!
+motion
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+
+Validation Result with no explicit variants set
+Success!
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+PASS SI 24fps 49 x 2 composed poses and velocity pairs 19c0233bb0eda0946fe3756c3b2ee480eeae2e2871774e71f6844567d2a8c54d
+Viewport /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/jobs/SOURCE_CUSTOM/view.zdif1Agk
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+[22:00:37.216] [warning][opendcc.app.settings]: Failed to open application settings file. The settings file will be recreated. (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/app/core/settings.cpp:107)
+Hitchcock Qt compiled=6.8.3 loaded=6.8.3
+[22:00:38.697] [info][opendcc.base.packaging]: Fetching packages from the following directories: ["/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/jobs/SOURCE_CUSTOM/view.zdif1Agk/app/packages/*/package.toml", ] (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/filesystem_package_provider.cpp:48)
+[22:00:38.701] [info][opendcc.base.packaging]: Loading package 'opendcc.usd_editor.layer_cmds' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[22:00:38.701] [info][opendcc.base.packaging]: Loading library '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/jobs/SOURCE_CUSTOM/view.zdif1Agk/app/packages/opendcc.usd_editor.layer_cmds/lib/libopendcc.usd_editor.layer_cmds.so'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:533)
+[22:00:38.709] [info][opendcc.base.packaging]: Loading package 'opendcc.ui.code_editor' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[22:00:38.709] [info][opendcc.base.packaging]: Loading package 'opendcc.usd_editor.usd_layer_text' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[22:00:38.709] [info][opendcc.base.packaging]: Importing module 'opendcc.usd_editor.usd_layer_text'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:394)
+[22:00:39.123] [info][opendcc.base.packaging]: Loading package 'opendcc.usd_editor.usd_layers' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[22:00:39.123] [info][opendcc.base.packaging]: Loading library '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/jobs/SOURCE_CUSTOM/view.zdif1Agk/app/packages/opendcc.usd_editor.usd_layers/lib/libopendcc.usd_editor.usd_layers.so'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:533)
+[22:00:39.131] [info][opendcc.base.packaging]: Importing module 'opendcc.usd_editor.usd_layers'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:394)
+[22:00:39.149] [info][opendcc.base.packaging]: Loading package 'opendcc.usd_editor.usd_details_view' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[22:00:39.149] [info][opendcc.base.packaging]: Importing module 'opendcc.usd_editor.usd_details_view'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:394)
+[22:00:39.180] [info][opendcc.base.packaging]: Loading package 'opendcc.ui.scene_outliner' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[22:00:39.180] [info][opendcc.base.packaging]: Loading library '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/jobs/SOURCE_CUSTOM/view.zdif1Agk/app/packages/opendcc.ui.scene_outliner/lib/libopendcc.ui.scene_outliner.so'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:533)
+[22:00:39.186] [info][opendcc.base.packaging]: Loading package 'opendcc.usd_editor.common_cmds' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[22:00:39.186] [info][opendcc.base.packaging]: Loading library '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/jobs/SOURCE_CUSTOM/view.zdif1Agk/app/packages/opendcc.usd_editor.common_cmds/lib/libopendcc.usd_editor.common_cmds.so'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:533)
+[22:00:39.197] [info][opendcc.base.packaging]: Loading package 'opendcc.usd_editor.usd_outliner' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[22:00:39.197] [info][opendcc.base.packaging]: Loading library '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/jobs/SOURCE_CUSTOM/view.zdif1Agk/app/packages/opendcc.usd_editor.usd_outliner/lib/libopendcc.usd_editor.usd_outliner.so'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:533)
+[22:00:39.204] [info][opendcc.base.packaging]: Importing module 'opendcc.usd_editor.usd_outliner'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:394)
+[22:00:39.225] [info][opendcc.base.packaging]: Loading package 'opendcc.usd_editor.scene_indices' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[22:00:39.225] [info][opendcc.base.packaging]: Loading library '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/jobs/SOURCE_CUSTOM/view.zdif1Agk/app/lib/libopendcc.usd_editor.scene_indices.so'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:533)
+[22:00:39.227] [info][opendcc.base.packaging]: Loading package 'opendcc.usd_editor.expression_variables_toolbar' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[22:00:39.227] [info][opendcc.base.packaging]: Importing module 'opendcc.usd_editor.expression_variables_toolbar'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:394)
+[22:00:39.230] [info][opendcc.base.packaging]: Loading package 'opendcc.ui.script_editor' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[22:00:39.230] [info][opendcc.base.packaging]: Importing module 'opendcc.ui.script_editor'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:394)
+[22:00:39.245] [info][opendcc.base.packaging]: Loading package 'opendcc.usd_editor.common_tools' (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:120)
+[22:00:39.245] [info][opendcc.base.packaging]: Loading library '/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/jobs/SOURCE_CUSTOM/view.zdif1Agk/app/packages/opendcc.usd_editor.common_tools/lib/libopendcc.usd_editor.common_tools.so'... (/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/source/src/lib/opendcc/base/packaging/package_loader.cpp:533)
+qt.multimedia.ffmpeg: Using Qt multimedia with FFmpeg version 7.1 LGPL version 2.1 or later
+PulseAudioService: pa_context_connect() failed
+{
+  "pid": 797357,
+  "f0": {
+    "centroid": 187.58240049751242,
+    "count": 3216,
+    "tc": 0.0
+  },
+  "f8": {
+    "centroid": 262.5,
+    "count": 3162,
+    "tc": 8.0
+  },
+  "f24": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 24.0
+  },
+  "f48": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 48.0
+  },
+  "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+  "identity": {
+    "tbb": "2021.12.0",
+    "interface": 12120,
+    "executable": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/jobs/SOURCE_CUSTOM/view.zdif1Agk/app/bin/dcc_base.bin",
+    "build_id": "usd-v26.11.1-ec284aa60e6c60ce",
+    "python": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/jobs/SOURCE_CUSTOM/view.zdif1Agk/app/bin/dcc_base.bin",
+    "python_version": "3.12.16 (main, Dec 11 2026, 14:14:00) [Clang 23.1.3 ]",
+    "soabi": "cpython-312-x86_64-linux-gnu",
+    "version": [
+      0,
+      26,
+      11
+    ],
+    "paths": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/python3.12/site-packages/pxr",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/python3.12/site-packages/pxr/Usd/__init__.py",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/python3.12/site-packages/pxr/Usd/_usd.so"
+    ],
+    "plugins": {
+      "ar": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_ar.so",
+      "sdf": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_sdf.so",
+      "usd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usd.so",
+      "usdGeom": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdGeom.so",
+      "hdStorm": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/plugin/usd/hdStorm.so"
+    },
+    "maps": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/lib/libopendcc_core.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/lib/libusd_ipc_serialization.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/lib/libusd_live_share.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/plugin/usd/libusd_fallback_proxy.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/plugin/usd/libusd_fallback_proxy_utils.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libOpenImageIO.so.2.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libOpenImageIO_Util.so.2.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Core.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6DBus.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-crypto.so.3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-ssl.so.3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-va-drm.so.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-va-x11.so.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-va.so.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Gui.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Help.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Multimedia.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6MultimediaWidgets.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Network.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6OpenGL.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6OpenGLWidgets.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6PrintSupport.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Qml.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6QmlMeta.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6QmlModels.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6QmlWorkerScript.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Quick.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Sql.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Svg.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6SvgWidgets.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Test.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6UiTools.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Widgets.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6XcbQpa.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Xml.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libembree3.so.3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libpython3.12.so.1.0",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/packages/PySide6/libpyside6.abi3.so.6.8",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/packages/shiboken6/Shiboken.abi3.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/packages/shiboken6/libshiboken6.abi3.so.6.8",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/plugins/qt/platforms/libqxcb.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libosdCPU.so.3.6.1",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libosdGPU.so.3.6.1",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libtbb.so.12",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_ar.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_arch.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_boost.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_cameraUtil.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_garch.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_geomUtil.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_gf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_glf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hd.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdGp.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdSt.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdar.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdsi.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdx.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hgi.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hgiGL.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hgiInterop.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hio.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_js.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_kind.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_pcp.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_pegtl.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_plug.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_pxOsd.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_python.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_sdf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_sdr.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_tf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_trace.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_ts.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usd.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdGeom.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdHydra.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdImaging.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdImagingGL.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdLux.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdRender.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdShade.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdSkel.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdUI.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdUtils.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdVol.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_vt.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_work.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/plugin/usd/hdStorm.so",
+      "/usr/lib/x86_64-linux-gnu/libGLX_nvidia.so.580.196.07",
+      "/usr/lib/x86_64-linux-gnu/libnvidia-glcore.so.580.196.07"
+    ]
+  }
+}

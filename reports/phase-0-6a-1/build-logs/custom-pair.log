@@ -1,0 +1,10 @@
+SOURCE_CUSTOM 16776615241558588a20366da513b6644d1a1142cca08dd8b00984d49c56d2d0 c14883c340015c796a896fe8ce93978330261e210f5c7521b4f2f64bcf0d08fd
+Using Python 3.12.16 environment at: .lab/physical061/envs/SOURCE_CUSTOM
+Resolved 2 packages in 2ms
+Prepared 2 packages in 206ms
+Installed 2 packages in 164ms
+ + genesis-world==1.7.0 (from file:///home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/G1/dist/genesis_world-1.7.0-py3-none-any.whl)
+ + quadrants==1.6.0 (from file:///home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/Q1/dist/quadrants-1.6.0-cp312-cp312-linux_x86_64.whl)
+Using Python 3.12.16 environment at: .lab/physical061/envs/SOURCE_CUSTOM
+Checked 92 packages in 1ms
+All installed packages are compatible

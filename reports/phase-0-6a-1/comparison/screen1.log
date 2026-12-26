@@ -1,0 +1,6 @@
+SOURCE_CUSTOM qd-cpu
+SOURCE_CUSTOM smoke-cpu
+SOURCE_CUSTOM qd-cuda
+SOURCE_CUSTOM smoke-cuda
+SOURCE_CUSTOM rigid
+SOURCE_CUSTOM raster

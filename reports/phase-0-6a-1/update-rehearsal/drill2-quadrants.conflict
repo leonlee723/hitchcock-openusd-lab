@@ -1,0 +1,19 @@
+[
+ "diff --cc third_party/quadrants/quadrants/python/export_lang.cpp\n",
+ "index ed0bb0a,9423592..0000000\n",
+ "--- a/third_party/quadrants/quadrants/python/export_lang.cpp\n",
+ "+++ b/third_party/quadrants/quadrants/python/export_lang.cpp\n",
+ "@@@ -1050,8 -1050,7 +1050,12 @@@ void export_lang(nb::module_ &m) \n",
+ "  \n",
+ "    m.def(\"get_commit_hash\", get_commit_hash);\n",
+ "    m.def(\"get_version_string\", get_version_string);\n",
+ "++<<<<<<< HEAD\n",
+ " +  // Hitchcock 0.6A.1: opt-in diagnostic for the compiled binding.\n",
+ " +  m.def(\"hitchcock_build_marker\", []() { return std::string(\"hitchcock-qd-diagnostic-v1\"); });\n",
+ "++=======\n",
+ "+   // SYNTHETIC upstream annotation.\n",
+ "++>>>>>>> b2ab6396cf7f3fa43da6d60d4ab5361bd4b01596\n",
+ "    m.def(\"get_version_major\", get_version_major);\n",
+ "    m.def(\"get_version_minor\", get_version_minor);\n",
+ "    m.def(\"get_version_patch\", get_version_patch);\n"
+]

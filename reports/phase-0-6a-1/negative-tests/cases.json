@@ -1,0 +1,229 @@
+{
+ "wheel-as-local": {
+  "rc": 1,
+  "reason": "ValueError: WRONG_BUILD",
+  "command": [
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/gen/bin/python",
+   "-IB",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/candidate/experiments/physical06a1/guard.py",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/manifests/SOURCE_PRISTINE.json",
+   "0a06857376e101d897535fce50a72a7253c80a21fcd0abc530488dbe6de38f37",
+   "SOURCE_PRISTINE",
+   "cpu",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/gen",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061",
+   "qtest"
+  ]
+ },
+ "custom-as-pristine": {
+  "rc": 1,
+  "reason": "ValueError: WRONG_BUILD",
+  "command": [
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/SOURCE_CUSTOM/bin/python",
+   "-IB",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/candidate/experiments/physical06a1/guard.py",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/manifests/SOURCE_PRISTINE.json",
+   "0a06857376e101d897535fce50a72a7253c80a21fcd0abc530488dbe6de38f37",
+   "SOURCE_PRISTINE",
+   "cpu",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/SOURCE_CUSTOM",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061",
+   "qtest"
+  ]
+ },
+ "swapped-manifest": {
+  "rc": 1,
+  "reason": "ValueError: WRONG_BUILD",
+  "command": [
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/bin/python",
+   "-IB",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/candidate/experiments/physical06a1/guard.py",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/manifests/SOURCE_CUSTOM.json",
+   "0a06857376e101d897535fce50a72a7253c80a21fcd0abc530488dbe6de38f37",
+   "SOURCE_PRISTINE",
+   "cpu",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061",
+   "qtest"
+  ]
+ },
+ "wrong-wheel-sha": {
+  "rc": 1,
+  "reason": "ValueError: INVALID_ARTIFACT",
+  "command": [
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/bin/python",
+   "-IB",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/candidate/experiments/physical06a1/guard.py",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/negative/wrong-wheel-sha/test.json",
+   "d4e1824e9074b741e744b02bbc4ef54c9ebfd942591ae8da0d00b4a3e3d3170f",
+   "SOURCE_PRISTINE",
+   "cpu",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061",
+   "qtest"
+  ]
+ },
+ "abi": {
+  "rc": 1,
+  "reason": "ValueError: ABI_MISMATCH",
+  "command": [
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/bin/python",
+   "-IB",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/candidate/experiments/physical06a1/guard.py",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/negative/abi/test.json",
+   "434bfb1387486d745e01c9e4605b4a959e8b8e459321354f73ac31d078f66a34",
+   "SOURCE_PRISTINE",
+   "cpu",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061",
+   "qtest"
+  ]
+ },
+ "feature": {
+  "rc": 1,
+  "reason": "ValueError: UNAVAILABLE_DEVICE",
+  "command": [
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/bin/python",
+   "-IB",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/candidate/experiments/physical06a1/guard.py",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/negative/feature/test.json",
+   "91ac4928e74b29a2ee71c43b7894a6ff8c206857f40911321e25835e5cb32802",
+   "SOURCE_PRISTINE",
+   "cpu",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061",
+   "qtest"
+  ]
+ },
+ "missing-device": {
+  "rc": 1,
+  "reason": "ValueError: UNAVAILABLE_DEVICE",
+  "command": [
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/bin/python",
+   "-IB",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/candidate/experiments/physical06a1/guard.py",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/manifests/SOURCE_PRISTINE.json",
+   "0a06857376e101d897535fce50a72a7253c80a21fcd0abc530488dbe6de38f37",
+   "SOURCE_PRISTINE",
+   "cuda:99",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061",
+   "qtest"
+  ]
+ },
+ "wrong-interpreter": {
+  "rc": 1,
+  "reason": "ValueError: WRONG_SOURCE",
+  "command": [
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/SOURCE_CUSTOM/bin/python",
+   "-IB",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/candidate/experiments/physical06a1/guard.py",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/manifests/SOURCE_PRISTINE.json",
+   "0a06857376e101d897535fce50a72a7253c80a21fcd0abc530488dbe6de38f37",
+   "SOURCE_PRISTINE",
+   "cpu",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061",
+   "qtest"
+  ]
+ },
+ "stale-cache": {
+  "rc": 1,
+  "reason": "ValueError: WRONG_BUILD",
+  "command": [
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/bin/python",
+   "-IB",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/candidate/experiments/physical06a1/guard.py",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/manifests/SOURCE_PRISTINE.json",
+   "0a06857376e101d897535fce50a72a7253c80a21fcd0abc530488dbe6de38f37",
+   "SOURCE_PRISTINE",
+   "cpu",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061",
+   "qtest"
+  ]
+ },
+ "shadow": {
+  "rc": 1,
+  "reason": "ValueError: WRONG_SOURCE",
+  "command": [
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/bin/python",
+   "-IB",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/candidate/experiments/physical06a1/guard.py",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/manifests/SOURCE_PRISTINE.json",
+   "0a06857376e101d897535fce50a72a7253c80a21fcd0abc530488dbe6de38f37",
+   "SOURCE_PRISTINE",
+   "cpu",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061",
+   "qtest"
+  ]
+ },
+ "genesis-record": {
+  "rc": 1,
+  "reason": "ValueError: WRONG_BUILD",
+  "command": [
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/bin/python",
+   "-IB",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/candidate/experiments/physical06a1/guard.py",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/negative/genesis-record/test.json",
+   "e8e9254af5f954fa44f8f041c548a23d05783a99bf36be3f7b6832edd8017f6e",
+   "SOURCE_PRISTINE",
+   "cpu",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061",
+   "qtest"
+  ]
+ },
+ "native": {
+  "rc": 1,
+  "reason": "ValueError: INVALID_ARTIFACT",
+  "command": [
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/bin/python",
+   "-IB",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/candidate/experiments/physical06a1/guard.py",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/manifests/SOURCE_PRISTINE.json",
+   "0a06857376e101d897535fce50a72a7253c80a21fcd0abc530488dbe6de38f37",
+   "SOURCE_PRISTINE",
+   "cpu",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061",
+   "qtest"
+  ]
+ },
+ "resource": {
+  "rc": 1,
+  "reason": "ValueError: INVALID_ARTIFACT",
+  "command": [
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/bin/python",
+   "-IB",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/candidate/experiments/physical06a1/guard.py",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/manifests/SOURCE_PRISTINE.json",
+   "0a06857376e101d897535fce50a72a7253c80a21fcd0abc530488dbe6de38f37",
+   "SOURCE_PRISTINE",
+   "cpu",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061",
+   "qtest"
+  ]
+ },
+ "dependency": {
+  "rc": 1,
+  "reason": "ValueError: DEPENDENCY_MISMATCH",
+  "command": [
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK/bin/python",
+   "-IB",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/candidate/experiments/physical06a1/guard.py",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/manifests/SOURCE_PRISTINE.json",
+   "0a06857376e101d897535fce50a72a7253c80a21fcd0abc530488dbe6de38f37",
+   "SOURCE_PRISTINE",
+   "cpu",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061/envs/ROLLBACK",
+   "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical061",
+   "qtest"
+  ]
+ },
+ "collision": {
+  "reason": "BUSY"
+ }
+}

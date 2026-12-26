@@ -1,0 +1,10 @@
+ID  研究       能力        分母、依据和实际边界
+S01 PARTIAL    PARTIAL     1/1 授权冻结，402 路径，1 annotated tag；90 条用户状态保留。官方相机写入 6 个未登记的 Numba 缓存路径；旧目录零写入 FAIL。entry/post/freeze/regression/cache-incident.sha256
+S02 PASS       PARTIAL     2/2 上游、1773/2522 路径入选、10/10 原生依赖，构建 12 包、实验环境 92 包；商业再分发 NOT_RUN。source-inventory.json、locks、build-logs
+S03 PASS       PASS        2/2 squash、2/2 fresh tree 校验，原有 3 项 SDK subtree verify。候选工作树，正式合并 NOT_RUN。update-rehearsal/restore2.log、base-restore.log
+S04 PASS       PASS        本地 Q0d/Q1 各 2 设备，主矩阵 18 个核心 worker 含参考版，108 个规模/进程组合含补测。首次窄测性能有波动，跨平台 NOT_RUN。build-manifests、comparison
+S05 PASS       PASS        本地 G0/G1 绑定 Q0d/Q1，4/4 本地版本设备组合，20 个本地刚体任务，加官方 10 对照。solver 选型未定。runtime-manifests
+S06 PASS       PASS        14/14 子进程拒绝，1/1 锁竞争，6/6 快照拒绝，2/2 被停进程重新启动。negative-tests、regression/restart.log。非通用安全沙箱
+S07 PARTIAL    PARTIAL     主矩阵 63/63，追加 18/18，独立上游函数 21/21，主项目 202、专项 20，20 回归命令符合预期。USD 9/9、Storm 4/4 帧。相机 P0 数值 3/3，额外边缘严格对齐 0/3；已知缓存例外。comparison、regression
+S08 PASS       PASS        2 补丁，2 次真实历史更新，2 个合成无冲突与 2 个合成冲突，8/8 更新/回退进程，4/4 恢复轨迹比对。未来 upstream 版本 NOT_RUN。update-rehearsal
+S09 PARTIAL    PARTIAL     3/3 历史阶段所有登记文件重新校验，14/14 handoff。报告、ADR 和重放手册已交付。未登记旧缓存索引无备份，旧目录全量不变条件未通过。delivery、checksums.sha256、local-files.json、regression

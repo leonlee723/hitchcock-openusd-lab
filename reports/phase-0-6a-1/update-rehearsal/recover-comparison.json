@@ -1,0 +1,74 @@
+{
+ "UPDATE-cpu": {
+  "build": "ccab6b6704c9f5795e5022618cec3f0ce36cd4de2b2d0407299bf53085e49551",
+  "native": "5ee014e98995e84967ac75a7332215866200cde3dcb23006f1c61c6b5cdb62fd",
+  "probe": [
+   480
+  ],
+  "marker": "hitchcock-qd-diagnostic-v1",
+  "vs_base": {
+   "position_m": 0.0,
+   "early_velocity_mps": 0.0,
+   "all_columns": 0.0
+  },
+  "digests": [
+   "6ad2ac9d685a3ca43ee8998f9300f584109d1988b198100e6111b3ac4dcaaecc",
+   "9c4ecd62c05347777ba4bab0d6259e02037d2fd4ce3af5c35338666880b3e4ec",
+   "3b8b4d33f7e0401dac353dc6551dfa5a63981cc7b0e0ad8afba64895a3402254"
+  ]
+ },
+ "UPDATE-cuda": {
+  "build": "ccab6b6704c9f5795e5022618cec3f0ce36cd4de2b2d0407299bf53085e49551",
+  "native": "5ee014e98995e84967ac75a7332215866200cde3dcb23006f1c61c6b5cdb62fd",
+  "probe": [
+   480
+  ],
+  "marker": "hitchcock-qd-diagnostic-v1",
+  "vs_base": {
+   "position_m": 0.0,
+   "early_velocity_mps": 0.0,
+   "all_columns": 0.0
+  },
+  "digests": [
+   "eef975906c211941fbb47a4640ca261ba7171b9765bc9016f56870577d20c367",
+   "6a9218f3382ca0fe890ca87f8c2af30846718c1764189f2ba68ffe70470fdca7",
+   "e7fee5ee66f16e9059a9ec3c1639c2d4adfddf86472e253d45a6d26c3ebbc5e1"
+  ]
+ },
+ "ROLLBACK-cpu": {
+  "build": "5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f",
+  "native": "a4cf4858fa5d9631f763d16677785cdc2c41cc14b10be23ea1258efd746c857d",
+  "probe": [
+   480
+  ],
+  "marker": null,
+  "vs_base": {
+   "position_m": 0.0,
+   "early_velocity_mps": 0.0,
+   "all_columns": 0.0
+  },
+  "digests": [
+   "6ad2ac9d685a3ca43ee8998f9300f584109d1988b198100e6111b3ac4dcaaecc",
+   "9c4ecd62c05347777ba4bab0d6259e02037d2fd4ce3af5c35338666880b3e4ec",
+   "3b8b4d33f7e0401dac353dc6551dfa5a63981cc7b0e0ad8afba64895a3402254"
+  ]
+ },
+ "ROLLBACK-cuda": {
+  "build": "5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f",
+  "native": "a4cf4858fa5d9631f763d16677785cdc2c41cc14b10be23ea1258efd746c857d",
+  "probe": [
+   480
+  ],
+  "marker": null,
+  "vs_base": {
+   "position_m": 0.0,
+   "early_velocity_mps": 0.0,
+   "all_columns": 0.0
+  },
+  "digests": [
+   "eef975906c211941fbb47a4640ca261ba7171b9765bc9016f56870577d20c367",
+   "6a9218f3382ca0fe890ca87f8c2af30846718c1764189f2ba68ffe70470fdca7",
+   "e7fee5ee66f16e9059a9ec3c1639c2d4adfddf86472e253d45a6d26c3ebbc5e1"
+  ]
+ }
+}

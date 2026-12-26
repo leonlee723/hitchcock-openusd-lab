@@ -6,5 +6,6 @@
         "${workspaceFolder}/third_party/openhands-sdk",
         "${workspaceFolder}/third_party/openhands-tools"
     ],
-    "cmake.sourceDirectory": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/third_party/opendcc"
+    "cmake.sourceDirectory": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/third_party/opendcc",
+    "cmake.configureOnOpen": false
 }

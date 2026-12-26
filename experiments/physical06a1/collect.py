@@ -1,6 +1,6 @@
 """Index only experiment-owned outputs. Do not recurse into environment or cache trees."""
 from matrix import *
-import re
+import re,json
 def collect(root,lab,e):
     indexed={}
     def add(p):

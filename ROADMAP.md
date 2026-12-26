@@ -61,35 +61,37 @@
 - [x] P3-06　Runtime Manager 可以正确启动相关环境。
 - [x] P3-07　[可复现的上游更新、冲突处理和回退](reports/v0.3/phase3/subtrees.md)。
 
-## Phase 4 · Harness 与首个 External Agent · NOT_RUN
+## Phase 4 · Harness 与首个 External Agent · PASS
 
 实现自有 Agent Interface、Agent Registry、Strands Tool 适配和 OpenHands Worker。先直接通过 CLI 验证真实编码任务。
 
 **交付与复核**　提供配置注册与动态注册记录、延迟启动证据、真实 OpenHands 修改文件和执行测试的轨迹、产物引用及错误案例。
 
-- [ ] P4-01　Agent Registry 可以注册和查询 Agent。
-- [ ] P4-02　支持配置注册和 Python API 注册。
-- [ ] P4-03　支持 Internal 和 External Agent。
-- [ ] P4-04　OpenHands 注册为第一个 External Agent。
-- [ ] P4-05　通过真实 OpenHands Adapter 执行编码任务。
-- [ ] P4-06　能够将 OpenHands 暴露为 Strands Tool。
-- [ ] P4-07　通过 CLI 可以调用已注册的 Agent。
+- [x] P4-01　Agent Registry 可以注册和查询 Agent。
+- [x] P4-02　支持配置注册和 Python API 注册。
+- [x] P4-03　支持 Internal 和 External Agent。
+- [x] P4-04　OpenHands 注册为第一个 External Agent。
+- [x] P4-05　通过真实 OpenHands Adapter 执行编码任务。DeepSeek 实测完成纠错、复测及独立验算，见[验收记录](reports/v0.3/phase4/README.md)。
+- [x] P4-06　能够将 OpenHands 暴露为 Strands Tool。
+- [x] P4-07　通过 CLI 可以调用已注册的 Agent。
 
-## Phase 5 · 进程内 Prop Agent 与书桌 · NOT_RUN
+**Phase 4 配套工程**　[VS Code 源码搜索路径](.vscode/settings.json)和[独立模型地址](configs/models.example.toml)已纳入测试。
 
-实现测试副导演和首个业务 Internal Agent。先直调 Prop，再由 CLI 对话经副导演完成真实委派。
+## Phase 5 · 进程内 Prop Agent 与书桌 · PASS
+
+实现测试副导演和首个业务 Internal Agent。已直调 Prop，再由 CLI 对话经副导演完成真实委派。见[复核报告与资产](reports/v0.3/phase5/README.md)。
 
 **交付与复核**　按[书桌验收](ASSET_AUTHORING.md)交付规格、计划、生成程序、参数、USD、独立报告、任务轨迹。记录进程和环境身份，区分代码生成、执行与校验。
 
-- [ ] P5-01　Prop Agent 注册为 Internal Agent。
-- [ ] P5-02　Prop Agent 与 Harness 在同一个 Python 进程及 Environment 中运行。
-- [ ] P5-03　Prop Agent 经注册表调用独立环境、独立进程中的 OpenHands。解释器版本可相同。
-- [ ] P5-04　OpenHands 生成实际的 OpenUSD Python 代码。
-- [ ] P5-05　代码能够被正确执行。
-- [ ] P5-06　生成合法的 USD Asset。
-- [ ] P5-07　使用 OpenUSD API 验证 Stage、Prim、Geometry 和 Material。
-- [ ] P5-08　通过 CLI 完成整个调用链路。
-- [ ] P5-09　生成 Agent 调用记录及实验报告。
+- [x] P5-01　Prop Agent 注册为 Internal Agent。
+- [x] P5-02　Prop Agent 与 Harness 在同一个 Python 进程及 Environment 中运行。
+- [x] P5-03　Prop Agent 经注册表调用独立环境、独立进程中的 OpenHands。解释器版本可相同。
+- [x] P5-04　OpenHands 生成实际的 OpenUSD Python 代码。
+- [x] P5-05　代码能够被正确执行。
+- [x] P5-06　生成合法的 USD Asset。
+- [x] P5-07　使用 OpenUSD API 验证 Stage、Prim、Geometry 和 Material。
+- [x] P5-08　通过 CLI 完成整个调用链路。
+- [x] P5-09　生成 Agent 调用记录及实验报告。
 
 ## Phase 6 · 扩展性验证与交付 · NOT_RUN
 

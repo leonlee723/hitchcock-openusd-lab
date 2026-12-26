@@ -36,4 +36,14 @@ asyncio.run(main())
 PY
 ```
 
-[Invocation.register](src/hitchcock/invocation.py) 将服务 ID、方法、输入与输出 Schema、验证函数绑定到一个异步 handler 或一个已启用的 Worker。新增独立服务时要同时提供相应 Worker 实现和握手信息。当前 worker.py 专供 probe。调用方可用 asyncio.create_task 启动 invoke，收到 started 后用 task.cancel() 取消，等待任务并处理 Failure。单通道不会自动排队或重放。示例见[生命周期测试](tests/test_invocation.py)。
+[Invocation.register](src/hitchcock/invocation.py) 将服务 ID、方法、输入与输出 Schema、验证函数绑定到一个异步 handler 或一个已启用的 Worker。新增独立服务时要同时提供相应 Worker 实现和握手信息。worker.py 按服务选择 probe 或 coding.openhands 处理器。调用方可用 asyncio.create_task 启动 invoke，收到 started 后用 task.cancel() 取消，等待任务并处理 Failure。单通道不会自动排队或重放。示例见[生命周期测试](tests/test_invocation.py)。
+
+## Phase 4 Agent 接入
+
+通过 [configured](src/hitchcock/agents.py) 获取 Registry。在 `async with registry.invocation` 内用 `await registry.invoke("openhands", task, caller="cli", task_id=task_id)` 直接调用，或将 `as_strands_tool(registry, "openhands", task_id=task_id)` 交给 Strands Agent。工具绑定一次编码任务，重试须换新的任务 ID。可执行示例见[跨进程回放](experiments/agents/check.py)。
+
+进程内实现可用 register 传入 AgentSpec 和无参工厂，或用 load 显式提供工厂名到工厂的映射。配置不能任意导入 Python 模块。首次调用才构造异步处理函数。两条路径见[注册测试](tests/test_agents.py)。
+
+## Phase 5 · 离线复核
+
+完成 SDK 和现有 OpenUSD 本机构建后，运行 `./hitchcock runtime run core experiments/desk/recheck.py`。脚本核验归档清单，在临时目录执行三套生成程序及其测试，重新打开九份场景并比较字节和宽度变化。不会请求模型。说明见[阶段报告](reports/v0.3/phase5/README.md)。

@@ -43,17 +43,21 @@ flowchart TD
 
 见[运行时](RUNTIME_MANAGEMENT.md)、[通信契约](COMMUNICATION_PROTOCOL.md)、[Agent 设计](AGENT_HARNESS.md)与[接入指南](INTEGRATION_GUIDE.md)。
 
+### Strands 与宿主职责
+
+副导演和 Prop 各有独立的 Strands Agent Loop。Prop 选择规划、编码、单个变体的构建及检查工具，也可根据错误重新委派。宿主只提供能力并检查前置条件与发布证据。详见 [Agent Harness](AGENT_HARNESS.md)。工具的本地函数签名与跨进程协议独立。更换为 MCP 客户端时仍需保留宿主的任务约束和结果校验。
+
 ### 跨 Python 环境的 Agent 调用
 
-**v0.3 用 stdio + JSON-RPC 2.0 调用独立 Worker，正式跨进程接口规划为 gRPC + Protocol Buffers。** [Phase 2](reports/v0.3/phase2/README.md) 已用探针服务验证进程边界和通信。下文的 Agent 委派和书桌生成仍是设计样例。RPC 边界由进程决定。即使两个环境都采用同一版本的 Python，OpenHands 仍在独立进程运行。
+**v0.3 用 stdio + JSON-RPC 2.0 调用独立 Worker，正式跨进程接口规划为 gRPC + Protocol Buffers。** [Phase 2](reports/v0.3/phase2/README.md) 已用探针服务验证进程边界和通信。[Phase 5](reports/v0.3/phase5/README.md) 已跑通书桌委派。下文的示意帧用于说明协议，实际文件名和请求见运行记录。RPC 边界由进程决定。即使两个环境都采用同一版本的 Python，OpenHands 仍在独立进程运行。
 
 | 调用段 | 执行位置 | 调用方式 |
 |---|---|---|
 | 测试副导演 → Prop | Core 进程 A，环境 `hitchcock-core` | Strands Tool 适配器调用进程内 Python 方法 |
 | Prop → OpenHands Adapter | 进程 A | Agent Registry 解析 `openhands`，校验权限和输入。Adapter 构造服务 `coding.openhands` 的 `run` 请求 |
-| Invocation → Worker | 进程 A → 进程 B，环境 `openhands` | Service Registry 绑定 `openhands-worker`。Runtime Manager 提供进程和通道，Transport 负责收发 |
+| Invocation → Worker | 进程 A → 进程 B，环境 `openhands` | Service Registry 绑定 `openhands-coding`。Runtime Manager 提供进程和通道，Transport 负责收发 |
 | Worker → OpenHands SDK | 进程 B | Worker 端 Transport 解包，服务处理器创建 SDK 会话并执行 Agent Loop。Core 无需安装或导入 OpenHands SDK |
-| Prop → USD 执行与验证 | 兼容时在 A，否则在独立 USD Worker | 使用返回的生成器和参数引用发起新的服务调用，单独记录 USD 校验结论 |
+| Prop → USD 执行与验证 | Core 服务分别启动独立 pxr 子进程 | usd.build 运行生成器，usd.validate 从磁盘重新打开 Stage。两个子进程使用 environments/core.sh 启动，输入输出为本机文件 |
 
 #### 一次书桌任务的调用顺序
 

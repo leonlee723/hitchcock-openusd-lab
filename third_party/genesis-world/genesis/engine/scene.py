@@ -2167,6 +2167,10 @@ class Scene(BuildableMixin, RBC):
         """The scene's top-level simulator."""
         return self._sim
 
+    def hitchcock_step_count(self) -> int:
+        """Hitchcock 0.6A.1 diagnostic. Return the current batch step without advancing it."""
+        return self.sim.cur_step_global
+
     @property
     def solvers(self):
         """All the solvers managed by the scene's simulator."""

@@ -1,0 +1,608 @@
+{
+  "pid": 1866483,
+  "f0": {
+    "centroid": 187.58240049751242,
+    "count": 3216,
+    "tc": 0.0
+  },
+  "f8": {
+    "centroid": 262.5,
+    "count": 3162,
+    "tc": 8.0
+  },
+  "f24": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 24.0
+  },
+  "f48": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 48.0
+  },
+  "stream": [
+    {
+      "step": 10,
+      "age_ms": 452.00217398814857,
+      "xyz": [
+        [
+          -1.6942708492279053,
+          0.0,
+          1.7906328439712524
+        ],
+        [
+          1.7019097805023193,
+          0.0,
+          1.7906328439712524
+        ]
+      ]
+    },
+    {
+      "step": 30,
+      "age_ms": 524.614037014544,
+      "xyz": [
+        [
+          -1.6537495851516724,
+          0.0,
+          1.7208046913146973
+        ],
+        [
+          1.7154171466827393,
+          0.0,
+          1.7208046913146973
+        ]
+      ]
+    },
+    {
+      "step": 60,
+      "age_ms": 429.79518001084216,
+      "xyz": [
+        [
+          -1.5787478685379028,
+          0.0,
+          1.488328218460083
+        ],
+        [
+          1.7404189109802246,
+          0.0,
+          1.488328218460083
+        ]
+      ]
+    },
+    {
+      "step": 80,
+      "age_ms": 488.9581919996999,
+      "xyz": [
+        [
+          -1.5287467241287231,
+          0.0,
+          1.2481876611709595
+        ],
+        [
+          1.7570867538452148,
+          0.0,
+          1.2481876611709595
+        ]
+      ]
+    },
+    {
+      "step": 110,
+      "age_ms": 368.25373099418357,
+      "xyz": [
+        [
+          -1.4537450075149536,
+          0.0,
+          0.7602426409721375
+        ],
+        [
+          1.7820885181427002,
+          0.0,
+          0.7602426409721375
+        ]
+      ]
+    },
+    {
+      "step": 130,
+      "age_ms": 414.3181649851613,
+      "xyz": [
+        [
+          -1.4212886095046997,
+          7.766772114337073e-09,
+          0.5080410242080688
+        ],
+        [
+          1.7929081916809082,
+          -3.2091840296288865e-08,
+          0.5080384016036987
+        ]
+      ]
+    },
+    {
+      "step": 150,
+      "age_ms": 490.84427100024186,
+      "xyz": [
+        [
+          -1.4226666688919067,
+          6.017135234515081e-08,
+          0.5081414580345154
+        ],
+        [
+          1.7924504280090332,
+          -1.379645482302294e-07,
+          0.5081325769424438
+        ]
+      ]
+    },
+    {
+      "step": 170,
+      "age_ms": 556.9190160022117,
+      "xyz": [
+        [
+          -1.4220517873764038,
+          9.148001481662504e-06,
+          0.49994468688964844
+        ],
+        [
+          1.7926868200302124,
+          -1.0274063555471002e-07,
+          0.49994510412216187
+        ]
+      ]
+    },
+    {
+      "step": 200,
+      "age_ms": 471.1094269878231,
+      "xyz": [
+        [
+          -1.4220517873764038,
+          9.134055289905518e-06,
+          0.4999447166919708
+        ],
+        [
+          1.7926868200302124,
+          -1.1620746676044291e-07,
+          0.4999450743198395
+        ]
+      ]
+    },
+    {
+      "step": 220,
+      "age_ms": 501.38986101956107,
+      "xyz": [
+        [
+          -1.4220517873764038,
+          9.119029527937528e-06,
+          0.4999447166919708
+        ],
+        [
+          1.7926868200302124,
+          -1.1077334960418739e-07,
+          0.4999450743198395
+        ]
+      ]
+    },
+    {
+      "step": 240,
+      "age_ms": 497.037121996982,
+      "xyz": [
+        [
+          -1.4220517873764038,
+          9.114462955039926e-06,
+          0.4999447166919708
+        ],
+        [
+          1.7926868200302124,
+          -1.0482841616976657e-07,
+          0.4999450743198395
+        ]
+      ]
+    },
+    {
+      "step": 270,
+      "age_ms": 381.3995590026025,
+      "xyz": [
+        [
+          -1.4220517873764038,
+          9.116923138208222e-06,
+          0.4999447166919708
+        ],
+        [
+          1.7926868200302124,
+          -1.0956438956100101e-07,
+          0.4999450743198395
+        ]
+      ]
+    },
+    {
+      "step": 290,
+      "age_ms": 390.4537610069383,
+      "xyz": [
+        [
+          -1.4220519065856934,
+          9.133542334893718e-06,
+          0.49994468688964844
+        ],
+        [
+          1.7926868200302124,
+          -9.262543443355753e-08,
+          0.4999450743198395
+        ]
+      ]
+    },
+    {
+      "step": 310,
+      "age_ms": 377.69453998771496,
+      "xyz": [
+        [
+          -1.4220519065856934,
+          9.107412552111782e-06,
+          0.49994468688964844
+        ],
+        [
+          1.7926868200302124,
+          -1.0316409060351361e-07,
+          0.4999450743198395
+        ]
+      ]
+    },
+    {
+      "step": 330,
+      "age_ms": 456.9550600135699,
+      "xyz": [
+        [
+          -1.4220519065856934,
+          9.129467798629776e-06,
+          0.49994468688964844
+        ],
+        [
+          1.7926868200302124,
+          -1.2292409223846334e-07,
+          0.4999450743198395
+        ]
+      ]
+    },
+    {
+      "step": 350,
+      "age_ms": 527.076530008344,
+      "xyz": [
+        [
+          -1.4220519065856934,
+          9.12662835617084e-06,
+          0.49994468688964844
+        ],
+        [
+          1.7926868200302124,
+          -1.0567902819502706e-07,
+          0.4999450743198395
+        ]
+      ]
+    },
+    {
+      "step": 380,
+      "age_ms": 432.0692620240152,
+      "xyz": [
+        [
+          -1.4220519065856934,
+          9.109388884098735e-06,
+          0.49994468688964844
+        ],
+        [
+          1.7926868200302124,
+          -1.0142487383291154e-07,
+          0.4999450743198395
+        ]
+      ]
+    },
+    {
+      "step": 400,
+      "age_ms": 507.32978599262424,
+      "xyz": [
+        [
+          -1.4220519065856934,
+          9.1328147391323e-06,
+          0.49994468688964844
+        ],
+        [
+          1.7926867008209229,
+          -1.0640879111178947e-07,
+          0.49994510412216187
+        ]
+      ]
+    },
+    {
+      "step": 430,
+      "age_ms": 327.38670500111766,
+      "xyz": [
+        [
+          -1.4220519065856934,
+          9.134370884567033e-06,
+          0.49994468688964844
+        ],
+        [
+          1.7926865816116333,
+          -9.647187226846654e-08,
+          0.4999450743198395
+        ]
+      ]
+    },
+    {
+      "step": 450,
+      "age_ms": 383.7089400039986,
+      "xyz": [
+        [
+          -1.4220519065856934,
+          9.13270196178928e-06,
+          0.49994468688964844
+        ],
+        [
+          1.7926865816116333,
+          -9.982641557826355e-08,
+          0.4999450743198395
+        ]
+      ]
+    },
+    {
+      "step": 470,
+      "age_ms": 438.7047110067215,
+      "xyz": [
+        [
+          -1.4220519065856934,
+          9.127580597123597e-06,
+          0.49994468688964844
+        ],
+        [
+          1.7926865816116333,
+          -1.2932795812048425e-07,
+          0.4999450743198395
+        ]
+      ]
+    },
+    {
+      "step": 480,
+      "age_ms": 679.4054290221538,
+      "xyz": [
+        [
+          -1.4220519065856934,
+          9.106926881941035e-06,
+          0.49994468688964844
+        ],
+        [
+          1.7926865816116333,
+          -1.3034905066433566e-07,
+          0.4999450743198395
+        ]
+      ]
+    }
+  ],
+  "live10": {
+    "centroid": 187.6218383713757,
+    "count": 3242,
+    "tc": 1.0
+  },
+  "live30": {
+    "centroid": 197.58312421580928,
+    "count": 3188,
+    "tc": 3.0
+  },
+  "live60": {
+    "centroid": 227.58312421580928,
+    "count": 3188,
+    "tc": 6.0
+  },
+  "live80": {
+    "centroid": 262.5,
+    "count": 3162,
+    "tc": 8.0
+  },
+  "live110": {
+    "centroid": 329.9593628088426,
+    "count": 3076,
+    "tc": 11.0
+  },
+  "live130": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 13.0
+  },
+  "live150": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 15.0
+  },
+  "live170": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 17.0
+  },
+  "live200": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 20.0
+  },
+  "live220": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 22.0
+  },
+  "live240": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 24.0
+  },
+  "live270": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 27.0
+  },
+  "live290": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 29.0
+  },
+  "live310": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 31.0
+  },
+  "live330": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 33.0
+  },
+  "live350": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 35.0
+  },
+  "live380": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 38.0
+  },
+  "live400": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 40.0
+  },
+  "live430": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 43.0
+  },
+  "live450": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 45.0
+  },
+  "live470": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 47.0
+  },
+  "live480": {
+    "centroid": 367.45888678051864,
+    "count": 3162,
+    "tc": 48.0
+  },
+  "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+  "identity": {
+    "tbb": "2021.12.0",
+    "interface": 12120,
+    "executable": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2/view.xEVU2nm0/app/bin/dcc_base.bin",
+    "build_id": "usd-v26.11.1-ec284aa60e6c60ce",
+    "python": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2/view.xEVU2nm0/app/bin/dcc_base.bin",
+    "python_version": "3.12.16 (main, Dec 11 2026, 14:14:00) [Clang 23.1.3 ]",
+    "soabi": "cpython-312-x86_64-linux-gnu",
+    "version": [
+      0,
+      26,
+      11
+    ],
+    "paths": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/python3.12/site-packages/pxr",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/python3.12/site-packages/pxr/Usd/__init__.py",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/python3.12/site-packages/pxr/Usd/_usd.so"
+    ],
+    "plugins": {
+      "ar": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_ar.so",
+      "sdf": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_sdf.so",
+      "usd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usd.so",
+      "usdGeom": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdGeom.so",
+      "hdStorm": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/plugin/usd/hdStorm.so"
+    },
+    "maps": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/lib/libopendcc_core.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/lib/libusd_ipc_serialization.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/lib/libusd_live_share.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/plugin/usd/libusd_fallback_proxy.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/plugin/usd/libusd_fallback_proxy_utils.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libOpenImageIO.so.2.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libOpenImageIO_Util.so.2.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Core.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6DBus.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-crypto.so.3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-ssl.so.3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-va-drm.so.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-va-x11.so.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-va.so.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Gui.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Help.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Multimedia.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6MultimediaWidgets.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Network.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6OpenGL.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6OpenGLWidgets.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6PrintSupport.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Qml.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6QmlMeta.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6QmlModels.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6QmlWorkerScript.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Quick.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Sql.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Svg.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6SvgWidgets.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Test.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6UiTools.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Widgets.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6XcbQpa.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Xml.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libembree3.so.3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libpython3.12.so.1.0",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/packages/PySide6/libpyside6.abi3.so.6.8",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/packages/shiboken6/Shiboken.abi3.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/packages/shiboken6/libshiboken6.abi3.so.6.8",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/plugins/qt/platforms/libqxcb.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libosdCPU.so.3.6.1",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libosdGPU.so.3.6.1",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libtbb.so.12",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_ar.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_arch.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_boost.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_cameraUtil.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_garch.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_geomUtil.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_gf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_glf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hd.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdGp.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdSt.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdar.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdsi.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdx.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hgi.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hgiGL.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hgiInterop.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hio.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_js.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_kind.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_pcp.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_pegtl.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_plug.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_pxOsd.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_python.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_sdf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_sdr.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_tf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_trace.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_ts.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usd.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdGeom.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdHydra.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdImaging.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdImagingGL.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdLux.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdRender.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdShade.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdSkel.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdUI.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdUtils.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdVol.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_vt.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_work.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/plugin/usd/hdStorm.so",
+      "/usr/lib/x86_64-linux-gnu/libGLX_nvidia.so.580.196.07",
+      "/usr/lib/x86_64-linux-gnu/libnvidia-glcore.so.580.196.07"
+    ]
+  }
+}

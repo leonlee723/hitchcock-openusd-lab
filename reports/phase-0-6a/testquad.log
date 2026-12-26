@@ -1,0 +1,4 @@
+[Quadrants] version 1.6.0, llvm 22.1.0, commit fbf1db63, linux, python 3.12.16
+[Quadrants] Starting on arch=x64
+quadrants (1, 6, 0) Arch.x64
+ready quad cpu {'n': 3, 'allocate_copy_us': 74883.552, 'launch_sync_us': [[67372.438, 52.713]], 'read_us': 62325.466, 'pack_us': 7.952, 'all_us': 204648.482, 'max_abs': 0.0, 'rms': 0.0, 'relative': 0.0, 'digest': '94a09f34564a0a046501ec79fcbdc21795e8c9cff8a07bd0943b0bc03928589b'}

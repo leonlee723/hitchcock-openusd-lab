@@ -1,0 +1,146 @@
+[
+ {
+  "version": 5,
+  "path": "exec",
+  "source": {
+   "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+   "input_version": "reopen-0",
+   "source": "5804f7fd1737fcf03861b236690b4a961087c34bd67a12bf425e0e660cacfc6e",
+   "dims": [
+    2,
+    1.0
+   ],
+   "delta": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "keys": [],
+   "stage": 1826200,
+   "request": 1,
+   "semantic": "f01199ac5349f03faea3deafa390c4630900451e5c26d3cf3c31074c7702e837",
+   "runtime": "research-exec-v26.11.1-9923c78fa0f0d7af",
+   "plugin": "dee7795a0af7523607f1730f3a32998d6b3598d514417f01029a0597e0c43b14",
+   "ordinary": {
+    "file": "ordinary5.bin",
+    "bytes": 48,
+    "sha256": "7dcf22315d8ab9b5c196e9b4d02874c61b001bc6af634abc87342ae67134d9d8",
+    "schema": "xy-4x3-f32le-m/v1"
+   },
+   "exec": {
+    "file": "exec5.bin",
+    "bytes": 48,
+    "sha256": "7dcf22315d8ab9b5c196e9b4d02874c61b001bc6af634abc87342ae67134d9d8",
+    "schema": "xy-4x3-f32le-m/v1"
+   }
+  },
+  "device": "cpu",
+  "owner": 1833929,
+  "dispatch": 1,
+  "total_us": 71840.054,
+  "stats": {
+   "n": 4,
+   "allocate_copy_us": 28262.762,
+   "launch_sync_us": [
+    [
+     21238.17,
+     33.663
+    ]
+   ],
+   "read_us": 16171.058,
+   "pack_us": 7.18,
+   "all_us": 65717.712,
+   "max_abs": 1.641520519513051e-08,
+   "rms": 8.207602597565256e-09,
+   "relative": 1.4682205872367808e-08,
+   "digest": "8e483c04800dfe0b5d5c3dacfffe6cacc57576e0be3c83f9cdf96ecfc6df26f5"
+  },
+  "output": {
+   "file": "q-exec-cpu-5.bin",
+   "bytes": 64,
+   "sha256": "8e483c04800dfe0b5d5c3dacfffe6cacc57576e0be3c83f9cdf96ecfc6df26f5",
+   "schema": "xyzr-4x4-f32le-m/v1"
+  }
+ },
+ {
+  "version": 5,
+  "path": "ordinary",
+  "source": {
+   "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+   "input_version": "reopen-0",
+   "source": "5804f7fd1737fcf03861b236690b4a961087c34bd67a12bf425e0e660cacfc6e",
+   "dims": [
+    2,
+    1.0
+   ],
+   "delta": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "keys": [],
+   "stage": 1826200,
+   "request": 1,
+   "semantic": "f01199ac5349f03faea3deafa390c4630900451e5c26d3cf3c31074c7702e837",
+   "runtime": "research-exec-v26.11.1-9923c78fa0f0d7af",
+   "plugin": "dee7795a0af7523607f1730f3a32998d6b3598d514417f01029a0597e0c43b14",
+   "ordinary": {
+    "file": "ordinary5.bin",
+    "bytes": 48,
+    "sha256": "7dcf22315d8ab9b5c196e9b4d02874c61b001bc6af634abc87342ae67134d9d8",
+    "schema": "xy-4x3-f32le-m/v1"
+   },
+   "exec": {
+    "file": "exec5.bin",
+    "bytes": 48,
+    "sha256": "7dcf22315d8ab9b5c196e9b4d02874c61b001bc6af634abc87342ae67134d9d8",
+    "schema": "xy-4x3-f32le-m/v1"
+   }
+  },
+  "device": "cpu",
+  "owner": 1833929,
+  "dispatch": 1,
+  "total_us": 1565.054,
+  "stats": {
+   "n": 4,
+   "allocate_copy_us": 563.619,
+   "launch_sync_us": [
+    [
+     141.435,
+     6.956
+    ]
+   ],
+   "read_us": 127.946,
+   "pack_us": 1.313,
+   "all_us": 843.758,
+   "max_abs": 1.641520519513051e-08,
+   "rms": 8.207602597565256e-09,
+   "relative": 1.4682205872367808e-08,
+   "digest": "8e483c04800dfe0b5d5c3dacfffe6cacc57576e0be3c83f9cdf96ecfc6df26f5"
+  },
+  "output": {
+   "file": "q-ordinary-cpu-5.bin",
+   "bytes": 64,
+   "sha256": "8e483c04800dfe0b5d5c3dacfffe6cacc57576e0be3c83f9cdf96ecfc6df26f5",
+   "schema": "xyzr-4x4-f32le-m/v1"
+  }
+ }
+]

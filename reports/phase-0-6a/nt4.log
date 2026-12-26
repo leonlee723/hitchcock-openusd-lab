@@ -1,0 +1,24 @@
+preflight 65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923 c6a358a202a77923af331bdcd7177d3c31866baa89535ff62518eb7634ac3264 2af29e8d680b91362a58b58aed67a5081c3661602b949608d8706c3a89b53028
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+Warp 1.20.1 initialized:
+   CUDA Toolkit 12.9, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 3080 Laptop GPU" (16 GiB, sm_86, mempool enabled)
+   Kernel cache:
+     /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/home-nw/.cache/warp/1.20.1
+versions 1.9.0 1.20.1
+Module validate_and_correct_inertia_kernel_2b7d4fc4 2b7d4fc load on device 'cuda:0' took 8316.62 ms  (compiled)
+Module compute_body_inverses_kernel_965d2aff 965d2af load on device 'cuda:0' took 210.30 ms  (compiled)
+Module newton._src.geometry.bvh 941259d load on device 'cuda:0' took 1636.58 ms  (compiled)
+Module newton._src.solvers.solver 41ceb72 load on device 'cuda:0' took 1534.27 ms  (compiled)
+{'version': '1.9.0', 'warp': '1.20.1', 'solver': 'XPBD8', 'device': 'cuda:0', 'body_mass': [2.0, 6.0], 'body_com': [[0.0, -0.0, 0.0], [0.0, -0.0, 0.0]], 'body_inertia': [[[0.33333298563957214, 0.0, 0.0], [0.0, 0.8333330154418945, 0.0], [0.0, 0.0, 0.8333330154418945]], [[1.0, 0.0, 0.0], [0.0, 2.5, 0.0], [0.0, 0.0, 2.5]]], 'shape_scale': [[5.0, 2.0, 0.10000000149011612], [1.0, 0.5, 0.5], [1.0, 0.5, 0.5]], 'shape_material_mu': [0.5, 0.5, 0.5], 'shape_material_restitution': [0.0, 0.0, 0.0]}
+built 16.122247916995548
+Module compute_shape_aabbs_False 37056a2 load on device 'cuda:0' took 811.80 ms  (compiled)
+Module newton._src.geometry.broad_phase_nxn e8c76db load on device 'cuda:0' took 391.01 ms  (compiled)
+Module narrow_phase_primitive_write_contact_False_False_False 9eef1a5 load on device 'cuda:0' took 3330.44 ms  (compiled)
+Module narrow_phase_gjk_mpr_True_False_write_contact_support_map_lean_post_process_minkowski_only f86d7cb load on device 'cuda:0' took 61474.33 ms  (compiled)
+Module newton._src.geometry.narrow_phase 0851050 load on device 'cuda:0' took 549.73 ms  (compiled)
+Module newton._src.solvers.xpbd.kernels d03368f load on device 'cuda:0' took 43262.91 ms  (compiled)

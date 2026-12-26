@@ -1,0 +1,16 @@
+65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923 /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2/A.usda
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+Warp 1.20.1 initialized:
+   CUDA Toolkit 12.9, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 3080 Laptop GPU" (16 GiB, sm_86, mempool enabled)
+   Kernel cache:
+     /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/home-nw/.cache/warp/1.20.1
+Module newton._src.geometry.inertia 2030eb7 load on device 'cpu' took 3392.83 ms  (compiled)
+Module validate_and_correct_inertia_kernel_2b7d4fc4 b029a1e load on device 'cpu' took 0.39 ms  (cached)
+Module compute_body_inverses_kernel_965d2aff baa1350 load on device 'cpu' took 0.26 ms  (cached)
+Module newton._src.geometry.bvh 596a41f load on device 'cpu' took 0.47 ms  (cached)
+{"labels": ["/World/Props/LightBox", "/World/Props/HeavyBox"], "shapes": ["/World/Props/LightBox/Visual", "/World/Props/HeavyBox/Visual", "/World/Props/Ground/Visual", "/World/Props/Ground/Proxy", "/World/Props/LightBox/Proxy", "/World/Props/HeavyBox/Proxy"], "body_q": [[-1.6999999284744263, -1.0728835775353218e-07, 1.7999998331069946, 0.7071067690849304, 0.0, 0.0, 0.7071067690849304], [1.6999999284744263, -1.0728835775353218e-07, 1.7999998331069946, 0.7071067690849304, 0.0, 0.0, 0.7071067690849304]], "body_inertia": [[[0.3333333432674408, 0.0, 0.0], [0.0, 0.8333333134651184, 0.0], [0.0, 0.0, 0.8333333134651184]], [[1.0, 0.0, 0.0], [0.0, 2.5, 0.0], [0.0, 0.0, 2.5]]], "body_mass": [2.0, 6.0], "body_com": [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]], "shape_scale": [[1.0, 1.0, 1.0], [1.0, 1.0, 1.0], [0.9999998807907104, 0.9999999403953552, 0.9999999403953552], [5.0, 0.10000000149011612, 2.0], [1.0, 0.5, 0.5], [1.0, 0.5, 0.5]], "shape_material_mu": [1.0, 1.0, 1.0, 0.5, 0.5, 0.5], "shape_material_restitution": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "shape_body": [0, 1, -1, -1, 0, 1], "shape_flags": [1, 1, 1, 6, 6, 6], "shape_transform": [[0.0, 1.1920928955078125e-07, 7.815971956833586e-15, 2.6645352591003757e-15, 0.0, 0.0, 1.0], [0.0, 1.1920928955078125e-07, 7.815971956833586e-15, 2.6645352591003757e-15, 0.0, 0.0, 1.0], [0.0, 5.9604645663569045e-09, -0.09999999403953552, 0.7071068286895752, 0.0, 0.0, 0.7071068286895752], [0.0, 5.9604645663569045e-09, -0.10000000149011612, 0.7071067690849304, 0.0, 0.0, 0.7071067690849304], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0]]}

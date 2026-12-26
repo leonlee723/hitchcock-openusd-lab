@@ -1,0 +1,7 @@
+ .vscode/settings.json     |  3 ++-
+ AGENT_HARNESS.md          | 50 +++++++++++++++++++++++++++++++++++++++++++++++
+ ARCHITECTURE.md           | 10 +++++++---
+ COMMUNICATION_PROTOCOL.md | 10 ++++++++++
+ INTEGRATION_GUIDE.md      | 12 +++++++++++-
+ ROADMAP.md                | 40 +++++++++++++++++++------------------
+ 6 files changed, 101 insertions(+), 24 deletions(-)

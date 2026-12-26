@@ -1,0 +1,16 @@
+a43acda8a54fe7fd1e90d17dfffcde9268f754d96e5c55efcee3e90ba6e54cb2 /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2/B.usda
+Genesis 1.7.0 cpu 0 2.8.0+cu128
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+[38;5;226m[Genesis] [01:26:51] [WARNING] omniverse-kit not found. USD baking will be disabled. Please install it with `pip install --extra-index-url https://pypi.nvidia.com omniverse-kit`. See https://genesis-world.readthedocs.io/en/latest/user_guide/getting_started/usd_import.html.[0m
+[38;5;226m[Genesis] [01:26:51] [WARNING] Non-uniform scale [10.   4.   0.2] on primitive /World/Props/Ground/Proxy. Using first axis scale for collision geometry data.[0m
+[38;5;226m[Genesis] [01:26:51] [WARNING] No visual geometry found for link. Falling back to using collision geometries as visual.[0m
+[38;5;226m[Genesis] [01:26:51] [WARNING] Non-uniform scale [2. 1. 1.] on primitive /World/Props/LightBox/Proxy. Using first axis scale for collision geometry data.[0m
+[38;5;226m[Genesis] [01:26:51] [WARNING] Link '/World/Props/LightBox' has dubious mass 2.000 compared to the estimate from geometry 1200.000.[0m
+[38;5;226m[Genesis] [01:26:51] [WARNING] Link '/World/Props/LightBox' has dubious inertia [ixx=3.333e+03,iyy=8.333e+03,izz=8.333e+03] compared to the estimate from geometry [ixx=3.333e-01,iyy=8.333e-01,izz=8.333e-01].[0m
+[38;5;226m[Genesis] [01:26:51] [WARNING] Non-uniform scale [2. 1. 1.] on primitive /World/Props/HeavyBox/Proxy. Using first axis scale for collision geometry data.[0m
+[38;5;226m[Genesis] [01:26:51] [WARNING] Link '/World/Props/HeavyBox' has dubious mass 6.000 compared to the estimate from geometry 1200.000.[0m
+[38;5;226m[Genesis] [01:26:51] [WARNING] Link '/World/Props/HeavyBox' has dubious inertia [ixx=1.000e+04,iyy=2.500e+04,izz=2.500e+04] compared to the estimate from geometry [ixx=1.000e+00,iyy=2.500e+00,izz=2.500e+00].[0m
+actors 3
+[{"name": "Proxy_10f9a70", "position": [0.0, 0.0, -0.10000000149011612], "bounds": [[-5.0, -2.0, -0.20000000298023224], [5.0, 2.0, 0.0]], "mass": null, "dofs": 0, "inertia": [[[0.0, 0.0, 0.0], [0.0, 0.0, 0.0], [0.0, 0.0, 0.0]]], "links": ["/World/Props/Ground/Proxy"]}, {"name": "LightBox_8b9b1cf", "position": [-1.7000000476837158, 0.0, 1.7999999523162842], "bounds": [[-2.700000047683716, -0.5, 1.2999999523162842], [-0.7000000476837158, 0.5, 2.299999952316284]], "mass": 2.0, "dofs": 6, "inertia": [[[3333.333251953125, 0.0, 0.0], [0.0, 8333.3330078125, 0.0], [0.0, 0.0, 8333.3330078125]]], "links": ["/World/Props/LightBox"]}, {"name": "HeavyBox_16962a0", "position": [1.7000000476837158, 0.0, 1.7999999523162842], "bounds": [[0.7000000476837158, -0.5, 1.2999999523162842], [2.700000047683716, 0.5, 2.299999952316284]], "mass": 6.0, "dofs": 6, "inertia": [[[10000.0, 0.0, 0.0], [0.0, 25000.0, 0.0], [0.0, 0.0, 25000.0]]], "links": ["/World/Props/HeavyBox"]}]

@@ -1,0 +1,12 @@
+cuda 2.8.0+cu128 12.8 NVIDIA GeForce RTX 3080 Laptop GPU (8, 6)
+cuDNN 91002 matmul and conv2d PASS
+cudart ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcudart.so.12.8.90']
+nvJitLink ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvJitLink.so.12.8.93']
+nvrtc ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvrtc.so.12.8.93']
+cublasLt ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcublasLt.so.12.8.4.1']
+cublas ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcublas.so.12.8.4.1']
+cufft ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcufft.so.11.3.3.83']
+curand ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcurand.so.10.3.9.90']
+cusparse ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcusparse.so.12.5.8.93']
+cusolver ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcusolver.so.11.7.3.90']
+["/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/gen/lib/python3.12/site-packages/nvidia/cudnn/lib/libcudnn.so.9", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/gen/lib/python3.12/site-packages/nvidia/cusparselt/lib/libcusparseLt.so.0", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/gen/lib/python3.12/site-packages/nvidia/nccl/lib/libnccl.so.2", "/usr/lib/x86_64-linux-gnu/libcuda.so.580.196.07"]

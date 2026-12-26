@@ -1,0 +1,146 @@
+[
+ {
+  "version": 5,
+  "path": "exec",
+  "source": {
+   "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+   "input_version": "reopen-0",
+   "source": "5804f7fd1737fcf03861b236690b4a961087c34bd67a12bf425e0e660cacfc6e",
+   "dims": [
+    2,
+    1.0
+   ],
+   "delta": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "keys": [],
+   "stage": 1826200,
+   "request": 1,
+   "semantic": "f01199ac5349f03faea3deafa390c4630900451e5c26d3cf3c31074c7702e837",
+   "runtime": "research-exec-v26.11.1-9923c78fa0f0d7af",
+   "plugin": "dee7795a0af7523607f1730f3a32998d6b3598d514417f01029a0597e0c43b14",
+   "ordinary": {
+    "file": "ordinary5.bin",
+    "bytes": 48,
+    "sha256": "7dcf22315d8ab9b5c196e9b4d02874c61b001bc6af634abc87342ae67134d9d8",
+    "schema": "xy-4x3-f32le-m/v1"
+   },
+   "exec": {
+    "file": "exec5.bin",
+    "bytes": 48,
+    "sha256": "7dcf22315d8ab9b5c196e9b4d02874c61b001bc6af634abc87342ae67134d9d8",
+    "schema": "xy-4x3-f32le-m/v1"
+   }
+  },
+  "device": "cuda",
+  "owner": 1834524,
+  "dispatch": 1,
+  "total_us": 43672.199,
+  "stats": {
+   "n": 4,
+   "allocate_copy_us": 27370.761,
+   "launch_sync_us": [
+    [
+     9703.924,
+     35.332
+    ]
+   ],
+   "read_us": 5516.511,
+   "pack_us": 4.066,
+   "all_us": 42633.785,
+   "max_abs": 1.641520519513051e-08,
+   "rms": 8.207602597565256e-09,
+   "relative": 1.4682205872367808e-08,
+   "digest": "8e483c04800dfe0b5d5c3dacfffe6cacc57576e0be3c83f9cdf96ecfc6df26f5"
+  },
+  "output": {
+   "file": "q-exec-cuda-5.bin",
+   "bytes": 64,
+   "sha256": "8e483c04800dfe0b5d5c3dacfffe6cacc57576e0be3c83f9cdf96ecfc6df26f5",
+   "schema": "xyzr-4x4-f32le-m/v1"
+  }
+ },
+ {
+  "version": 5,
+  "path": "ordinary",
+  "source": {
+   "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+   "input_version": "reopen-0",
+   "source": "5804f7fd1737fcf03861b236690b4a961087c34bd67a12bf425e0e660cacfc6e",
+   "dims": [
+    2,
+    1.0
+   ],
+   "delta": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "keys": [],
+   "stage": 1826200,
+   "request": 1,
+   "semantic": "f01199ac5349f03faea3deafa390c4630900451e5c26d3cf3c31074c7702e837",
+   "runtime": "research-exec-v26.11.1-9923c78fa0f0d7af",
+   "plugin": "dee7795a0af7523607f1730f3a32998d6b3598d514417f01029a0597e0c43b14",
+   "ordinary": {
+    "file": "ordinary5.bin",
+    "bytes": 48,
+    "sha256": "7dcf22315d8ab9b5c196e9b4d02874c61b001bc6af634abc87342ae67134d9d8",
+    "schema": "xy-4x3-f32le-m/v1"
+   },
+   "exec": {
+    "file": "exec5.bin",
+    "bytes": 48,
+    "sha256": "7dcf22315d8ab9b5c196e9b4d02874c61b001bc6af634abc87342ae67134d9d8",
+    "schema": "xy-4x3-f32le-m/v1"
+   }
+  },
+  "device": "cuda",
+  "owner": 1834524,
+  "dispatch": 1,
+  "total_us": 1700.443,
+  "stats": {
+   "n": 4,
+   "allocate_copy_us": 668.357,
+   "launch_sync_us": [
+    [
+     141.569,
+     9.261
+    ]
+   ],
+   "read_us": 177.911,
+   "pack_us": 1.79,
+   "all_us": 1001.607,
+   "max_abs": 1.641520519513051e-08,
+   "rms": 8.207602597565256e-09,
+   "relative": 1.4682205872367808e-08,
+   "digest": "8e483c04800dfe0b5d5c3dacfffe6cacc57576e0be3c83f9cdf96ecfc6df26f5"
+  },
+  "output": {
+   "file": "q-ordinary-cuda-5.bin",
+   "bytes": 64,
+   "sha256": "8e483c04800dfe0b5d5c3dacfffe6cacc57576e0be3c83f9cdf96ecfc6df26f5",
+   "schema": "xyzr-4x4-f32le-m/v1"
+  }
+ }
+]

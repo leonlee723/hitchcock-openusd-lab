@@ -1,0 +1,241 @@
+{
+  "exit": 0,
+  "elapsed": 34.04231970998808,
+  "workers": [],
+  "studio": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio.dHB6yZJs",
+  "events": [
+    {
+      "t": 6.523697013006313,
+      "event": "studio"
+    },
+    {
+      "t": 6.624748832982732,
+      "event": "disabled"
+    },
+    {
+      "t": 7.831612442998448,
+      "event": "reply",
+      "action": "author.read",
+      "ticks": 18,
+      "error": null,
+      "elapsed_ms": 713.06
+    },
+    {
+      "t": 7.831612442998448,
+      "event": "verified"
+    },
+    {
+      "t": 8.83707993500866,
+      "event": "reply",
+      "action": "author.begin",
+      "ticks": 21,
+      "error": null,
+      "elapsed_ms": 674.04
+    },
+    {
+      "t": 9.440558540984057,
+      "event": "verified"
+    },
+    {
+      "t": 10.546349402982742,
+      "event": "reply",
+      "action": "author.begin",
+      "ticks": 17,
+      "error": null,
+      "elapsed_ms": 666.55
+    },
+    {
+      "t": 11.551827863004291,
+      "event": "context"
+    },
+    {
+      "t": 11.652408097987063,
+      "event": "display-color"
+    },
+    {
+      "t": 11.652408097987063,
+      "event": "unshaded"
+    },
+    {
+      "t": 13.36226956898463,
+      "event": "before"
+    },
+    {
+      "t": 13.36226956898463,
+      "event": "surface"
+    },
+    {
+      "t": 13.663971798989223,
+      "event": "pick"
+    },
+    {
+      "t": 13.663971798989223,
+      "event": "pick"
+    },
+    {
+      "t": 14.669114585005445,
+      "event": "selected"
+    },
+    {
+      "t": 14.669114585005445,
+      "event": "mouse"
+    },
+    {
+      "t": 15.172016853990499,
+      "event": "mouse"
+    },
+    {
+      "t": 15.2725463899842,
+      "event": "mouse"
+    },
+    {
+      "t": 15.2725463899842,
+      "event": "mouse"
+    },
+    {
+      "t": 15.2725463899842,
+      "event": "mouse"
+    },
+    {
+      "t": 15.2725463899842,
+      "event": "mouse"
+    },
+    {
+      "t": 15.2725463899842,
+      "event": "mouse"
+    },
+    {
+      "t": 15.2725463899842,
+      "event": "mouse"
+    },
+    {
+      "t": 15.2725463899842,
+      "event": "drag"
+    },
+    {
+      "t": 15.2725463899842,
+      "event": "undo-redo"
+    },
+    {
+      "t": 16.479849827999715,
+      "event": "reply",
+      "action": "author.edit",
+      "ticks": 22,
+      "error": "NOT_OWNER",
+      "elapsed_ms": 722.22
+    },
+    {
+      "t": 16.479849827999715,
+      "event": "dirty-reload-refused"
+    },
+    {
+      "t": 17.586290395003743,
+      "event": "reply",
+      "action": "author.edit",
+      "ticks": 22,
+      "error": null,
+      "elapsed_ms": 724.19
+    },
+    {
+      "t": 18.79396624400397,
+      "event": "reply",
+      "action": "author.edit",
+      "ticks": 26,
+      "error": null,
+      "elapsed_ms": 793.76
+    },
+    {
+      "t": 18.89462708600331,
+      "event": "saved"
+    },
+    {
+      "t": 20.002400183991995,
+      "event": "reply",
+      "action": "author.preview",
+      "ticks": 24,
+      "error": null,
+      "elapsed_ms": 773.86
+    },
+    {
+      "t": 21.109136379993288,
+      "event": "preview"
+    },
+    {
+      "t": 21.109136379993288,
+      "event": "pick"
+    },
+    {
+      "t": 22.216314980003517,
+      "event": "reply",
+      "action": "author.publish",
+      "ticks": 24,
+      "error": null,
+      "elapsed_ms": 713.02
+    },
+    {
+      "t": 23.423622148984578,
+      "event": "reply",
+      "action": "author.publish",
+      "ticks": 24,
+      "error": "REVISION_CONFLICT",
+      "elapsed_ms": 805.48
+    },
+    {
+      "t": 23.423622148984578,
+      "event": "pick"
+    },
+    {
+      "t": 24.630723050009692,
+      "event": "reply",
+      "action": "author.rebase",
+      "ticks": 25,
+      "error": null,
+      "elapsed_ms": 759.58
+    },
+    {
+      "t": 25.736869154003216,
+      "event": "reply",
+      "action": "author.publish",
+      "ticks": 22,
+      "error": null,
+      "elapsed_ms": 708.14
+    },
+    {
+      "t": 26.542076854006154,
+      "event": "verified"
+    },
+    {
+      "t": 27.951160091994097,
+      "event": "published"
+    },
+    {
+      "t": 28.35389883699827,
+      "event": "pick"
+    },
+    {
+      "t": 29.258393049996812,
+      "event": "reply",
+      "action": "author.rollback",
+      "ticks": 21,
+      "error": null,
+      "elapsed_ms": 594.45
+    },
+    {
+      "t": 29.861592276982265,
+      "event": "verified"
+    },
+    {
+      "t": 31.26805172400782,
+      "event": "rollback"
+    },
+    {
+      "t": 31.4689467799908,
+      "event": "pick"
+    },
+    {
+      "t": 31.4689467799908,
+      "event": "completed"
+    }
+  ],
+  "gpu": 0
+}

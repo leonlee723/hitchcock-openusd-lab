@@ -1,0 +1,17 @@
+Using Python 3.12.16 environment at: .lab/physical06a/new
+Resolved 5 packages in 2ms
+Downloading newton (9.2MiB)
+Downloading warp-lang (143.2MiB)
+Downloading numpy (15.8MiB)
+Downloading usd-core (27.4MiB)
+ Downloaded newton
+ Downloaded numpy
+ Downloaded usd-core
+ Downloaded warp-lang
+Prepared 5 packages in 4m 59s
+Installed 5 packages in 14.64s
+ + newton==1.9.0
+ + newton-usd-schemas==0.9.0
+ + numpy==2.3.5
+ + usd-core==26.11
+ + warp-lang==1.20.1

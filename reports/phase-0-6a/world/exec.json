@@ -1,0 +1,277 @@
+{
+ "0": {
+  "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+  "input_version": "exec-0",
+  "source": "5804f7fd1737fcf03861b236690b4a961087c34bd67a12bf425e0e660cacfc6e",
+  "dims": [
+   2,
+   1.0
+  ],
+  "delta": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1
+  ],
+  "keys": [],
+  "stage": 1826190,
+  "request": 1,
+  "semantic": "f01199ac5349f03faea3deafa390c4630900451e5c26d3cf3c31074c7702e837",
+  "runtime": "research-exec-v26.11.1-9923c78fa0f0d7af",
+  "plugin": "dee7795a0af7523607f1730f3a32998d6b3598d514417f01029a0597e0c43b14",
+  "ordinary": {
+   "file": "ordinary0.bin",
+   "bytes": 48,
+   "sha256": "7dcf22315d8ab9b5c196e9b4d02874c61b001bc6af634abc87342ae67134d9d8",
+   "schema": "xy-4x3-f32le-m/v1"
+  },
+  "exec": {
+   "file": "exec0.bin",
+   "bytes": 48,
+   "sha256": "7dcf22315d8ab9b5c196e9b4d02874c61b001bc6af634abc87342ae67134d9d8",
+   "schema": "xy-4x3-f32le-m/v1"
+  }
+ },
+ "1": {
+  "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+  "input_version": "exec-1",
+  "source": "5804f7fd1737fcf03861b236690b4a961087c34bd67a12bf425e0e660cacfc6e",
+  "dims": [
+   2,
+   1.0
+  ],
+  "delta": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "keys": [],
+  "stage": 1826190,
+  "request": 1,
+  "semantic": "f01199ac5349f03faea3deafa390c4630900451e5c26d3cf3c31074c7702e837",
+  "runtime": "research-exec-v26.11.1-9923c78fa0f0d7af",
+  "plugin": "dee7795a0af7523607f1730f3a32998d6b3598d514417f01029a0597e0c43b14",
+  "ordinary": {
+   "file": "ordinary1.bin",
+   "bytes": 48,
+   "sha256": "7dcf22315d8ab9b5c196e9b4d02874c61b001bc6af634abc87342ae67134d9d8",
+   "schema": "xy-4x3-f32le-m/v1"
+  },
+  "exec": {
+   "file": "exec1.bin",
+   "bytes": 48,
+   "sha256": "7dcf22315d8ab9b5c196e9b4d02874c61b001bc6af634abc87342ae67134d9d8",
+   "schema": "xy-4x3-f32le-m/v1"
+  }
+ },
+ "2": {
+  "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+  "input_version": "exec-2",
+  "source": "5804f7fd1737fcf03861b236690b4a961087c34bd67a12bf425e0e660cacfc6e",
+  "dims": [
+   3.0,
+   1.0
+  ],
+  "delta": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "keys": [
+   {
+    "keys": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "kind": "value",
+    "interval": "( default=1 multiInterval=[(-inf, inf)] )"
+   }
+  ],
+  "stage": 1826190,
+  "request": 1,
+  "semantic": "cea50552a35475218a1d98001fae0071f1de59dbe7d88961f747833e60539a4f",
+  "runtime": "research-exec-v26.11.1-9923c78fa0f0d7af",
+  "plugin": "dee7795a0af7523607f1730f3a32998d6b3598d514417f01029a0597e0c43b14",
+  "ordinary": {
+   "file": "ordinary2.bin",
+   "bytes": 48,
+   "sha256": "7b2afe296939f2ce33eb2e107c8ef411526c35b971e1ec758e8b1b275e4a7cae",
+   "schema": "xy-4x3-f32le-m/v1"
+  },
+  "exec": {
+   "file": "exec2.bin",
+   "bytes": 48,
+   "sha256": "7b2afe296939f2ce33eb2e107c8ef411526c35b971e1ec758e8b1b275e4a7cae",
+   "schema": "xy-4x3-f32le-m/v1"
+  }
+ },
+ "3": {
+  "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+  "input_version": "exec-4",
+  "source": "5804f7fd1737fcf03861b236690b4a961087c34bd67a12bf425e0e660cacfc6e",
+  "dims": [
+   3.0,
+   1.0
+  ],
+  "delta": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  "keys": [
+   {
+    "keys": [
+     8
+    ],
+    "kind": "value",
+    "interval": "( default=1 multiInterval=[(-inf, inf)] )"
+   }
+  ],
+  "stage": 1826190,
+  "request": 1,
+  "semantic": "cea50552a35475218a1d98001fae0071f1de59dbe7d88961f747833e60539a4f",
+  "runtime": "research-exec-v26.11.1-9923c78fa0f0d7af",
+  "plugin": "dee7795a0af7523607f1730f3a32998d6b3598d514417f01029a0597e0c43b14",
+  "ordinary": {
+   "file": "ordinary3.bin",
+   "bytes": 48,
+   "sha256": "7b2afe296939f2ce33eb2e107c8ef411526c35b971e1ec758e8b1b275e4a7cae",
+   "schema": "xy-4x3-f32le-m/v1"
+  },
+  "exec": {
+   "file": "exec3.bin",
+   "bytes": 48,
+   "sha256": "7b2afe296939f2ce33eb2e107c8ef411526c35b971e1ec758e8b1b275e4a7cae",
+   "schema": "xy-4x3-f32le-m/v1"
+  }
+ },
+ "4": {
+  "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+  "input_version": "time-1",
+  "source": "5804f7fd1737fcf03861b236690b4a961087c34bd67a12bf425e0e660cacfc6e",
+  "dims": [
+   2.5,
+   1.0
+  ],
+  "delta": [
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "keys": [
+   {
+    "keys": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "kind": "time"
+   }
+  ],
+  "stage": 1826195,
+  "request": 1,
+  "semantic": "cbc09eb22f7b86776a777a38cd6d02091a664908f36ade63c780d171b60063b5",
+  "runtime": "research-exec-v26.11.1-9923c78fa0f0d7af",
+  "plugin": "dee7795a0af7523607f1730f3a32998d6b3598d514417f01029a0597e0c43b14",
+  "ordinary": {
+   "file": "ordinary4.bin",
+   "bytes": 48,
+   "sha256": "bec71ba739e01d8acf00e7cb7caa7e8d2d96ad8b1f510d86abf60d284a4c66da",
+   "schema": "xy-4x3-f32le-m/v1"
+  },
+  "exec": {
+   "file": "exec4.bin",
+   "bytes": 48,
+   "sha256": "bec71ba739e01d8acf00e7cb7caa7e8d2d96ad8b1f510d86abf60d284a4c66da",
+   "schema": "xy-4x3-f32le-m/v1"
+  }
+ },
+ "5": {
+  "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+  "input_version": "reopen-0",
+  "source": "5804f7fd1737fcf03861b236690b4a961087c34bd67a12bf425e0e660cacfc6e",
+  "dims": [
+   2,
+   1.0
+  ],
+  "delta": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   1,
+   1
+  ],
+  "keys": [],
+  "stage": 1826200,
+  "request": 1,
+  "semantic": "f01199ac5349f03faea3deafa390c4630900451e5c26d3cf3c31074c7702e837",
+  "runtime": "research-exec-v26.11.1-9923c78fa0f0d7af",
+  "plugin": "dee7795a0af7523607f1730f3a32998d6b3598d514417f01029a0597e0c43b14",
+  "ordinary": {
+   "file": "ordinary5.bin",
+   "bytes": 48,
+   "sha256": "7dcf22315d8ab9b5c196e9b4d02874c61b001bc6af634abc87342ae67134d9d8",
+   "schema": "xy-4x3-f32le-m/v1"
+  },
+  "exec": {
+   "file": "exec5.bin",
+   "bytes": 48,
+   "sha256": "7dcf22315d8ab9b5c196e9b4d02874c61b001bc6af634abc87342ae67134d9d8",
+   "schema": "xy-4x3-f32le-m/v1"
+  }
+ }
+}

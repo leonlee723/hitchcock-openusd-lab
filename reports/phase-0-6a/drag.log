@@ -1,0 +1,26 @@
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+Warp 1.20.1 initialized:
+   CUDA Toolkit 12.9, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 3080 Laptop GPU" (16 GiB, sm_86, mempool enabled)
+   Kernel cache:
+     /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/home-nw/.cache/warp/1.20.1
+Module newton._src.utils.mesh 78ab044 load on device 'cpu' took 4.14 ms  (cached)
+Module newton._src.geometry.bvh 596a41f load on device 'cpu' took 0.60 ms  (cached)
+Module narrow_phase_primitive_write_contact_False_False_False 12cd02b load on device 'cpu' took 0.47 ms  (cached)
+Module newton._src.geometry.narrow_phase 0abdf24 load on device 'cpu' took 0.39 ms  (cached)
+Module newton._src.solvers.solver aaa3fe3 load on device 'cpu' took 0.31 ms  (cached)
+Module newton._src.solvers.xpbd.kernels 1158b30 load on device 'cpu' took 0.64 ms  (cached)
+softdrag (241, 27, 3) z 0.39440584 0.39598814 0.5645913 x [0.15999998 0.15502876 0.15070784 0.15329234]
+Traceback (most recent call last):
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/physical06a/advanced.py", line 51, in <module>
+    for name in sys.argv[2:]:run(name)
+                             ^^^^^^^^^
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/physical06a/advanced.py", line 47, in run
+    require(x[24]<x[0]-.0001 and abs(x[-1]-x[0])<abs(x[24]-x[0]),'recovery')
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/physical06a/contract.py", line 7, in require
+    raise ValueError(reason)
+ValueError: recovery

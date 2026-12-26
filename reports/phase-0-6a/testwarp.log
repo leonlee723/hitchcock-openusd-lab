@@ -1,0 +1,9 @@
+Warp 1.20.1 initialized:
+   CUDA Toolkit 12.9, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 3080 Laptop GPU" (16 GiB, sm_86, mempool enabled)
+   Kernel cache:
+     /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/home-nw/.cache/warp/1.20.1
+Module __main__ 62b439c load on device 'cpu' took 10707.71 ms  (compiled)
+ready warp cpu {'n': 3, 'allocate_copy_us': 139.533, 'launch_sync_us': [[10708533.166, 3.483]], 'read_us': 71.231, 'pack_us': 2.229, 'all_us': 10708751.513, 'max_abs': 0.0, 'rms': 0.0, 'relative': 0.0, 'digest': '94a09f34564a0a046501ec79fcbdc21795e8c9cff8a07bd0943b0bc03928589b'}

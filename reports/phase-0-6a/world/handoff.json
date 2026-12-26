@@ -1,0 +1,32 @@
+{
+ "run": "nt4",
+ "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+ "resolution": [
+  960,
+  540
+ ],
+ "camera": "/World/Cameras/Front",
+ "lens": 45,
+ "aperture": [
+  27,
+  15.1875
+ ],
+ "project": "world.BTGVLpa2",
+ "files": {
+  "A.usda": "34a3be63ecdb37776973ede0354bd12fdbd96b82f0a2c1f1b26248897297364c",
+  "APatch.usda": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+  "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0",
+  "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+  "motion.usda": "e3769d6d76e648a4bb541fd95eec7758c9609d1f07766e840b1fb68427e0241c",
+  "snap.json": "5d57c4c6c4be86b5f30b1097157ceca72cd683c46e492248236329e6355113b4",
+  "quadrants.usda": "a36f2f64b48db1536cae7cbbffa96abf55373647485843690cca906352934823",
+  "cloth.usda": "1809863e9b36d67d3607e73d1911ecbc07c2346c5ee0eb7b25b1d264ac6a7431",
+  "softstiffdrag.usda": "0525de19ed172e9aff78f342ce56a3f84345957d08227f83dc9c40d0be979802",
+  "q-exec-cuda-2.bin": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+  "cloth.json": "633d6503df7477cfe51936cf7a3cf288e6f0ce6c0fe2f7ada3adca79eef15cca",
+  "softstiffdrag.json": "69fab41b49e7e40d7c17fa306e68ab3c45db70dba878ea10a12f132296b6bedf",
+  "A.json": "286619d54583a28eb7f0cc6e262a41e68dd97ecee8537751e603feeca3f1a6c6",
+  "A.review.json": "0afa32b87c9d0779c49ea5426b70e67a7c41df3b4a794286ad3e95c5471cf711"
+ },
+ "published": false
+}

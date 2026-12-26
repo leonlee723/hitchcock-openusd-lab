@@ -1,0 +1,38 @@
+[Quadrants] version 1.6.0, llvm 22.1.0, commit fbf1db63, linux, python 3.12.16
+[Quadrants] Starting on arch=cuda
+quadrants (1, 6, 0) Arch.cuda
+ready quad cuda {'n': 3, 'allocate_copy_us': 27200.804, 'launch_sync_us': [[10608.653, 44.518]], 'read_us': 5491.05, 'pack_us': 3.971, 'all_us': 43353.334, 'max_abs': 0.0, 'rms': 0.0, 'relative': 0.0, 'digest': '94a09f34564a0a046501ec79fcbdc21795e8c9cff8a07bd0943b0bc03928589b'}
+completed 2000
+completed 4000
+completed 6000
+completed 8000
+completed 10000
+completed 12000
+completed 14000
+completed 16000
+completed 18000
+completed 20000
+completed 22000
+completed 24000
+completed 26000
+completed 28000
+completed 30000
+completed 32000
+completed 34000
+completed 36000
+completed 38000
+completed 40000
+completed 42000
+completed 44000
+completed 46000
+completed 48000
+completed 50000
+completed 52000
+completed 54000
+completed 56000
+completed 58000
+completed 60000
+completed 62000
+completed 64000
+completed 66000
+completed 68000

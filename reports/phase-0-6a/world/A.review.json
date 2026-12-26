@@ -1,0 +1,515 @@
+{
+ "original": {
+  "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+  "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+ },
+ "inspection": [
+  {
+   "id": "Ground",
+   "path": "/World/Props/Ground",
+   "extent": [
+    [
+     -5.0,
+     -0.10000000149011612,
+     -2.0
+    ],
+    [
+     5.0,
+     0.10000000149011612,
+     2.0
+    ]
+   ],
+   "size": [
+    10.0,
+    0.20000000298023224,
+    4.0
+   ],
+   "labels": [
+    "support"
+   ],
+   "mass": null,
+   "source": null,
+   "state": "missing",
+   "collider": false
+  },
+  {
+   "id": "LightBox",
+   "path": "/World/Props/LightBox",
+   "extent": [
+    [
+     -1.0,
+     -0.5,
+     -0.5
+    ],
+    [
+     1.0,
+     0.5,
+     0.5
+    ]
+   ],
+   "size": [
+    2.0,
+    1.0,
+    1.0
+   ],
+   "labels": [
+    "package"
+   ],
+   "mass": 2.0,
+   "source": "APartial.usda",
+   "state": "authored",
+   "collider": false
+  },
+  {
+   "id": "HeavyBox",
+   "path": "/World/Props/HeavyBox",
+   "extent": [
+    [
+     -1.0,
+     -0.5,
+     -0.5
+    ],
+    [
+     1.0,
+     0.5,
+     0.5
+    ]
+   ],
+   "size": [
+    2.0,
+    1.0,
+    1.0
+   ],
+   "labels": [
+    "package"
+   ],
+   "mass": null,
+   "source": null,
+   "state": "missing",
+   "collider": false
+  }
+ ],
+ "fields": [
+  {
+   "prim": "/World/Props/Ground",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "proxy",
+   "unit": "m",
+   "value": [
+    10.0,
+    0.20000000298023224,
+    4.0
+   ],
+   "method": "local AABB",
+   "synthetic": true,
+   "measured": false,
+   "current": null,
+   "origin": "derived",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  },
+  {
+   "prim": "/World/Props/Ground",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "friction",
+   "unit": "1",
+   "value": 0.5,
+   "method": "test assumption",
+   "synthetic": true,
+   "measured": false,
+   "current": null,
+   "origin": "estimated",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  },
+  {
+   "prim": "/World/Props/Ground",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "restitution",
+   "unit": "1",
+   "value": 0.0,
+   "method": "test assumption",
+   "synthetic": true,
+   "measured": false,
+   "current": null,
+   "origin": "estimated",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  },
+  {
+   "prim": "/World/Props/LightBox",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "mass",
+   "unit": "kg",
+   "value": 2.0,
+   "method": "authored",
+   "synthetic": true,
+   "measured": false,
+   "current": 2,
+   "origin": "authored",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  },
+  {
+   "prim": "/World/Props/LightBox",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "inertia",
+   "unit": "kg m^2",
+   "value": [
+    0.3333333333333333,
+    0.8333333333333334,
+    0.8333333333333334
+   ],
+   "method": "solid box m*(a^2+b^2)/12",
+   "synthetic": true,
+   "measured": false,
+   "current": null,
+   "origin": "derived",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  },
+  {
+   "prim": "/World/Props/LightBox",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "COM",
+   "unit": "m",
+   "value": [
+    0,
+    0,
+    0
+   ],
+   "method": "uniform centered solid",
+   "synthetic": true,
+   "measured": false,
+   "current": null,
+   "origin": "derived",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  },
+  {
+   "prim": "/World/Props/LightBox",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "principalAxes",
+   "unit": "wxyz",
+   "value": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "method": "local box axes",
+   "synthetic": true,
+   "measured": false,
+   "current": null,
+   "origin": "derived",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  },
+  {
+   "prim": "/World/Props/LightBox",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "rigid",
+   "unit": "bool",
+   "value": true,
+   "method": "test profile",
+   "synthetic": true,
+   "measured": false,
+   "current": null,
+   "origin": "authored",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  },
+  {
+   "prim": "/World/Props/LightBox",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "proxy",
+   "unit": "m",
+   "value": [
+    2.0,
+    1.0,
+    1.0
+   ],
+   "method": "local AABB",
+   "synthetic": true,
+   "measured": false,
+   "current": null,
+   "origin": "derived",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  },
+  {
+   "prim": "/World/Props/LightBox",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "friction",
+   "unit": "1",
+   "value": 0.5,
+   "method": "test assumption",
+   "synthetic": true,
+   "measured": false,
+   "current": null,
+   "origin": "estimated",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  },
+  {
+   "prim": "/World/Props/LightBox",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "restitution",
+   "unit": "1",
+   "value": 0.0,
+   "method": "test assumption",
+   "synthetic": true,
+   "measured": false,
+   "current": null,
+   "origin": "estimated",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  },
+  {
+   "prim": "/World/Props/HeavyBox",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "mass",
+   "unit": "kg",
+   "value": 6.0,
+   "method": "synthetic-label",
+   "synthetic": true,
+   "measured": false,
+   "current": null,
+   "origin": "authored",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  },
+  {
+   "prim": "/World/Props/HeavyBox",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "inertia",
+   "unit": "kg m^2",
+   "value": [
+    1.0,
+    2.5,
+    2.5
+   ],
+   "method": "solid box m*(a^2+b^2)/12",
+   "synthetic": true,
+   "measured": false,
+   "current": null,
+   "origin": "derived",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  },
+  {
+   "prim": "/World/Props/HeavyBox",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "COM",
+   "unit": "m",
+   "value": [
+    0,
+    0,
+    0
+   ],
+   "method": "uniform centered solid",
+   "synthetic": true,
+   "measured": false,
+   "current": null,
+   "origin": "derived",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  },
+  {
+   "prim": "/World/Props/HeavyBox",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "principalAxes",
+   "unit": "wxyz",
+   "value": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "method": "local box axes",
+   "synthetic": true,
+   "measured": false,
+   "current": null,
+   "origin": "derived",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  },
+  {
+   "prim": "/World/Props/HeavyBox",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "rigid",
+   "unit": "bool",
+   "value": true,
+   "method": "test profile",
+   "synthetic": true,
+   "measured": false,
+   "current": null,
+   "origin": "authored",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  },
+  {
+   "prim": "/World/Props/HeavyBox",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "proxy",
+   "unit": "m",
+   "value": [
+    2.0,
+    1.0,
+    1.0
+   ],
+   "method": "local AABB",
+   "synthetic": true,
+   "measured": false,
+   "current": null,
+   "origin": "derived",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  },
+  {
+   "prim": "/World/Props/HeavyBox",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "friction",
+   "unit": "1",
+   "value": 0.5,
+   "method": "test assumption",
+   "synthetic": true,
+   "measured": false,
+   "current": null,
+   "origin": "estimated",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  },
+  {
+   "prim": "/World/Props/HeavyBox",
+   "revision": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+   "field": "restitution",
+   "unit": "1",
+   "value": 0.0,
+   "method": "test assumption",
+   "synthetic": true,
+   "measured": false,
+   "current": null,
+   "origin": "estimated",
+   "proof": {
+    "AVisual.usda": "6b74cdc9afd9f7f5c94063216d7c34c99ed93a0d0365c8e26f7b0565e3c378c3",
+    "APartial.usda": "57c6e27280a160a7efb5bbf11baed4c828acc81d48d82416d2f619f1763957a0"
+   },
+   "approval": "test only",
+   "validation": "V1/box-v1 + solver V2"
+  }
+ ],
+ "unknown": {
+  "prim": "/World/Props/HeavyBox",
+  "field": "mass",
+  "value": null,
+  "status": "REVIEW_REQUIRED",
+  "origin": "unknown",
+  "if_uniform_density_kg_m3": 3,
+  "estimate_kg": 6.0,
+  "applied": false,
+  "reason": "no physical measurement; only synthetic label allowed"
+ },
+ "repair": {
+  "field": "HeavyBox.proxy",
+  "before": [
+   1.0,
+   0.5,
+   0.5
+  ],
+  "after": [
+   2.0,
+   1.0,
+   1.0
+  ],
+  "diagnostic": "V1_UNDERCOVER",
+  "authorized": [
+   "HeavyBox.proxy"
+  ]
+ },
+ "decision": {
+  "scope": "synthetic-test-only",
+  "source": "30e974fcc0c7d5f3036ed9079f2d08965c460cb2e76d38d162ddfbc3c74466ca",
+  "patch": "2c3f7728958032a78de2ad87f32829acffe4ee39d6b11ea1bb1f520d7d3ffa5a",
+  "accept": true
+ },
+ "rejected": [
+  "deny",
+  "changed",
+  "stale",
+  "unknown"
+ ],
+ "published": false
+}

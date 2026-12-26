@@ -1,0 +1,3 @@
+sympy>=1.13.3
+fsspec
+jinja2

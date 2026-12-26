@@ -1,0 +1,9 @@
+gui-0-1 31.064 MiB/util [86, 806]
+Traceback (most recent call last):
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/physical06a/metrics.py", line 16, in <module>
+    if rows:print(k,'peak KiB,CPU s',max(v['VmHWM'] for v in rows),max(v['cpu_s'] for v in rows))
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/physical06a/metrics.py", line 16, in <genexpr>
+    if rows:print(k,'peak KiB,CPU s',max(v['VmHWM'] for v in rows),max(v['cpu_s'] for v in rows))
+                                         ~^^^^^^^^^
+KeyError: 'VmHWM'

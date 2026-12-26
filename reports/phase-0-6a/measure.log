@@ -1,0 +1,36 @@
+{"command": ["bash", "experiments/physical06a/bench.sh", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2", "cpp", "cpu", "1"], "exit": 0, "wall": 0.7162236560252495}
+{"command": ["bash", "experiments/physical06a/bench.sh", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2", "numpy", "cpu", "1"], "exit": 0, "wall": 1.117019839992281}
+{"command": ["bash", "experiments/physical06a/bench.sh", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2", "quad", "cpu", "1"], "exit": 0, "wall": 5.275320422020741}
+{"command": ["bash", "experiments/physical06a/bench.sh", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2", "warp", "cpu", "1"], "exit": 0, "wall": 1.9683698920125607}
+{"command": ["bash", "experiments/physical06a/bench.sh", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2", "quad", "cuda", "1"], "exit": 0, "wall": 5.37590388499666}
+{"command": ["bash", "experiments/physical06a/bench.sh", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2", "warp", "cuda", "1"], "exit": 0, "wall": 2.118801333999727}
+{"command": ["bash", "experiments/physical06a/bench.sh", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2", "numpy", "cpu", "2"], "exit": 0, "wall": 0.9663218770001549}
+{"command": ["bash", "experiments/physical06a/bench.sh", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2", "quad", "cpu", "2"], "exit": 0, "wall": 4.97441936598625}
+{"command": ["bash", "experiments/physical06a/bench.sh", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2", "warp", "cpu", "2"], "exit": 0, "wall": 1.9181326179823373}
+{"command": ["bash", "experiments/physical06a/bench.sh", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2", "quad", "cuda", "2"], "exit": 0, "wall": 5.3251490110124}
+{"command": ["bash", "experiments/physical06a/bench.sh", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2", "warp", "cuda", "2"], "exit": 0, "wall": 2.0183228960086126}
+{"command": ["bash", "experiments/physical06a/bench.sh", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2", "cpp", "cpu", "2"], "exit": 0, "wall": 0.6158844199962914}
+{"command": ["bash", "experiments/physical06a/bench.sh", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2", "quad", "cpu", "3"], "exit": 0, "wall": 5.074984799983213}
+{"command": ["bash", "experiments/physical06a/bench.sh", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2", "warp", "cpu", "3"], "exit": 0, "wall": 1.9181641160103027}
+{"command": ["bash", "experiments/physical06a/bench.sh", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2", "quad", "cuda", "3"], "exit": 0, "wall": 5.676359722012421}
+{"command": ["bash", "experiments/physical06a/bench.sh", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2", "warp", "cuda", "3"], "exit": 0, "wall": 2.0184695099887904}
+{"command": ["bash", "experiments/physical06a/bench.sh", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2", "cpp", "cpu", "3"], "exit": 0, "wall": 0.7158462329825852}
+{"command": ["bash", "experiments/physical06a/bench.sh", "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2", "numpy", "cpu", "3"], "exit": 0, "wall": 1.0667726499959826}
+cpp-cpu 100 p50 p95 us 4.58 5.397 io us 7.793 abs error 1.5507904294054242e-07 vram 273
+cpp-cpu 10000 p50 p95 us 28.9645 29.962 io us 22.769 abs error 2.2942386523894243e-07 vram 273
+cpp-cpu 1000000 p50 p95 us 3026.5470000000005 4201.706 io us 5696.277999999999 abs error 2.808429537815016e-07 vram 273
+numpy-cpu 100 p50 p95 us 13.7305 16.083000000000002 io us 6.180000000000001 abs error 1.5507904294054242e-07 vram 273
+numpy-cpu 10000 p50 p95 us 288.553 306.398 io us 16.932 abs error 2.2942386523894243e-07 vram 273
+numpy-cpu 1000000 p50 p95 us 37115.97749999999 43974.392 io us 2713.575 abs error 2.808429537815016e-07 vram 273
+quad-cpu 100 p50 p95 us 24.368499999999997 35.352000000000004 io us 617.299 abs error 1.5507904294054242e-07 vram 270
+quad-cpu 10000 p50 p95 us 42.3685 92.571 io us 763.0419999999999 abs error 2.2942386523894243e-07 vram 270
+quad-cpu 1000000 p50 p95 us 1328.7534999999998 1984.7930000000001 io us 25167.207000000002 abs error 2.808429537815016e-07 vram 270
+warp-cpu 100 p50 p95 us 14.9535 23.202 io us 144.16899999999998 abs error 1.5507904294054242e-07 vram 408
+warp-cpu 10000 p50 p95 us 42.043499999999995 46.301 io us 100.0 abs error 2.2942386523894243e-07 vram 408
+warp-cpu 1000000 p50 p95 us 3781.0865000000003 4450.147 io us 6644.505 abs error 2.808429537815016e-07 vram 408
+quad-cuda 100 p50 p95 us 31.206000000000003 94.30600000000001 io us 816.327 abs error 2.079557450684888e-07 vram 560
+quad-cuda 10000 p50 p95 us 26.7345 245.402 io us 788.1390000000001 abs error 2.1529019189614473e-07 vram 560
+quad-cuda 1000000 p50 p95 us 102.997 347.04900000000004 io us 19016.618 abs error 2.4525109543205303e-07 vram 560
+warp-cuda 100 p50 p95 us 29.258499999999998 40.199 io us 367.032 abs error 2.079557450684888e-07 vram 472
+warp-cuda 10000 p50 p95 us 27.0775 37.289 io us 311.623 abs error 2.1529019189614473e-07 vram 472
+warp-cuda 1000000 p50 p95 us 97.69200000000001 129.836 io us 12936.569000000001 abs error 2.4525109543205303e-07 vram 472

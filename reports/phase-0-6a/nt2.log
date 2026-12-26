@@ -1,0 +1,24 @@
+preflight a43acda8a54fe7fd1e90d17dfffcde9268f754d96e5c55efcee3e90ba6e54cb2 6e2f8d556db82a830ec8c381b689b52b90d5e4335fb3c223a58fb036c6e21eb1 2af29e8d680b91362a58b58aed67a5081c3661602b949608d8706c3a89b53028
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+Warp 1.20.1 initialized:
+   CUDA Toolkit 12.9, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 3080 Laptop GPU" (16 GiB, sm_86, mempool enabled)
+   Kernel cache:
+     /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/home-nw/.cache/warp/1.20.1
+versions 1.9.0 1.20.1
+Module validate_and_correct_inertia_kernel_2b7d4fc4 b029a1e load on device 'cpu' took 2.10 ms  (cached)
+Module compute_body_inverses_kernel_965d2aff baa1350 load on device 'cpu' took 0.28 ms  (cached)
+Module newton._src.geometry.bvh 596a41f load on device 'cpu' took 0.39 ms  (cached)
+Module newton._src.solvers.solver aaa3fe3 load on device 'cpu' took 0.40 ms  (cached)
+{'version': '1.9.0', 'warp': '1.20.1', 'solver': 'XPBD8', 'device': 'cpu', 'body_mass': [2.0, 6.0], 'body_com': [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]], 'body_inertia': [[[0.33333298563957214, 0.0, 0.0], [0.0, 0.8333330154418945, 0.0], [0.0, 0.0, 0.8333330154418945]], [[1.0, 0.0, 0.0], [0.0, 2.5, 0.0], [0.0, 0.0, 2.5]]], 'shape_scale': [[5.0, 2.0, 0.10000000149011612], [1.0, 0.5, 0.5], [1.0, 0.5, 0.5]], 'shape_material_mu': [0.5, 0.5, 0.5], 'shape_material_restitution': [0.0, 0.0, 0.0]}
+built 4.443483034003293
+Module compute_shape_aabbs_False f5d13b3 load on device 'cpu' took 0.38 ms  (cached)
+Module newton._src.geometry.broad_phase_nxn 19903ad load on device 'cpu' took 0.28 ms  (cached)
+Module narrow_phase_primitive_write_contact_False_False_False 12cd02b load on device 'cpu' took 0.41 ms  (cached)
+Module narrow_phase_gjk_mpr_True_False_write_contact_support_map_lean_post_process_minkowski_only 8eacfa7 load on device 'cpu' took 0.51 ms  (cached)
+Module newton._src.geometry.narrow_phase 0abdf24 load on device 'cpu' took 0.32 ms  (cached)
+Module newton._src.solvers.xpbd.kernels 1158b30 load on device 'cpu' took 0.37 ms  (cached)

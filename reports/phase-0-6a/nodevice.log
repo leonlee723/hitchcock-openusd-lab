@@ -1,0 +1,15 @@
+Warp CUDA error 100: no CUDA-capable device is detected (in function init_cuda_driver, /builds/omniverse/warp/warp/native/cuda_util.cpp:333)
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/nw/lib/python3.12/site-packages/warp/_src/context.py", line 9576, in set_device
+    device = runtime.get_device(ident)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/nw/lib/python3.12/site-packages/warp/_src/context.py", line 9245, in get_device
+    raise ValueError(f"Invalid device identifier: {ident}")
+ValueError: Invalid device identifier: cuda:0
+Warp 1.20.1 initialized:
+   CUDA Toolkit 12.9, CUDA driver not available (NVRTC compilation available)
+   Devices:
+     "cpu"      : "x86_64"
+   Kernel cache:
+     /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/home/.cache/warp/1.20.1

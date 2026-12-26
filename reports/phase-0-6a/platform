@@ -1,0 +1,34 @@
+2026-12-26T01:14:27+08:00
+Linux 6.8.0-149-generic x86_64
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           39 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  16
+On-line CPU(s) list:                     0-15
+Vendor ID:                               GenuineIntel
+Model name:                              11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz
+CPU family:                              6
+Model:                                   141
+Thread(s) per core:                      2
+Core(s) per socket:                      8
+Socket(s):                               1
+Stepping:                                1
+CPU max MHz:                             4600.0000
+CPU min MHz:                             800.0000
+               total        used        free      shared  buff/cache   available
+内存：       62Gi        24Gi       597Mi       4.8Gi        37Gi        32Gi
+交换：      127Gi        11Mi       127Gi
+文件系统        大小  已用  可用 已用% 挂载点
+/dev/sda2       916G  662G  208G   77% /
+name, driver_version, compute_cap, memory.total [MiB], memory.free [MiB]
+NVIDIA GeForce RTX 3080 Laptop GPU, 580.196.07, 8.6, 16384 MiB, 15713 MiB
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+g++ (Ubuntu 12.3.0-1ubuntu1~22.04.5) 12.3.0
+uv 0.13.15 (x86_64-unknown-linux-gnu)
+Python 3.12.16

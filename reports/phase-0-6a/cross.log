@@ -1,0 +1,46 @@
+INVALID array points
+INVALID array points
+INVALID array points
+INVALID array points
+INVALID array points
+INVALID array points
+INVALID dtype points
+INVALID project scope
+INVALID backend scope
+INVALID dtype scope
+INVALID shape scope
+INVALID complete scope
+INVALID revision scope
+INVALID step time
+INVALID state copy
+INVALID undersize coverage
+INVALID mass protected
+INVALID undersize coverage
+INVALID undersize coverage
+INVALID undersize coverage
+INVALID mass protected
+INVALID undersize coverage
+INVALID undersize coverage
+S5 lab:unused [] no callback
+ga0 130bae08136e78cc8fd3160a10ce2a2893de2d00170abc87fa721496280710b1 [2.0, 1.0, 1.0] [2.0, 6.0]
+ge0 130bae08136e78cc8fd3160a10ce2a2893de2d00170abc87fa721496280710b1 [2.0, 1.0, 1.0] [2.0, 6.0]
+ge2 732f4c26db10b9dcd6d813acdb975a6510f5372f4adfbc054deaeb2105e8ef11 [3.0, 1.0, 1.0] [2.0, 6.0]
+ge3 732f4c26db10b9dcd6d813acdb975a6510f5372f4adfbc054deaeb2105e8ef11 [3.0, 1.0, 1.0] [2.0, 6.0]
+gs4 cudart ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcudart.so.12.8.90']
+gs4 nvJitLink ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvJitLink.so.12.8.93']
+gs4 nvrtc ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvrtc.so.12.8.93']
+gs4 cublasLt ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcublasLt.so.12.8.4.1']
+gs4 cublas ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcublas.so.12.8.4.1']
+gs4 cufft ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcufft.so.11.3.3.83']
+gs4 curand ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcurand.so.10.3.9.90']
+gs4 cusparse ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcusparse.so.12.5.8.93']
+gs4 cusolver ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcusolver.so.11.7.3.90']
+gs5 cudart ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcudart.so.12.8.90']
+gs5 nvJitLink ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvJitLink.so.12.8.93']
+gs5 nvrtc ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvrtc.so.12.8.93']
+gs5 cublasLt ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcublasLt.so.12.8.4.1']
+gs5 cublas ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcublas.so.12.8.4.1']
+gs5 cufft ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcufft.so.11.3.3.83']
+gs5 curand ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcurand.so.10.3.9.90']
+gs5 cusparse ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcusparse.so.12.5.8.93']
+gs5 cusolver ['/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcusolver.so.11.7.3.90']

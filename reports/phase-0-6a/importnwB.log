@@ -1,0 +1,18 @@
+a43acda8a54fe7fd1e90d17dfffcde9268f754d96e5c55efcee3e90ba6e54cb2 /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/world.BTGVLpa2/B.usda
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/physical06a/importer.py:15: NewtonWarning: USD stages with non-unit linear units are not supported. Set metersPerUnit to 1.0 before import. Found metersPerUnit=0.01.
+  meta=b.add_usd(file)
+Warp 1.20.1 initialized:
+   CUDA Toolkit 12.9, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 3080 Laptop GPU" (16 GiB, sm_86, mempool enabled)
+   Kernel cache:
+     /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/home-nw/.cache/warp/1.20.1
+Module newton._src.geometry.inertia 2030eb7 load on device 'cpu' took 2.45 ms  (cached)
+Module validate_and_correct_inertia_kernel_2b7d4fc4 b029a1e load on device 'cpu' took 0.42 ms  (cached)
+Module compute_body_inverses_kernel_965d2aff baa1350 load on device 'cpu' took 0.28 ms  (cached)
+Module newton._src.geometry.bvh 596a41f load on device 'cpu' took 0.43 ms  (cached)
+{"labels": ["/World/Props/LightBox", "/World/Props/HeavyBox"], "shapes": ["/World/Props/LightBox/Visual", "/World/Props/HeavyBox/Visual", "/World/Props/Ground/Visual", "/World/Props/Ground/Proxy", "/World/Props/LightBox/Proxy", "/World/Props/HeavyBox/Proxy"], "body_q": [[-170.0, 0.0, 180.0, 0.0, 0.0, 0.0, 1.0], [170.0, 0.0, 180.0, 0.0, 0.0, 0.0, 1.0]], "body_inertia": [[[3333.333251953125, 0.0, 0.0], [0.0, 8333.3330078125, 0.0], [0.0, 0.0, 8333.3330078125]], [[10000.0, 0.0, 0.0], [0.0, 25000.0, 0.0], [0.0, 0.0, 25000.0]]], "body_mass": [2.0, 6.0], "body_com": [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]], "shape_scale": [[1.0, 1.0, 1.0], [1.0, 1.0, 1.0], [1.0, 1.0, 1.0], [500.0, 200.0, 10.0], [100.0, 50.0, 50.0], [100.0, 50.0, 50.0]], "shape_material_mu": [1.0, 1.0, 1.0, 0.5, 0.5, 0.5], "shape_material_restitution": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "shape_body": [0, 1, -1, -1, 0, 1], "shape_flags": [1, 1, 1, 6, 6, 6], "shape_transform": [[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0], [0.0, 0.0, -10.0, 0.0, 0.0, 0.0, 1.0], [0.0, 0.0, -10.0, 0.0, 0.0, 0.0, 1.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0], [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0]]}

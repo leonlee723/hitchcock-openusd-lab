@@ -1,0 +1,28 @@
+##################################################################
+#  PXR_WORK_THREAD_LIMIT is overridden to '4'.  Default is '0'.  #
+##################################################################
+Warp 1.20.1 initialized:
+   CUDA Toolkit 12.9, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 3080 Laptop GPU" (16 GiB, sm_86, mempool enabled)
+   Kernel cache:
+     /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/home-nw/.cache/warp/1.20.1
+Module validate_and_correct_inertia_kernel_2b7d4fc4 b029a1e load on device 'cpu' took 2.61 ms  (cached)
+Module compute_body_inverses_kernel_965d2aff baa1350 load on device 'cpu' took 0.40 ms  (cached)
+Module newton._src.geometry.bvh 596a41f load on device 'cpu' took 0.67 ms  (cached)
+Module newton._src.sim.articulation 66ec7ad load on device 'cpu' took 16896.48 ms  (compiled)
+Module newton._src.solvers.solver aaa3fe3 load on device 'cpu' took 0.39 ms  (cached)
+Module compute_shape_aabbs_False f5d13b3 load on device 'cpu' took 0.33 ms  (cached)
+Module narrow_phase_primitive_write_contact_False_False_False 12cd02b load on device 'cpu' took 0.38 ms  (cached)
+Module newton._src.geometry.narrow_phase 0abdf24 load on device 'cpu' took 0.30 ms  (cached)
+Module newton._src.solvers.xpbd.kernels 1158b30 load on device 'cpu' took 0.49 ms  (cached)
+0.0 0.0 0.0 0.0
+0.25 0.0020623114156192784 0.24999985394914995 0.24999985394914995
+0.7 0.0 0.0 0.0
+Traceback (most recent call last):
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/physical06a/hinge.py", line 34, in <module>
+    require(max(map(abs,a))<.43 and abs(a[-1]-min(float(k),.4))<.02,'limit')
+  File "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/physical06a/contract.py", line 7, in require
+    raise ValueError(reason)
+ValueError: limit

@@ -1,0 +1,1 @@
+full exit=0 expected=0 bash environments/core.sh python -B -m pytest -q -p no:cacheprovider -ra 

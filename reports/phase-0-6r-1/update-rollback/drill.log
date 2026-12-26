@@ -1,0 +1,94 @@
++ lab=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq
++ orig=08ae31a17c301557f7b4f81686d2144b954cdab4
++ ref=lab/cycles-7c48-filtered
++ test '!' -e /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/drill
++ git worktree add -b lab/fixture-shVCGEgq /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/feed lab/cycles-7c48-filtered
+准备工作区（新分支 'lab/fixture-shVCGEgq'）
+HEAD 现在位于 f0c7505 Filtered Cycles 7c48cb71e997a022595910549ab6c5a8bb6c0e8d
++ git worktree add -b lab/rollback-shVCGEgq /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/drill 08ae31a17c301557f7b4f81686d2144b954cdab4
+准备工作区（新分支 'lab/rollback-shVCGEgq'）
+HEAD 现在位于 08ae31a build: isolate Cycles from pinned subtree and verify SDK and inputs
++ cd /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/drill
++ prefix=third_party/cycles
++ sed -i '1iLocal patch fixture' third_party/cycles/README.md
++ git commit -m 'test only: local patch' -- third_party/cycles/README.md
+[lab/rollback-shVCGEgq 2a7a53d] test only: local patch
+ 1 file changed, 1 insertion(+)
+++ git rev-parse HEAD
++ pin=2a7a53df796856e4c6873c1b0e63f80484002f97
++ git format-patch -1 --stdout
++ echo 'Compatible fixture'
++ git -C /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/feed commit -m 'simulated independent change' -- BUILDING.md
+[lab/fixture-shVCGEgq 1878172] simulated independent change
+ 1 file changed, 1 insertion(+)
+++ git -C /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/feed rev-parse HEAD
++ git subtree merge --prefix=third_party/cycles --squash 1878172a28060070af408c1ded2c16dfd5722036
+Merge made by the 'ort' strategy.
+ third_party/cycles/BUILDING.md | 1 +
+ 1 file changed, 1 insertion(+)
++ grep 'Local patch' third_party/cycles/README.md
+Local patch fixture
++ git revert --no-edit -m 1 HEAD
+[lab/rollback-shVCGEgq fa62a85] Revert "Merge commit 'a9d30aeeed34a9443efbe3853789a61beb884cea' into lab/rollback-shVCGEgq"
+ Date: Sun Dec 27 01:32:15 2026 +0800
+ 1 file changed, 1 deletion(-)
+++ git rev-parse 'HEAD^{tree}'
+++ git rev-parse '2a7a53df796856e4c6873c1b0e63f80484002f97^{tree}'
++ test 7d8a176919cafb5baf9a9426b235f4136aa9a72a = 7d8a176919cafb5baf9a9426b235f4136aa9a72a
++ sed -i '1iConflicting upstream fixture' /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/feed/README.md
++ git -C /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/feed commit -m 'simulated same-line conflict' -- README.md
+[lab/fixture-shVCGEgq f535b48] simulated same-line conflict
+ 1 file changed, 1 insertion(+)
+++ git -C /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/feed rev-parse HEAD
++ git subtree merge --prefix=third_party/cycles --squash f535b48791f2c63c44cd060da7515936fea501c7
+自动合并 third_party/cycles/README.md
+冲突（内容）：合并冲突于 third_party/cycles/README.md
+自动合并失败，修正冲突然后提交修正的结果。
++ git ls-files -u
+100644 1176b29305afa3434da4e2892f616e43a2525980 1	third_party/cycles/README.md
+100644 391806ca135c404427437ef8c3194ca53bbbb5bc 2	third_party/cycles/README.md
+100644 c04c23ed9fc9321cab6a90a2a70b665172cd59d7 3	third_party/cycles/README.md
++ git diff --cc
+diff --cc third_party/cycles/README.md
+index 391806c,c04c23e..0000000
+--- a/third_party/cycles/README.md
++++ b/third_party/cycles/README.md
+@@@ -1,4 -1,4 +1,8 @@@
+++<<<<<<< HEAD
+ +Local patch fixture
+++=======
++ Conflicting upstream fixture
+++>>>>>>> 8c0d9474d231a2bc400bcd01a1305160ece1a4d0
+  Cycles Renderer
+  ===============
+  
+++ git ls-files -u -- third_party/cycles/README.md
++ test -n '100644 1176b29305afa3434da4e2892f616e43a2525980 1	third_party/cycles/README.md
+100644 391806ca135c404427437ef8c3194ca53bbbb5bc 2	third_party/cycles/README.md
+100644 c04c23ed9fc9321cab6a90a2a70b665172cd59d7 3	third_party/cycles/README.md'
++ git merge --abort
++ git revert --no-edit 2a7a53df796856e4c6873c1b0e63f80484002f97
+[lab/rollback-shVCGEgq cb7f264] Revert "test only: local patch"
+ Date: Sun Dec 27 01:32:16 2026 +0800
+ 1 file changed, 1 deletion(-)
+++ git rev-parse 'HEAD^{tree}'
+++ git rev-parse '08ae31a17c301557f7b4f81686d2144b954cdab4^{tree}'
++ test d71f8a79faf7c6f687d2760a2078369ed496be13 = d71f8a79faf7c6f687d2760a2078369ed496be13
++ git am /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/test.patch
+应用：test only: local patch
+++ git rev-parse 'HEAD^{tree}'
+++ git rev-parse '2a7a53df796856e4c6873c1b0e63f80484002f97^{tree}'
++ test 7d8a176919cafb5baf9a9426b235f4136aa9a72a = 7d8a176919cafb5baf9a9426b235f4136aa9a72a
++ git revert --no-edit HEAD
+[lab/rollback-shVCGEgq c70efff] Revert "test only: local patch"
+ Date: Sun Dec 27 01:32:16 2026 +0800
+ 1 file changed, 1 deletion(-)
+++ git rev-parse 'HEAD^{tree}'
+++ git rev-parse '08ae31a17c301557f7b4f81686d2144b954cdab4^{tree}'
++ test d71f8a79faf7c6f687d2760a2078369ed496be13 = d71f8a79faf7c6f687d2760a2078369ed496be13
+++ git rev-parse HEAD:third_party/cycles
+++ cat experiments/render06r1/locks/tree
++ test a49d75fa71bb6098167a43b95c487e88ab2b0c2a = a49d75fa71bb6098167a43b95c487e88ab2b0c2a
++ bash -n experiments/render06r1/build.sh
++ git status -sb
+## lab/rollback-shVCGEgq

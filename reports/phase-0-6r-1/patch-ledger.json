@@ -1,0 +1,6 @@
+{
+  "upstreamPatches": [],
+  "adapter": "experiments/render06r1/adapter.py",
+  "build": "experiments/render06r1/compat.cmake",
+  "simulation": "update-rollback/drill.log"
+}

@@ -1,0 +1,26 @@
+{
+  "allow": [
+    "AUTHORS",
+    "BUILDING.md",
+    "CMakeLists.txt",
+    "GNUmakefile",
+    "LICENSE",
+    "README.md",
+    "make.bat",
+    "src",
+    "third_party",
+    "tools"
+  ],
+  "filtered": "a49d75fa71bb6098167a43b95c487e88ab2b0c2a",
+  "ref": "f0c7505d412a3f717578b4d553247356f9733b39",
+  "tree": "48714ef36b944c2f5a9cdddf58036c31fc0d798f",
+  "upstream": "7c48cb71e997a022595910549ab6c5a8bb6c0e8d",
+  "count": 1010,
+  "bytes": 9738219,
+  "source": "https://projects.blender.org/blender/cycles.git",
+  "mirror": "https://github.com/blender/cycles.git",
+  "verification": "offline at historical pin, previous source.log recorded matching remote HEADs",
+  "pristine": "a49d75fa71bb6098167a43b95c487e88ab2b0c2a",
+  "custom": null,
+  "sourceCommit": "0b7cc9c70580e8dbdb53534394e2dd7ac0d4cfc7"
+}

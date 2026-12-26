@@ -13,8 +13,10 @@ PXR_NAMESPACE_USING_DIRECTIVE
 int main(int argc,char** argv){
     if(argc!=8) return 2;
     std::cout << std::unitbuf;
+    auto opened=std::chrono::steady_clock::now();
     auto stage=UsdStage::Open(argv[1]);
     if(!stage || !stage->GetCompositionErrors().empty()) return 3;
+    std::cout<<"stage_seconds "<<std::chrono::duration<double>(std::chrono::steady_clock::now()-opened).count()<<"\n";
     const SdfPath camera(argv[2]);
     if(!UsdGeomCamera::Get(stage,camera)) return 4;
     TfToken plugin("HdCyclesPlugin");
@@ -31,6 +33,17 @@ int main(int argc,char** argv){
     engine.SetRendererSetting(samples,VtValue(std::stoi(argv[7])));
     std::cout<<"samples "<<engine.GetRendererSetting(samples)<<"\n";
     if(engine.GetRendererSetting(samples)!=VtValue(std::stoi(argv[7]))) return 8;
+    for(auto setting:{"seed","use_adaptive_sampling","use_denoise","max_bounce"}){
+        TfToken key(std::string("cycles:integrator:")+setting);
+        auto original=engine.GetRendererSetting(key);
+        auto wanted=original;
+        if(std::string(setting)=="seed") wanted=VtValue(0);
+        if(original.IsHolding<bool>()) wanted=VtValue(false);
+        if(!wanted.IsEmpty()) engine.SetRendererSetting(key,wanted);
+        auto effective=engine.GetRendererSetting(key);
+        std::cout<<key<<" default "<<original<<" effective "<<effective<<"\n";
+        if(!original.IsEmpty() && effective!=wanted) return 13;
+    }
     engine.SetEnablePresentation(false);
     engine.SetCameraPath(camera);
     int w=std::stoi(argv[4]), h=std::stoi(argv[5]);

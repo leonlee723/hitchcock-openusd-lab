@@ -1,0 +1,272 @@
+{
+  "upstream": "https://projects.blender.org/blender/lib-linux_x64.git",
+  "pin": "bd0e2baa6748315282b8b95749d421c4b2ed8b4c",
+  "tree": "aa4c626c176beaf9a4cdba6ed4d308bf30b5e155",
+  "artifacts": {
+    "fmt/lib/libfmt.a": {
+      "sha256": "fe9bd567e63fae8cb87d9fdfc96e9b4192c55c14288002e2d6856f973cbb4fee",
+      "bytes": 229004,
+      "pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:fe9bd567e63fae8cb87d9fdfc96e9b4192c55c14288002e2d6856f973cbb4fee\nsize 229004",
+      "linkage": "archive input",
+      "license": "redistribution not cleared; see header and package notice audit"
+    },
+    "imath/lib/libImath.so.30.3.2.2": {
+      "sha256": "52c02dc6b54f4337f45fb3c15222c7c00dc2b14666dc66f709dbafcdc6a87ab0",
+      "bytes": 313512,
+      "pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:52c02dc6b54f4337f45fb3c15222c7c00dc2b14666dc66f709dbafcdc6a87ab0\nsize 313512",
+      "linkage": "shared input; see actual process maps",
+      "license": "redistribution not cleared; see header and package notice audit"
+    },
+    "opencolorio/lib/libOpenColorIO.so.2.5.0": {
+      "sha256": "f4b045ecb77be2e9222dc70fc89b795832bd18101030f3d9455eda0f4d51deeb",
+      "bytes": 7217360,
+      "pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:f4b045ecb77be2e9222dc70fc89b795832bd18101030f3d9455eda0f4d51deeb\nsize 7217360",
+      "linkage": "shared input; see actual process maps",
+      "license": "redistribution not cleared; see header and package notice audit"
+    },
+    "openexr/lib/libIex.so.33.3.4.10": {
+      "sha256": "e6bf4daa0414066b383a9970301621eb51fcb37ac913c79105020983fbfdc4c2",
+      "bytes": 529296,
+      "pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:e6bf4daa0414066b383a9970301621eb51fcb37ac913c79105020983fbfdc4c2\nsize 529296",
+      "linkage": "shared input; see actual process maps",
+      "license": "redistribution not cleared; see header and package notice audit"
+    },
+    "openexr/lib/libIlmThread.so.33.3.4.10": {
+      "sha256": "0b6925646f49b299d6b2a5cd9a9ec96fb616ea266c5e607595ea504e7dea931a",
+      "bytes": 47672,
+      "pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:0b6925646f49b299d6b2a5cd9a9ec96fb616ea266c5e607595ea504e7dea931a\nsize 47672",
+      "linkage": "shared input; see actual process maps",
+      "license": "redistribution not cleared; see header and package notice audit"
+    },
+    "openexr/lib/libOpenEXR.so.33.3.4.10": {
+      "sha256": "ef85b0242307fc0bd56425de3b547ae74e89b9d7cb3f62401e6ba3c4a72c65f8",
+      "bytes": 1294832,
+      "pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:ef85b0242307fc0bd56425de3b547ae74e89b9d7cb3f62401e6ba3c4a72c65f8\nsize 1294832",
+      "linkage": "shared input; see actual process maps",
+      "license": "redistribution not cleared; see header and package notice audit"
+    },
+    "openexr/lib/libOpenEXRCore.so.33.3.4.10": {
+      "sha256": "e31117d02a77fce6815942f76a204388b297c2d84e8b3d44b1cab790f4083cf7",
+      "bytes": 402416,
+      "pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:e31117d02a77fce6815942f76a204388b297c2d84e8b3d44b1cab790f4083cf7\nsize 402416",
+      "linkage": "shared input; see actual process maps",
+      "license": "redistribution not cleared; see header and package notice audit"
+    },
+    "openexr/lib/libOpenEXRUtil.so.33.3.4.10": {
+      "sha256": "3c6528dfabd20e6ae0e47a75078b43bcb681a4c1ec12638ad4a4c72f616292b2",
+      "bytes": 209768,
+      "pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:3c6528dfabd20e6ae0e47a75078b43bcb681a4c1ec12638ad4a4c72f616292b2\nsize 209768",
+      "linkage": "shared input; see actual process maps",
+      "license": "redistribution not cleared; see header and package notice audit"
+    },
+    "openimageio/lib/libOpenImageIO.so.3.1.16": {
+      "sha256": "3d968e166701bd64d606db43840835f5b3fc7ce3a60303612d15e6f120c083b1",
+      "bytes": 17710808,
+      "pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:3d968e166701bd64d606db43840835f5b3fc7ce3a60303612d15e6f120c083b1\nsize 17710808",
+      "linkage": "shared input; see actual process maps",
+      "license": "redistribution not cleared; see header and package notice audit"
+    },
+    "openimageio/lib/libOpenImageIO_Util.so.3.1.16": {
+      "sha256": "f1809ae2d646071e28c5b5a4e8ca773f5da3622bb57fa99edf9815673a995085",
+      "bytes": 1101264,
+      "pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:f1809ae2d646071e28c5b5a4e8ca773f5da3622bb57fa99edf9815673a995085\nsize 1101264",
+      "linkage": "shared input; see actual process maps",
+      "license": "redistribution not cleared; see header and package notice audit"
+    },
+    "openjph/lib/libopenjph.so.0.25.2": {
+      "sha256": "cd768db6216c84e029943454ba7f8bba8143138dc08f26e82fcf9d677bb25386",
+      "bytes": 499984,
+      "pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:cd768db6216c84e029943454ba7f8bba8143138dc08f26e82fcf9d677bb25386\nsize 499984",
+      "linkage": "shared input; see actual process maps",
+      "license": "redistribution not cleared; see header and package notice audit"
+    },
+    "pugixml/lib/libpugixml.a": {
+      "sha256": "7527e0a41c1fa9c473c82fb8f704acdaa94df32f32e3b3188b02ff372c3e6355",
+      "bytes": 304206,
+      "pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:7527e0a41c1fa9c473c82fb8f704acdaa94df32f32e3b3188b02ff372c3e6355\nsize 304206",
+      "linkage": "archive input",
+      "license": "redistribution not cleared; see header and package notice audit"
+    },
+    "zstd/lib/libzstd.a": {
+      "sha256": "8783b2e9924592134e8424091564a84ff7a1fe5b91bd725f54d782ea7394d5eb",
+      "bytes": 843754,
+      "pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:8783b2e9924592134e8424091564a84ff7a1fe5b91bd725f54d782ea7394d5eb\nsize 843754",
+      "linkage": "archive input",
+      "license": "redistribution not cleared; see header and package notice audit"
+    }
+  },
+  "sourceNotices": {
+    "AUTHORS": [
+      "retain entire file and embedded notices"
+    ],
+    "LICENSE": [
+      "retain entire file and embedded notices"
+    ],
+    "src/doc/license/Apache2-license.txt": [
+      "retain entire file and embedded notices"
+    ],
+    "src/doc/license/BSD-3-Clause-license.txt": [
+      "retain entire file and embedded notices"
+    ],
+    "src/doc/license/CMakeLists.txt": [
+      "Apache-2.0"
+    ],
+    "src/doc/license/MIT-license.txt": [
+      "retain entire file and embedded notices"
+    ],
+    "src/doc/license/SPDX-license-identifiers.txt": [
+      "retain entire file and embedded notices"
+    ],
+    "src/doc/license/Zlib-license.txt": [
+      "retain entire file and embedded notices"
+    ],
+    "src/doc/license/readme.txt": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/CMakeLists.txt": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/atomic/atomic_ops.h": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/atomic/intern/atomic_ops_ext.h": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/atomic/intern/atomic_ops_msvc.h": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/atomic/intern/atomic_ops_unix.h": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/atomic/intern/atomic_ops_utils.h": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/cuew/CMakeLists.txt": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/cuew/LICENSE": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/cuew/README": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/cuew/auto/cuda_errors.py": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/cuew/auto/cuda_extra.py": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/cuew/auto/cuew.template.c": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/cuew/auto/cuew.template.h": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/cuew/auto/cuew_gen.py": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/cuew/auto/cuew_gen.sh": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/cuew/auto/stdint.h": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/cuew/auto/stdlib.h": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/cuew/include/cuew.h": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/cuew/src/cuew.c": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/hipew/CMakeLists.txt": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/hipew/LICENSE": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/hipew/README": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/hipew/include/hipew.h": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/hipew/include/hipew5.h": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/hipew/include/hipew6.h": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/hipew/include/hiprtew.h": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/hipew/src/hipew.c": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/hipew/src/hiprtew.cc": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/hipew/src/util.h": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/libc_compat/CMakeLists.txt": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/libc_compat/libc_compat.c": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/mikktspace/README.md": [
+      "retain entire file and embedded notices"
+    ],
+    "third_party/mikktspace/mikk_atomic_hash_set.hh": [
+      "Apache-2.0 "
+    ],
+    "third_party/mikktspace/mikk_float3.hh": [
+      "Apache-2.0 "
+    ],
+    "third_party/mikktspace/mikk_util.hh": [
+      "Apache-2.0 "
+    ],
+    "third_party/mikktspace/mikktspace.hh": [
+      "Apache-2.0 "
+    ],
+    "third_party/sky/CMakeLists.txt": [
+      "BSD-3-Clause"
+    ],
+    "third_party/sky/include/sky_hosek.h": [
+      "BSD-3-Clause "
+    ],
+    "third_party/sky/include/sky_nishita.h": [
+      "BSD-3-Clause "
+    ],
+    "third_party/sky/source/sky_hosek.cpp": [
+      "BSD-3-Clause "
+    ],
+    "third_party/sky/source/sky_hosek_data.h": [
+      "BSD-3-Clause "
+    ],
+    "third_party/sky/source/sky_math.h": [
+      "BSD-3-Clause "
+    ],
+    "third_party/sky/source/sky_multiple_scattering.cpp": [
+      "MIT "
+    ],
+    "third_party/sky/source/sky_single_scattering.cpp": [
+      "Apache-2.0 "
+    ]
+  },
+  "redistribution": "BLOCKED pending individual notice and runtime review",
+  "use": "isolated Linux x86_64 research only",
+  "optix": {
+    "url": "https://github.com/NVIDIA/optix-dev",
+    "tag": "v9.0.0",
+    "commit": "fff65c2a7c592f1ea5f1661ad7d2381cf965f9bd",
+    "license": [
+      "LICENSE.txt",
+      "license_info.txt",
+      "per-header"
+    ],
+    "scope": "user accepted local use; no packaging"
+  }
+}

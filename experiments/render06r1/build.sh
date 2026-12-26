@@ -10,7 +10,7 @@ git -C "$repo" diff --exit-code HEAD -- third_party/cycles
 test -z "$(git -C "$repo" status --porcelain -uall -- third_party/cycles)"
 (cd "$w/libs"; sha256sum --quiet -c "$x/../render06r/locks/libs.sha256")
 opt=OFF
-if [[ -n ${2:-} ]];then opt=ON; test -s "$2/include/optix.h"; fi
+if [[ -n ${2:-} ]];then opt=ON; test -s "$2/include/optix.h"; (cd "$2"; sha256sum --quiet -c "$x/locks/optix.sha256"); fi
 sdk=$PWD/.lab/h/sdk
 py=$PWD/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu
 cmake=$PWD/.venv/lib/python3.12/site-packages/cmake/data/bin/cmake
@@ -24,6 +24,7 @@ for flag in ALEMBIC EMBREE OPENIMAGEDENOISE OPENVDB NANOVDB OSL DEVICE_HIP DEVIC
  -DWITH_CYCLES_NATIVE_ONLY=ON -DWITH_CYCLES_HYDRA_RENDER_DELEGATE=ON \
  -DWITH_CYCLES_DEVICE_CUDA=ON -DWITH_CYCLES_CUDA_BINARIES=ON -DCYCLES_CUDA_BINARIES_ARCH=sm_86 -DWITH_CYCLES_DEVICE_OPTIX=$opt -DOPTIX_ROOT_DIR="${2:-}" -DCMAKE_PROJECT_INCLUDE="$x/compat.cmake" -DHITCH_CLANG="$x/clang.sh" "${args[@]}"
 grep -qx "WITH_CYCLES_DEVICE_OPTIX:BOOL=$opt" build/CMakeCache.txt
+if [[ ${CONFIG_ONLY:-0} == 1 ]]; then exit 0; fi
 ninja -C build -j4 -v install
 cd "$LAB_ROOT"
 bash "$x/host.sh" "$w"

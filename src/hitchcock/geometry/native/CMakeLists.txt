@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.24)
+project(geometry07 LANGUAGES CXX)
+find_package(Eigen3 3.4.0 EXACT REQUIRED CONFIG PATHS "${D}/root/usr/share/eigen3/cmake" NO_DEFAULT_PATH)
+add_executable(geometry07 kernel.cpp)
+target_compile_features(geometry07 PRIVATE cxx_std_17)
+target_compile_definitions(geometry07 PRIVATE EIGEN_MPL2_ONLY)
+target_include_directories(geometry07 PRIVATE "${D}/src/igl/include" "${H}/sdk/include" "${H}/extra/include")
+target_link_libraries(geometry07 PRIVATE Eigen3::Eigen "${H}/sdk/lib/libosdCPU.so" "${H}/extra/lib/libembree3.so")

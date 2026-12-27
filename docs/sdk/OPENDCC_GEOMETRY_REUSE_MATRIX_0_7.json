@@ -1,0 +1,162 @@
+{
+  "topology_cache": {
+    "source": [
+      "third_party/opendcc/src/lib/opendcc/app/core/topology_cache.cpp"
+    ],
+    "compileUnits": 1,
+    "flags": [],
+    "exported": 47,
+    "example": [
+      "0000000000275f80 T OpenDCC::TopologyCache::get_topology(pxrInternal_v0_26_11__pxrReserved__::UsdPrim const&, pxrInternal_v0_26_11__pxrReserved__::UsdTimeCode)"
+    ],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "defer native; pure service independent"
+  },
+  "half_edge_cache": {
+    "source": [
+      "third_party/opendcc/src/lib/opendcc/app/core/half_edge_cache.cpp"
+    ],
+    "compileUnits": 1,
+    "flags": [],
+    "exported": 16,
+    "example": [
+      "000000000027a850 T OpenDCC::HalfEdgeCache::clear_at_time(pxrInternal_v0_26_11__pxrReserved__::UsdPrim const&, pxrInternal_v0_26_11__pxrReserved__::UsdTimeCode)"
+    ],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "defer native; pure service independent"
+  },
+  "mesh_bvh": {
+    "source": [
+      "third_party/opendcc/src/lib/opendcc/app/core/mesh_bvh.cpp"
+    ],
+    "compileUnits": 1,
+    "flags": [],
+    "exported": 21,
+    "example": [
+      "00000000002956f0 T OpenDCC::MeshBvh::MeshBvhImpl::inite_scene()"
+    ],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "reuse native viewport only"
+  },
+  "point_cloud_bvh": {
+    "source": [
+      "third_party/opendcc/src/lib/opendcc/app/core/point_cloud_bvh.cpp"
+    ],
+    "compileUnits": 1,
+    "flags": [],
+    "exported": 0,
+    "example": [],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "defer native; pure service independent"
+  },
+  "create_mesh": {
+    "source": [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/create_mesh.cpp"
+    ],
+    "compileUnits": 1,
+    "flags": [],
+    "exported": 0,
+    "example": [],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "defer native; pure service independent"
+  },
+  "bezier_tool": {
+    "source": [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.bezier_tool/lib/opendcc/usd_editor/bezier_tool/add_point_to_curve_command.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.bezier_tool/lib/opendcc/usd_editor/bezier_tool/bezier_curve.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.bezier_tool/lib/opendcc/usd_editor/bezier_tool/bezier_tool_context.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.bezier_tool/lib/opendcc/usd_editor/bezier_tool/bezier_tool_settings_widget.cpp"
+    ],
+    "compileUnits": 0,
+    "flags": [
+      "DCC_PACKAGE_OPENDCC_USD_EDITOR_BEZIER_TOOL:BOOL=OFF"
+    ],
+    "exported": 0,
+    "example": [],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "defer native; pure service independent"
+  },
+  "sculpt_tool": {
+    "source": [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.sculpt_tool/lib/opendcc/usd_editor/sculpt_tool/mesh_manipulation_data.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.sculpt_tool/lib/opendcc/usd_editor/sculpt_tool/sculpt_functions.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.sculpt_tool/lib/opendcc/usd_editor/sculpt_tool/sculpt_properties.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.sculpt_tool/lib/opendcc/usd_editor/sculpt_tool/sculpt_strategies.cpp"
+    ],
+    "compileUnits": 0,
+    "flags": [
+      "DCC_PACKAGE_OPENDCC_USD_EDITOR_SCULPT_TOOL:BOOL=OFF"
+    ],
+    "exported": 0,
+    "example": [],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "defer native; pure service independent"
+  },
+  "uv_editor": {
+    "source": [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.uv_editor/lib/opendcc/usd_editor/uv_editor/prim_info.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.uv_editor/lib/opendcc/usd_editor/uv_editor/utils.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.uv_editor/lib/opendcc/usd_editor/uv_editor/uv_editor.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.uv_editor/lib/opendcc/usd_editor/uv_editor/uv_editor_entry_point.cpp"
+    ],
+    "compileUnits": 0,
+    "flags": [
+      "DCC_PACKAGE_OPENDCC_USD_EDITOR_UV_EDITOR:BOOL=OFF"
+    ],
+    "exported": 0,
+    "example": [],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "defer native; pure service independent"
+  },
+  "paint_primvar_tool": {
+    "source": [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.paint_primvar_tool/lib/opendcc/usd_editor/paint_primvar_tool/mesh_manipulation_data.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.paint_primvar_tool/lib/opendcc/usd_editor/paint_primvar_tool/paint_primvar_entry_point.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.paint_primvar_tool/lib/opendcc/usd_editor/paint_primvar_tool/paint_primvar_tool_context.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.paint_primvar_tool/lib/opendcc/usd_editor/paint_primvar_tool/paint_primvar_tool_settings.cpp"
+    ],
+    "compileUnits": 0,
+    "flags": [
+      "DCC_PACKAGE_OPENDCC_USD_EDITOR_PAINT_PRIMVAR_TOOL:BOOL=OFF"
+    ],
+    "exported": 0,
+    "example": [],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "defer native; pure service independent"
+  },
+  "point_instancer_tool": {
+    "source": [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.point_instancer_tool/lib/opendcc/usd_editor/point_instancer_tool/entry_point.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.point_instancer_tool/lib/opendcc/usd_editor/point_instancer_tool/tool_context.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.point_instancer_tool/lib/opendcc/usd_editor/point_instancer_tool/tool_settings.cpp"
+    ],
+    "compileUnits": 0,
+    "flags": [
+      "DCC_PACKAGE_OPENDCC_USD_EDITOR_POINT_INSTANCER_TOOL:BOOL=OFF"
+    ],
+    "exported": 0,
+    "example": [],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "defer native; pure service independent"
+  }
+}

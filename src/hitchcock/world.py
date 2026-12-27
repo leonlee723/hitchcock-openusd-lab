@@ -63,7 +63,7 @@ SCHEMA = {
 }
 
 
-def effective(managed: bool = False) -> dict:
+def effective(managed: bool = False, *, geometry: bool = False) -> dict:
     path = ROOT / "docs/sdk/CAPABILITY_REGISTRY.yaml"
     old = json.loads(path.read_bytes(), object_pairs_hook=unique)
     require(old["schema_version"] == 1, "VERSION_MISMATCH")
@@ -107,10 +107,22 @@ def effective(managed: bool = False) -> dict:
                 tool=False,
             ),
         )
+    if geometry:
+        from .geometry.provider import specs, LIMITS
+
+        schema = dict(
+            schema, geometry={k: asdict(v) for k, v in specs().items()}, geometryLimits=LIMITS
+        )
     return dict(legacy=legacy, gaps=len(old["gap_index"]), registry=digest(path), schema=schema)
 
 
 def resolve(name: str) -> CapabilitySpec:
+    if isinstance(name, str) and name.startswith("geometry."):
+        from .geometry.provider import specs
+
+        registry = specs()
+        require(name in registry, "UNSUPPORTED_CAPABILITY")
+        return registry[name]
     require(isinstance(name, str) and name in SPECS, "UNSUPPORTED_CAPABILITY")
     return SPECS[name]
 
@@ -168,6 +180,9 @@ def identity() -> dict:
         "dcc/authoring.py",
     ]
     files = [ROOT / "src/hitchcock" / n for n in sources]
+    geometry = ROOT / "src/hitchcock/geometry"
+    files.extend(sorted(geometry.glob("*.py")))
+    files.extend(sorted((geometry / "native").glob("*")))
     source = subprocess.check_output(
         ["git", "-C", ROOT, "log", "-1", "--format=%H", "--", *files], text=True
     ).strip()
@@ -219,6 +234,7 @@ def validate(req: dict) -> None:
         "BAD_PATH",
     )
     name = req["capability_id"]
+    require(type(name) == str and name in SPECS, "UNSUPPORTED_CAPABILITY")
     spec = resolve(name)
     c, p = req["context"], req["parameters"]
     require(

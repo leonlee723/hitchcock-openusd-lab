@@ -1,0 +1,13 @@
+[
+  "reports/PHASE_0_6B_CLOSEOUT_REPORT.md",
+  "reports/phase-0-6b-closeout/cases-and-evidence.json",
+  "reports/phase-0-6b-closeout/delivery-manifest.json",
+  "reports/phase-0-6b-closeout/gates.json",
+  "reports/phase-0-6b-closeout/git-and-identity.json",
+  "reports/phase-0-6b-closeout/known-limitations.md",
+  "reports/phase-0-6b-closeout/local-artifacts-manifest.json",
+  "reports/phase-0-6b-closeout/protection.json",
+  "reports/phase-0-6b-closeout/summary.json",
+  "reports/phase-0-6b-closeout/test-results.json",
+  "reports/phase-0-6b-closeout/tracked-checksums.sha256"
+]

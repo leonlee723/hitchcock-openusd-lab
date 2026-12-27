@@ -1,0 +1,700 @@
+{
+  "cases": [
+    {
+      "run": ".lab/phase06b.review/run.bae5vgp2",
+      "scale": "1",
+      "identity": {
+        "abi": "cpython-312-x86_64-linux-gnu",
+        "code": "2699f4a41a263f26ab527b7b36b00b91a86c0e57f4d268c83421567b11703cd9",
+        "device": "cpu",
+        "executable": "1ce364d379dff1fbdf5cef0ba079148daaa997edca9e6be0f8180743e573e8fa",
+        "launcher": "9b1768733ee3e780f5b5234db6c6107fc4ace9cdd09a5e06f6a9d29383fc69c6",
+        "manifest": "c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c",
+        "protocol": "3",
+        "provider": "ordinary.cpu",
+        "registry": "0875c6aa5bdb0ffa6f15782dea235e1934421ec580edee9366024707a77b510c",
+        "runtime": "dcc-worker",
+        "schema": "f4c97c31ee24860abee8f09fa791bb1a8d7a7bcfbf83e98514357bc9ff26163c",
+        "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+        "source": "18586f1098937f6344ccf2e205503e691d7beea6"
+      },
+      "trace": "89823f014863dfddbf4bdf8351bc7498e83c250aafde246d4885bcf588699ad8",
+      "frames": [
+        {
+          "task": "rack",
+          "phase": "before",
+          "revision": 1,
+          "width": 1.1,
+          "pixels": [
+            229.0,
+            229.0
+          ],
+          "frame": "873c4b152100f8caf63528b658f9de5079bf671466070d0de1c0047ca371fe74",
+          "wall": 8.648889359959867,
+          "pid": 238696,
+          "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+          "peakBoardMiB": 1249,
+          "minFree": 15135,
+          "root": "snapshot-4dd0d14723304d338f2bca159862f37d.usda",
+          "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+          "axis": "Y",
+          "unit": 1.0,
+          "rate": 24.0
+        },
+        {
+          "task": "rack",
+          "phase": "after",
+          "revision": 2,
+          "width": 1.55,
+          "pixels": [
+            322.0,
+            323.0
+          ],
+          "frame": "23ddf8ca0e5c5375d8f4a9987519c05aa5c7dad147b8babf235a52e33ab151a3",
+          "wall": 8.193102477991488,
+          "pid": 239366,
+          "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+          "peakBoardMiB": 1102,
+          "minFree": 15282,
+          "root": "snapshot-78341fa633b84ed6875876c0569e3a80.usda",
+          "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+          "axis": "Y",
+          "unit": 1.0,
+          "rate": 24.0
+        },
+        {
+          "task": "rack",
+          "phase": "rollback",
+          "revision": 3,
+          "width": 1.1,
+          "pixels": [
+            229.0,
+            229.0
+          ],
+          "frame": "873c4b152100f8caf63528b658f9de5079bf671466070d0de1c0047ca371fe74",
+          "wall": 6.512961671047378,
+          "pid": 240012,
+          "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+          "peakBoardMiB": 1249,
+          "minFree": 15135,
+          "root": "snapshot-4dd0d14723304d338f2bca159862f37d.usda",
+          "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+          "axis": "Y",
+          "unit": 1.0,
+          "rate": 24.0
+        },
+        {
+          "task": "container",
+          "phase": "before",
+          "revision": 1,
+          "width": 1.1,
+          "pixels": [
+            227.0,
+            228.0
+          ],
+          "frame": "f597cdd05704abf95dcbd26c7b4e458ef51b38a44f4eea7577a040a0d15b41ae",
+          "wall": 8.177260319003835,
+          "pid": 240675,
+          "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+          "peakBoardMiB": 1249,
+          "minFree": 15135,
+          "root": "snapshot-74266eb3fb80439a8a9cf700199a9b50.usda",
+          "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+          "axis": "Z",
+          "unit": 0.01,
+          "rate": 30.0
+        },
+        {
+          "task": "container",
+          "phase": "after",
+          "revision": 2,
+          "width": 1.55,
+          "pixels": [
+            321.0,
+            321.0
+          ],
+          "frame": "3aa6bb28e90b9cf36c32b6b6b15ce6b156bb2d7af99cd68513468d4f24bdce38",
+          "wall": 6.571674263977911,
+          "pid": 241521,
+          "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+          "peakBoardMiB": 1206,
+          "minFree": 15178,
+          "root": "snapshot-af07f015c2774391998a7af3d1953deb.usda",
+          "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+          "axis": "Z",
+          "unit": 0.01,
+          "rate": 30.0
+        },
+        {
+          "task": "container",
+          "phase": "rollback",
+          "revision": 3,
+          "width": 1.1,
+          "pixels": [
+            227.0,
+            228.0
+          ],
+          "frame": "f597cdd05704abf95dcbd26c7b4e458ef51b38a44f4eea7577a040a0d15b41ae",
+          "wall": 8.624927283963189,
+          "pid": 242081,
+          "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+          "peakBoardMiB": 1249,
+          "minFree": 15135,
+          "root": "snapshot-74266eb3fb80439a8a9cf700199a9b50.usda",
+          "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+          "axis": "Z",
+          "unit": 0.01,
+          "rate": 30.0
+        }
+      ],
+      "independent": [
+        {
+          "task": "rack",
+          "checks": [
+            {
+              "revision": 1,
+              "path": "/Assembly/Rack/Beam",
+              "kg": 2,
+              "sides": [
+                1.1,
+                0.9,
+                0.6
+              ],
+              "inertiaSI": [
+                0.19499999284744263,
+                0.2616666555404663,
+                0.33666667342185974
+              ]
+            },
+            {
+              "revision": 2,
+              "path": "/Assembly/Rack/Beam",
+              "kg": 2,
+              "sides": [
+                1.55,
+                0.9,
+                0.6
+              ],
+              "inertiaSI": [
+                0.19499999284744263,
+                0.46041667461395264,
+                0.5354166626930237
+              ]
+            },
+            {
+              "revision": 2,
+              "path": "/Assembly/Rack/Rail",
+              "kg": 3,
+              "sides": [
+                1.55,
+                0.9,
+                0.6
+              ],
+              "inertiaSI": [
+                0.29249998927116394,
+                0.690625011920929,
+                0.8031250238418579
+              ]
+            },
+            {
+              "revision": 3,
+              "path": "/Assembly/Rack/Beam",
+              "kg": 2,
+              "sides": [
+                1.1,
+                0.9,
+                0.6
+              ],
+              "inertiaSI": [
+                0.19499999284744263,
+                0.2616666555404663,
+                0.33666667342185974
+              ]
+            }
+          ]
+        },
+        {
+          "task": "container",
+          "checks": [
+            {
+              "revision": 1,
+              "path": "/Item/Container/Body",
+              "kg": 2,
+              "sides": [
+                1.1,
+                0.6,
+                0.9
+              ],
+              "inertiaSI": [
+                0.195,
+                0.33666667480468754,
+                0.2616666748046875
+              ]
+            },
+            {
+              "revision": 2,
+              "path": "/Item/Container/Body",
+              "kg": 2,
+              "sides": [
+                1.55,
+                0.6,
+                0.9
+              ],
+              "inertiaSI": [
+                0.195,
+                0.535416650390625,
+                0.460416650390625
+              ]
+            },
+            {
+              "revision": 2,
+              "path": "/Item/Container/Lid",
+              "kg": 3,
+              "sides": [
+                1.55,
+                0.6,
+                0.9
+              ],
+              "inertiaSI": [
+                0.2925,
+                0.803125,
+                0.690625
+              ]
+            },
+            {
+              "revision": 3,
+              "path": "/Item/Container/Body",
+              "kg": 2,
+              "sides": [
+                1.1,
+                0.6,
+                0.9
+              ],
+              "inertiaSI": [
+                0.195,
+                0.33666667480468754,
+                0.2616666748046875
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run": ".lab/phase06b.review/run.r0694g4m",
+      "scale": ".85",
+      "identity": {
+        "abi": "cpython-312-x86_64-linux-gnu",
+        "code": "2699f4a41a263f26ab527b7b36b00b91a86c0e57f4d268c83421567b11703cd9",
+        "device": "cpu",
+        "executable": "1ce364d379dff1fbdf5cef0ba079148daaa997edca9e6be0f8180743e573e8fa",
+        "launcher": "9b1768733ee3e780f5b5234db6c6107fc4ace9cdd09a5e06f6a9d29383fc69c6",
+        "manifest": "c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c",
+        "protocol": "3",
+        "provider": "ordinary.cpu",
+        "registry": "0875c6aa5bdb0ffa6f15782dea235e1934421ec580edee9366024707a77b510c",
+        "runtime": "dcc-worker",
+        "schema": "f4c97c31ee24860abee8f09fa791bb1a8d7a7bcfbf83e98514357bc9ff26163c",
+        "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+        "source": "18586f1098937f6344ccf2e205503e691d7beea6"
+      },
+      "trace": "f6875766ff3954725dff963f7c1ecb40bf6f0b61331f4b62e9478342406c30c6",
+      "frames": [
+        {
+          "task": "rack",
+          "phase": "before",
+          "revision": 1,
+          "width": 0.935,
+          "pixels": [
+            194.0,
+            195.0
+          ],
+          "frame": "5b028a5bd00e8e7fa6e86b15f1263757a0db7a6a7852cb7a002cbb36d76da7b0",
+          "wall": 7.059367152978666,
+          "pid": 243127,
+          "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+          "peakBoardMiB": 1172,
+          "minFree": 15212,
+          "root": "snapshot-b435cb834d9b40e6b87f1ad193873714.usda",
+          "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+          "axis": "Y",
+          "unit": 1.0,
+          "rate": 24.0
+        },
+        {
+          "task": "rack",
+          "phase": "after",
+          "revision": 2,
+          "width": 1.3175,
+          "pixels": [
+            274.0,
+            274.0
+          ],
+          "frame": "fbce487d8fc46ee26274a605dd17cf1b1c6ba8ec6fe40d6bcb26812962cbc385",
+          "wall": 6.988282949954737,
+          "pid": 243782,
+          "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+          "peakBoardMiB": 1241,
+          "minFree": 15143,
+          "root": "snapshot-f7425261334e4b508014106351c0d00c.usda",
+          "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+          "axis": "Y",
+          "unit": 1.0,
+          "rate": 24.0
+        },
+        {
+          "task": "rack",
+          "phase": "rollback",
+          "revision": 3,
+          "width": 0.935,
+          "pixels": [
+            194.0,
+            195.0
+          ],
+          "frame": "5b028a5bd00e8e7fa6e86b15f1263757a0db7a6a7852cb7a002cbb36d76da7b0",
+          "wall": 8.186879771004897,
+          "pid": 244379,
+          "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+          "peakBoardMiB": 1249,
+          "minFree": 15135,
+          "root": "snapshot-b435cb834d9b40e6b87f1ad193873714.usda",
+          "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+          "axis": "Y",
+          "unit": 1.0,
+          "rate": 24.0
+        },
+        {
+          "task": "container",
+          "phase": "before",
+          "revision": 1,
+          "width": 0.935,
+          "pixels": [
+            193.0,
+            193.0
+          ],
+          "frame": "68c40fb15ec0fb5fb0fa3dfe7a2b64d99f8bf6a302aa40822f0ec12f2df456d4",
+          "wall": 8.623731250991113,
+          "pid": 245147,
+          "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+          "peakBoardMiB": 1249,
+          "minFree": 15135,
+          "root": "snapshot-7927289dbaf04563b25ded4fa3002d02.usda",
+          "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+          "axis": "Z",
+          "unit": 0.01,
+          "rate": 30.0
+        },
+        {
+          "task": "container",
+          "phase": "after",
+          "revision": 2,
+          "width": 1.3175,
+          "pixels": [
+            273.0,
+            273.0
+          ],
+          "frame": "f3ae24f3e4ce764e6b25b57d5792e4a445f86e4f3b2d59bb9cad3f830131354d",
+          "wall": 6.925969615986105,
+          "pid": 245905,
+          "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+          "peakBoardMiB": 1249,
+          "minFree": 15135,
+          "root": "snapshot-8aa2a13e0139457cbe2009c879cc1ee4.usda",
+          "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+          "axis": "Z",
+          "unit": 0.01,
+          "rate": 30.0
+        },
+        {
+          "task": "container",
+          "phase": "rollback",
+          "revision": 3,
+          "width": 0.935,
+          "pixels": [
+            193.0,
+            193.0
+          ],
+          "frame": "68c40fb15ec0fb5fb0fa3dfe7a2b64d99f8bf6a302aa40822f0ec12f2df456d4",
+          "wall": 6.554740444989875,
+          "pid": 246426,
+          "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+          "peakBoardMiB": 1102,
+          "minFree": 15282,
+          "root": "snapshot-7927289dbaf04563b25ded4fa3002d02.usda",
+          "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+          "axis": "Z",
+          "unit": 0.01,
+          "rate": 30.0
+        }
+      ],
+      "independent": [
+        {
+          "task": "rack",
+          "checks": [
+            {
+              "revision": 1,
+              "path": "/Assembly/Rack/Beam",
+              "kg": 2,
+              "sides": [
+                0.935,
+                0.9,
+                0.6
+              ],
+              "inertiaSI": [
+                0.19499999284744263,
+                0.20570416748523712,
+                0.28070417046546936
+              ]
+            },
+            {
+              "revision": 2,
+              "path": "/Assembly/Rack/Beam",
+              "kg": 2,
+              "sides": [
+                1.3175,
+                0.9,
+                0.6
+              ],
+              "inertiaSI": [
+                0.19499999284744263,
+                0.3493010401725769,
+                0.42430102825164795
+              ]
+            },
+            {
+              "revision": 2,
+              "path": "/Assembly/Rack/Rail",
+              "kg": 3,
+              "sides": [
+                1.3175,
+                0.9,
+                0.6
+              ],
+              "inertiaSI": [
+                0.29249998927116394,
+                0.5239515900611877,
+                0.6364515423774719
+              ]
+            },
+            {
+              "revision": 3,
+              "path": "/Assembly/Rack/Beam",
+              "kg": 2,
+              "sides": [
+                0.935,
+                0.9,
+                0.6
+              ],
+              "inertiaSI": [
+                0.19499999284744263,
+                0.20570416748523712,
+                0.28070417046546936
+              ]
+            }
+          ]
+        },
+        {
+          "task": "container",
+          "checks": [
+            {
+              "revision": 1,
+              "path": "/Item/Container/Body",
+              "kg": 2,
+              "sides": [
+                0.935,
+                0.6,
+                0.9
+              ],
+              "inertiaSI": [
+                0.195,
+                0.2807041748046875,
+                0.20570417480468753
+              ]
+            },
+            {
+              "revision": 2,
+              "path": "/Item/Container/Body",
+              "kg": 2,
+              "sides": [
+                1.3175,
+                0.6,
+                0.9
+              ],
+              "inertiaSI": [
+                0.195,
+                0.42430102539062503,
+                0.3493010498046875
+              ]
+            },
+            {
+              "revision": 2,
+              "path": "/Item/Container/Lid",
+              "kg": 3,
+              "sides": [
+                1.3175,
+                0.6,
+                0.9
+              ],
+              "inertiaSI": [
+                0.2925,
+                0.6364515625,
+                0.5239515625
+              ]
+            },
+            {
+              "revision": 3,
+              "path": "/Item/Container/Body",
+              "kg": 2,
+              "sides": [
+                0.935,
+                0.6,
+                0.9
+              ],
+              "inertiaSI": [
+                0.195,
+                0.2807041748046875,
+                0.20570417480468753
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bx1": {
+    "scene": "5804f7fd1737fcf03861b236690b4a961087c34bd67a12bf425e0e660cacfc6e",
+    "plain": {
+      "sha256": "e39a2b77e6568117a6cfbb80b5abed87162433b474160fb82353241ab34a0e53",
+      "cmd": [
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/plain",
+        "steps",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/r1.usda",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+      ],
+      "rc": 0,
+      "maps": "d82c866099bff981463d4e7368bd7c7c95632f0f382adb459fa6a8b3518c1f9c"
+    },
+    "graph": {
+      "sha256": "b259704e40f426b0ad9ae6dcc56481680004bb746ecdccb78b5cb0e0afdbf669",
+      "cmd": [
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+        "steps",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/r1.usda",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+      ],
+      "rc": 0,
+      "maps": "df394616ca96e2eec3a5634a00b605de8bef42061de1ecd009f25b8224739fb4"
+    },
+    "widthM": 1.0,
+    "files": 18,
+    "source": "e2b0924d452dfcc40b87012d753cf97112f824ff16d68dc6bb078b8d1e8532e0",
+    "receipt": {
+      "root": "snapshot-7b0cb5ceb42d4469a9d633267f27d935.usda",
+      "files": {
+        "component.usda": "43ad636c6a04111209a72daf2be021db7a10a6cab59b228288eb0e2921d80cdb",
+        "entry.usda": "a3974f7ebadddf6d2636c52b5a6b96b8aee1d8f966d9f81730ad4598fd52e087",
+        "original.usda": "7213c147bd73e9c6b46f645525ee06aa98a577adbaaddc72d498cabd8a8a2021",
+        "patch-4788a7d9ad73404db291523c40ba8bfb.usda": "478bd7834efc22399aa237bdb2b085464f1b19875518e4faf3ff58c95169da8a",
+        "snapshot-7b0cb5ceb42d4469a9d633267f27d935.usda": "2ba8b366ec9a3a6475c080c2ae39a05ebaf27a8b9f3c3b07a40849ae35752870"
+      },
+      "revision": 1,
+      "parent": 0,
+      "approval": "93e196c39da1b868e6187f1bac8e2f9dddec35e52c07b27989bad1a8a2e014ae",
+      "reason": {
+        "manifest": "68ac0998ff6dcb926941dc1a09346a65bc81f79e58cbd1829e40c816f41a5f8a"
+      },
+      "request": "6bdf1248ede64f9ebe3341887f4a4529",
+      "review": "c420fd24a8d25e2f57c9c1c99cbe44eeeb2e24143c822f9a4fad526d75c65560"
+    }
+  },
+  "bx2": [
+    {
+      "device": "CPU",
+      "scene": "fixtures2/adapt.usda",
+      "time": 0,
+      "elf": "4214ec24ce09c9f56c2380aa27728ba83b9c757a",
+      "rc": 0,
+      "delta": {
+        "rgbMAE": 0.0,
+        "depthMax": 0.0,
+        "idMismatch": 0
+      },
+      "wall": 0.36142059200210497,
+      "gpuMiB": 0,
+      "publish": false,
+      "hashes": {
+        "color": "a9e83a4b6e20b47f18101c19dbfdb34e2d0ddc234e8d91fc487fed79f22bddfb",
+        "depth": "160787782fba6e7bd911e67be3171abac9931548a6178a2de54de16606e8edb8",
+        "normal": "15e0c809a8c9300ea17bdcacbd4cf53b97ef36e9ab1ba59330cc0e8eafa38d4b",
+        "primId": "dbc200ddfdef07740d1cd1306b8f7d2202a1fa4cbb91c9da53a96f24ebe9efdb",
+        "instanceId": "602939f9145bef5cbbb75ba3d4d193014abb5863b064b1798a13ec4c144f0baf"
+      }
+    },
+    {
+      "device": "CUDA",
+      "scene": "fixtures2/adapt.usda",
+      "time": 0,
+      "elf": "4214ec24ce09c9f56c2380aa27728ba83b9c757a",
+      "rc": 0,
+      "delta": {
+        "rgbMAE": 2.0971270310433787e-09,
+        "depthMax": 0.0,
+        "idMismatch": 0
+      },
+      "wall": 0.9674220299930312,
+      "gpuMiB": 592,
+      "publish": false,
+      "hashes": {
+        "color": "b2060557380bf8b95c314c73fbe30b2ab2c774e316432298bf2695b0f81d32fb",
+        "depth": "10019b7ba49c6790d7f5c330d6777305500240f894537feeff49408a79c341cc",
+        "normal": "789d0f7e3c6ea3bae1452f60664b21a6bb65492d96c180402bf870b258e52140",
+        "primId": "dbc200ddfdef07740d1cd1306b8f7d2202a1fa4cbb91c9da53a96f24ebe9efdb",
+        "instanceId": "602939f9145bef5cbbb75ba3d4d193014abb5863b064b1798a13ec4c144f0baf"
+      }
+    },
+    {
+      "device": "OPTIX",
+      "scene": "fixtures2/adapt.usda",
+      "time": 0,
+      "elf": "4214ec24ce09c9f56c2380aa27728ba83b9c757a",
+      "rc": 0,
+      "delta": {
+        "rgbMAE": 2.115579667992683e-09,
+        "depthMax": 0.0,
+        "idMismatch": 0
+      },
+      "wall": 3.110272480000276,
+      "gpuMiB": 1120,
+      "publish": false,
+      "hashes": {
+        "color": "fe6efa40a82b58896b60b5f2473974c774825ef177fd2bb5a7ca6a4da1deabf4",
+        "depth": "df6accc9fdb26d863c380fdce97dc5cfd4ad131d1a6e850749b6c5c59092c3df",
+        "normal": "4fdd810ed6d126e3fc95aa7c5efb0ecbe274f875e4b06a44cb4f48e1950923ec",
+        "primId": "dbc200ddfdef07740d1cd1306b8f7d2202a1fa4cbb91c9da53a96f24ebe9efdb",
+        "instanceId": "602939f9145bef5cbbb75ba3d4d193014abb5863b064b1798a13ec4c144f0baf"
+      }
+    },
+    {
+      "device": "CPU",
+      "scene": "scenes0/SOURCE_PRISTINE/lit.usda",
+      "time": 8,
+      "elf": "4214ec24ce09c9f56c2380aa27728ba83b9c757a",
+      "rc": 0,
+      "delta": {
+        "rgbMAE": 0.0,
+        "depthMax": 0.0,
+        "idMismatch": 0
+      },
+      "wall": 0.36133731598965824,
+      "gpuMiB": 0,
+      "publish": false,
+      "hashes": {
+        "color": "47f9da6dce1acf78ec49dc1cd46a9d31ada8e96ef495b715cb15eb1d0a6da1f9",
+        "depth": "1dd6b86fd204ebd3299fdb94eb8994990de28086c7d79c8db5ca80a96a88266c",
+        "normal": "2b28c7d210b89d5057d2854962ff28827042f84939909c3996ebb1ab24059236",
+        "primId": "3de29ba3ad16c7a746ee7bdc767f16bf1b67ae1fb16ea123b020a89610dbf530",
+        "instanceId": "8eea2458f2eeec1871fc5a1ab241e56a78d9f15dcb4a648127a7461358a0c4ba"
+      }
+    }
+  ]
+}

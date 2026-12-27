@@ -1,0 +1,272 @@
+{
+  "suites": {
+    "original": {
+      "passCount": 236,
+      "junit": "3ff3423b51b0ef6ed14ea8404c1325ea651f2cf8f5e57979e7f4842eea3f9786",
+      "path": ".lab/phase06b.review/original.xml",
+      "skipped": 0,
+      "failed": 0
+    },
+    "contract": {
+      "passCount": 31,
+      "junit": "c92752d6d9e6ac6b055f5a40cde1fe632c8a1c72eab4e67d362c5a039c29b2a9",
+      "path": ".lab/phase06b.review/contract.xml",
+      "skipped": 0,
+      "failed": 0
+    },
+    "prior": {
+      "passCount": 29,
+      "junit": "dbaba8e082d05bb59b064e02809727e037d6787d33d6c412d039ea42fb6db01e",
+      "path": ".lab/phase06b.review/prior.xml",
+      "skipped": 0,
+      "failed": 0
+    },
+    "world": {
+      "passCount": 22,
+      "junit": "7bededd2ed274d2a925f26ab1d1d98b35d1858fdbef1eb5ecc983dafe89589c6",
+      "path": ".lab/phase06b.review/world.xml",
+      "skipped": 0,
+      "failed": 0
+    },
+    "state": {
+      "passCount": 15,
+      "junit": "6c15d170aa2a1846f0b7a5872e25a955955a86200587f9b1ed7c07a9fa3404a3",
+      "path": ".lab/phase06b.review/state.xml",
+      "skipped": 0,
+      "failed": 0
+    }
+  },
+  "commands": {
+    "review-contract": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:11:23+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        "env PHASE_JOB=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second .venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree/experiments/render06r1/test_contract.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/.lab/phase06b.review/contract.xml"
+      ],
+      "time": "wall=0.79 RSS_KB=36480",
+      "stdout": "24b3e4f5c6032a0e974fe39a0a26a6cda6177cb52731180edd93d8d8254359fe",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "verify": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:07:11+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12 /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/check.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa"
+      ],
+      "time": "wall=0.86 RSS_KB=14544",
+      "stdout": "4dc4bf68467280b7d30d842ae1d6d3522dc4f1cbe468e8e5f90bf4ec7d2ffaa7",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "review-read1": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:12:30+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree",
+        "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/.lab/phase06b.review /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree/experiments/world06b/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/.lab/phase06b.review/run.bae5vgp2 1"
+      ],
+      "time": "wall=0.30 RSS_KB=118940",
+      "stdout": "a21eb083f00196cd390cc9ed6b20fded9bbd09bbe6aaed325ad16525ae67b7ec",
+      "stderr": "e23111776b3cda5cad07cdb15388c4144049b2584c0a78e193d09ecb88ccc58d"
+    },
+    "review-view1": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:11:25+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree",
+        "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree/experiments/world06b/replay.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/.lab/phase06b.review 1"
+      ],
+      "time": "wall=64.86 RSS_KB=580724",
+      "stdout": "5f081ca6b126977ada56f5585ae181772cbbea9dde22c096cf83c82f1e4af7f0",
+      "stderr": "e23111776b3cda5cad07cdb15388c4144049b2584c0a78e193d09ecb88ccc58d"
+    },
+    "review-state": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:11:08+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree",
+        "env EVIDENCE_ROOT=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab .venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree/experiments/world06b/test_runtime.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/.lab/phase06b.review/state.xml"
+      ],
+      "time": "wall=1.03 RSS_KB=40808",
+      "stdout": "d4bc856ea64014f30cb57ed7b3607f2a2a693d625a00a3aa2d8980200bccd95d",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "prior": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:07:12+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12 -B .lab/phase06r1-closeout.Ggorw7Ac/chain.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree"
+      ],
+      "time": "wall=8.75 RSS_KB=23400",
+      "stdout": "ea95e2315f88d90eaa778736a31980ba9fc8996828061300ef5522bc2075b866",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "review-bx1": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:13:34+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree",
+        ".venv/bin/python -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree/experiments/world06b/compare.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/.lab/phase06b.review /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab"
+      ],
+      "time": "wall=4.56 RSS_KB=168292",
+      "stdout": "4701dac6febaff5636d0dee8f41ad213b70b47d04a52981e840117bb51cc3159",
+      "stderr": "55aa079825d1a3ec64ca8f35e0241c50761f89284a785473f0a5fbf4df665e40"
+    },
+    "review-world": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:09:55+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree",
+        ".venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree/experiments/world06b/test_world.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/.lab/phase06b.review/world.xml"
+      ],
+      "time": "wall=72.70 RSS_KB=168680",
+      "stdout": "317e402e51b70470313757e2ab8a956c31d85c2d503157143df2c276e9ed2fd2",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "review-source": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:09:54+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree",
+        ".venv/bin/python -B experiments/render06r1_closeout/verify_registry.py"
+      ],
+      "time": "wall=0.42 RSS_KB=19072",
+      "stdout": "17948dda4281ae793762acb7e9e2af6de5ce22864b3fb4f9d1730445cf6486fc",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "review-prior": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:11:24+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        ".venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree/experiments/render06r1_closeout/test_closeout.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/.lab/phase06b.review/prior.xml"
+      ],
+      "time": "wall=1.64 RSS_KB=38288",
+      "stdout": "b26638e7ec14dd9ac910a0ee4261d5b95c9f82abbd1e7552301e46599717856a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "review-view.85": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:12:31+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree",
+        "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree/experiments/world06b/replay.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/.lab/phase06b.review .85"
+      ],
+      "time": "wall=63.31 RSS_KB=582388",
+      "stdout": "3e685fff286010f7f23f4110051ce234e15884cdc6fc3580bcc63d83802f91ce",
+      "stderr": "e23111776b3cda5cad07cdb15388c4144049b2584c0a78e193d09ecb88ccc58d"
+    },
+    "review-probe": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:09:54+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree",
+        "bash scripts/unified/worker.sh probe"
+      ],
+      "time": "wall=0.41 RSS_KB=141556",
+      "stdout": "ecc97a6bc4081bb7846544acdc0072a7848fb53eb12c190b785ec3e7edc010c0",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "review-read.85": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:13:34+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree",
+        "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/.lab/phase06b.review /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree/experiments/world06b/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/.lab/phase06b.review/run.r0694g4m .85"
+      ],
+      "time": "wall=0.35 RSS_KB=118728",
+      "stdout": "df4766b4fc6870e28125c45af50d188ba2647105885596f1266742f4ebb8b08a",
+      "stderr": "e23111776b3cda5cad07cdb15388c4144049b2584c0a78e193d09ecb88ccc58d"
+    },
+    "preProtection": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:06:48+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/protect /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree before"
+      ],
+      "time": "wall=171.39 RSS_KB=22496",
+      "stdout": "a4c16c33daf913cd86da9608b8e81c5906046330f4e410ba7371b4c941aa9967",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "closeout": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:07:21+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        "bash .lab/phase06r1-closeout.Ggorw7Ac/verify-closeout /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab"
+      ],
+      "time": "wall=0.71 RSS_KB=13824",
+      "stdout": "0f3b093137a70b9e2f509f6529e8c465e3d1aeab0902e93b2ceead95c8cf00c0",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "review-original": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:09:54+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree",
+        "bash environments/core.sh python -B -m pytest -p no:cacheprovider -q tests --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/.lab/phase06b.review/original.xml"
+      ],
+      "time": "wall=89.11 RSS_KB=283568",
+      "stdout": "199448143cf0f81faf76dd67b0506dd6c0f8ad6b0282c3d7dcd156473240c8fe",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "review-registry": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:09:54+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree",
+        ".venv/bin/python -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree/experiments/world06b/catalog.py"
+      ],
+      "time": "wall=0.15 RSS_KB=26160",
+      "stdout": "fc634b167d68ef60fcf1cee377f351d24f35284d9084eef8568216f5dacd078b",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "prepare": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:09:45+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/prepare"
+      ],
+      "time": "wall=8.71 RSS_KB=7552",
+      "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "review-results": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:13:45+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12 /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/results.py review"
+      ],
+      "time": "wall=0.09 RSS_KB=19204",
+      "stdout": "19c2f875bf8765d2f47eca3c317841ee8d668bb89ea0da4edb4ae5fd2d075583",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "review-protect": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:13:45+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/again /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/worktree review"
+      ],
+      "time": "wall=15.69 RSS_KB=23436",
+      "stdout": "cba8c1e44ee2d16fe59702fc599eda7e510d6d9a3a8e3902b2c4eff7bff37237",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "review-bx2": {
+      "exit": 0,
+      "startCwdArgv": [
+        "2026-12-27T20:13:39+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/envs/SOURCE_PRISTINE/bin/python -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/sidecar.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag/.lab/phase06b.review/sidecar"
+      ],
+      "time": "wall=5.99 RSS_KB=518240",
+      "stdout": "9801d3ba7dc0f64c7e99111684bc040feb895b2fa8fe6c5a5cab5030f352bb76",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

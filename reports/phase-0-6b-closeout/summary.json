@@ -1,0 +1,12 @@
+{
+  "status": "MERGE_REVIEW_PASS",
+  "base": "3ce67d89f779451f36b98fc31f176fe3b46c4ddb",
+  "reviewed": "696f0f24bc94a748cec0269dd4f0310b70ddc518",
+  "merge": "6fe5c21095173b40ca4733307bff8dbe5732fa0b",
+  "tree": "ce2923d8cd3ab9ada7601710a7758da24dbbb5f6",
+  "lab": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b-closeout.y77yvJag",
+  "postFreeze": "git-exit/remote-receipt.json",
+  "passed": 333,
+  "views": 12,
+  "source": "0.6B Limited"
+}

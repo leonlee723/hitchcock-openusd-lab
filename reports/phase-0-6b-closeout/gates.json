@@ -1,0 +1,26 @@
+{
+  "BC01": {
+    "status": "PASS",
+    "evidence": "protection.json"
+  },
+  "BC02": {
+    "status": "PASS",
+    "evidence": "git-and-identity.json"
+  },
+  "BC03": {
+    "status": "PASS",
+    "evidence": "test-results.json + cases-and-evidence.json"
+  },
+  "BC04": {
+    "status": "PASS",
+    "evidence": "local-artifacts-manifest.json + protection.json"
+  },
+  "BC05": {
+    "status": "NOT_RUN_PENDING_GIT_EXIT",
+    "evidence": "main.json + git-exit/remote-receipt.json"
+  },
+  "BC06": {
+    "status": "NOT_RUN_PENDING_GIT_EXIT",
+    "evidence": "git-exit/remote-receipt.json"
+  }
+}

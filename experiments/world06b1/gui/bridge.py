@@ -36,6 +36,38 @@ def read(p):
     return json.loads(p.read_bytes())
 
 
+class Review(W.QFrame):
+    """Inline confirmation, no modal event loop or window-manager handshake."""
+
+    def __init__(self, parent, detail, callback):
+        super().__init__(parent)
+        self.setAutoFillBackground(True)
+        self.setFrameShape(W.QFrame.StyledPanel)
+        layout = W.QVBoxLayout(self)
+        layout.addWidget(W.QLabel(f"Review r{detail['expected']} · {detail['gesture'][:12]}"))
+        text = W.QLabel(json.dumps(detail["changes"], ensure_ascii=False))
+        text.setTextFormat(C.Qt.PlainText)
+        text.setWordWrap(True)
+        text.setFixedWidth(490)
+        layout.addWidget(text)
+        self.buttons = {}
+        for role, label in [(W.QMessageBox.Apply, "Apply"), (W.QMessageBox.Cancel, "Cancel")]:
+            button = W.QPushButton(label, self)
+            button.clicked.connect(lambda checked=False, b=button: callback(b))
+            self.buttons[role] = button
+            layout.addWidget(button)
+        self.adjustSize()
+        self.move(32, 72)
+        self.show()
+        self.raise_()
+
+    def button(self, role):
+        return self.buttons[role]
+
+    def standardButton(self, button):
+        return next(role for role, b in self.buttons.items() if b == button)
+
+
 class Navigation(cmds.UndoCommand):
     def __init__(self, owner, pre, post):
         super().__init__()
@@ -347,15 +379,8 @@ class Bridge(C.QObject):
                 return
             self.mark("review")
             self.review = v
-            self.dialog = W.QMessageBox(
-                W.QMessageBox.Question,
-                "Approve World edit",
-                json.dumps(v["detail"]["changes"], ensure_ascii=False)[:600],
-                W.QMessageBox.Apply | W.QMessageBox.Cancel,
-                self.win,
-            )
-            self.dialog.buttonClicked.connect(self.decide)
-            self.dialog.open()
+            self.dialog = Review(self.win, v["detail"], self.decide)
+            log("review-shown", gesture=self.pending["gesture"])
             return
         if action == "confirm":
             self.mark("committed")
@@ -385,6 +410,10 @@ class Bridge(C.QObject):
             self.attach(v)
 
     def decide(self, button):
+        if self.status != "review":
+            return
+        self.dialog.hide()
+        self.dialog.deleteLater()
         if (
             self.dialog.standardButton(button) != W.QMessageBox.Apply
             or not self.clean()

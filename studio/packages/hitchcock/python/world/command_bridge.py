@@ -456,7 +456,7 @@ class Bridge(C.QObject):
         proc.write(data)
         proc.closeWriteChannel()
         self.log("request", msg=msg)
-        proc.started.connect(lambda: self.log("worker", id=msg["id"], pid=proc.processId()))
+        proc.started.connect(lambda: self.log("worker", id=msg["id"], worker_pid=proc.processId()))
         C.QTimer.singleShot(30000, lambda: self.timeout(proc))
 
     def timeout(self, proc):

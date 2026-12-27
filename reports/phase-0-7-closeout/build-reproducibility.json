@@ -1,0 +1,30 @@
+{
+ "hard2": {
+  "binary": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07-closeout.MDq3DmXQ/hardening/.lab/geometry-runtime/v1/geometry07",
+  "sha": "07fab4b0b907c6a5f0f11309ff6d51b03d2a27bf4ec25b917ad21bd283f28ad7",
+  "compiler": "c++ (Ubuntu 12.3.0-1ubuntu1~22.04.5) 12.3.0\nCopyright (C) 2022 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+  "libraries": {
+   "libosdCPU.so.3.6.1": "79e42a120155c9dcb3fcedf3791e022ee565f93ced56e007c4161d3e98dd131c",
+   "libembree3.so.3": "19a524050f80d177f7bb15c05bff192916d110e7ab3915bf1796ce1fb33aa8f5",
+   "libtbb.so.12": "aae29bb856307543b0ba4cc7057b268a18f2b4e256e6647b3db4da40cc7a9a7f"
+  },
+  "inputs": "53db71fcde5dc41f29d247508609f5fc912df1378787b165cac9527136ce2707",
+  "build": ".lab/phase07-closeout.MDq3DmXQ/logs/build1.err",
+  "probe": ".lab/phase07-closeout.MDq3DmXQ/hard2/logs/probe",
+  "repeatedBuild": ".lab/phase07-closeout.MDq3DmXQ/hard2/logs/detached-prepare.err"
+ },
+ "merge": {
+  "binary": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07-closeout.MDq3DmXQ/merge-review/.lab/geometry-runtime/v1/geometry07",
+  "sha": "07fab4b0b907c6a5f0f11309ff6d51b03d2a27bf4ec25b917ad21bd283f28ad7",
+  "compiler": "c++ (Ubuntu 12.3.0-1ubuntu1~22.04.5) 12.3.0\nCopyright (C) 2022 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+  "libraries": {
+   "libosdCPU.so.3.6.1": "79e42a120155c9dcb3fcedf3791e022ee565f93ced56e007c4161d3e98dd131c",
+   "libembree3.so.3": "19a524050f80d177f7bb15c05bff192916d110e7ab3915bf1796ce1fb33aa8f5",
+   "libtbb.so.12": "aae29bb856307543b0ba4cc7057b268a18f2b4e256e6647b3db4da40cc7a9a7f"
+  },
+  "inputs": "53db71fcde5dc41f29d247508609f5fc912df1378787b165cac9527136ce2707",
+  "build": ".lab/phase07-closeout.MDq3DmXQ/merge/logs/prepare.err",
+  "probe": ".lab/phase07-closeout.MDq3DmXQ/merge/logs/probe",
+  "repeatedBuild": ".lab/phase07-closeout.MDq3DmXQ/merge/logs/detached-prepare.err"
+ }
+}

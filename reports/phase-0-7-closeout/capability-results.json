@@ -1,0 +1,174 @@
+{
+ "hard2": {
+  "geometry": [
+   "geometry.analyze@1",
+   "geometry.bezier@1",
+   "geometry.chart@1",
+   "geometry.curvedata@1",
+   "geometry.deform@1",
+   "geometry.far@1",
+   "geometry.field@1",
+   "geometry.frame@1",
+   "geometry.frames@1",
+   "geometry.igl@1",
+   "geometry.loft@1",
+   "geometry.meshdata@1",
+   "geometry.normal_transform@1",
+   "geometry.outline@1",
+   "geometry.padded@1",
+   "geometry.proxy@1",
+   "geometry.refine@1",
+   "geometry.revolve@1",
+   "geometry.seam@1",
+   "geometry.sweep@1",
+   "geometry.trace@1",
+   "geometry.uv_metrics@1"
+  ],
+  "derive": 22,
+  "managed": [
+   "create_profile_mesh@1",
+   "deform_mesh@1"
+  ],
+  "wire": 5,
+  "legacy": 97,
+  "gaps": 61,
+  "repeats": 3,
+  "reference": "outline 0.0\ncubic 0.0\n160 82 0.11824289030451611\n13 13 1.0\n48 34 0.052262518595055076\npadded 8.326672684688674e-17\ncells 0\n22\npoints 0.0\nfaces 0\npath 0\nstitches 0.0\nease 2.220446049250313e-16\npressure 2.7755575615628914e-17\nridge 1.1102230246251565e-16\n{'area': 2.9707148384086013, 'stretch': 15.136548490546092, 'seams': 162}\n",
+  "native": {
+   "cube": "7d3b828fe780e0dda8fedbd2508faebe40a86e44e66e9a55a2b50389007f9b50",
+   "far": [
+    [
+     8,
+     6
+    ],
+    [
+     26,
+     24
+    ],
+    [
+     98,
+     96
+    ]
+   ],
+   "hits": [
+    {
+     "part": "Visual",
+     "triangle": 10,
+     "face": 5,
+     "corners": [
+      0,
+      1,
+      2
+     ],
+     "distance": 0.999999940395,
+     "barycentric": [
+      0.500000029802,
+      -0.0,
+      0.499999970198
+     ],
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "occluded": true
+    },
+    null
+   ],
+   "igl": [
+    [
+     0,
+     1,
+     2,
+     3
+    ]
+   ]
+  }
+ },
+ "merge": {
+  "geometry": [
+   "geometry.analyze@1",
+   "geometry.bezier@1",
+   "geometry.chart@1",
+   "geometry.curvedata@1",
+   "geometry.deform@1",
+   "geometry.far@1",
+   "geometry.field@1",
+   "geometry.frame@1",
+   "geometry.frames@1",
+   "geometry.igl@1",
+   "geometry.loft@1",
+   "geometry.meshdata@1",
+   "geometry.normal_transform@1",
+   "geometry.outline@1",
+   "geometry.padded@1",
+   "geometry.proxy@1",
+   "geometry.refine@1",
+   "geometry.revolve@1",
+   "geometry.seam@1",
+   "geometry.sweep@1",
+   "geometry.trace@1",
+   "geometry.uv_metrics@1"
+  ],
+  "derive": 22,
+  "managed": [
+   "create_profile_mesh@1",
+   "deform_mesh@1"
+  ],
+  "wire": 5,
+  "legacy": 97,
+  "gaps": 61,
+  "repeats": 3,
+  "reference": "outline 0.0\ncubic 0.0\n160 82 0.11824289030451611\n13 13 1.0\n48 34 0.052262518595055076\npadded 8.326672684688674e-17\ncells 0\n22\npoints 0.0\nfaces 0\npath 0\nstitches 0.0\nease 2.220446049250313e-16\npressure 2.7755575615628914e-17\nridge 1.1102230246251565e-16\n{'area': 2.9707148384086013, 'stretch': 15.136548490546092, 'seams': 162}\n",
+  "native": {
+   "cube": "7d3b828fe780e0dda8fedbd2508faebe40a86e44e66e9a55a2b50389007f9b50",
+   "far": [
+    [
+     8,
+     6
+    ],
+    [
+     26,
+     24
+    ],
+    [
+     98,
+     96
+    ]
+   ],
+   "hits": [
+    {
+     "part": "Visual",
+     "triangle": 10,
+     "face": 5,
+     "corners": [
+      0,
+      1,
+      2
+     ],
+     "distance": 0.999999940395,
+     "barycentric": [
+      0.500000029802,
+      -0.0,
+      0.499999970198
+     ],
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "occluded": true
+    },
+    null
+   ],
+   "igl": [
+    [
+     0,
+     1,
+     2,
+     3
+    ]
+   ]
+  }
+ }
+}

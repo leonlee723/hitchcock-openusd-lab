@@ -1,0 +1,23 @@
+{
+ "base": "c54efcc1996c7472e377f3a5cec883854ed2f944",
+ "tag": "ddb6f47920040908825b89c6355ef892ee843901",
+ "raw": 1796,
+ "tracked": 67,
+ "gateReferences": 68,
+ "uniqueLogs": 52,
+ "critical": 25385,
+ "inventory": 329442,
+ "initialRefs": 40,
+ "userFiles": [
+  "fc9cd8d67c8698686153f8c68cb5bf426d8bfcb6285830fe1fb9c3583b7e782e  .vscode/settings.json",
+  "4122026b457550ef64055f3b82ef5fe0f5efaae1d53db370b219ec010fe1d437  prompts/OPENUSD_PHASE_0_6B_1_CLOSEOUT_PROMPT.md",
+  "88fbcc68855f64e191f175610e666d136654086b36585a6efc19a6988d4598e3  prompts/OPENUSD_PHASE_0_6B_1_PROMPT.md",
+  "57dad7238ae25c73bdd3fc967034715914f92c73b6ba791567845e53bf6e9e94  prompts/OPENUSD_PHASE_0_6B_PROMPT.md",
+  "840a72ab56193e8b6eb003fd1138a21cc84e64ffedddb34cf9c206a908507509  prompts/OPENUSD_PHASE_0_6R_1_CLOSEOUT_PROMPT.md",
+  "4162eb63035a863f56590d63696a9e87dafccb12dddd0990251a8a2fd0bfce73  prompts/OPENUSD_PHASE_0_7_CLOSEOUT_PROMPT.md",
+  "a770dd1749cbb708626c6eea2c6ed9ca36b368ab7655f67482e34709cf93f136  prompts/OPENUSD_PHASE_0_7_PROMPT.md"
+ ],
+ "preflight": "raw 1796 []\nJUnit {'original': 236, 'contract': 31, 'prior': 29, 'world': 22, 'state': 15, 'managed': 12, 'new': 4, 'values': 60} gate runs 68\nunique raw 52\nverified f400e65b5302466c20d2cbcef8a123bd2f971a2a a30db77d03bb6e548bb712ae08000c9a2f2aff418d5aa9fcd7e138058a29d971\n",
+ "history": "49 2355\n45\n44 697 42 7d29099f9b89b4b70f4a5939636f89d4bc2bae2ec7fd0d4b781e4c4a3573e5d4\n4 111 110 105\n5 110 109 595\n6a 402 401 784\n6a-1 177 176 1676\n6r 226 225 1623\n6r-1 1169 1168 4928\nNewton 14\nSOURCE_PRISTINE 10\nSOURCE_CUSTOM 10\nverified 28 590\nverified 348\nverified 291\na931ac742a01e3fb12221f87473cb7662eefbf5dadc73b37e55e571fba167065  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07-closeout.MDq3DmXQ/audit/merge.stat\n6627d217ddc5dbfcda3c0ccfb85c79879c98cb130d084521be2790b58f11ecee  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07-closeout.MDq3DmXQ/audit/critical.sha\nprotected\n",
+ "protection": "40 refs protected\n"
+}

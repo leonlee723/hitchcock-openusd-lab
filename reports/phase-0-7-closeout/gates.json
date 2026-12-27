@@ -1,0 +1,102 @@
+{
+ "C701": {
+  "name": "C701 基线/保护",
+  "priority": "P0",
+  "expected": "c54efcc 与 f400e65 / 53ec8cb、旧 tag、原 1796 工件、409 JUnit/52 gate logs 核验；新独立 worktree；保护全部历史和用户文件",
+  "status": "PASS",
+  "evidence": "preflight2, chain2, inventory, cb1, guard0",
+  "record": "git-and-identity.json + local-artifacts-manifest.json",
+  "scope": "LIMITED",
+  "next": "C702"
+ },
+ "C702": {
+  "name": "C702 Native Runtime",
+  "priority": "P0",
+  "expected": "正式 tracked prepare/probe；两次独立构建/可验证 ELF 和实际 libigl/Far/Embree；不依赖原候选，缺失/污染 fail-closed",
+  "status": "PASS",
+  "evidence": "prepare, probe, native, detached-prepare, final-runtime",
+  "record": "git-and-identity.json + local-artifacts-manifest.json",
+  "scope": "LIMITED",
+  "next": "C703"
+ },
+ "C703": {
+  "name": "C703 身份/兼容",
+  "priority": "P0",
+  "expected": "NumPy、SDK ABI、registry/manifest、runtime identity、22+2 及原 v3、97/61 兼容，权限与 limits 保留",
+  "status": "PASS",
+  "evidence": "worker, final-registry, final-values, discovery-hard2",
+  "record": "git-and-identity.json + local-artifacts-manifest.json",
+  "scope": "LIMITED",
+  "next": "C704"
+ },
+ "C704": {
+  "name": "C704 端到端数值",
+  "priority": "P0",
+  "expected": "原 0.7 几何/old oracle 证据及独立复验；标准 USD、Cycles/Storm、原 adapter 与 Genesis CPU 真实 smoke",
+  "status": "PASS",
+  "evidence": "reference, physical, assets*, render-check, genesis, cold*, hot",
+  "record": "git-and-identity.json + local-artifacts-manifest.json",
+  "scope": "LIMITED",
+  "next": "C705"
+ },
+ "C705": {
+  "name": "C705 UI/事务",
+  "priority": "P0",
+  "expected": "正式 Loft/Lift top 与旧 box/move/visibility、两单位、多对象、direct/reopen/undo/redo、真实切换故障、preview/dirty/limit/legacy",
+  "status": "PASS",
+  "evidence": "screen*, direct*, priorUI*, finalrace*, faults*, old-host, limit",
+  "record": "git-and-identity.json + local-artifacts-manifest.json",
+  "scope": "LIMITED",
+  "next": "C706"
+ },
+ "C706": {
+  "name": "C706 Hardening 回归",
+  "priority": "P0",
+  "expected": "原 409 + N，新 runtime 测试全通过、真实 commands/identity、文档和 hardening commit；无越界开发",
+  "status": "PASS",
+  "evidence": "hard2/junit.json, verify-hard2",
+  "record": "git-and-identity.json + local-artifacts-manifest.json",
+  "scope": "LIMITED",
+  "next": "C707"
+ },
+ "C707": {
+  "name": "C707 合并树",
+  "priority": "P0",
+  "expected": "no-ff 双亲合并基线+hardening、原候选保留；独立重新 build，无候选 binary 复用；实际 provider 核验",
+  "status": "PASS",
+  "evidence": "merge/tested, merge/logs/prepare, merge/logs/probe",
+  "record": "git-and-identity.json + local-artifacts-manifest.json",
+  "scope": "LIMITED",
+  "next": "C708"
+ },
+ "C708": {
+  "name": "C708 合并测试/归档",
+  "priority": "P0",
+  "expected": "合并树 409+N/关键集成实际通过，独立校验、清单、最终待落地 archive commit tree",
+  "status": "PASS",
+  "evidence": "merge/junit.json, verify-merge, chainMerge, recheckMerge, beforeArchive",
+  "record": "git-and-identity.json + local-artifacts-manifest.json",
+  "scope": "LIMITED",
+  "next": "C709"
+ },
+ "C709": {
+  "name": "C709 正式路径复验",
+  "priority": "P0",
+  "expected": "正式 branch 快进 exact tree，实际正式 runtime 初始化/调用、UI/CPU/render/physics、409+N、用户文件保护及 main receipt",
+  "status": "NOT_RUN_PENDING_MAIN_EXIT",
+  "evidence": "git-exit/main.json",
+  "record": "local exit only",
+  "scope": "LIMITED",
+  "next": "C710"
+ },
+ "C710": {
+  "name": "C710 Git Exit",
+  "priority": "P0",
+  "expected": "正式 phase-0.7 annotated tag 和 atomic push，真实远端 branch/tag object/peeled 核验，历史 refs 保留，独立 final receipt",
+  "status": "NOT_RUN_PENDING_MAIN_EXIT",
+  "evidence": "git-exit/remote-receipt.json",
+  "record": "local exit only",
+  "scope": "LIMITED",
+  "next": "await user review"
+ }
+}

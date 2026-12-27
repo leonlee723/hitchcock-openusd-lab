@@ -1,0 +1,11 @@
+set -eo pipefail
+L=$(dirname "$0")
+r=$PWD
+cd "$1"
+g=$2
+dir=$(cat "$L/logs/$g.root")
+task=$(cat "$L/logs/$g.task")
+direct=$(cat "$L/logs/$g.direct")
+E=experiments/world06b1_closeout
+bash $L/run "$g-usd$3" bash experiments/render06r/sdk.sh "$L" "$E/verify.py" "$dir" "$task" "$direct" "$g"
+bash $L/run "$g-metrics$3" "$r/.lab/phase06r1.shVCGEgq/envs/SOURCE_PRISTINE/bin/python" -B "$E/metrics.py" "$dir/$g"

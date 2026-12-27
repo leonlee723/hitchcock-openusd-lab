@@ -1,0 +1,11 @@
+set -euo pipefail
+L=$(dirname "$0")
+cd "$1"
+group=$2;axis=$3
+dir=$(cat "$L/logs/$group.root")
+name=$(basename "$dir")
+task=$(cat "$L/logs/$group.task")
+bash "$L/run" "$group-independent" bash experiments/render06r/sdk.sh "$L" scripts/opendcc/managed_world.py provision "$name" "$axis"
+direct=$(cat "$L/logs/$group-independent")
+echo "$direct" > "$L/logs/$group.direct"
+bash "$L/run" "$group-mirror" .venv/bin/python -B experiments/world06b1_closeout/replay.py "$name" "$task" mirror "$direct"

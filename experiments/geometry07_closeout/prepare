@@ -1,0 +1,21 @@
+set -eo pipefail
+m=$1
+[[ "$m" = "$PWD"/.lab/phase07-closeout.*/** && "$(realpath "$m")" = "$m" && ! -e "$m/.lab" && ! -e "$m/.venv" ]]
+mkdir -p "$m/.lab/"{h,p1}
+cp -a .lab/h/{sdk,py,runtime,usd-worker,bin,extra} "$m/.lab/h/"
+if [[ "$m" == */phase06b1.*/worktree ]];then cp -a .venv "$m/";exit;fi
+cp -a .lab/p1/{envs,uv} "$m/.lab/p1/"
+ln -s "$PWD/.lab/p1/python" "$m/.lab/p1/python"
+cp -a .venv "$m/"
+mkdir "$m/.lab/install"
+ln -s "$PWD/.lab/install/usd-96c1989-gcc12-py312" "$m/.lab/install/"
+for i in image modules qt build-ads build-embree build-oiio build-usd build-probe release.T2sEL9k6;do
+ test -d .lab/h/$i
+ ln -s "$PWD/.lab/h/$i" "$m/.lab/h/"
+done
+mkdir "$m/.lab/h/build-host"
+for path in "$PWD"/.lab/h/build-host/{*,.ninja_log};do
+ if [[ $path == */CMakeCache.txt ]];then
+ sed "s|$PWD/.lab/h/|$m/.lab/h/|g" "$path" > "$m/.lab/h/build-host/CMakeCache.txt"
+ else ln -s "$path" "$m/.lab/h/build-host/";fi
+done

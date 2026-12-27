@@ -1,0 +1,32 @@
+set -eo pipefail
+A=$(dirname "$0")
+R=$PWD
+repo=$1
+group=$2
+mode=$3
+lab=$A/.lab/phase06b.$group
+mkdir -p "$lab"/{tmp,home}
+w=$R/.lab/phase06r1.shVCGEgq
+export WORLD_ANALYSIS_PYTHON=$w/envs/SOURCE_PRISTINE/bin/python EXPERIMENT_TMP=$lab/tmp
+E=$repo/experiments/world06b
+execute(){ label=$1; shift; bash "$A/run" "$group-$label" "$@"; }
+check_suite(){
+ local id=$1 path=$2 n=$3
+ shift 3
+ execute "$id" "$@" -B -m pytest -p no:cacheprovider -q "$path" --junitxml="$lab/$id.xml"
+ grep -q "$n passed" "$A/logs/$group-$id"
+}
+cd "$repo"
+if [[ $mode == core ]];then
+ check_suite original tests 236 bash environments/core.sh python
+ cd "$R"
+ check_suite contract "$repo/experiments/render06r1/test_contract.py" 31 env PHASE_JOB="$w/second" .venv/bin/python
+ check_suite prior "$repo/experiments/render06r1_closeout/test_closeout.py" 29 .venv/bin/python
+elif [[ $mode == world ]];then
+ execute probe bash scripts/unified/worker.sh probe
+ execute registry .venv/bin/python -B "$E/catalog.py"
+ cmp "$A/logs/$group-registry" docs/sdk/WORLD_CAPABILITY_MIGRATION_0_6B.json
+ execute source .venv/bin/python -B experiments/render06r1_closeout/verify_registry.py
+ check_suite world "$E/test_world.py" 22 .venv/bin/python
+ check_suite state "$E/test_runtime.py" 15 env EVIDENCE_ROOT="$R" .venv/bin/python
+fi

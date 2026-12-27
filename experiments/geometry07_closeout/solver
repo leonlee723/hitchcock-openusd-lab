@@ -1,0 +1,6 @@
+set -eu
+b=$(dirname "$0");w=$CHECKOUT;py=$PWD/.lab/physical06a/gen/bin/python
+mkdir "$b/$1";cd "$b/$1"
+cuda=/usr/local/cuda-12.8
+ulimit -c 0
+bash "$b/run" "$1" timeout 180 env -i HOME="$PWD" TMPDIR="$PWD" PATH="$cuda/bin:/usr/bin:/bin" LANG=C.UTF-8 CUDA_VISIBLE_DEVICES="" CUDA_PATH="$cuda" CUDA_HOME="$cuda" LD_LIBRARY_PATH="$cuda/lib64" OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1 NUMBA_NUM_THREADS=4 PXR_WORK_THREAD_LIMIT=4 NUMBA_CACHE_DIR="$PWD/numba" NUMBA_CACHE_LOCATOR_CLASSES=UserProvidedCacheLocator PYOPENGL_PLATFORM=egl MPLBACKEND=Agg taskset -c 0-3 "$py" -IB "$w/experiments/geometry07/solver.py" "$b/$2"

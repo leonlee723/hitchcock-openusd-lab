@@ -110,10 +110,18 @@ for j, create in enumerate(ops[:2]):
     ui = inspect(store, task, name)
     other = inspect(store, direct, name)
     assert ui == other and len(ui) == 10
-    assert ui[0] is None and ui[1 + j]["xyz"] == create["center"]
+    unit = G.GetStageMetersPerUnit(Usd.Stage.Open(str(store / task / task / "entry.usda")))
+
+    def roundtrip(values):
+        return [v / unit * unit for v in values]
+
+    assert ui[0] is None and ui[1 + j]["xyz"] == roundtrip(create["center"])
     assert all(abs(x - y) < 1e-5 for x, y in zip(ui[1 + j]["size"], create["size"]))
     assert ui[3] == ui[1] and ui[4] == ui[2]
-    assert ui[5 + j]["xyz"] == ops[4 + j]["center"] and ui[5 + j]["xyz"][0] > ui[4]["xyz"][0] + 0.1
+    assert (
+        ui[5 + j]["xyz"] == roundtrip(ops[4 + j]["center"])
+        and ui[5 + j]["xyz"][0] > ui[4]["xyz"][0] + 0.1
+    )
     assert ui[7 + j]["visibility"] == "invisible"
     assert ui[9]["visibility"] == ("inherited" if j else "invisible")
     assert len({r["meshSource"] for r in ui if r}) == 1

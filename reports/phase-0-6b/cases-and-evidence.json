@@ -1,0 +1,648 @@
+{
+  "primary": {
+    "run": "run.m1nt1s6_",
+    "trace": "6a383b39c5602683c99600c3754e261e005eb69299f3094c908d34b182947a5a",
+    "calls": {
+      "world.inspect": 8,
+      "world.plan_patch": 4,
+      "world.review_patch": 4,
+      "world.publish_patch": 6,
+      "world.rollback_revision": 2
+    },
+    "frames": [
+      {
+        "task": "rack",
+        "phase": "before",
+        "revision": 1,
+        "width": 1.1,
+        "pixels": [
+          229.0,
+          229.0
+        ],
+        "frame": "873c4b152100f8caf63528b658f9de5079bf671466070d0de1c0047ca371fe74",
+        "wall": 6.935030544991605,
+        "pid": 4177755,
+        "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+        "peakBoardMiB": 1124,
+        "minFree": 15260,
+        "path": "run.m1nt1s6_/rack-before",
+        "root": "snapshot-8a953be5fec3410caeb31f512133f9bc.usda",
+        "layers": {
+          "original.usda": "7213c147bd73e9c6b46f645525ee06aa98a577adbaaddc72d498cabd8a8a2021",
+          "component.usda": "43ad636c6a04111209a72daf2be021db7a10a6cab59b228288eb0e2921d80cdb",
+          "snapshot-8a953be5fec3410caeb31f512133f9bc.usda": "4a56ec6148c0a73c9b78b2e300157a7e598b072057b18aaaa770ab66438e3168",
+          "entry.usda": "a3974f7ebadddf6d2636c52b5a6b96b8aee1d8f966d9f81730ad4598fd52e087",
+          "patch-d85de1c6a750407b98c0fa49f1dabdf9.usda": "1ed92fa2977c44903a98af62040090e44f607b2eb1218129768010511597cc14"
+        },
+        "unit": 1.0,
+        "axis": "Y",
+        "rate": 24.0,
+        "camera": "/Assembly/Eye"
+      },
+      {
+        "task": "rack",
+        "phase": "after",
+        "revision": 2,
+        "width": 1.55,
+        "pixels": [
+          322.0,
+          323.0
+        ],
+        "frame": "23ddf8ca0e5c5375d8f4a9987519c05aa5c7dad147b8babf235a52e33ab151a3",
+        "wall": 8.61831195699051,
+        "pid": 4178718,
+        "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+        "peakBoardMiB": 1249,
+        "minFree": 15135,
+        "path": "run.m1nt1s6_/rack-after",
+        "root": "snapshot-452af945bd454a00aa6de5f22ac2255d.usda",
+        "layers": {
+          "original.usda": "7213c147bd73e9c6b46f645525ee06aa98a577adbaaddc72d498cabd8a8a2021",
+          "snapshot-8a953be5fec3410caeb31f512133f9bc.usda": "4a56ec6148c0a73c9b78b2e300157a7e598b072057b18aaaa770ab66438e3168",
+          "snapshot-452af945bd454a00aa6de5f22ac2255d.usda": "752aeeaa84486ff3fde16b8ee52d8eac8d484bda0125b7ef6f82e17088f0ccd8",
+          "entry.usda": "a3974f7ebadddf6d2636c52b5a6b96b8aee1d8f966d9f81730ad4598fd52e087",
+          "component.usda": "43ad636c6a04111209a72daf2be021db7a10a6cab59b228288eb0e2921d80cdb",
+          "patch-3c87a45237b3471080beb64712f1389c.usda": "5eeadd992b8fe2d1081b55082d139efc8f66dfbd7801135b92fd4017d6929872",
+          "patch-d85de1c6a750407b98c0fa49f1dabdf9.usda": "1ed92fa2977c44903a98af62040090e44f607b2eb1218129768010511597cc14"
+        },
+        "unit": 1.0,
+        "axis": "Y",
+        "rate": 24.0,
+        "camera": "/Assembly/Eye"
+      },
+      {
+        "task": "rack",
+        "phase": "rollback",
+        "revision": 3,
+        "width": 1.1,
+        "pixels": [
+          229.0,
+          229.0
+        ],
+        "frame": "873c4b152100f8caf63528b658f9de5079bf671466070d0de1c0047ca371fe74",
+        "wall": 8.581370977975894,
+        "pid": 4179767,
+        "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+        "peakBoardMiB": 1249,
+        "minFree": 15135,
+        "path": "run.m1nt1s6_/rack-rollback",
+        "root": "snapshot-8a953be5fec3410caeb31f512133f9bc.usda",
+        "layers": {
+          "original.usda": "7213c147bd73e9c6b46f645525ee06aa98a577adbaaddc72d498cabd8a8a2021",
+          "entry.usda": "a3974f7ebadddf6d2636c52b5a6b96b8aee1d8f966d9f81730ad4598fd52e087",
+          "snapshot-8a953be5fec3410caeb31f512133f9bc.usda": "4a56ec6148c0a73c9b78b2e300157a7e598b072057b18aaaa770ab66438e3168",
+          "component.usda": "43ad636c6a04111209a72daf2be021db7a10a6cab59b228288eb0e2921d80cdb",
+          "patch-d85de1c6a750407b98c0fa49f1dabdf9.usda": "1ed92fa2977c44903a98af62040090e44f607b2eb1218129768010511597cc14"
+        },
+        "unit": 1.0,
+        "axis": "Y",
+        "rate": 24.0,
+        "camera": "/Assembly/Eye"
+      },
+      {
+        "task": "container",
+        "phase": "before",
+        "revision": 1,
+        "width": 1.1,
+        "pixels": [
+          227.0,
+          228.0
+        ],
+        "frame": "f597cdd05704abf95dcbd26c7b4e458ef51b38a44f4eea7577a040a0d15b41ae",
+        "wall": 6.502817650965881,
+        "pid": 4180842,
+        "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+        "peakBoardMiB": 1249,
+        "minFree": 15135,
+        "path": "run.m1nt1s6_/container-before",
+        "root": "snapshot-7841dbf7ad1341998376179f0a862f29.usda",
+        "layers": {
+          "original.usda": "553be58435ff5cdb0e5c4bf7f1ec1da65eb1f4bf0456e0db6bdefaccd5ec0cae",
+          "snapshot-7841dbf7ad1341998376179f0a862f29.usda": "726d255e2ac5adf0cf60a548c0979d6111baf7ab16fff6d6bec88bd3be9dc0bc",
+          "entry.usda": "9c39c4df7d63c7f5935769097685bd72460dd14c4ac2b6f560fd2f2916f29208",
+          "component.usda": "7fb21a13a446696615e31efb5ad7086947aab038009ed5535dfceaa6cf7a8a2b",
+          "patch-61994d0ce22047afb787dce722e1e89f.usda": "1f85bdd2383600acee11e27fea8f53454e669100df3bbce4365cb5a603a4cf0c"
+        },
+        "unit": 0.01,
+        "axis": "Z",
+        "rate": 30.0,
+        "camera": "/Item/Eye"
+      },
+      {
+        "task": "container",
+        "phase": "after",
+        "revision": 2,
+        "width": 1.55,
+        "pixels": [
+          321.0,
+          321.0
+        ],
+        "frame": "3aa6bb28e90b9cf36c32b6b6b15ce6b156bb2d7af99cd68513468d4f24bdce38",
+        "wall": 8.574073472002055,
+        "pid": 4182746,
+        "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+        "peakBoardMiB": 1172,
+        "minFree": 15212,
+        "path": "run.m1nt1s6_/container-after",
+        "root": "snapshot-8629400655e6426483a9b15b9ec9bf9d.usda",
+        "layers": {
+          "original.usda": "553be58435ff5cdb0e5c4bf7f1ec1da65eb1f4bf0456e0db6bdefaccd5ec0cae",
+          "entry.usda": "9c39c4df7d63c7f5935769097685bd72460dd14c4ac2b6f560fd2f2916f29208",
+          "snapshot-7841dbf7ad1341998376179f0a862f29.usda": "726d255e2ac5adf0cf60a548c0979d6111baf7ab16fff6d6bec88bd3be9dc0bc",
+          "snapshot-8629400655e6426483a9b15b9ec9bf9d.usda": "46d148d187bbf62764fafdf200679200d9990cb13b4f5558501843de33778230",
+          "patch-61994d0ce22047afb787dce722e1e89f.usda": "1f85bdd2383600acee11e27fea8f53454e669100df3bbce4365cb5a603a4cf0c",
+          "patch-f7bfe274f6ee44c08ec1154da480b177.usda": "eb8d286d7f564822988fadef1d18e3e4d5b193d177190e943c1b21362805fb9c",
+          "component.usda": "7fb21a13a446696615e31efb5ad7086947aab038009ed5535dfceaa6cf7a8a2b"
+        },
+        "unit": 0.01,
+        "axis": "Z",
+        "rate": 30.0,
+        "camera": "/Item/Eye"
+      },
+      {
+        "task": "container",
+        "phase": "rollback",
+        "revision": 3,
+        "width": 1.1,
+        "pixels": [
+          227.0,
+          228.0
+        ],
+        "frame": "f597cdd05704abf95dcbd26c7b4e458ef51b38a44f4eea7577a040a0d15b41ae",
+        "wall": 9.858700155979022,
+        "pid": 4183402,
+        "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+        "peakBoardMiB": 1249,
+        "minFree": 15135,
+        "path": "run.m1nt1s6_/container-rollback",
+        "root": "snapshot-7841dbf7ad1341998376179f0a862f29.usda",
+        "layers": {
+          "snapshot-7841dbf7ad1341998376179f0a862f29.usda": "726d255e2ac5adf0cf60a548c0979d6111baf7ab16fff6d6bec88bd3be9dc0bc",
+          "original.usda": "553be58435ff5cdb0e5c4bf7f1ec1da65eb1f4bf0456e0db6bdefaccd5ec0cae",
+          "entry.usda": "9c39c4df7d63c7f5935769097685bd72460dd14c4ac2b6f560fd2f2916f29208",
+          "patch-61994d0ce22047afb787dce722e1e89f.usda": "1f85bdd2383600acee11e27fea8f53454e669100df3bbce4365cb5a603a4cf0c",
+          "component.usda": "7fb21a13a446696615e31efb5ad7086947aab038009ed5535dfceaa6cf7a8a2b"
+        },
+        "unit": 0.01,
+        "axis": "Z",
+        "rate": 30.0,
+        "camera": "/Item/Eye"
+      }
+    ],
+    "readback": [
+      {
+        "task": "rack",
+        "checks": [
+          {
+            "revision": 1,
+            "path": "/Assembly/Rack/Beam",
+            "kg": 2,
+            "sides": [
+              1.1,
+              0.9,
+              0.6
+            ],
+            "inertiaSI": [
+              0.19499999284744263,
+              0.2616666555404663,
+              0.33666667342185974
+            ]
+          },
+          {
+            "revision": 2,
+            "path": "/Assembly/Rack/Beam",
+            "kg": 2,
+            "sides": [
+              1.55,
+              0.9,
+              0.6
+            ],
+            "inertiaSI": [
+              0.19499999284744263,
+              0.46041667461395264,
+              0.5354166626930237
+            ]
+          },
+          {
+            "revision": 2,
+            "path": "/Assembly/Rack/Rail",
+            "kg": 3,
+            "sides": [
+              1.55,
+              0.9,
+              0.6
+            ],
+            "inertiaSI": [
+              0.29249998927116394,
+              0.690625011920929,
+              0.8031250238418579
+            ]
+          },
+          {
+            "revision": 3,
+            "path": "/Assembly/Rack/Beam",
+            "kg": 2,
+            "sides": [
+              1.1,
+              0.9,
+              0.6
+            ],
+            "inertiaSI": [
+              0.19499999284744263,
+              0.2616666555404663,
+              0.33666667342185974
+            ]
+          }
+        ]
+      },
+      {
+        "task": "container",
+        "checks": [
+          {
+            "revision": 1,
+            "path": "/Item/Container/Body",
+            "kg": 2,
+            "sides": [
+              1.1,
+              0.6,
+              0.9
+            ],
+            "inertiaSI": [
+              0.195,
+              0.33666667480468754,
+              0.2616666748046875
+            ]
+          },
+          {
+            "revision": 2,
+            "path": "/Item/Container/Body",
+            "kg": 2,
+            "sides": [
+              1.55,
+              0.6,
+              0.9
+            ],
+            "inertiaSI": [
+              0.195,
+              0.535416650390625,
+              0.460416650390625
+            ]
+          },
+          {
+            "revision": 2,
+            "path": "/Item/Container/Lid",
+            "kg": 3,
+            "sides": [
+              1.55,
+              0.6,
+              0.9
+            ],
+            "inertiaSI": [
+              0.2925,
+              0.803125,
+              0.690625
+            ]
+          },
+          {
+            "revision": 3,
+            "path": "/Item/Container/Body",
+            "kg": 2,
+            "sides": [
+              1.1,
+              0.6,
+              0.9
+            ],
+            "inertiaSI": [
+              0.195,
+              0.33666667480468754,
+              0.2616666748046875
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "varied": {
+    "run": "run.n5yc48et",
+    "trace": "d66585f0cab46de2f2f4e1c54a58dbb2acf751f1a4952737ee0428bb8f4e4c20",
+    "calls": {
+      "world.inspect": 8,
+      "world.plan_patch": 4,
+      "world.review_patch": 4,
+      "world.publish_patch": 6,
+      "world.rollback_revision": 2
+    },
+    "frames": [
+      {
+        "task": "rack",
+        "phase": "before",
+        "revision": 1,
+        "width": 0.935,
+        "pixels": [
+          194.0,
+          195.0
+        ],
+        "frame": "5b028a5bd00e8e7fa6e86b15f1263757a0db7a6a7852cb7a002cbb36d76da7b0",
+        "wall": 7.367671451997012,
+        "pid": 4184227,
+        "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+        "peakBoardMiB": 1249,
+        "minFree": 15135,
+        "path": "run.n5yc48et/rack-before",
+        "root": "snapshot-3e56e493e97c41a49cedd3821933cad4.usda",
+        "layers": {
+          "entry.usda": "a3974f7ebadddf6d2636c52b5a6b96b8aee1d8f966d9f81730ad4598fd52e087",
+          "component.usda": "43ad636c6a04111209a72daf2be021db7a10a6cab59b228288eb0e2921d80cdb",
+          "original.usda": "7213c147bd73e9c6b46f645525ee06aa98a577adbaaddc72d498cabd8a8a2021",
+          "snapshot-3e56e493e97c41a49cedd3821933cad4.usda": "967aa381ba9ef0d8b7f4501e79c77dc76f0cf2317cb7414e2f15ac4baa3d949b",
+          "patch-b511cf00fe294798a27cb900ba9058ae.usda": "5ad7f68a5de39ad59d5edc9a6bb135dba8f9bb9234b047a4242ae33ae168aa8a"
+        },
+        "unit": 1.0,
+        "axis": "Y",
+        "rate": 24.0,
+        "camera": "/Assembly/Eye"
+      },
+      {
+        "task": "rack",
+        "phase": "after",
+        "revision": 2,
+        "width": 1.3175,
+        "pixels": [
+          274.0,
+          274.0
+        ],
+        "frame": "fbce487d8fc46ee26274a605dd17cf1b1c6ba8ec6fe40d6bcb26812962cbc385",
+        "wall": 6.469884741993155,
+        "pid": 4184914,
+        "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+        "peakBoardMiB": 1281,
+        "minFree": 15103,
+        "path": "run.n5yc48et/rack-after",
+        "root": "snapshot-8a011a514d0a4696908e8d46dc37dcb3.usda",
+        "layers": {
+          "entry.usda": "a3974f7ebadddf6d2636c52b5a6b96b8aee1d8f966d9f81730ad4598fd52e087",
+          "snapshot-3e56e493e97c41a49cedd3821933cad4.usda": "967aa381ba9ef0d8b7f4501e79c77dc76f0cf2317cb7414e2f15ac4baa3d949b",
+          "snapshot-8a011a514d0a4696908e8d46dc37dcb3.usda": "abcf933929ad926ec9c16e5666459dec4541a4a51bb0417509a595581975e645",
+          "original.usda": "7213c147bd73e9c6b46f645525ee06aa98a577adbaaddc72d498cabd8a8a2021",
+          "patch-86a1052a938c4c8298e27ad5394a8924.usda": "29c5583a90a451bacede6bd13684a4bb61b351766943270d3fa257e3e84b179f",
+          "patch-b511cf00fe294798a27cb900ba9058ae.usda": "5ad7f68a5de39ad59d5edc9a6bb135dba8f9bb9234b047a4242ae33ae168aa8a",
+          "component.usda": "43ad636c6a04111209a72daf2be021db7a10a6cab59b228288eb0e2921d80cdb"
+        },
+        "unit": 1.0,
+        "axis": "Y",
+        "rate": 24.0,
+        "camera": "/Assembly/Eye"
+      },
+      {
+        "task": "rack",
+        "phase": "rollback",
+        "revision": 3,
+        "width": 0.935,
+        "pixels": [
+          194.0,
+          195.0
+        ],
+        "frame": "5b028a5bd00e8e7fa6e86b15f1263757a0db7a6a7852cb7a002cbb36d76da7b0",
+        "wall": 9.054601412964985,
+        "pid": 4185528,
+        "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+        "peakBoardMiB": 1249,
+        "minFree": 15135,
+        "path": "run.n5yc48et/rack-rollback",
+        "root": "snapshot-3e56e493e97c41a49cedd3821933cad4.usda",
+        "layers": {
+          "entry.usda": "a3974f7ebadddf6d2636c52b5a6b96b8aee1d8f966d9f81730ad4598fd52e087",
+          "snapshot-3e56e493e97c41a49cedd3821933cad4.usda": "967aa381ba9ef0d8b7f4501e79c77dc76f0cf2317cb7414e2f15ac4baa3d949b",
+          "component.usda": "43ad636c6a04111209a72daf2be021db7a10a6cab59b228288eb0e2921d80cdb",
+          "original.usda": "7213c147bd73e9c6b46f645525ee06aa98a577adbaaddc72d498cabd8a8a2021",
+          "patch-b511cf00fe294798a27cb900ba9058ae.usda": "5ad7f68a5de39ad59d5edc9a6bb135dba8f9bb9234b047a4242ae33ae168aa8a"
+        },
+        "unit": 1.0,
+        "axis": "Y",
+        "rate": 24.0,
+        "camera": "/Assembly/Eye"
+      },
+      {
+        "task": "container",
+        "phase": "before",
+        "revision": 1,
+        "width": 0.935,
+        "pixels": [
+          193.0,
+          193.0
+        ],
+        "frame": "68c40fb15ec0fb5fb0fa3dfe7a2b64d99f8bf6a302aa40822f0ec12f2df456d4",
+        "wall": 13.640828114992473,
+        "pid": 4186346,
+        "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+        "peakBoardMiB": 1249,
+        "minFree": 15135,
+        "path": "run.n5yc48et/container-before",
+        "root": "snapshot-773e52dd842b4c178bc1379b3fc01cb9.usda",
+        "layers": {
+          "entry.usda": "9c39c4df7d63c7f5935769097685bd72460dd14c4ac2b6f560fd2f2916f29208",
+          "snapshot-773e52dd842b4c178bc1379b3fc01cb9.usda": "84850286f1a8ad4d1fb9c678a8d92d0008cda9f2295f1b55a7d83d9c82389bfb",
+          "original.usda": "553be58435ff5cdb0e5c4bf7f1ec1da65eb1f4bf0456e0db6bdefaccd5ec0cae",
+          "patch-ca81ca250dfc411e96a030bf668b90a7.usda": "92327dd9006c54ade93af9c2a2b502b5fde6deeb28cf3137f6e80c63890f31c8",
+          "component.usda": "7fb21a13a446696615e31efb5ad7086947aab038009ed5535dfceaa6cf7a8a2b"
+        },
+        "unit": 0.01,
+        "axis": "Z",
+        "rate": 30.0,
+        "camera": "/Item/Eye"
+      },
+      {
+        "task": "container",
+        "phase": "after",
+        "revision": 2,
+        "width": 1.3175,
+        "pixels": [
+          273.0,
+          273.0
+        ],
+        "frame": "f3ae24f3e4ce764e6b25b57d5792e4a445f86e4f3b2d59bb9cad3f830131354d",
+        "wall": 10.255226453999057,
+        "pid": 4187388,
+        "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+        "peakBoardMiB": 1249,
+        "minFree": 15135,
+        "path": "run.n5yc48et/container-after",
+        "root": "snapshot-aa6c101205454cda98f117b369742db7.usda",
+        "layers": {
+          "entry.usda": "9c39c4df7d63c7f5935769097685bd72460dd14c4ac2b6f560fd2f2916f29208",
+          "original.usda": "553be58435ff5cdb0e5c4bf7f1ec1da65eb1f4bf0456e0db6bdefaccd5ec0cae",
+          "snapshot-773e52dd842b4c178bc1379b3fc01cb9.usda": "84850286f1a8ad4d1fb9c678a8d92d0008cda9f2295f1b55a7d83d9c82389bfb",
+          "snapshot-aa6c101205454cda98f117b369742db7.usda": "c5fac8d8d424ff9239ef2d93ac60770ff4ef7ede8182357230c5f280c1058459",
+          "patch-e7f23cad810f45f5a1223138b0db2755.usda": "821d9b7c0c4bc1991bf2fac22558ab9ffe5f0e28b479658be2ac53d36a205344",
+          "component.usda": "7fb21a13a446696615e31efb5ad7086947aab038009ed5535dfceaa6cf7a8a2b",
+          "patch-ca81ca250dfc411e96a030bf668b90a7.usda": "92327dd9006c54ade93af9c2a2b502b5fde6deeb28cf3137f6e80c63890f31c8"
+        },
+        "unit": 0.01,
+        "axis": "Z",
+        "rate": 30.0,
+        "camera": "/Item/Eye"
+      },
+      {
+        "task": "container",
+        "phase": "rollback",
+        "revision": 3,
+        "width": 0.935,
+        "pixels": [
+          193.0,
+          193.0
+        ],
+        "frame": "68c40fb15ec0fb5fb0fa3dfe7a2b64d99f8bf6a302aa40822f0ec12f2df456d4",
+        "wall": 6.905192689970136,
+        "pid": 4188094,
+        "uuid": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+        "peakBoardMiB": 1249,
+        "minFree": 15135,
+        "path": "run.n5yc48et/container-rollback",
+        "root": "snapshot-773e52dd842b4c178bc1379b3fc01cb9.usda",
+        "layers": {
+          "entry.usda": "9c39c4df7d63c7f5935769097685bd72460dd14c4ac2b6f560fd2f2916f29208",
+          "snapshot-773e52dd842b4c178bc1379b3fc01cb9.usda": "84850286f1a8ad4d1fb9c678a8d92d0008cda9f2295f1b55a7d83d9c82389bfb",
+          "original.usda": "553be58435ff5cdb0e5c4bf7f1ec1da65eb1f4bf0456e0db6bdefaccd5ec0cae",
+          "patch-ca81ca250dfc411e96a030bf668b90a7.usda": "92327dd9006c54ade93af9c2a2b502b5fde6deeb28cf3137f6e80c63890f31c8",
+          "component.usda": "7fb21a13a446696615e31efb5ad7086947aab038009ed5535dfceaa6cf7a8a2b"
+        },
+        "unit": 0.01,
+        "axis": "Z",
+        "rate": 30.0,
+        "camera": "/Item/Eye"
+      }
+    ],
+    "readback": [
+      {
+        "task": "rack",
+        "checks": [
+          {
+            "revision": 1,
+            "path": "/Assembly/Rack/Beam",
+            "kg": 2,
+            "sides": [
+              0.935,
+              0.9,
+              0.6
+            ],
+            "inertiaSI": [
+              0.19499999284744263,
+              0.20570416748523712,
+              0.28070417046546936
+            ]
+          },
+          {
+            "revision": 2,
+            "path": "/Assembly/Rack/Beam",
+            "kg": 2,
+            "sides": [
+              1.3175,
+              0.9,
+              0.6
+            ],
+            "inertiaSI": [
+              0.19499999284744263,
+              0.3493010401725769,
+              0.42430102825164795
+            ]
+          },
+          {
+            "revision": 2,
+            "path": "/Assembly/Rack/Rail",
+            "kg": 3,
+            "sides": [
+              1.3175,
+              0.9,
+              0.6
+            ],
+            "inertiaSI": [
+              0.29249998927116394,
+              0.5239515900611877,
+              0.6364515423774719
+            ]
+          },
+          {
+            "revision": 3,
+            "path": "/Assembly/Rack/Beam",
+            "kg": 2,
+            "sides": [
+              0.935,
+              0.9,
+              0.6
+            ],
+            "inertiaSI": [
+              0.19499999284744263,
+              0.20570416748523712,
+              0.28070417046546936
+            ]
+          }
+        ]
+      },
+      {
+        "task": "container",
+        "checks": [
+          {
+            "revision": 1,
+            "path": "/Item/Container/Body",
+            "kg": 2,
+            "sides": [
+              0.935,
+              0.6,
+              0.9
+            ],
+            "inertiaSI": [
+              0.195,
+              0.2807041748046875,
+              0.20570417480468753
+            ]
+          },
+          {
+            "revision": 2,
+            "path": "/Item/Container/Body",
+            "kg": 2,
+            "sides": [
+              1.3175,
+              0.6,
+              0.9
+            ],
+            "inertiaSI": [
+              0.195,
+              0.42430102539062503,
+              0.3493010498046875
+            ]
+          },
+          {
+            "revision": 2,
+            "path": "/Item/Container/Lid",
+            "kg": 3,
+            "sides": [
+              1.3175,
+              0.6,
+              0.9
+            ],
+            "inertiaSI": [
+              0.2925,
+              0.6364515625,
+              0.5239515625
+            ]
+          },
+          {
+            "revision": 3,
+            "path": "/Item/Container/Body",
+            "kg": 2,
+            "sides": [
+              0.935,
+              0.6,
+              0.9
+            ],
+            "inertiaSI": [
+              0.195,
+              0.2807041748046875,
+              0.20570417480468753
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

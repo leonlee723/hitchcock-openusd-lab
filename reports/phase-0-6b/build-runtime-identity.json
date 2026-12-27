@@ -1,0 +1,571 @@
+{
+  "authoring": {
+    "abi": "cpython-312-x86_64-linux-gnu",
+    "code": "2699f4a41a263f26ab527b7b36b00b91a86c0e57f4d268c83421567b11703cd9",
+    "device": "cpu",
+    "executable": "1ce364d379dff1fbdf5cef0ba079148daaa997edca9e6be0f8180743e573e8fa",
+    "launcher": "9b1768733ee3e780f5b5234db6c6107fc4ace9cdd09a5e06f6a9d29383fc69c6",
+    "manifest": "c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c",
+    "protocol": "3",
+    "provider": "ordinary.cpu",
+    "registry": "0875c6aa5bdb0ffa6f15782dea235e1934421ec580edee9366024707a77b510c",
+    "runtime": "dcc-worker",
+    "schema": "f4c97c31ee24860abee8f09fa791bb1a8d7a7bcfbf83e98514357bc9ff26163c",
+    "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+    "source": "18586f1098937f6344ccf2e205503e691d7beea6"
+  },
+  "worker": {
+    "tbb": "2021.12.0",
+    "interface": 12120,
+    "executable": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/hitchcock-python",
+    "build_id": "usd-v26.11.1-ec284aa60e6c60ce",
+    "python": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/usd-worker/bin/python",
+    "python_version": "3.12.16 (main, Dec 11 2026, 14:14:00) [Clang 23.1.3 ]",
+    "soabi": "cpython-312-x86_64-linux-gnu",
+    "version": [
+      0,
+      26,
+      11
+    ],
+    "paths": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/python3.12/site-packages/pxr",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/python3.12/site-packages/pxr/Usd/__init__.py",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/python3.12/site-packages/pxr/Usd/_usd.so"
+    ],
+    "plugins": {
+      "ar": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_ar.so",
+      "sdf": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_sdf.so",
+      "usd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_usd.so",
+      "usdGeom": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_usdGeom.so",
+      "hdStorm": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/plugin/usd/hdStorm.so"
+    },
+    "maps": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib/libpython3.12.so.1.0",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libosdCPU.so.3.6.1",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libosdGPU.so.3.6.1",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libtbb.so.12.12",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_ar.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_arch.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_boost.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_cameraUtil.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_garch.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_geomUtil.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_gf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_glf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_hd.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_hdSt.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_hdar.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_hdsi.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_hdx.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_hf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_hgi.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_hgiGL.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_hgiInterop.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_hio.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_js.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_kind.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_pcp.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_pegtl.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_plug.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_pxOsd.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_python.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_sdf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_sdr.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_tf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_trace.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_ts.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_usd.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_usdGeom.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_usdHydra.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_usdImaging.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_usdImagingGL.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_usdLux.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_usdRender.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_usdShade.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_usdSkel.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_usdVol.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_vt.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/.lab/h/sdk/lib/libusd_work.so"
+    ]
+  },
+  "viewer": {
+    "tbb": "2021.12.0",
+    "interface": 12120,
+    "executable": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/run.n5yc48et/container-rollback/app/bin/dcc_base.bin",
+    "build_id": "usd-v26.11.1-ec284aa60e6c60ce",
+    "python": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/run.n5yc48et/container-rollback/app/bin/dcc_base.bin",
+    "python_version": "3.12.16 (main, Dec 11 2026, 14:14:00) [Clang 23.1.3 ]",
+    "soabi": "cpython-312-x86_64-linux-gnu",
+    "version": [
+      0,
+      26,
+      11
+    ],
+    "paths": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/python3.12/site-packages/pxr",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/python3.12/site-packages/pxr/Usd/__init__.py",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/python3.12/site-packages/pxr/Usd/_usd.so"
+    ],
+    "plugins": {
+      "ar": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_ar.so",
+      "sdf": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_sdf.so",
+      "usd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usd.so",
+      "usdGeom": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdGeom.so",
+      "hdStorm": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/plugin/usd/hdStorm.so"
+    },
+    "maps": [
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/lib/libopendcc_core.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/lib/libusd_ipc_serialization.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/lib/libusd_live_share.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/plugin/usd/libusd_fallback_proxy.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/host/plugin/usd/libusd_fallback_proxy_utils.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libOpenImageIO.so.2.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libOpenImageIO_Util.so.2.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Core.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6DBus.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-crypto.so.3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-ssl.so.3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-va-drm.so.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-va-x11.so.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6FFmpegStub-va.so.2",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Gui.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Help.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Multimedia.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6MultimediaWidgets.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Network.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6OpenGL.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6OpenGLWidgets.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6PrintSupport.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Qml.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6QmlMeta.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6QmlModels.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6QmlWorkerScript.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Quick.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Sql.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Svg.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6SvgWidgets.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Test.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6UiTools.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Widgets.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6XcbQpa.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libQt6Xml.so.6",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libembree3.so.3",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/lib/libpython3.12.so.1.0",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/packages/PySide6/libpyside6.abi3.so.6.8",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/packages/shiboken6/Shiboken.abi3.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/packages/shiboken6/libshiboken6.abi3.so.6.8",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/plugins/qt/platforms/libqxcb.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libosdCPU.so.3.6.1",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libosdGPU.so.3.6.1",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libtbb.so.12",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_ar.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_arch.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_boost.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_cameraUtil.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_garch.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_geomUtil.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_gf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_glf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hd.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdGp.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdSt.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdar.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdsi.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hdx.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hgi.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hgiGL.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hgiInterop.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_hio.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_js.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_kind.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_pcp.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_pegtl.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_plug.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_pxOsd.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_python.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_sdf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_sdr.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_tf.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_trace.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_ts.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usd.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdGeom.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdHydra.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdImaging.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdImagingGL.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdLux.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdRender.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdShade.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdSkel.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdUI.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdUtils.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_usdVol.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_vt.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/lib/libusd_work.so",
+      "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage/sdk/plugin/usd/hdStorm.so",
+      "/usr/lib/x86_64-linux-gnu/libGLX_nvidia.so.580.196.07",
+      "/usr/lib/x86_64-linux-gnu/libnvidia-glcore.so.580.196.07"
+    ]
+  },
+  "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+  "sources": {
+    "opendcc": {
+      "url": "https://github.com/opendccplatform/OpenDCC.git",
+      "commit": "270d2f69f8e74541662cb548473f9b0f62d7fdb0",
+      "installedTree": "0c5685fd6dfaa937084b4925a460016e5919d0f1",
+      "notices": [
+        "LICENSE.txt",
+        "NOTICE.txt",
+        "THIRD_PARTY_LICENSES.txt"
+      ],
+      "path": "third_party/opendcc",
+      "lock": "upstream.lock.yaml",
+      "guide": "scripts/unified/studio.patch",
+      "patch": "build overlay only"
+    },
+    "strands-agents": {
+      "url": "https://github.com/strands-agents/harness-sdk.git",
+      "commit": "28fad81faac0d841153f224f3c7b8700755ff982",
+      "installedTree": "9d992aa8e3d493303427b7a85544f024b584a057",
+      "notices": [
+        "LICENSE"
+      ],
+      "path": "third_party/strands-agents",
+      "lock": "third_party/upstreams.json",
+      "key": "strands",
+      "guide": "scripts/subtrees.py",
+      "patch": "none"
+    },
+    "openhands-sdk": {
+      "url": "https://github.com/OpenHands/software-agent-sdk.git",
+      "commit": "4193e0421bc7cc2de24375888e46ff2985fbf751",
+      "installedTree": "760cf247cd65213b08b937d388b729e06f33a305",
+      "notices": [
+        "LICENSE"
+      ],
+      "path": "third_party/openhands-sdk",
+      "lock": "third_party/upstreams.json",
+      "key": "openhands",
+      "guide": "scripts/subtrees.py",
+      "patch": "none"
+    },
+    "openhands-tools": {
+      "url": "https://github.com/OpenHands/software-agent-sdk.git",
+      "commit": "4193e0421bc7cc2de24375888e46ff2985fbf751",
+      "installedTree": "a249351a6aeef49f4fd29843db281c7a8762a652",
+      "notices": [
+        "LICENSE"
+      ],
+      "path": "third_party/openhands-tools",
+      "lock": "third_party/upstreams.json",
+      "key": "openhands",
+      "guide": "scripts/subtrees.py",
+      "patch": "none"
+    },
+    "genesis-world": {
+      "url": "https://github.com/Genesis-Embodied-AI/genesis-world.git",
+      "commit": "1b0fa6340ec76f0b711b880cb9fc2cf4925807a6",
+      "installedTree": "1e6126864a0d06ed0226f51d1443e54c5bf94a3a",
+      "notices": [
+        "LICENSE",
+        "genesis/ext/pyrender/LICENSE"
+      ],
+      "path": "third_party/genesis-world",
+      "lock": "experiments/physical06a1/locks/genesis-world.json",
+      "guide": "docs/architecture/PHYSICAL_AI_SOURCE_INTEGRATION.md",
+      "patch": "reports/phase-0-6a-1/source-inventory.json"
+    },
+    "quadrants": {
+      "url": "https://github.com/Genesis-Embodied-AI/quadrants.git",
+      "commit": "fbf1db63b12f6e25b5e8dd16d911b907c1ceebcc",
+      "installedTree": "3793db8d6c4d7ac07726f2ad382d18baf0091709",
+      "notices": [
+        "LICENSE",
+        "misc/copyright.py"
+      ],
+      "path": "third_party/quadrants",
+      "lock": "experiments/physical06a1/locks/quadrants.json",
+      "guide": "docs/architecture/PHYSICAL_AI_SOURCE_INTEGRATION.md",
+      "patch": "reports/phase-0-6a-1/source-inventory.json"
+    },
+    "cycles": {
+      "url": "https://projects.blender.org/blender/cycles.git",
+      "commit": "7c48cb71e997a022595910549ab6c5a8bb6c0e8d",
+      "installedTree": "a49d75fa71bb6098167a43b95c487e88ab2b0c2a",
+      "notices": [
+        "AUTHORS",
+        "LICENSE",
+        "src/doc/license/Apache2-license.txt",
+        "src/doc/license/BSD-3-Clause-license.txt",
+        "src/doc/license/CMakeLists.txt",
+        "src/doc/license/MIT-license.txt",
+        "src/doc/license/SPDX-license-identifiers.txt",
+        "src/doc/license/Zlib-license.txt",
+        "src/doc/license/readme.txt",
+        "third_party/CMakeLists.txt",
+        "third_party/atomic/atomic_ops.h",
+        "third_party/atomic/intern/atomic_ops_ext.h",
+        "third_party/atomic/intern/atomic_ops_msvc.h",
+        "third_party/atomic/intern/atomic_ops_unix.h",
+        "third_party/atomic/intern/atomic_ops_utils.h",
+        "third_party/cuew/CMakeLists.txt",
+        "third_party/cuew/LICENSE",
+        "third_party/cuew/README",
+        "third_party/cuew/auto/cuda_errors.py",
+        "third_party/cuew/auto/cuda_extra.py",
+        "third_party/cuew/auto/cuew.template.c",
+        "third_party/cuew/auto/cuew.template.h",
+        "third_party/cuew/auto/cuew_gen.py",
+        "third_party/cuew/auto/cuew_gen.sh",
+        "third_party/cuew/auto/stdint.h",
+        "third_party/cuew/auto/stdlib.h",
+        "third_party/cuew/include/cuew.h",
+        "third_party/cuew/src/cuew.c",
+        "third_party/hipew/CMakeLists.txt",
+        "third_party/hipew/LICENSE",
+        "third_party/hipew/README",
+        "third_party/hipew/include/hipew.h",
+        "third_party/hipew/include/hipew5.h",
+        "third_party/hipew/include/hipew6.h",
+        "third_party/hipew/include/hiprtew.h",
+        "third_party/hipew/src/hipew.c",
+        "third_party/hipew/src/hiprtew.cc",
+        "third_party/hipew/src/util.h",
+        "third_party/libc_compat/CMakeLists.txt",
+        "third_party/libc_compat/libc_compat.c",
+        "third_party/mikktspace/README.md",
+        "third_party/mikktspace/mikk_atomic_hash_set.hh",
+        "third_party/mikktspace/mikk_float3.hh",
+        "third_party/mikktspace/mikk_util.hh",
+        "third_party/mikktspace/mikktspace.hh",
+        "third_party/sky/CMakeLists.txt",
+        "third_party/sky/include/sky_hosek.h",
+        "third_party/sky/include/sky_nishita.h",
+        "third_party/sky/source/sky_hosek.cpp",
+        "third_party/sky/source/sky_hosek_data.h",
+        "third_party/sky/source/sky_math.h",
+        "third_party/sky/source/sky_multiple_scattering.cpp",
+        "third_party/sky/source/sky_single_scattering.cpp"
+      ],
+      "path": "third_party/cycles",
+      "lock": "reports/phase-0-6r-1/source-lock.json",
+      "guide": "docs/architecture/CYCLES_SOURCE_INTEGRATION.md",
+      "patch": "reports/phase-0-6r-1/patch-ledger.json",
+      "filter": "reports/phase-0-6r-1/filter-manifest.json",
+      "license": "reports/phase-0-6r-1/dependency-license-inventory.json"
+    }
+  },
+  "registryFile": "7d39e7028025270ce5dc54dd5a1da0d8d5353fde300ee6dbd4b3b110c6325832",
+  "runtime": {
+    "state": {
+      "request": {
+        "snapshot": {
+          "project": "SOURCE_PRISTINE",
+          "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+          "closure": "2dea074e9831af4db966dbd7a5b8ae1dcf2c110a2c58efc83ae53c049fd6326c",
+          "entities": [
+            "/World/Props/LightBox",
+            "/World/Props/HeavyBox"
+          ]
+        },
+        "solver": "gen",
+        "device": "cuda",
+        "build": "5e45ce7c589e5812804c7ea50c262dc1d1325f4b2a4f4fa0763a1fde88bbe18f",
+        "dt": 0.004166666666666667,
+        "frame": "Z-up SI",
+        "steps": 480,
+        "seed": null,
+        "budget": 50152
+      },
+      "run": "gs4",
+      "step": 80,
+      "seconds": 0.3333333333333333,
+      "sha256": "380e56dd2fd042d53b84c8b075ae789b8919918f9df6709c9b7d93bedbce5de4",
+      "shape": [
+        481,
+        2,
+        13
+      ],
+      "fields": "xyz qxyzw vxyz wxyz",
+      "source": "d1b48f321f51e18564775c99ff84efb4a788f82269d33a2f9361a91daf025668"
+    },
+    "render": {
+      "snapshot": {
+        "project": "SOURCE_PRISTINE",
+        "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+        "closure": "2dea074e9831af4db966dbd7a5b8ae1dcf2c110a2c58efc83ae53c049fd6326c",
+        "entities": [
+          "/World/Props/LightBox",
+          "/World/Props/HeavyBox"
+        ]
+      },
+      "job": "CPU_physics_0",
+      "requested": "HdCyclesPlugin",
+      "actual": "HdCyclesPlugin",
+      "build": "5df8d054e0b66c1aed4a13b43fd7a9e08d43620773b64f0c54fdd4f656d828ab",
+      "device": "CPU",
+      "actual_device": "CPU",
+      "camera": "/World/Cameras/Front",
+      "time": 8,
+      "samples": 8,
+      "artifact": {
+        "path": "color.bin",
+        "sha256": "47f9da6dce1acf78ec49dc1cd46a9d31ada8e96ef495b715cb15eb1d0a6da1f9",
+        "size": 921600,
+        "shape": [
+          180,
+          320,
+          4
+        ],
+        "dtype": "<f4",
+        "origin": "lower-left",
+        "unit": "relative",
+        "semantic": "linear-beauty",
+        "format": "raw-le"
+      },
+      "receipt": "630e687dceafd1a3c372f2c4182501600f567cd4ca29ff221ad4201ed0a96b44",
+      "feature": "beauty",
+      "profile": "linux-sm86-visual-research-v1",
+      "published": false,
+      "status": "ACCEPTED_BUFFER",
+      "depth": "camera-Z metres, foreground mask only, unavailable for measurement"
+    }
+  },
+  "BX1": {
+    "scene": "5804f7fd1737fcf03861b236690b4a961087c34bd67a12bf425e0e660cacfc6e",
+    "plain": {
+      "sha256": "e39a2b77e6568117a6cfbb80b5abed87162433b474160fb82353241ab34a0e53",
+      "cmd": [
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/plain",
+        "steps",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/r1.usda",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+      ],
+      "rc": 0,
+      "maps": "ae73bf6d77c160aaa1fa5062be47840a4ae8af229c34e458cfa79da2bbf7d5e9"
+    },
+    "graph": {
+      "sha256": "b259704e40f426b0ad9ae6dcc56481680004bb746ecdccb78b5cb0e0afdbf669",
+      "cmd": [
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/bin/graph",
+        "steps",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/run.vhcwc2lu/r1.usda",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/compute05/install/lib/schema"
+      ],
+      "rc": 0,
+      "maps": "b99697eaec1c0db93e398a01078542fccc3d83a4e8d6b5de21aca45a2666b766"
+    },
+    "widthM": 1.0,
+    "files": 18,
+    "source": "e2b0924d452dfcc40b87012d753cf97112f824ff16d68dc6bb078b8d1e8532e0",
+    "receipt": {
+      "root": "snapshot-2a1c4316411646849b69752b440bcc17.usda",
+      "files": {
+        "component.usda": "43ad636c6a04111209a72daf2be021db7a10a6cab59b228288eb0e2921d80cdb",
+        "entry.usda": "a3974f7ebadddf6d2636c52b5a6b96b8aee1d8f966d9f81730ad4598fd52e087",
+        "original.usda": "7213c147bd73e9c6b46f645525ee06aa98a577adbaaddc72d498cabd8a8a2021",
+        "patch-384ad793a7114e8badbc25e57b6db7cb.usda": "478bd7834efc22399aa237bdb2b085464f1b19875518e4faf3ff58c95169da8a",
+        "snapshot-2a1c4316411646849b69752b440bcc17.usda": "55d64ce7463f28fc7cd2ed21c709369d154da11c162a7d5290ee07b95804fbc5"
+      },
+      "revision": 1,
+      "parent": 0,
+      "approval": "8380f53abe44968871dde29089419e0d25e69ff98c1a1221a77bbf4146007c86",
+      "reason": {
+        "manifest": "4505bd8e85b5ebe8135d13c7b41c76d67b9a5135dfe2fc5c7e427223a5201331"
+      },
+      "request": "5479e63cf7364db8848c1d460cfb0395",
+      "review": "d610332fb72fe159d7be8e6d04bb8fb8cc37e360a3e8e7877a25b64ebf7a7736"
+    }
+  },
+  "BX2": [
+    {
+      "device": "CPU",
+      "scene": "fixtures2/adapt.usda",
+      "time": 0,
+      "elf": "4214ec24ce09c9f56c2380aa27728ba83b9c757a",
+      "rc": 0,
+      "delta": {
+        "rgbMAE": 0.0,
+        "depthMax": 0.0,
+        "idMismatch": 0
+      },
+      "wall": 0.36134058801690117,
+      "gpuMiB": 0,
+      "publish": false,
+      "hashes": {
+        "color": "a9e83a4b6e20b47f18101c19dbfdb34e2d0ddc234e8d91fc487fed79f22bddfb",
+        "depth": "160787782fba6e7bd911e67be3171abac9931548a6178a2de54de16606e8edb8",
+        "normal": "15e0c809a8c9300ea17bdcacbd4cf53b97ef36e9ab1ba59330cc0e8eafa38d4b",
+        "primId": "dbc200ddfdef07740d1cd1306b8f7d2202a1fa4cbb91c9da53a96f24ebe9efdb",
+        "instanceId": "602939f9145bef5cbbb75ba3d4d193014abb5863b064b1798a13ec4c144f0baf"
+      }
+    },
+    {
+      "device": "CUDA",
+      "scene": "fixtures2/adapt.usda",
+      "time": 0,
+      "elf": "4214ec24ce09c9f56c2380aa27728ba83b9c757a",
+      "rc": 0,
+      "delta": {
+        "rgbMAE": 2.120656669527913e-09,
+        "depthMax": 0.0,
+        "idMismatch": 0
+      },
+      "wall": 0.7829455900355242,
+      "gpuMiB": 1106,
+      "publish": false,
+      "hashes": {
+        "color": "978dbb5a3ab83c2d7890e37634520d12b3c1955b90a27f232aa1fc8af4e17f4c",
+        "depth": "10019b7ba49c6790d7f5c330d6777305500240f894537feeff49408a79c341cc",
+        "normal": "212384e26c67cb8f6070ed093cec4a3aec65a75956ea728087a7249cb4327781",
+        "primId": "dbc200ddfdef07740d1cd1306b8f7d2202a1fa4cbb91c9da53a96f24ebe9efdb",
+        "instanceId": "602939f9145bef5cbbb75ba3d4d193014abb5863b064b1798a13ec4c144f0baf"
+      }
+    },
+    {
+      "device": "OPTIX",
+      "scene": "fixtures2/adapt.usda",
+      "time": 0,
+      "elf": "4214ec24ce09c9f56c2380aa27728ba83b9c757a",
+      "rc": 0,
+      "delta": {
+        "rgbMAE": 2.0489797289310783e-09,
+        "depthMax": 0.0,
+        "idMismatch": 0
+      },
+      "wall": 2.5489970929920673,
+      "gpuMiB": 606,
+      "publish": false,
+      "hashes": {
+        "color": "b28dac4d4aee05e81fc274b1c56840e53e4e7aca1ad95a6b4bd6769e76f99d47",
+        "depth": "df6accc9fdb26d863c380fdce97dc5cfd4ad131d1a6e850749b6c5c59092c3df",
+        "normal": "b5b632e0a199b9620991d0d7d970fd2b1553a159e9acbe57cd995925b6bf1df9",
+        "primId": "dbc200ddfdef07740d1cd1306b8f7d2202a1fa4cbb91c9da53a96f24ebe9efdb",
+        "instanceId": "602939f9145bef5cbbb75ba3d4d193014abb5863b064b1798a13ec4c144f0baf"
+      }
+    },
+    {
+      "device": "CPU",
+      "scene": "scenes0/SOURCE_PRISTINE/lit.usda",
+      "time": 8,
+      "elf": "4214ec24ce09c9f56c2380aa27728ba83b9c757a",
+      "rc": 0,
+      "delta": {
+        "rgbMAE": 0.0,
+        "depthMax": 0.0,
+        "idMismatch": 0
+      },
+      "wall": 0.321194261952769,
+      "gpuMiB": 0,
+      "publish": false,
+      "hashes": {
+        "color": "47f9da6dce1acf78ec49dc1cd46a9d31ada8e96ef495b715cb15eb1d0a6da1f9",
+        "depth": "1dd6b86fd204ebd3299fdb94eb8994990de28086c7d79c8db5ca80a96a88266c",
+        "normal": "2b28c7d210b89d5057d2854962ff28827042f84939909c3996ebb1ab24059236",
+        "primId": "3de29ba3ad16c7a746ee7bdc767f16bf1b67ae1fb16ea123b020a89610dbf530",
+        "instanceId": "8eea2458f2eeec1871fc5a1ab241e56a78d9f15dcb4a648127a7461358a0c4ba"
+      }
+    }
+  ]
+}

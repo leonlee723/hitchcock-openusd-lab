@@ -31,6 +31,9 @@ def catalog(action: str, params: dict) -> dict:
 
 
 def validate(request: dict) -> None:
+    if request.get("version") == "3":
+        from .world import validate as validate_world
+        return validate_world(request)
     if request.get("version") == "2":
         from .dcc.contract import validate_managed
         return validate_managed(request)
@@ -76,7 +79,7 @@ def worker(root: Path, request: dict) -> dict:
     else:
         require(root.is_dir(), "BAD_PATH")
     proc = subprocess.run(["/bin/bash", runtime("dcc-worker")["launcher"],
-                           "author" if request["version"] == "2" else "smoke"], cwd=root, input=frame,
+                           "author" if request["version"] in ("2", "3") else "smoke"], cwd=root, input=frame,
                           env={"PATH": "/usr/bin:/bin", "LANG": "C.UTF-8", "HOME": str(root)},
                           stdout=subprocess.PIPE, timeout=15)
     require(proc.returncode == 0 and len(proc.stdout) <= LIMIT, "WORKER_ERROR")
@@ -99,8 +102,8 @@ def dispatch(raw: bytes, root: Path) -> dict:
         for k in ("request_id", "capability_id", "workspace"):
             if identifier(request.get(k)):
                 result[k] = request[k]
-        if request.get("version") == "2":
-            result["version"] = "2"
+        if request.get("version") in ("2", "3"):
+            result["version"] = request["version"]
         validate(request)
         key = request["capability_id"]
         if key.startswith("capability."):

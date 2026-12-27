@@ -1,0 +1,40 @@
+{
+  "base": "3ce67d89f779451f36b98fc31f176fe3b46c4ddb",
+  "preflight": [
+    " M .vscode/settings.json",
+    "?? prompts/OPENUSD_PHASE_0_6B_PROMPT.md",
+    "?? prompts/OPENUSD_PHASE_0_6R_1_CLOSEOUT_PROMPT.md",
+    " .vscode/settings.json | 5 ++++-",
+    " 1 file changed, 4 insertions(+), 1 deletion(-)",
+    "fc9cd8d67c8698686153f8c68cb5bf426d8bfcb6285830fe1fb9c3583b7e782e  .vscode/settings.json",
+    "57dad7238ae25c73bdd3fc967034715914f92c73b6ba791567845e53bf6e9e94  prompts/OPENUSD_PHASE_0_6B_PROMPT.md",
+    "840a72ab56193e8b6eb003fd1138a21cc84e64ffedddb34cf9c206a908507509  prompts/OPENUSD_PHASE_0_6R_1_CLOSEOUT_PROMPT.md",
+    "integration/opendcc-phase0",
+    "3ce67d89f779451f36b98fc31f176fe3b46c4ddb",
+    "d81333edc5ec16e51ae52ec3a6e57ccf6ce557ce",
+    "3ce67d89f779451f36b98fc31f176fe3b46c4ddb",
+    "a49d75fa71bb6098167a43b95c487e88ab2b0c2a",
+    "3ce67d89f779451f36b98fc31f176fe3b46c4ddb\trefs/heads/integration/opendcc-phase0",
+    "d81333edc5ec16e51ae52ec3a6e57ccf6ce557ce\trefs/tags/phase-0.6R.1",
+    "3ce67d89f779451f36b98fc31f176fe3b46c4ddb\trefs/tags/phase-0.6R.1^{}"
+  ],
+  "refs": "d593d731b1bf9c6cac85d4ed8b20ee3fb768b6b0bbd062fcf860153d251030a5",
+  "receipt": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1-closeout.Ggorw7Ac/git-exit/remote-receipt.json",
+  "receiptSha": "53464671179fd1d73ef8f4ab399f69a671e4655a825ba6765d4233eb25ccf25d",
+  "audit": {
+    "after-inv.sha": "3b53bb64cee36a501337611839e98941d37844e5cf86827bddbf28c399167e23",
+    "before-inv.stat": "e351741684b0a8547e4dcf9ff7e16ed401d472e3891020724034e8e3a1f0cbf2",
+    "before.stat": "a931ac742a01e3fb12221f87473cb7662eefbf5dadc73b37e55e571fba167065",
+    "entry.stat": "a931ac742a01e3fb12221f87473cb7662eefbf5dadc73b37e55e571fba167065",
+    "before-inv.sha": "3b53bb64cee36a501337611839e98941d37844e5cf86827bddbf28c399167e23",
+    "critical.sha": "6627d217ddc5dbfcda3c0ccfb85c79879c98cb130d084521be2790b58f11ecee",
+    "after.stat": "a931ac742a01e3fb12221f87473cb7662eefbf5dadc73b37e55e571fba167065",
+    "after-inv.stat": "e351741684b0a8547e4dcf9ff7e16ed401d472e3891020724034e8e3a1f0cbf2"
+  },
+  "critical": 25385,
+  "inventory": 329442,
+  "oldLocks": "All checks passed!\n5abc17cec9e0970fd376017d5ef992275b57bd4e17d9724babaa3695797391e5  src/hitchcock/gateway.py\n5abc17cec9e0970fd376017d5ef992275b57bd4e17d9724babaa3695797391e5  src/hitchcock/gateway.py\n8a115db96e3137a162eb695ce3b498a4c4485ad756be7bf9f7fdf81d97b8dee2  src/hitchcock/dcc/authoring.py\n8a115db96e3137a162eb695ce3b498a4c4485ad756be7bf9f7fdf81d97b8dee2  src/hitchcock/dcc/authoring.py\n",
+  "chain": "4 111 110 105\n5 110 109 595\n6a 402 401 784\n6a-1 177 176 1676\n6r 226 225 1623\n6r-1 1169 1168 4928\nNewton 14\nSOURCE_PRISTINE 10\nSOURCE_CUSTOM 10\n",
+  "closeout": "verified 28 590\n",
+  "diagnostics": "[('F401', '`sys` imported but unused'), ('PLW1510', '`subprocess.run` without explicit `check` argument')]\n[('PLC0206', 'Extracting value from dictionary without calling `.items()`')]\n"
+}

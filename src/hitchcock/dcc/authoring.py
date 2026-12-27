@@ -271,6 +271,9 @@ class Project:
 
 def execute(request: dict) -> dict:
     validate(request)
+    if request["version"] == "3":
+        from .world_store import execute_world
+        return execute_world(request)
     require(request["version"] == "2", "VERSION_MISMATCH")
     root = Path.cwd()
     directory = root / request["workspace"]

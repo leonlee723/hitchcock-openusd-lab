@@ -1,0 +1,89 @@
+{
+  "registry": "0875c6aa5bdb0ffa6f15782dea235e1934421ec580edee9366024707a77b510c",
+  "covered": 97,
+  "gaps": 61,
+  "legacyUSD": {
+    "NOT_RUN": 97
+  },
+  "aliases": 0,
+  "READY": 0,
+  "LIMITED": {
+    "world.inspect": {
+      "inputs": [],
+      "outputs": [
+        "stage",
+        "revision",
+        "identity"
+      ],
+      "effect": "read",
+      "permission": "inspect",
+      "version": "0.6.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false
+    },
+    "world.plan_patch": {
+      "inputs": [
+        "ops"
+      ],
+      "outputs": [
+        "manifest",
+        "review"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.6.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false
+    },
+    "world.review_patch": {
+      "inputs": [
+        "manifest"
+      ],
+      "outputs": [
+        "review",
+        "changes"
+      ],
+      "effect": "read",
+      "permission": "review",
+      "version": "0.6.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false
+    },
+    "world.publish_patch": {
+      "inputs": [
+        "manifest",
+        "approval"
+      ],
+      "outputs": [
+        "revision",
+        "stage"
+      ],
+      "effect": "stage-write",
+      "permission": "publish",
+      "version": "0.6.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false
+    },
+    "world.rollback_revision": {
+      "inputs": [
+        "restore",
+        "reason",
+        "approval"
+      ],
+      "outputs": [
+        "revision",
+        "stage"
+      ],
+      "effect": "stage-write",
+      "permission": "rollback",
+      "version": "0.6.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false
+    }
+  }
+}

@@ -1,0 +1,2127 @@
+{
+  "digest": "0875c6aa5bdb0ffa6f15782dea235e1934421ec580edee9366024707a77b510c",
+  "legacy": {
+    "scene.asset.assemble": {
+      "old": "scene.asset.assemble",
+      "backend": "blender",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_adapter"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/scene.py",
+      "usd": "NOT_RUN",
+      "references": [
+        1
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "geo.contour.round": {
+      "old": "geo.contour.round",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_sections"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+      "usd": "NOT_RUN",
+      "references": [
+        3
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.curve.cubic": {
+      "old": "geo.curve.cubic",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_sections"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+      "usd": "NOT_RUN",
+      "references": [
+        3
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.surface.loft": {
+      "old": "geo.surface.loft",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_sections"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+      "usd": "NOT_RUN",
+      "references": [
+        3
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.surface.revolve": {
+      "old": "geo.surface.revolve",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_sections"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+      "usd": "NOT_RUN",
+      "references": [
+        3
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.surface.padded": {
+      "old": "geo.surface.padded",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_sections"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+      "usd": "NOT_RUN",
+      "references": [
+        4
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.mesh.refine": {
+      "old": "geo.mesh.refine",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_seam"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+      "usd": "NOT_RUN",
+      "references": [
+        12,
+        17
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.curve.stitch": {
+      "old": "geo.curve.stitch",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_seam"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+      "usd": "NOT_RUN",
+      "references": [
+        14,
+        15
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.field.fade": {
+      "old": "geo.field.fade",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_fields"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/fields.py",
+      "usd": "NOT_RUN",
+      "references": [
+        11
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.field.pressure": {
+      "old": "geo.field.pressure",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_fields"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/fields.py",
+      "usd": "NOT_RUN",
+      "references": [
+        10,
+        11
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.field.fold": {
+      "old": "geo.field.fold",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_fields"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/fields.py",
+      "usd": "NOT_RUN",
+      "references": [
+        18
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "mat.params.fabric": {
+      "old": "mat.params.fabric",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_material"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/material.py",
+      "usd": "NOT_RUN",
+      "references": [
+        20,
+        21,
+        22
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "mat.uv.rotate": {
+      "old": "mat.uv.rotate",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_material"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/material.py",
+      "usd": "NOT_RUN",
+      "references": [
+        23
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "mat.uv.project": {
+      "old": "mat.uv.project",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_material"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/material.py",
+      "usd": "NOT_RUN",
+      "references": [
+        16,
+        29
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "qa.data.compare": {
+      "old": "qa.data.compare",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_compare"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/validation.py",
+      "usd": "NOT_RUN",
+      "references": [
+        6
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.mesh.create": {
+      "old": "geo.mesh.create",
+      "backend": "blender",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_adapter"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/mesh.py",
+      "usd": "NOT_RUN",
+      "references": [
+        6
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "qa.mesh.inspect": {
+      "old": "qa.mesh.inspect",
+      "backend": "blender",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_adapter"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/mesh.py",
+      "usd": "NOT_RUN",
+      "references": [
+        6,
+        7
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "mat.graph.weave": {
+      "old": "mat.graph.weave",
+      "backend": "blender",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_adapter"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/shader.py",
+      "usd": "NOT_RUN",
+      "references": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27,
+        29
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "OpenDCC reuse candidate"
+    },
+    "mat.graph.cloth": {
+      "old": "mat.graph.cloth",
+      "backend": "blender",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_adapter"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/shader.py",
+      "usd": "NOT_RUN",
+      "references": [
+        26,
+        27
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "OpenDCC reuse candidate"
+    },
+    "mat.graph.attributes": {
+      "old": "mat.graph.attributes",
+      "backend": "blender",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_adapter"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/shader.py",
+      "usd": "NOT_RUN",
+      "references": [
+        16
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "render.job.configure": {
+      "old": "render.job.configure",
+      "backend": "blender",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_adapter"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/cycles.py",
+      "usd": "NOT_RUN",
+      "references": [
+        9
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "scene.version.manifest": {
+      "old": "scene.version.manifest",
+      "backend": "blender",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_sdk.py:test_adapter"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/provenance.py",
+      "usd": "NOT_RUN",
+      "references": [
+        1
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "render.job.optix": {
+      "old": "render.job.optix",
+      "backend": "blender",
+      "version": "0.1.0",
+      "status": "rendered",
+      "evidence": [
+        "benchmarks/aged-sofa/phase35/images.py:run"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/cycles.py",
+      "usd": "NOT_RUN",
+      "references": [
+        9
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "scene.asset.assembly": {
+      "old": "scene.asset.assembly",
+      "backend": "blender-recipe",
+      "version": "internal",
+      "status": "integration",
+      "evidence": [
+        "benchmarks/aged-sofa/phase35/regress.py:main"
+      ],
+      "source": "benchmarks/aged-sofa/scripts/sofa.py",
+      "usd": "NOT_RUN",
+      "references": [
+        1,
+        2
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "scene.layout.sofa": {
+      "old": "scene.layout.sofa",
+      "backend": "recipe",
+      "version": "internal",
+      "status": "integration",
+      "evidence": [
+        "benchmarks/aged-sofa/phase35/regress.py:main"
+      ],
+      "source": "benchmarks/aged-sofa/scripts/forms.py",
+      "usd": "NOT_RUN",
+      "references": [
+        5
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "geo.field.apply": {
+      "old": "geo.field.apply",
+      "backend": "recipe",
+      "version": "internal",
+      "status": "integration",
+      "evidence": [
+        "benchmarks/aged-sofa/phase35/regress.py:main"
+      ],
+      "source": "benchmarks/aged-sofa/phase2/fields.py",
+      "usd": "NOT_RUN",
+      "references": [
+        10,
+        11,
+        12,
+        18
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "geo.curve.sweep": {
+      "old": "geo.curve.sweep",
+      "backend": "blender-recipe",
+      "version": "internal",
+      "status": "integration",
+      "evidence": [
+        "benchmarks/aged-sofa/phase35/regress.py:main"
+      ],
+      "source": "benchmarks/aged-sofa/phase2/build.py",
+      "usd": "NOT_RUN",
+      "references": [
+        14,
+        15
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "qa.scene.explode": {
+      "old": "qa.scene.explode",
+      "backend": "blender-recipe",
+      "version": "internal",
+      "status": "historical",
+      "evidence": [
+        "benchmarks/aged-sofa/scripts/verify.py:run"
+      ],
+      "source": "benchmarks/aged-sofa/scripts/sofa.py",
+      "usd": "NOT_RUN",
+      "references": [
+        8
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "camera.studio.pose": {
+      "old": "camera.studio.pose",
+      "backend": "blender-recipe",
+      "version": "internal",
+      "status": "integration",
+      "evidence": [
+        "benchmarks/aged-sofa/phase35/regress.py:main"
+      ],
+      "source": "benchmarks/aged-sofa/scripts/sofa.py",
+      "usd": "NOT_RUN",
+      "references": [
+        9
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "env.studio.world": {
+      "old": "env.studio.world",
+      "backend": "blender-recipe",
+      "version": "internal",
+      "status": "integration",
+      "evidence": [
+        "benchmarks/aged-sofa/phase35/regress.py:main"
+      ],
+      "source": "benchmarks/still-life/scripts/lighting.py",
+      "usd": "NOT_RUN",
+      "references": [
+        9
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "mat.binding.sofa": {
+      "old": "mat.binding.sofa",
+      "backend": "blender-recipe",
+      "version": "internal",
+      "status": "integration",
+      "evidence": [
+        "benchmarks/aged-sofa/phase35/regress.py:main"
+      ],
+      "source": "benchmarks/aged-sofa/phase3/upholstery.py",
+      "usd": "NOT_RUN",
+      "references": [
+        16,
+        26,
+        29
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "mat.pattern.wood": {
+      "old": "mat.pattern.wood",
+      "backend": "blender-recipe",
+      "version": "internal",
+      "status": "integration",
+      "evidence": [
+        "benchmarks/aged-sofa/phase35/regress.py:main"
+      ],
+      "source": "benchmarks/aged-sofa/phase3/upholstery.py",
+      "usd": "NOT_RUN",
+      "references": [
+        24,
+        25
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "mat.pattern.yarn": {
+      "old": "mat.pattern.yarn",
+      "backend": "blender-recipe",
+      "version": "internal",
+      "status": "historical",
+      "evidence": [
+        "benchmarks/aged-sofa/phase3/audit.py:report"
+      ],
+      "source": "benchmarks/aged-sofa/phase3/study.py",
+      "usd": "NOT_RUN",
+      "references": [
+        28
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "qa.image.render": {
+      "old": "qa.image.render",
+      "backend": "blender-recipe",
+      "version": "internal",
+      "status": "integration",
+      "evidence": [
+        "benchmarks/aged-sofa/phase35/images.py:run"
+      ],
+      "source": "benchmarks/aged-sofa/phase35/images.py",
+      "usd": "NOT_RUN",
+      "references": [
+        9
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "geo.deform.lattice": {
+      "old": "geo.deform.lattice",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [
+        13
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "OpenDCC reuse candidate"
+    },
+    "geo.surface.subdiv": {
+      "old": "geo.surface.subdiv",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [
+        17
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "OpenDCC reuse candidate"
+    },
+    "geo.curve.transport": {
+      "old": "geo.curve.transport",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [
+        14
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "independent compute"
+    },
+    "geo.binding.remap": {
+      "old": "geo.binding.remap",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [
+        15
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "independent compute"
+    },
+    "sim.cloth.solve": {
+      "old": "sim.cloth.solve",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [
+        19
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "independent compute"
+    },
+    "sim.rigid.contact": {
+      "old": "sim.rigid.contact",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "OpenDCC reuse candidate"
+    },
+    "anim.keys.evaluate": {
+      "old": "anim.keys.evaluate",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "anim.motion.retarget": {
+      "old": "anim.motion.retarget",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "char.rig.skeleton": {
+      "old": "char.rig.skeleton",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "char.skin.weights": {
+      "old": "char.skin.weights",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "env.layout.scatter": {
+      "old": "env.layout.scatter",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "fx.volume.smoke": {
+      "old": "fx.volume.smoke",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "fx.particle.emit": {
+      "old": "fx.particle.emit",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "mat.surface.displace": {
+      "old": "mat.surface.displace",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [
+        28
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "mat.graph.portable": {
+      "old": "mat.graph.portable",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "OpenDCC reuse candidate"
+    },
+    "io.usd.primvars": {
+      "old": "io.usd.primvars",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [
+        16
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "io.usd.shade": {
+      "old": "io.usd.shade",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [
+        26
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "io.usd.mesh": {
+      "old": "io.usd.mesh",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [
+        1,
+        3,
+        6,
+        9
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "qa.image.temporal": {
+      "old": "qa.image.temporal",
+      "backend": null,
+      "version": null,
+      "status": "unverified",
+      "evidence": [],
+      "source": null,
+      "usd": "NOT_RUN",
+      "references": [],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "independent compute"
+    },
+    "mat.aging.state": {
+      "old": "mat.aging.state",
+      "backend": "portable",
+      "version": "0.2.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_aging.py:test_state"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/aging.py",
+      "usd": "NOT_RUN",
+      "references": [
+        30
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "mat.aging.exposure": {
+      "old": "mat.aging.exposure",
+      "backend": "portable",
+      "version": "0.2.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_aging.py:test_exposure"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/aging.py",
+      "usd": "NOT_RUN",
+      "references": [
+        31,
+        32
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "mat.aging.spill": {
+      "old": "mat.aging.spill",
+      "backend": "portable",
+      "version": "0.2.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_aging.py:test_spill"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/aging.py",
+      "usd": "NOT_RUN",
+      "references": [
+        31,
+        33
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "mat.aging.masks": {
+      "old": "mat.aging.masks",
+      "backend": "portable",
+      "version": "0.2.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_aging.py:test_masks"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/aging.py",
+      "usd": "NOT_RUN",
+      "references": [
+        30,
+        31,
+        32,
+        33
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "mat.aging.surface": {
+      "old": "mat.aging.surface",
+      "backend": "blender",
+      "version": "0.2.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_aging.py:test_weather"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/weather.py",
+      "usd": "NOT_RUN",
+      "references": [
+        30,
+        33,
+        34
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "geo.aging.fibers": {
+      "old": "geo.aging.fibers",
+      "backend": "blender",
+      "version": "0.2.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_aging.py:test_weather"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/weather.py",
+      "usd": "NOT_RUN",
+      "references": [
+        31,
+        35
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "geo.damage.seam": {
+      "old": "geo.damage.seam",
+      "backend": "portable",
+      "version": "0.3.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_damage.py:test_seam"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/damage.py",
+      "usd": "NOT_RUN",
+      "references": [
+        36
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.damage.tear": {
+      "old": "geo.damage.tear",
+      "backend": "portable",
+      "version": "0.3.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_damage.py:test_tear"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/damage.py",
+      "usd": "NOT_RUN",
+      "references": [
+        37
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.damage.stitch_break": {
+      "old": "geo.damage.stitch_break",
+      "backend": "portable",
+      "version": "0.3.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_damage.py:test_seam"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/damage.py",
+      "usd": "NOT_RUN",
+      "references": [
+        36
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.damage.loose_fiber": {
+      "old": "geo.damage.loose_fiber",
+      "backend": "portable",
+      "version": "0.3.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_damage.py:test_fray"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/damage.py",
+      "usd": "NOT_RUN",
+      "references": [
+        38
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.damage.fray": {
+      "old": "geo.damage.fray",
+      "backend": "portable",
+      "version": "0.3.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_damage.py:test_fray"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/damage.py",
+      "usd": "NOT_RUN",
+      "references": [
+        38
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.damage.layer_exposure": {
+      "old": "geo.damage.layer_exposure",
+      "backend": "blender",
+      "version": "0.3.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_damage.py:test_patch"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/damage.py",
+      "usd": "NOT_RUN",
+      "references": [
+        37,
+        38
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "mat.damage.edge": {
+      "old": "mat.damage.edge",
+      "backend": "blender",
+      "version": "0.3.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_damage.py:test_patch"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/damage.py",
+      "usd": "NOT_RUN",
+      "references": [
+        37,
+        39
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "scene.project.load": {
+      "old": "scene.project.load",
+      "backend": "portable",
+      "version": "0.4.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_production.py:test_publication"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/production.py",
+      "usd": "NOT_RUN",
+      "references": [
+        40
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "scene.asset.publish": {
+      "old": "scene.asset.publish",
+      "backend": "portable",
+      "version": "0.4.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_production.py:test_publication"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/production.py",
+      "usd": "NOT_RUN",
+      "references": [
+        41
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "scene.asset.resolve": {
+      "old": "scene.asset.resolve",
+      "backend": "portable",
+      "version": "0.4.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_production.py:test_publication"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/production.py",
+      "usd": "NOT_RUN",
+      "references": [
+        41
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "scene.graph.validate": {
+      "old": "scene.graph.validate",
+      "backend": "portable",
+      "version": "0.4.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_production.py:test_graph"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/production.py",
+      "usd": "NOT_RUN",
+      "references": [
+        41
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "scene.shot.compose": {
+      "old": "scene.shot.compose",
+      "backend": "portable",
+      "version": "0.4.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_production.py:test_composition"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/production.py",
+      "usd": "NOT_RUN",
+      "references": [
+        42
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "scene.shot.publish": {
+      "old": "scene.shot.publish",
+      "backend": "portable",
+      "version": "0.4.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_production.py:test_shot_release"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/production.py",
+      "usd": "NOT_RUN",
+      "references": [
+        41
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "scene.shot.lock": {
+      "old": "scene.shot.lock",
+      "backend": "portable",
+      "version": "0.4.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_production.py:test_composition"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/production.py",
+      "usd": "NOT_RUN",
+      "references": [
+        41
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "render.sequence.run": {
+      "old": "render.sequence.run",
+      "backend": "portable",
+      "version": "0.4.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_production.py:test_sequence"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/production.py",
+      "usd": "NOT_RUN",
+      "references": [
+        40
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "qa.image.feedback": {
+      "old": "qa.image.feedback",
+      "backend": "portable",
+      "version": "0.4.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_production.py:test_feedback"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/production.py",
+      "usd": "NOT_RUN",
+      "references": [
+        47
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "env.panel.build": {
+      "old": "env.panel.build",
+      "backend": "blender",
+      "version": "0.4.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_production.py:test_film_adapter"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/production.py",
+      "usd": "NOT_RUN",
+      "references": [
+        43
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "camera.lens.create": {
+      "old": "camera.lens.create",
+      "backend": "blender",
+      "version": "0.4.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_production.py:test_film_adapter"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/production.py",
+      "usd": "NOT_RUN",
+      "references": [
+        44
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "camera.light.group": {
+      "old": "camera.light.group",
+      "backend": "blender",
+      "version": "0.4.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_production.py:test_film_adapter"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/production.py",
+      "usd": "NOT_RUN",
+      "references": [
+        45
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "scene.link.build": {
+      "old": "scene.link.build",
+      "backend": "blender",
+      "version": "0.4.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_production.py:test_film_adapter"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/production.py",
+      "usd": "NOT_RUN",
+      "references": [
+        42
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "scene.shot.stage": {
+      "old": "scene.shot.stage",
+      "backend": "blender",
+      "version": "0.4.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_production.py:test_film_adapter"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/production.py",
+      "usd": "NOT_RUN",
+      "references": [
+        42
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "render.shot.run": {
+      "old": "render.shot.run",
+      "backend": "blender",
+      "version": "0.4.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_production.py:test_film_adapter"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/production.py",
+      "usd": "NOT_RUN",
+      "references": [
+        46
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "mat.history.fields": {
+      "old": "mat.history.fields",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_quality.py:test_fields"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/history.py",
+      "usd": "NOT_RUN",
+      "references": [
+        48
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.history.settle": {
+      "old": "geo.history.settle",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_quality.py:test_settle"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/history.py",
+      "usd": "NOT_RUN",
+      "references": [
+        49
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.history.tree": {
+      "old": "geo.history.tree",
+      "backend": "blender",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_quality.py:test_tree"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/quality.py",
+      "usd": "NOT_RUN",
+      "references": [
+        49
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "mat.surface.patina": {
+      "old": "mat.surface.patina",
+      "backend": "blender",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_quality.py:test_surface"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/quality.py",
+      "usd": "NOT_RUN",
+      "references": [
+        50
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "render.mode.diagnostic": {
+      "old": "render.mode.diagnostic",
+      "backend": "blender",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_quality.py:test_surface"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/quality.py",
+      "usd": "NOT_RUN",
+      "references": [
+        51
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "render.job.cpu": {
+      "old": "render.job.cpu",
+      "backend": "blender",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_quality.py:test_surface"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/quality.py",
+      "usd": "NOT_RUN",
+      "references": [
+        51
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "qa.image.critique": {
+      "old": "qa.image.critique",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_quality.py:test_critic"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/critic.py",
+      "usd": "NOT_RUN",
+      "references": [
+        52
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.core.form": {
+      "old": "geo.core.form",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_cushion.py:test_core"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/upholstery.py",
+      "usd": "NOT_RUN",
+      "references": [
+        53
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "mat.panel.unwrap": {
+      "old": "mat.panel.unwrap",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_cushion.py:test_uv"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/upholstery.py",
+      "usd": "NOT_RUN",
+      "references": [
+        54
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "sim.cloth.relax": {
+      "old": "sim.cloth.relax",
+      "backend": "blender",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_cushion.py:test_cloth"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/upholstery.py",
+      "usd": "NOT_RUN",
+      "references": [
+        55
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "independent compute"
+    },
+    "geo.seam.bind": {
+      "old": "geo.seam.bind",
+      "backend": "blender",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_cushion.py:test_binding"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/upholstery.py",
+      "usd": "NOT_RUN",
+      "references": [
+        56
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "mat.yarn.offset": {
+      "old": "mat.yarn.offset",
+      "backend": "blender",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_cushion.py:test_yarn"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/upholstery.py",
+      "usd": "NOT_RUN",
+      "references": [
+        57
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    },
+    "render.quality.capture": {
+      "old": "render.quality.capture",
+      "backend": "blender",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_cushion.py:test_capture"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/benchmark.py",
+      "usd": "NOT_RUN",
+      "references": [
+        58
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "defer"
+    },
+    "mat.source.verify": {
+      "old": "mat.source.verify",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_ingestion.py:test_pair"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/ingestion.py",
+      "usd": "NOT_RUN",
+      "references": [
+        59
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "geo.uv.metrics": {
+      "old": "geo.uv.metrics",
+      "backend": "portable",
+      "version": "0.1.0",
+      "status": "tested",
+      "evidence": [
+        "tests/test_ingestion.py:test_metrics",
+        "tests/test_ingestion.py:test_area_quantiles"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/ingestion.py",
+      "usd": "NOT_RUN",
+      "references": [
+        60
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "portable reuse"
+    },
+    "mat.surface.bind_pair": {
+      "old": "mat.surface.bind_pair",
+      "backend": "blender",
+      "version": "0.1.0",
+      "status": "rendered",
+      "evidence": [
+        "tests/test_ingestion.py:test_bind"
+      ],
+      "source": "src/hitchcock_blender_lab/dcc/blender/ingestion.py",
+      "usd": "NOT_RUN",
+      "references": [
+        61
+      ],
+      "provider": null,
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "catalog v1 only",
+      "tool": false,
+      "reason": "No equivalent USD implementation validated",
+      "migration": "USD adapter"
+    }
+  },
+  "gaps": 61,
+  "registry": "03c3d7dd298897ac5377eb7e330d7b0471f2cd83f6ae1fc65e9fe605b356e265",
+  "schema": {
+    "protocol": "3",
+    "specs": {
+      "world.inspect": {
+        "inputs": [],
+        "outputs": [
+          "stage",
+          "revision",
+          "identity"
+        ],
+        "effect": "read",
+        "permission": "inspect",
+        "version": "0.6.0",
+        "provider": "ordinary.cpu",
+        "lifecycle": "LIMITED",
+        "tool": false
+      },
+      "world.plan_patch": {
+        "inputs": [
+          "ops"
+        ],
+        "outputs": [
+          "manifest",
+          "review"
+        ],
+        "effect": "derive",
+        "permission": "derive",
+        "version": "0.6.0",
+        "provider": "ordinary.cpu",
+        "lifecycle": "LIMITED",
+        "tool": false
+      },
+      "world.review_patch": {
+        "inputs": [
+          "manifest"
+        ],
+        "outputs": [
+          "review",
+          "changes"
+        ],
+        "effect": "read",
+        "permission": "review",
+        "version": "0.6.0",
+        "provider": "ordinary.cpu",
+        "lifecycle": "LIMITED",
+        "tool": false
+      },
+      "world.publish_patch": {
+        "inputs": [
+          "manifest",
+          "approval"
+        ],
+        "outputs": [
+          "revision",
+          "stage"
+        ],
+        "effect": "stage-write",
+        "permission": "publish",
+        "version": "0.6.0",
+        "provider": "ordinary.cpu",
+        "lifecycle": "LIMITED",
+        "tool": false
+      },
+      "world.rollback_revision": {
+        "inputs": [
+          "restore",
+          "reason",
+          "approval"
+        ],
+        "outputs": [
+          "revision",
+          "stage"
+        ],
+        "effect": "stage-write",
+        "permission": "rollback",
+        "version": "0.6.0",
+        "provider": "ordinary.cpu",
+        "lifecycle": "LIMITED",
+        "tool": false
+      }
+    },
+    "op": {
+      "target": "absolute prim",
+      "size": "local float3 m",
+      "center": "parent float3 m",
+      "physics": "null | homogeneous box SI"
+    },
+    "limits": {
+      "ops": 4,
+      "layers": 40,
+      "bytes": 65536
+    }
+  }
+}

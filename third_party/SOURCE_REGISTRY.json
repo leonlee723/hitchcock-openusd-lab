@@ -1,0 +1,15 @@
+{
+  "scope": "Research only. Distribution not approved. Resolve identity from the named lock and Git history.",
+  "method": "git subtree --squash",
+  "verify": "python -B experiments/render06r1_closeout/verify_registry.py",
+  "rollback": "docs/architecture/THIRD_PARTY_SOURCE_GOVERNANCE_0_6R_1.md",
+  "entries": {
+    "opendcc": {"path":"third_party/opendcc","lock":"upstream.lock.yaml","guide":"scripts/unified/studio.patch","patch":"build overlay only"},
+    "strands-agents": {"path":"third_party/strands-agents","lock":"third_party/upstreams.json","key":"strands","guide":"scripts/subtrees.py","patch":"none"},
+    "openhands-sdk": {"path":"third_party/openhands-sdk","lock":"third_party/upstreams.json","key":"openhands","guide":"scripts/subtrees.py","patch":"none"},
+    "openhands-tools": {"path":"third_party/openhands-tools","lock":"third_party/upstreams.json","key":"openhands","guide":"scripts/subtrees.py","patch":"none"},
+    "genesis-world": {"path":"third_party/genesis-world","lock":"experiments/physical06a1/locks/genesis-world.json","guide":"docs/architecture/PHYSICAL_AI_SOURCE_INTEGRATION.md","patch":"reports/phase-0-6a-1/source-inventory.json"},
+    "quadrants": {"path":"third_party/quadrants","lock":"experiments/physical06a1/locks/quadrants.json","guide":"docs/architecture/PHYSICAL_AI_SOURCE_INTEGRATION.md","patch":"reports/phase-0-6a-1/source-inventory.json"},
+    "cycles": {"path":"third_party/cycles","lock":"reports/phase-0-6r-1/source-lock.json","guide":"docs/architecture/CYCLES_SOURCE_INTEGRATION.md","patch":"reports/phase-0-6r-1/patch-ledger.json","filter":"reports/phase-0-6r-1/filter-manifest.json","license":"reports/phase-0-6r-1/dependency-license-inventory.json"}
+  }
+}

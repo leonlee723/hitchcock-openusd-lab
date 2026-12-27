@@ -1,0 +1,222 @@
+{
+  "C01": {
+    "priority": "P0",
+    "research_status": "PASS",
+    "capability_status": "PASS",
+    "native_or_adapter": "Git",
+    "scope": "前置同步和保护",
+    "evidence": [
+      "pre-phase-git-checkpoint.json"
+    ],
+    "blocker": "无",
+    "next": "保留基线"
+  },
+  "C02": {
+    "priority": "P0",
+    "research_status": "PASS",
+    "capability_status": "PASS",
+    "native_or_adapter": "Subtree",
+    "scope": "锁定筛选树与模拟更新",
+    "evidence": [
+      "source-lock.json",
+      "update-rollback/check.log"
+    ],
+    "blocker": "未验证未来真实版本",
+    "next": "升级时重新审核"
+  },
+  "C03": {
+    "priority": "P0",
+    "research_status": "PASS",
+    "capability_status": "PASS",
+    "native_or_adapter": "native",
+    "scope": "独立前缀重建与 12 组复测",
+    "evidence": [
+      "build-identity.json",
+      "rebuild-check.json"
+    ],
+    "blocker": "仅 Linux 本机",
+    "next": "升级后复测 ABI"
+  },
+  "C04": {
+    "priority": "P0",
+    "research_status": "PASS",
+    "capability_status": "PASS",
+    "native_or_adapter": "adapter",
+    "scope": "显式 Mesh 与基础灯光",
+    "evidence": [
+      "controls.json",
+      "mapping.json"
+    ],
+    "blocker": "原生 Sphere 缺失",
+    "next": "保留显式派生层"
+  },
+  "C05": {
+    "priority": "P0",
+    "research_status": "PASS",
+    "capability_status": "PASS",
+    "native_or_adapter": "adapter",
+    "scope": "PreviewSurface 线性纹理与基础 AOV",
+    "evidence": [
+      "uv.json",
+      "color-bake.json",
+      "analysis.json"
+    ],
+    "blocker": "sRGB 标签无效，实例 ID 不可用",
+    "next": "拒绝未经校准输入"
+  },
+  "C05-MX-Native": {
+    "priority": "P1",
+    "research_status": "PASS",
+    "capability_status": "FAIL",
+    "native_or_adapter": "native",
+    "scope": "MaterialX 红蓝对照",
+    "evidence": [
+      "mx.json"
+    ],
+    "blocker": "网络不可得",
+    "next": "排查材质网络接口"
+  },
+  "C06": {
+    "priority": "P0",
+    "research_status": "PASS",
+    "capability_status": "PASS",
+    "native_or_adapter": "native",
+    "scope": "三设备 48 次渲染",
+    "evidence": [
+      "device-comparison.json",
+      "build-identity.json"
+    ],
+    "blocker": "仅小图和 sm86",
+    "next": "独立评估大图"
+  },
+  "C07": {
+    "priority": "P0",
+    "research_status": "PASS",
+    "capability_status": "PASS",
+    "native_or_adapter": "adapter",
+    "scope": "物理轨迹和计算输出经 USD 成像",
+    "evidence": [
+      "rebake.json",
+      "analysis.json"
+    ],
+    "blocker": "需 CPU bake",
+    "next": "保留来源回执"
+  },
+  "C07-GPU-Interop": {
+    "priority": "P0",
+    "research_status": "PASS",
+    "capability_status": "PASS",
+    "native_or_adapter": "adapter",
+    "scope": "同进程别名探针和标准交接",
+    "evidence": [
+      "gpu-data-interop.json"
+    ],
+    "blocker": "别名仅到 PyTorch",
+    "next": "保留 USD"
+  },
+  "C07-GPU-Consumer": {
+    "priority": "P1",
+    "research_status": "NOT_RUN",
+    "capability_status": "NOT_RUN",
+    "native_or_adapter": "native",
+    "scope": "直接消费外部显存",
+    "evidence": [
+      "gpu-data-interop.json"
+    ],
+    "blocker": "未找到安全导入入口",
+    "next": "先设计所有权协议"
+  },
+  "C08-Contract": {
+    "priority": "P0",
+    "research_status": "PASS",
+    "capability_status": "PASS",
+    "native_or_adapter": "adapter",
+    "scope": "帧时间与深度 ID 对照",
+    "evidence": [
+      "sensor-pair.json",
+      "sensor-default.json"
+    ],
+    "blocker": "限定相机与掩码",
+    "next": "标记失效样本"
+  },
+  "C08-Accuracy": {
+    "priority": "P1",
+    "research_status": "PASS",
+    "capability_status": "FAIL",
+    "native_or_adapter": "native",
+    "scope": "默认动态深度",
+    "evidence": [
+      "sensor-pair.json",
+      "sensor-single.json"
+    ],
+    "blocker": "默认超 2 cm",
+    "next": "单采样扩大验证"
+  },
+  "C09": {
+    "priority": "P0",
+    "research_status": "PASS",
+    "capability_status": "PASS",
+    "native_or_adapter": "adapter",
+    "scope": "本地受信任 Worker 和 GUI 共存",
+    "evidence": [
+      "preflight.json",
+      "regression/readback-test.log",
+      "regression/second-gui.log"
+    ],
+    "blocker": "无流畅度保证",
+    "next": "隔离慢操作"
+  },
+  "C09-GPU": {
+    "priority": "P0",
+    "research_status": "PASS",
+    "capability_status": "PASS",
+    "native_or_adapter": "adapter",
+    "scope": "单卡串行租约",
+    "evidence": [
+      "gpu-lease-trace.json",
+      "gpu-resource-metrics.json"
+    ],
+    "blocker": "协作式预算",
+    "next": "保持串行"
+  },
+  "C09-GPU-Concurrency": {
+    "priority": "P1",
+    "research_status": "NOT_RUN",
+    "capability_status": "NOT_RUN",
+    "native_or_adapter": "native",
+    "scope": "重负载并行",
+    "evidence": [
+      "gpu-resource-inventory.json"
+    ],
+    "blocker": "未授权",
+    "next": "另行评估预算"
+  },
+  "C10": {
+    "priority": "P0",
+    "research_status": "PASS",
+    "capability_status": "PASS",
+    "native_or_adapter": "adapter",
+    "scope": "代表回归与第二前缀关键重放",
+    "evidence": [
+      "regression/pytest.log",
+      "regression/readback.log",
+      "protection/exit.log",
+      "protection/history-after",
+      "protection/render-after"
+    ],
+    "blocker": "未一次性全量重放",
+    "next": "保留失败日志"
+  },
+  "C11": {
+    "priority": "P0",
+    "research_status": "PASS",
+    "capability_status": "PASS",
+    "native_or_adapter": "ADR",
+    "scope": "三项建议与移交",
+    "evidence": [
+      "../../docs/decisions/phase06r1-cycles-source-integration.md"
+    ],
+    "blocker": "等待用户审查",
+    "next": "不自动进入下一阶段"
+  }
+}

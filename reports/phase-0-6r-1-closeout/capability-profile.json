@@ -1,0 +1,14 @@
+{
+  "name": "linux-sm86-visual-research-v1",
+  "publish": false,
+  "profiles": {
+    "CPU_adapt_0": ["EXPLICIT_ADAPTER","Mesh","beauty","cameraZ","worldNormal","primId"],
+    "CPU_base_0": ["DIAGNOSTIC_ONLY"],
+    "lit-red": ["EXACT_NATIVE","PreviewSurface","beauty"],
+    "lit-blue": ["EXACT_NATIVE","PreviewSurface","beauty"],
+    "CPU_physics_0": ["EXACT_NATIVE","USD-bake","beauty"]
+  },
+  "unsupported": ["instanceId","metricSensor","sRGB","MaterialX","motionBlur","CyclesDLPack","concurrentHeavy","rawSphere"],
+  "unverified": ["Albedo","MotionVector","Cryptomatte","hair","crease","CUDA_IPC"],
+  "unknown": "UNVERIFIED"
+}

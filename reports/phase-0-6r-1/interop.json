@@ -1,0 +1,24 @@
+{
+  "gpu": "GPU-ccc05549-2d20-c1c9-c900-d7130d285192",
+  "same_current_context": true,
+  "copy_ms": 0.20345599949359894,
+  "independent_clone": true,
+  "device": "cuda:0",
+  "name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "dtype": "torch.float32",
+  "shape": [
+    4096,
+    3
+  ],
+  "stride": [
+    3,
+    1
+  ],
+  "bytes": 49152,
+  "alias": true,
+  "changed": 99.0,
+  "export_s": 0.00020171600044704974,
+  "snapshot_s": 0.14949686301406473,
+  "sha": "16a04c3e4f1c034ccafa791ad0cab773abc9d77e7d3309f773d0bf0b3fc969f3",
+  "cycles_consumer": "NOT_RUN"
+}

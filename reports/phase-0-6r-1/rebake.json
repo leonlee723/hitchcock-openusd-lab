@@ -1,0 +1,38 @@
+[
+  {
+    "file": "q-exec0.usda",
+    "source": "8e483c04800dfe0b5d5c3dacfffe6cacc57576e0be3c83f9cdf96ecfc6df26f5",
+    "bytes": 64,
+    "usd": "5ac5260cc470f6e2ff1a0f546ae1421278536d1716d02fd7845f431ad688a726",
+    "usdBytes": 2063,
+    "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+    "seconds": 0.032445685006678104
+  },
+  {
+    "file": "q-ordinary0.usda",
+    "source": "8e483c04800dfe0b5d5c3dacfffe6cacc57576e0be3c83f9cdf96ecfc6df26f5",
+    "bytes": 64,
+    "usd": "5ac5260cc470f6e2ff1a0f546ae1421278536d1716d02fd7845f431ad688a726",
+    "usdBytes": 2063,
+    "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+    "seconds": 0.0026813920121639967
+  },
+  {
+    "file": "q-exec2.usda",
+    "source": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+    "bytes": 64,
+    "usd": "a63d1dac849432282ba6760f765c4725e99067109cc6ff38725027104598d14e",
+    "usdBytes": 2063,
+    "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+    "seconds": 0.0021773830230813473
+  },
+  {
+    "file": "q-ordinary2.usda",
+    "source": "47a200abf14336a9d49a0287b327decea5a5f952032e461d245fe0a94a0953bd",
+    "bytes": 64,
+    "usd": "a63d1dac849432282ba6760f765c4725e99067109cc6ff38725027104598d14e",
+    "usdBytes": 2063,
+    "revision": "65e5f037afc66247f731b7c1ae4d667798d52e853a873903bc5754d1165a8923",
+    "seconds": 0.0021520809968933463
+  }
+]

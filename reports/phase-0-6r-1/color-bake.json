@@ -1,0 +1,21 @@
+{
+ "command": [
+  "taskset",
+  "-c",
+  "0-3",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/host",
+  "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/calibration/bake/patchraw.usda",
+  "/World/Cameras/Front",
+  "0",
+  "320",
+  "180",
+  "CPU",
+  "8"
+ ],
+ "source": "79f646d22745f9699f1d03f96ba33d5bb0f0b960cb64667264d9ce26f6b00ee0",
+ "derived": "aa7eb433fc2684e55488ee3e8b7ccb51d412d2e1a5323810980b8831690d5dd2",
+ "color": "a8020540d86f72f2469c721d02f0fcb0de4d1c2a346ed7afa4fb4d5c7a40cbeb",
+ "mean": 0.0011744573057512753,
+ "max": 0.0028974274173378944,
+ "cells": 32
+}

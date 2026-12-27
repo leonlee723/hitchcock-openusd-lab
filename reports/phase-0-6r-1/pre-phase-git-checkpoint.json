@@ -1,0 +1,44 @@
+{
+  "root": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+  "branch": "integration/opendcc-phase0",
+  "entry": "2114438f9d06069de64c6f98533c7127fa0f79a8",
+  "archive": "8d1b7807c11354b1bf7fb878795b89337ece777c",
+  "remote": "origin (project URL redacted)",
+  "ls_remote": {
+    "refs/heads/integration/opendcc-phase0": "8d1b7807c11354b1bf7fb878795b89337ece777c",
+    "refs/tags/baseline/pre-0.6R.1": "a2a4fe89433f847729374ba979a045343028bf63",
+    "refs/tags/baseline/pre-0.6R.1^{}": "8d1b7807c11354b1bf7fb878795b89337ece777c",
+    "refs/tags/phase-0.6R": "168ce86a9a1a36250f3021e5b6c4d88d3e83e2c4",
+    "refs/tags/phase-0.6R^{}": "2114438f9d06069de64c6f98533c7127fa0f79a8"
+  },
+  "paths": [
+    ".vscode/settings.json",
+    "prompts/OPENUSD_PHASE_0_6R_1_PROMPT.md"
+  ],
+  "excluded": [
+    ".lab",
+    "build",
+    "venv",
+    "credentials",
+    "cache",
+    "binary dependencies"
+  ],
+  "push": [
+    {
+      "time": "2026-12-27T01:24:30+08:00",
+      "rc": 0,
+      "command": "git -c push.followTags=false push --porcelain origin refs/heads/integration/opendcc-phase0:refs/heads/integration/opendcc-phase0 refs/tags/phase-0.6R:refs/tags/phase-0.6R"
+    },
+    {
+      "time": "2026-12-27T01:26:54+08:00",
+      "rc": 0,
+      "command": "git -c push.followTags=false push --porcelain origin refs/heads/integration/opendcc-phase0:refs/heads/integration/opendcc-phase0 refs/tags/baseline/pre-0.6R.1:refs/tags/baseline/pre-0.6R.1"
+    }
+  ],
+  "dirty": [],
+  "protection": "a931ac742a01e3fb12221f87473cb7662eefbf5dadc73b37e55e571fba167065  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/audit/entry.stat\n6627d217ddc5dbfcda3c0ccfb85c79879c98cb130d084521be2790b58f11ecee  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/audit/critical.sha",
+  "history": "4 111 110 105\n5 110 109 595\n6a 402 401 784\n6a-1 177 176 1676\nhandoff 14",
+  "render": "delivery 226 local 1623",
+  "restore": "git worktree add --detach ../baseline-review baseline/pre-0.6R.1",
+  "C01": "PASS"
+}

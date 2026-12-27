@@ -1,0 +1,31 @@
+{
+  "source": "3f9ccaacf7cf3431746a3bbbe949a7ea9b3812182b7dd0882a78af2ab19fc673",
+  "mapping": {
+    "/World/Props/Ball": {
+      "source": "Sphere",
+      "derived": "/World/Props/Ball",
+      "resolution": [
+        64,
+        32
+      ],
+      "size": 0.78
+    },
+    "/World/Props/Group/Proto": {
+      "source": "Cube",
+      "derived": "/World/Props/Group/Proto",
+      "resolution": [],
+      "size": 0.4
+    },
+    "/World/Props/Parent/Cube": {
+      "source": "Cube",
+      "derived": "/World/Props/Parent/Cube",
+      "resolution": [],
+      "size": 0.6
+    }
+  },
+  "usd": [
+    0,
+    26,
+    11
+  ]
+}

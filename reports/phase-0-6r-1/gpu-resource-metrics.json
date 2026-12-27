@@ -1,0 +1,807 @@
+{
+ "simulation": {
+  "q1": {
+   "rc": 0,
+   "elapsed": 9.583247319998918,
+   "gpu_mib": 250
+  },
+  "q2": {
+   "rc": 0,
+   "elapsed": 8.238211062009213,
+   "gpu_mib": 250
+  },
+  "dynamic3": {
+   "rc": 0,
+   "elapsed": 201.85280109598534,
+   "gpu_mib": 519
+  },
+  "dynamicSingle": {
+   "rc": 0,
+   "elapsed": 150.13448264199542,
+   "gpu_mib": 517
+  },
+  "camera1": {
+   "rc": 0,
+   "elapsed": 100.05875319600455,
+   "gpu_mib": 0
+  },
+  "noMSAA": {
+   "rc": 0,
+   "elapsed": 130.50914837702294,
+   "gpu_mib": 0
+  }
+ },
+ "renders": {
+  "CPU_adapt_0": {
+   "wall": 0.605531749984948,
+   "MiB": null,
+   "rc": 0
+  },
+  "CPU_adapt_1": {
+   "wall": 0.553249410004355,
+   "MiB": null,
+   "rc": 0
+  },
+  "CPU_adapt_2": {
+   "wall": 0.45279366499744356,
+   "MiB": null,
+   "rc": 0
+  },
+  "CPU_adapt_3": {
+   "wall": 0.5030918309930712,
+   "MiB": null,
+   "rc": 0
+  },
+  "CPU_base_0": {
+   "wall": 0.4527667729998939,
+   "MiB": null,
+   "rc": 0
+  },
+  "CPU_base_1": {
+   "wall": 0.35224650998134166,
+   "MiB": null,
+   "rc": 0
+  },
+  "CPU_base_2": {
+   "wall": 0.4532011570117902,
+   "MiB": null,
+   "rc": 0
+  },
+  "CPU_base_3": {
+   "wall": 0.5040432760142721,
+   "MiB": null,
+   "rc": 0
+  },
+  "CPU_complex_0": {
+   "wall": 0.5532954079972114,
+   "MiB": null,
+   "rc": 0
+  },
+  "CPU_complex_1": {
+   "wall": 0.6565420190163422,
+   "MiB": null,
+   "rc": 0
+  },
+  "CPU_complex_2": {
+   "wall": 0.6540096949902363,
+   "MiB": null,
+   "rc": 0
+  },
+  "CPU_complex_3": {
+   "wall": 0.5534587189904414,
+   "MiB": null,
+   "rc": 0
+  },
+  "CPU_physics_0": {
+   "wall": 0.5030427449964918,
+   "MiB": null,
+   "rc": 0
+  },
+  "CPU_physics_1": {
+   "wall": 0.6052345490024891,
+   "MiB": null,
+   "rc": 0
+  },
+  "CPU_physics_2": {
+   "wall": 0.4529042080102954,
+   "MiB": null,
+   "rc": 0
+  },
+  "CPU_physics_3": {
+   "wall": 0.45266922999871895,
+   "MiB": null,
+   "rc": 0
+  },
+  "CUDA_adapt": {
+   "wall": 0.7946908669837285,
+   "MiB": 1106,
+   "rc": 0
+  },
+  "CUDA_adapt_0": {
+   "wall": 0.8724108230089769,
+   "MiB": 1106,
+   "rc": 0
+  },
+  "CUDA_adapt_1": {
+   "wall": 0.8399423389928415,
+   "MiB": 968,
+   "rc": 0
+  },
+  "CUDA_adapt_2": {
+   "wall": 0.8130307199899107,
+   "MiB": 1106,
+   "rc": 0
+  },
+  "CUDA_adapt_3": {
+   "wall": 0.9555083189916331,
+   "MiB": 700,
+   "rc": 0
+  },
+  "CUDA_base_0": {
+   "wall": 0.8597797789843753,
+   "MiB": 1106,
+   "rc": 0
+  },
+  "CUDA_base_1": {
+   "wall": 0.8955667309928685,
+   "MiB": 1106,
+   "rc": 0
+  },
+  "CUDA_base_2": {
+   "wall": 0.857702535984572,
+   "MiB": 1106,
+   "rc": 0
+  },
+  "CUDA_base_3": {
+   "wall": 0.7546097880112939,
+   "MiB": 834,
+   "rc": 0
+  },
+  "CUDA_complex_0": {
+   "wall": 0.8475723640003707,
+   "MiB": 1106,
+   "rc": 0
+  },
+  "CUDA_complex_1": {
+   "wall": 0.9387605230149347,
+   "MiB": 948,
+   "rc": 0
+  },
+  "CUDA_complex_2": {
+   "wall": 0.9055262359906919,
+   "MiB": 1080,
+   "rc": 0
+  },
+  "CUDA_complex_3": {
+   "wall": 0.8972664210014045,
+   "MiB": 1106,
+   "rc": 0
+  },
+  "CUDA_physics_0": {
+   "wall": 0.9388951699947938,
+   "MiB": 676,
+   "rc": 0
+  },
+  "CUDA_physics_1": {
+   "wall": 0.95357575599337,
+   "MiB": 834,
+   "rc": 0
+  },
+  "CUDA_physics_2": {
+   "wall": 1.008403849991737,
+   "MiB": 928,
+   "rc": 0
+  },
+  "CUDA_physics_3": {
+   "wall": 0.8766218220116571,
+   "MiB": 1106,
+   "rc": 0
+  },
+  "CUDA_q-exec2": {
+   "wall": 0.7731242970039602,
+   "MiB": 958,
+   "rc": 0
+  },
+  "Newton0": {
+   "wall": 2.8745633170183282,
+   "MiB": null,
+   "rc": 0
+  },
+  "Newton24": {
+   "wall": 2.5731817570049316,
+   "MiB": null,
+   "rc": 0
+  },
+  "Newton48": {
+   "wall": 2.8824829020013567,
+   "MiB": null,
+   "rc": 0
+  },
+  "Newton8": {
+   "wall": 2.773487536003813,
+   "MiB": null,
+   "rc": 0
+  },
+  "OPTIX_adapt": {
+   "wall": 0.9815898119995836,
+   "MiB": 1068,
+   "rc": 0
+  },
+  "OPTIX_adapt_0": {
+   "wall": 1.049726473982446,
+   "MiB": 1120,
+   "rc": 0
+  },
+  "OPTIX_adapt_1": {
+   "wall": 1.1652317949919961,
+   "MiB": 1116,
+   "rc": 0
+  },
+  "OPTIX_adapt_2": {
+   "wall": 1.2392791690072045,
+   "MiB": 1054,
+   "rc": 0
+  },
+  "OPTIX_adapt_3": {
+   "wall": 1.316769341006875,
+   "MiB": 858,
+   "rc": 0
+  },
+  "OPTIX_base_0": {
+   "wall": 4.219401588983601,
+   "MiB": 1120,
+   "rc": 0
+  },
+  "OPTIX_base_1": {
+   "wall": 1.1699304250068963,
+   "MiB": 696,
+   "rc": 0
+  },
+  "OPTIX_base_2": {
+   "wall": 1.0835021800012328,
+   "MiB": 1120,
+   "rc": 0
+  },
+  "OPTIX_base_3": {
+   "wall": 1.073750576004386,
+   "MiB": 1002,
+   "rc": 0
+  },
+  "OPTIX_complex_0": {
+   "wall": 1.4202514299831819,
+   "MiB": 1120,
+   "rc": 0
+  },
+  "OPTIX_complex_1": {
+   "wall": 1.2258198389899917,
+   "MiB": 1064,
+   "rc": 0
+  },
+  "OPTIX_complex_2": {
+   "wall": 1.37348648198531,
+   "MiB": 918,
+   "rc": 0
+  },
+  "OPTIX_complex_3": {
+   "wall": 1.4349274600099307,
+   "MiB": 1120,
+   "rc": 0
+  },
+  "OPTIX_physics_0": {
+   "wall": 1.1587582580104936,
+   "MiB": 1120,
+   "rc": 0
+  },
+  "OPTIX_physics_1": {
+   "wall": 1.1570243040041532,
+   "MiB": 1082,
+   "rc": 0
+  },
+  "OPTIX_physics_2": {
+   "wall": 1.3311861810216215,
+   "MiB": 1120,
+   "rc": 0
+  },
+  "OPTIX_physics_3": {
+   "wall": 1.2219608690065797,
+   "MiB": 936,
+   "rc": 0
+  },
+  "OPTIX_q-exec2": {
+   "wall": 0.9733536989951972,
+   "MiB": 1120,
+   "rc": 0
+  },
+  "S0": {
+   "wall": 0.30204741199850105,
+   "MiB": null,
+   "rc": 0
+  },
+  "S2": {
+   "wall": 0.3528813400189392,
+   "MiB": null,
+   "rc": 0
+  },
+  "SOURCE_CUSTOM8": {
+   "wall": 1.9107121810084209,
+   "MiB": null,
+   "rc": 0
+  },
+  "SOURCE_PRISTINE0": {
+   "wall": 2.8700919919938315,
+   "MiB": null,
+   "rc": 0
+  },
+  "SOURCE_PRISTINE24": {
+   "wall": 2.919542409013957,
+   "MiB": null,
+   "rc": 0
+  },
+  "SOURCE_PRISTINE48": {
+   "wall": 2.012250547995791,
+   "MiB": null,
+   "rc": 0
+  },
+  "SOURCE_PRISTINE8": {
+   "wall": 2.72282244899543,
+   "MiB": null,
+   "rc": 0
+  },
+  "adapt": {
+   "wall": 0.40238915299414657,
+   "MiB": null,
+   "rc": 0
+  },
+  "aligned0": {
+   "wall": 0.6059188309882302,
+   "MiB": null,
+   "rc": 0
+  },
+  "aligned24": {
+   "wall": 0.5586792520189192,
+   "MiB": null,
+   "rc": 0
+  },
+  "aligned48": {
+   "wall": 0.35227478900924325,
+   "MiB": null,
+   "rc": 0
+  },
+  "aligned8": {
+   "wall": 0.5036502259899862,
+   "MiB": null,
+   "rc": 0
+  },
+  "area": {
+   "wall": 0.5031713650096208,
+   "MiB": null,
+   "rc": 0
+  },
+  "base": {
+   "wall": 0.5039270439883694,
+   "MiB": null,
+   "rc": 0
+  },
+  "blur": {
+   "wall": 0.40274408500408754,
+   "MiB": null,
+   "rc": 0
+  },
+  "cage": {
+   "wall": 0.2515272949822247,
+   "MiB": null,
+   "rc": 0
+  },
+  "candidate-blue": {
+   "wall": 0.15141412199591286,
+   "MiB": null,
+   "rc": 3
+  },
+  "candidate-flat": {
+   "wall": 0.15144265699200332,
+   "MiB": null,
+   "rc": 3
+  },
+  "candidate-red": {
+   "wall": 0.15115916699869558,
+   "MiB": null,
+   "rc": 3
+  },
+  "closecloth0": {
+   "wall": 4.174639044998912,
+   "MiB": null,
+   "rc": 0
+  },
+  "closecloth12": {
+   "wall": 4.577040695992764,
+   "MiB": null,
+   "rc": 0
+  },
+  "closecloth24": {
+   "wall": 4.072243191010784,
+   "MiB": null,
+   "rc": 0
+  },
+  "closesoftstiffdrag0": {
+   "wall": 3.7401728029944934,
+   "MiB": null,
+   "rc": 0
+  },
+  "closesoftstiffdrag12": {
+   "wall": 3.520067150995601,
+   "MiB": null,
+   "rc": 0
+  },
+  "closesoftstiffdrag24": {
+   "wall": 4.222608954005409,
+   "MiB": null,
+   "rc": 0
+  },
+  "cloth0": {
+   "wall": 1.3582645630231127,
+   "MiB": null,
+   "rc": 0
+  },
+  "cloth12": {
+   "wall": 1.459217275987612,
+   "MiB": null,
+   "rc": 0
+  },
+  "cloth24": {
+   "wall": 1.4083008760062512,
+   "MiB": null,
+   "rc": 0
+  },
+  "curves": {
+   "wall": 0.7547852149873506,
+   "MiB": null,
+   "rc": 0
+  },
+  "dark": {
+   "wall": 0.30164925000281073,
+   "MiB": null,
+   "rc": 0
+  },
+  "dim": {
+   "wall": 0.6095685879990924,
+   "MiB": null,
+   "rc": 0
+  },
+  "direct": {
+   "wall": 2.164056198002072,
+   "MiB": null,
+   "rc": 0
+  },
+  "dof": {
+   "wall": 0.45300795597722754,
+   "MiB": null,
+   "rc": 0
+  },
+  "double": {
+   "wall": 0.3021181669901125,
+   "MiB": null,
+   "rc": 0
+  },
+  "expose": {
+   "wall": 0.302009317005286,
+   "MiB": null,
+   "rc": 0
+  },
+  "far": {
+   "wall": 0.3019364259962458,
+   "MiB": null,
+   "rc": 0
+  },
+  "focusOff": {
+   "wall": 0.3023407500004396,
+   "MiB": null,
+   "rc": 0
+  },
+  "gpu4": {
+   "wall": 0.8281846980098635,
+   "MiB": 1122,
+   "rc": 0
+  },
+  "gpuFailcancel": {
+   "wall": 0.0006285400013439357,
+   "MiB": null,
+   "rc": -9
+  },
+  "gpuFailhidden": {
+   "wall": 0.22808955100481398,
+   "MiB": null,
+   "rc": 7
+  },
+  "gpuFaillost": {
+   "wall": 0.00048208501539193094,
+   "MiB": null,
+   "rc": -9
+  },
+  "gpuFailtimeout": {
+   "wall": 0.0006345099827740341,
+   "MiB": null,
+   "rc": -9
+  },
+  "gpuFailwrong": {
+   "wall": 0.1508041009947192,
+   "MiB": null,
+   "rc": 7
+  },
+  "gpuRecovery": {
+   "wall": 0.6762585799733642,
+   "MiB": 796,
+   "rc": 0
+  },
+  "guiNewton": {
+   "wall": 1.8092016500013415,
+   "MiB": null,
+   "rc": 0
+  },
+  "guiSOURCE_PRISTINE": {
+   "wall": 1.6575957430177368,
+   "MiB": null,
+   "rc": 0
+  },
+  "instances": {
+   "wall": 0.452689215017017,
+   "MiB": null,
+   "rc": 0
+  },
+  "instcontrol": {
+   "wall": 0.3020197890000418,
+   "MiB": null,
+   "rc": 0
+  },
+  "instmesh": {
+   "wall": 0.3021100670157466,
+   "MiB": null,
+   "rc": 0
+  },
+  "lit-blue": {
+   "wall": 0.4029725969885476,
+   "MiB": null,
+   "rc": 0
+  },
+  "lit-red": {
+   "wall": 0.4027337330044247,
+   "MiB": null,
+   "rc": 0
+  },
+  "metal": {
+   "wall": 0.45321094599785283,
+   "MiB": null,
+   "rc": 0
+  },
+  "moving": {
+   "wall": 0.6069895540131256,
+   "MiB": null,
+   "rc": 0
+  },
+  "near": {
+   "wall": 0.3019744189805351,
+   "MiB": null,
+   "rc": 0
+  },
+  "negcancel": {
+   "wall": 0.00046475898125208914,
+   "MiB": null,
+   "rc": -9
+  },
+  "neglost": {
+   "wall": 0.0006013360107317567,
+   "MiB": null,
+   "rc": -9
+  },
+  "negmissing": {
+   "wall": 0.15136667300248519,
+   "MiB": null,
+   "rc": 5
+  },
+  "negtimeout": {
+   "wall": 0.00043708502198569477,
+   "MiB": null,
+   "rc": -9
+  },
+  "patchboth": {
+   "wall": 0.3524279539997224,
+   "MiB": null,
+   "rc": 0
+  },
+  "patchconductor": {
+   "wall": 0.3521271079953294,
+   "MiB": null,
+   "rc": 0
+  },
+  "patchflatblue": {
+   "wall": 0.3524239060061518,
+   "MiB": null,
+   "rc": 0
+  },
+  "patchflatred": {
+   "wall": 0.35240501002408564,
+   "MiB": null,
+   "rc": 0
+  },
+  "patchflip": {
+   "wall": 0.4026601160003338,
+   "MiB": null,
+   "rc": 0
+  },
+  "patchmatte": {
+   "wall": 0.40250254899729043,
+   "MiB": null,
+   "rc": 0
+  },
+  "patchpolished": {
+   "wall": 0.45345265200012363,
+   "MiB": null,
+   "rc": 0
+  },
+  "patchraw": {
+   "wall": 0.4530211139936,
+   "MiB": null,
+   "rc": 0
+  },
+  "patchreverse": {
+   "wall": 0.40267965898965485,
+   "MiB": null,
+   "rc": 0
+  },
+  "patchsrgb": {
+   "wall": 0.4527574329986237,
+   "MiB": null,
+   "rc": 0
+  },
+  "patchunbound": {
+   "wall": 0.30187602702062577,
+   "MiB": null,
+   "rc": 0
+  },
+  "planes": {
+   "wall": 0.5030797089857515,
+   "MiB": null,
+   "rc": 0
+  },
+  "points": {
+   "wall": 0.3021751930064056,
+   "MiB": null,
+   "rc": 0
+  },
+  "points1": {
+   "wall": 0.3020248129905667,
+   "MiB": null,
+   "rc": 0
+  },
+  "preview-blue": {
+   "wall": 0.4026025609928183,
+   "MiB": null,
+   "rc": 0
+  },
+  "preview-red": {
+   "wall": 0.4023755230009556,
+   "MiB": null,
+   "rc": 0
+  },
+  "q-exec0": {
+   "wall": 0.40283505199477077,
+   "MiB": null,
+   "rc": 0
+  },
+  "q-exec2": {
+   "wall": 0.40265945298597217,
+   "MiB": null,
+   "rc": 0
+  },
+  "q-ordinary0": {
+   "wall": 0.3524866529915016,
+   "MiB": null,
+   "rc": 0
+  },
+  "q-ordinary2": {
+   "wall": 0.45348399798967876,
+   "MiB": null,
+   "rc": 0
+  },
+  "queuedCUDA": {
+   "wall": 0.7630367310193833,
+   "MiB": 968,
+   "rc": 0
+  },
+  "queuedOPTIX": {
+   "wall": 1.0763123939977959,
+   "MiB": 630,
+   "rc": 0
+  },
+  "repeat": {
+   "wall": 0.5539532710099593,
+   "MiB": null,
+   "rc": 0
+  },
+  "retry": {
+   "wall": 0.5534673540096264,
+   "MiB": null,
+   "rc": 0
+  },
+  "rough": {
+   "wall": 0.5037412419915199,
+   "MiB": null,
+   "rc": 0
+  },
+  "rounded": {
+   "wall": 0.25188092997996137,
+   "MiB": null,
+   "rc": 0
+  },
+  "softstiffdrag0": {
+   "wall": 1.3573965760006104,
+   "MiB": null,
+   "rc": 0
+  },
+  "softstiffdrag12": {
+   "wall": 1.6614541710005142,
+   "MiB": null,
+   "rc": 0
+  },
+  "softstiffdrag24": {
+   "wall": 1.513152314000763,
+   "MiB": null,
+   "rc": 0
+  },
+  "sphere1": {
+   "wall": 0.4032136989990249,
+   "MiB": null,
+   "rc": 0
+  },
+  "sphere2": {
+   "wall": 0.352663374011172,
+   "MiB": null,
+   "rc": 0
+  },
+  "standalone": {
+   "wall": 0.3021433009998873,
+   "MiB": null,
+   "rc": 0
+  },
+  "standmesh": {
+   "wall": 0.4026250640163198,
+   "MiB": null,
+   "rc": 0
+  },
+  "subdiv": {
+   "wall": 0.502913405012805,
+   "MiB": null,
+   "rc": 0
+  },
+  "tex": {
+   "wall": 0.4530277570011094,
+   "MiB": null,
+   "rc": 0
+  },
+  "texflip": {
+   "wall": 0.4535162780084647,
+   "MiB": null,
+   "rc": 0
+  },
+  "texsrgb": {
+   "wall": 0.4024088630103506,
+   "MiB": null,
+   "rc": 0
+  },
+  "tilt": {
+   "wall": 0.30192729699774645,
+   "MiB": null,
+   "rc": 0
+  },
+  "unnorm": {
+   "wall": 0.35223345999838784,
+   "MiB": null,
+   "rc": 0
+  }
+ },
+ "monitor": "sampled per process group, not an allocation limit",
+ "missing": [
+  "dynamic2 supervisor tail",
+  "overlapping heavy loads",
+  "OS hard partition"
+ ]
+}

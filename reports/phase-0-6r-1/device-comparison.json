@@ -1,0 +1,1732 @@
+{
+ "base": {
+  "warm": {
+   "CPU": {
+    "n": 3,
+    "min": 0.35224650998134166,
+    "median": 0.4532011570117902,
+    "max": 0.5040432760142721,
+    "repeat": [
+     {
+      "mae": 0.0,
+      "maxRGB": 0.0,
+      "pixels": 11682,
+      "idMismatch": 0,
+      "normalMax": 0.0,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 0.0,
+      "maxRGB": 0.0,
+      "pixels": 11682,
+      "idMismatch": 0,
+      "normalMax": 0.0,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 0.0,
+      "maxRGB": 0.0,
+      "pixels": 11682,
+      "idMismatch": 0,
+      "normalMax": 0.0,
+      "depthMax": 0.0
+     }
+    ],
+    "resources": [
+     {
+      "device": "CPU",
+      "job": "CPU_base_1",
+      "status": "DIAGNOSTIC_ONLY",
+      "profile": "DIAGNOSTIC_ONLY",
+      "wall": 0.35224650998134166,
+      "queue": 0.0002490350161679089,
+      "stage": 0.0274401,
+      "convergence": 0.169831,
+      "rssKiB": 118588,
+      "cpuSeconds": 0.7000000000000001,
+      "peakMiB": null,
+      "rgb": [
+       11.640397071838379,
+       0.047504033893346786,
+       13466
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Floor/Visual": 2
+      },
+      "receipt": "322680bfd18d198e4174bc2a6fa7fb84eb3f949bc39125e749749dc0717d6134"
+     },
+     {
+      "device": "CPU",
+      "job": "CPU_base_2",
+      "status": "DIAGNOSTIC_ONLY",
+      "profile": "DIAGNOSTIC_ONLY",
+      "wall": 0.4532011570117902,
+      "queue": 0.0003938049776479602,
+      "stage": 0.0272004,
+      "convergence": 0.23007,
+      "rssKiB": 118116,
+      "cpuSeconds": 0.8400000000000001,
+      "peakMiB": null,
+      "rgb": [
+       11.640397071838379,
+       0.047504033893346786,
+       13466
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Floor/Visual": 2
+      },
+      "receipt": "f05ecd08df758654738ee88d375a1eabce8a082299e3390df4e1b06d96549078"
+     },
+     {
+      "device": "CPU",
+      "job": "CPU_base_3",
+      "status": "DIAGNOSTIC_ONLY",
+      "profile": "DIAGNOSTIC_ONLY",
+      "wall": 0.5040432760142721,
+      "queue": 0.00023792500724084675,
+      "stage": 0.0281165,
+      "convergence": 0.294592,
+      "rssKiB": 117948,
+      "cpuSeconds": 0.98,
+      "peakMiB": null,
+      "rgb": [
+       11.640397071838379,
+       0.047504033893346786,
+       13466
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Floor/Visual": 2
+      },
+      "receipt": "1200e08b4d4af502e7d6cd0d094605a127797c1b2eed3eb03898289ff20c4d07"
+     }
+    ]
+   },
+   "CUDA": {
+    "n": 3,
+    "min": 0.7546097880112939,
+    "median": 0.857702535984572,
+    "max": 0.8955667309928685,
+    "repeat": [
+     {
+      "mae": 1.50492129868951e-09,
+      "maxRGB": 9.5367431640625e-07,
+      "pixels": 11682,
+      "idMismatch": 0,
+      "normalMax": 1.3328329373507586e-07,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 1.5318046830969934e-09,
+      "maxRGB": 9.5367431640625e-07,
+      "pixels": 11682,
+      "idMismatch": 0,
+      "normalMax": 1.6858739115832577e-07,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 1.4992895813747964e-09,
+      "maxRGB": 9.5367431640625e-07,
+      "pixels": 11682,
+      "idMismatch": 0,
+      "normalMax": 1.6858739115832577e-07,
+      "depthMax": 0.0
+     }
+    ],
+    "resources": [
+     {
+      "device": "CUDA",
+      "job": "CUDA_base_1",
+      "status": "DIAGNOSTIC_ONLY",
+      "profile": "DIAGNOSTIC_ONLY",
+      "wall": 0.8955667309928685,
+      "queue": 0.10488634699140675,
+      "stage": 0.0290657,
+      "convergence": 0.240755,
+      "rssKiB": 261332,
+      "cpuSeconds": 0.85,
+      "peakMiB": 1106,
+      "rgb": [
+       11.642419815063477,
+       0.047504208981990814,
+       13466
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Floor/Visual": 2
+      },
+      "receipt": "7466509faa381087424eb3667369531a01a34f82689dbf6391f1762b1335a6a2"
+     },
+     {
+      "device": "CUDA",
+      "job": "CUDA_base_2",
+      "status": "DIAGNOSTIC_ONLY",
+      "profile": "DIAGNOSTIC_ONLY",
+      "wall": 0.857702535984572,
+      "queue": 0.1212272220000159,
+      "stage": 0.0303498,
+      "convergence": 0.204506,
+      "rssKiB": 261168,
+      "cpuSeconds": 0.82,
+      "peakMiB": 1106,
+      "rgb": [
+       11.642419815063477,
+       0.047504208981990814,
+       13466
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Floor/Visual": 2
+      },
+      "receipt": "4640764776f04714834c62f65c187e26d64f36a6a9ff9c029576474f5172f9fa"
+     },
+     {
+      "device": "CUDA",
+      "job": "CUDA_base_3",
+      "status": "DIAGNOSTIC_ONLY",
+      "profile": "DIAGNOSTIC_ONLY",
+      "wall": 0.7546097880112939,
+      "queue": 0.10889018001034856,
+      "stage": 0.027053,
+      "convergence": 0.232248,
+      "rssKiB": 262012,
+      "cpuSeconds": 0.74,
+      "peakMiB": 834,
+      "rgb": [
+       11.642419815063477,
+       0.047504208981990814,
+       13466
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Floor/Visual": 2
+      },
+      "receipt": "8c2b8e16ab5e79f38133663a8306c6f20861dc208c5eacdb9f56b713213c4699"
+     }
+    ]
+   },
+   "OPTIX": {
+    "n": 3,
+    "min": 1.073750576004386,
+    "median": 1.0835021800012328,
+    "max": 1.1699304250068963,
+    "repeat": [
+     {
+      "mae": 1.5421628418721411e-09,
+      "maxRGB": 9.5367431640625e-07,
+      "pixels": 11682,
+      "idMismatch": 0,
+      "normalMax": 1.6924465739975858e-07,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 1.5729293423305535e-09,
+      "maxRGB": 9.5367431640625e-07,
+      "pixels": 11682,
+      "idMismatch": 0,
+      "normalMax": 1.365714012990793e-07,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 1.5287905386074385e-09,
+      "maxRGB": 9.5367431640625e-07,
+      "pixels": 11682,
+      "idMismatch": 0,
+      "normalMax": 1.4600097131278744e-07,
+      "depthMax": 0.0
+     }
+    ],
+    "resources": [
+     {
+      "device": "OPTIX",
+      "job": "OPTIX_base_1",
+      "status": "DIAGNOSTIC_ONLY",
+      "profile": "DIAGNOSTIC_ONLY",
+      "wall": 1.1699304250068963,
+      "queue": 0.1059041100088507,
+      "stage": 0.0294428,
+      "convergence": 0.255374,
+      "rssKiB": 443964,
+      "cpuSeconds": 1.1,
+      "peakMiB": 696,
+      "rgb": [
+       11.642293930053711,
+       0.047504227608442307,
+       13466
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Floor/Visual": 2
+      },
+      "receipt": "30236fb9c4219455a898b6bc86b7f215a795f44ca433d3692227eb76cb11f5f0"
+     },
+     {
+      "device": "OPTIX",
+      "job": "OPTIX_base_2",
+      "status": "DIAGNOSTIC_ONLY",
+      "profile": "DIAGNOSTIC_ONLY",
+      "wall": 1.0835021800012328,
+      "queue": 0.1176018450059928,
+      "stage": 0.0310268,
+      "convergence": 0.212922,
+      "rssKiB": 444792,
+      "cpuSeconds": 1.0699999999999998,
+      "peakMiB": 1120,
+      "rgb": [
+       11.642294883728027,
+       0.047504227608442307,
+       13466
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Floor/Visual": 2
+      },
+      "receipt": "8d9a17b67ebcefb9a64d159d326382d0bf1a0a80c31d81ff266004430634bd1d"
+     },
+     {
+      "device": "OPTIX",
+      "job": "OPTIX_base_3",
+      "status": "DIAGNOSTIC_ONLY",
+      "profile": "DIAGNOSTIC_ONLY",
+      "wall": 1.073750576004386,
+      "queue": 0.1064972409803886,
+      "stage": 0.0325726,
+      "convergence": 0.219701,
+      "rssKiB": 443464,
+      "cpuSeconds": 1.06,
+      "peakMiB": 1002,
+      "rgb": [
+       11.642293930053711,
+       0.04750422015786171,
+       13466
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Floor/Visual": 2
+      },
+      "receipt": "1e753cdffc863314d9d6374a7f84ad9189a471ed5e3b0591481bdc9d4c35cee0"
+     }
+    ]
+   }
+  },
+  "pairs": {
+   "CPU-CUDA": {
+    "mae": 2.575097539647686e-07,
+    "maxRGB": 0.0020732879638671875,
+    "pixels": 11682,
+    "idMismatch": 0,
+    "normalMax": 4.923069354845211e-06,
+    "depthMax": 2.86102294921875e-06,
+    "strict": true
+   },
+   "CPU-OPTIX": {
+    "mae": 2.7202642627344176e-07,
+    "maxRGB": 0.0022039413452148438,
+    "pixels": 11682,
+    "idMismatch": 0,
+    "normalMax": 4.912684744340368e-06,
+    "depthMax": 5.7220458984375e-06,
+    "strict": true
+   },
+   "CUDA-OPTIX": {
+    "mae": 1.0167433828200956e-07,
+    "maxRGB": 0.001659393310546875,
+    "pixels": 11682,
+    "idMismatch": 0,
+    "normalMax": 1.0297985681972932e-06,
+    "depthMax": 3.814697265625e-06,
+    "strict": true
+   }
+  },
+  "ratios": {
+   "CPU-CUDA": 0.5283896665777635,
+   "CPU-OPTIX": 0.4182743379540543,
+   "CUDA-OPTIX": 0.7916020399549137
+  },
+  "CPU": {
+   "device": "CPU",
+   "job": "CPU_base_0",
+   "status": "DIAGNOSTIC_ONLY",
+   "profile": "DIAGNOSTIC_ONLY",
+   "wall": 0.4527667729998939,
+   "queue": 0.00024549299268983305,
+   "stage": 0.0280678,
+   "convergence": 0.177013,
+   "rssKiB": 117764,
+   "cpuSeconds": 0.7799999999999999,
+   "peakMiB": null,
+   "rgb": [
+    11.640397071838379,
+    0.047504033893346786,
+    13466
+   ],
+   "paths": {
+    "/World/Props/Box/Visual": 0,
+    "/World/Props/Floor/Visual": 2
+   },
+   "receipt": "85defe24aab089944b64939ceda94959edc11f901a68f706376139b3cdb0d980"
+  },
+  "CUDA": {
+   "device": "CUDA",
+   "job": "CUDA_base_0",
+   "status": "DIAGNOSTIC_ONLY",
+   "profile": "DIAGNOSTIC_ONLY",
+   "wall": 0.8597797789843753,
+   "queue": 0.11429474901524372,
+   "stage": 0.0303409,
+   "convergence": 0.207312,
+   "rssKiB": 261132,
+   "cpuSeconds": 0.87,
+   "peakMiB": 1106,
+   "rgb": [
+    11.642419815063477,
+    0.047504208981990814,
+    13466
+   ],
+   "paths": {
+    "/World/Props/Box/Visual": 0,
+    "/World/Props/Floor/Visual": 2
+   },
+   "receipt": "f964b2599b8b1eb07c1f51221b183f3eb03d220ff3661561762bb8a6cb06c870"
+  },
+  "OPTIX": {
+   "device": "OPTIX",
+   "job": "OPTIX_base_0",
+   "status": "DIAGNOSTIC_ONLY",
+   "profile": "DIAGNOSTIC_ONLY",
+   "wall": 4.219401588983601,
+   "queue": 0.10974555599386804,
+   "stage": 0.0326333,
+   "convergence": 3.10933,
+   "rssKiB": 516160,
+   "cpuSeconds": 6.74,
+   "peakMiB": 1120,
+   "rgb": [
+    11.642293930053711,
+    0.047504227608442307,
+    13466
+   ],
+   "paths": {
+    "/World/Props/Box/Visual": 0,
+    "/World/Props/Floor/Visual": 2
+   },
+   "receipt": "b37f96134ae1613b9885169e48655a4771f2f9f1e174abe89dedaa74c3eef15a"
+  }
+ },
+ "adapt": {
+  "warm": {
+   "CPU": {
+    "n": 3,
+    "min": 0.45279366499744356,
+    "median": 0.5030918309930712,
+    "max": 0.553249410004355,
+    "repeat": [
+     {
+      "mae": 0.0,
+      "maxRGB": 0.0,
+      "pixels": 14828,
+      "idMismatch": 0,
+      "normalMax": 0.0,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 0.0,
+      "maxRGB": 0.0,
+      "pixels": 14828,
+      "idMismatch": 0,
+      "normalMax": 0.0,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 0.0,
+      "maxRGB": 0.0,
+      "pixels": 14828,
+      "idMismatch": 0,
+      "normalMax": 0.0,
+      "depthMax": 0.0
+     }
+    ],
+    "resources": [
+     {
+      "device": "CPU",
+      "job": "CPU_adapt_1",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 0.553249410004355,
+      "queue": 0.00028637200011871755,
+      "stage": 0.0367941,
+      "convergence": 0.299624,
+      "rssKiB": 120632,
+      "cpuSeconds": 1.24,
+      "peakMiB": null,
+      "rgb": [
+       11.640397071838379,
+       0.067923903465271,
+       17342
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Ball": 1,
+       "/World/Props/Floor/Visual": 2,
+       "/World/Props/Group/Proto": 3
+      },
+      "receipt": "d008ac5f8a342d17322c8c6a9028fd426b434951011242f31032212cee517974"
+     },
+     {
+      "device": "CPU",
+      "job": "CPU_adapt_2",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 0.45279366499744356,
+      "queue": 0.00028931902488693595,
+      "stage": 0.0344922,
+      "convergence": 0.239958,
+      "rssKiB": 120368,
+      "cpuSeconds": 1.04,
+      "peakMiB": null,
+      "rgb": [
+       11.640397071838379,
+       0.067923903465271,
+       17342
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Ball": 1,
+       "/World/Props/Floor/Visual": 2,
+       "/World/Props/Group/Proto": 3
+      },
+      "receipt": "b722ee2496d852a84c684329bddcbfc46a4116857bc03c22ee7a7a81c711ae9f"
+     },
+     {
+      "device": "CPU",
+      "job": "CPU_adapt_3",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 0.5030918309930712,
+      "queue": 0.00023360500927083194,
+      "stage": 0.0409658,
+      "convergence": 0.243912,
+      "rssKiB": 120508,
+      "cpuSeconds": 1.1,
+      "peakMiB": null,
+      "rgb": [
+       11.640397071838379,
+       0.067923903465271,
+       17342
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Ball": 1,
+       "/World/Props/Floor/Visual": 2,
+       "/World/Props/Group/Proto": 3
+      },
+      "receipt": "5f994c7f78978224410e43b728f848bad108d451866b9a4d6d676f86ad876967"
+     }
+    ]
+   },
+   "CUDA": {
+    "n": 3,
+    "min": 0.8130307199899107,
+    "median": 0.8399423389928415,
+    "max": 0.9555083189916331,
+    "repeat": [
+     {
+      "mae": 2.0861137262073726e-09,
+      "maxRGB": 9.5367431640625e-07,
+      "pixels": 14828,
+      "idMismatch": 0,
+      "normalMax": 1.8907454091277032e-07,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 2.042155777814969e-09,
+      "maxRGB": 9.5367431640625e-07,
+      "pixels": 14828,
+      "idMismatch": 0,
+      "normalMax": 1.365714012990793e-07,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 2.1093911062308734e-09,
+      "maxRGB": 9.5367431640625e-07,
+      "pixels": 14828,
+      "idMismatch": 0,
+      "normalMax": 1.365714012990793e-07,
+      "depthMax": 0.0
+     }
+    ],
+    "resources": [
+     {
+      "device": "CUDA",
+      "job": "CUDA_adapt_1",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 0.8399423389928415,
+      "queue": 0.11798582499613985,
+      "stage": 0.0368635,
+      "convergence": 0.195519,
+      "rssKiB": 262408,
+      "cpuSeconds": 0.8,
+      "peakMiB": 968,
+      "rgb": [
+       11.642419815063477,
+       0.0679241344332695,
+       17342
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Ball": 1,
+       "/World/Props/Floor/Visual": 2,
+       "/World/Props/Group/Proto": 3
+      },
+      "receipt": "26a7e87250d5e1d3f20e69e4b3b39fd4e7327cb08190fb69ae16a96f6db61e67"
+     },
+     {
+      "device": "CUDA",
+      "job": "CUDA_adapt_2",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 0.8130307199899107,
+      "queue": 0.1109925550117623,
+      "stage": 0.0347355,
+      "convergence": 0.211057,
+      "rssKiB": 262500,
+      "cpuSeconds": 0.8,
+      "peakMiB": 1106,
+      "rgb": [
+       11.642419815063477,
+       0.0679241344332695,
+       17342
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Ball": 1,
+       "/World/Props/Floor/Visual": 2,
+       "/World/Props/Group/Proto": 3
+      },
+      "receipt": "30d892af14c180c0b6af30b7f6fcfd9efa774171e5d4c177531bf12d2cb292dd"
+     },
+     {
+      "device": "CUDA",
+      "job": "CUDA_adapt_3",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 0.9555083189916331,
+      "queue": 0.10909397699288093,
+      "stage": 0.0444949,
+      "convergence": 0.234078,
+      "rssKiB": 262452,
+      "cpuSeconds": 0.8999999999999999,
+      "peakMiB": 700,
+      "rgb": [
+       11.642419815063477,
+       0.0679241344332695,
+       17342
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Ball": 1,
+       "/World/Props/Floor/Visual": 2,
+       "/World/Props/Group/Proto": 3
+      },
+      "receipt": "13b03ebb121db9bff77223408fb47ccd50628743016164aeb4b36c00c4bce947"
+     }
+    ]
+   },
+   "OPTIX": {
+    "n": 3,
+    "min": 1.1652317949919961,
+    "median": 1.2392791690072045,
+    "max": 1.316769341006875,
+    "repeat": [
+     {
+      "mae": 2.1003243588779696e-09,
+      "maxRGB": 1.9073486328125e-06,
+      "pixels": 14828,
+      "idMismatch": 0,
+      "normalMax": 1.365714012990793e-07,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 2.0954407098372485e-09,
+      "maxRGB": 9.5367431640625e-07,
+      "pixels": 14828,
+      "idMismatch": 0,
+      "normalMax": 1.4600097131278744e-07,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 2.1118500281858132e-09,
+      "maxRGB": 9.5367431640625e-07,
+      "pixels": 14828,
+      "idMismatch": 0,
+      "normalMax": 1.68628545793581e-07,
+      "depthMax": 0.0
+     }
+    ],
+    "resources": [
+     {
+      "device": "OPTIX",
+      "job": "OPTIX_adapt_1",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 1.1652317949919961,
+      "queue": 0.1109610419953242,
+      "stage": 0.0343371,
+      "convergence": 0.284613,
+      "rssKiB": 445056,
+      "cpuSeconds": 1.13,
+      "peakMiB": 1116,
+      "rgb": [
+       11.642293930053711,
+       0.06792415678501129,
+       17342
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Ball": 1,
+       "/World/Props/Floor/Visual": 2,
+       "/World/Props/Group/Proto": 3
+      },
+      "receipt": "2b080c5fa1319bd662556dad2e1a2a8907e47673fd152442c90eb0946beb5a5f"
+     },
+     {
+      "device": "OPTIX",
+      "job": "OPTIX_adapt_2",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 1.2392791690072045,
+      "queue": 0.16092144799767993,
+      "stage": 0.044504,
+      "convergence": 0.314624,
+      "rssKiB": 445200,
+      "cpuSeconds": 1.19,
+      "peakMiB": 1054,
+      "rgb": [
+       11.642292976379395,
+       0.06792415678501129,
+       17342
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Ball": 1,
+       "/World/Props/Floor/Visual": 2,
+       "/World/Props/Group/Proto": 3
+      },
+      "receipt": "c82ab579992cedad6de4e41c1fb5329332a2bbccac738d34e04c5efd7f2e8dfb"
+     },
+     {
+      "device": "OPTIX",
+      "job": "OPTIX_adapt_3",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 1.316769341006875,
+      "queue": 0.11304762400686741,
+      "stage": 0.0493315,
+      "convergence": 0.330486,
+      "rssKiB": 444884,
+      "cpuSeconds": 1.28,
+      "peakMiB": 858,
+      "rgb": [
+       11.642293930053711,
+       0.06792415678501129,
+       17342
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Ball": 1,
+       "/World/Props/Floor/Visual": 2,
+       "/World/Props/Group/Proto": 3
+      },
+      "receipt": "bdd8d78bb91f7aa13d06784f0777e40cc1e39d6c8f60b9a77383aa66d91fbec0"
+     }
+    ]
+   }
+  },
+  "pairs": {
+   "CPU-CUDA": {
+    "mae": 4.119083598652651e-07,
+    "maxRGB": 0.0020732879638671875,
+    "pixels": 14828,
+    "idMismatch": 0,
+    "normalMax": 4.923069354845211e-06,
+    "depthMax": 2.86102294921875e-06,
+    "strict": true
+   },
+   "CPU-OPTIX": {
+    "mae": 4.312806538564473e-07,
+    "maxRGB": 0.0022029876708984375,
+    "pixels": 14828,
+    "idMismatch": 0,
+    "normalMax": 4.912684744340368e-06,
+    "depthMax": 5.7220458984375e-06,
+    "strict": true
+   },
+   "CUDA-OPTIX": {
+    "mae": 1.2241395097589702e-07,
+    "maxRGB": 0.0016589164733886719,
+    "pixels": 14828,
+    "idMismatch": 0,
+    "normalMax": 1.0297985681972932e-06,
+    "depthMax": 3.814697265625e-06,
+    "strict": true
+   }
+  },
+  "ratios": {
+   "CPU-CUDA": 0.5989599614615436,
+   "CPU-OPTIX": 0.4059552065222735,
+   "CUDA-OPTIX": 0.677766850277751
+  },
+  "CPU": {
+   "device": "CPU",
+   "job": "CPU_adapt_0",
+   "status": "ACCEPTED_BUFFER",
+   "profile": "EXPLICIT_ADAPTER",
+   "wall": 0.605531749984948,
+   "queue": 0.0004528910212684423,
+   "stage": 0.0395125,
+   "convergence": 0.337209,
+   "rssKiB": 120356,
+   "cpuSeconds": 1.34,
+   "peakMiB": null,
+   "rgb": [
+    11.640397071838379,
+    0.067923903465271,
+    17342
+   ],
+   "paths": {
+    "/World/Props/Box/Visual": 0,
+    "/World/Props/Ball": 1,
+    "/World/Props/Floor/Visual": 2,
+    "/World/Props/Group/Proto": 3
+   },
+   "receipt": "1e1f4a863bc3eed5d503baa2ba50d1d3168ce8917113501dd98605abe13f5264"
+  },
+  "CUDA": {
+   "device": "CUDA",
+   "job": "CUDA_adapt_0",
+   "status": "ACCEPTED_BUFFER",
+   "profile": "EXPLICIT_ADAPTER",
+   "wall": 0.8724108230089769,
+   "queue": 0.11402801901567727,
+   "stage": 0.046162,
+   "convergence": 0.209669,
+   "rssKiB": 262460,
+   "cpuSeconds": 0.8200000000000001,
+   "peakMiB": 1106,
+   "rgb": [
+    11.642420768737793,
+    0.0679241344332695,
+    17342
+   ],
+   "paths": {
+    "/World/Props/Box/Visual": 0,
+    "/World/Props/Ball": 1,
+    "/World/Props/Floor/Visual": 2,
+    "/World/Props/Group/Proto": 3
+   },
+   "receipt": "27046d84e5f3ae5d47be9c4fd201e606978b395efd07bcd55986d7046ebccec3"
+  },
+  "OPTIX": {
+   "device": "OPTIX",
+   "job": "OPTIX_adapt_0",
+   "status": "ACCEPTED_BUFFER",
+   "profile": "EXPLICIT_ADAPTER",
+   "wall": 1.049726473982446,
+   "queue": 0.11025709399837069,
+   "stage": 0.0353337,
+   "convergence": 0.245506,
+   "rssKiB": 444964,
+   "cpuSeconds": 1.04,
+   "peakMiB": 1120,
+   "rgb": [
+    11.642293930053711,
+    0.06792415678501129,
+    17342
+   ],
+   "paths": {
+    "/World/Props/Box/Visual": 0,
+    "/World/Props/Ball": 1,
+    "/World/Props/Floor/Visual": 2,
+    "/World/Props/Group/Proto": 3
+   },
+   "receipt": "5f57426f9108edbf73fdd85661fb86b3ecf96ddb076d15d7f0f7a524920b4d1c"
+  }
+ },
+ "complex": {
+  "warm": {
+   "CPU": {
+    "n": 3,
+    "min": 0.5534587189904414,
+    "median": 0.6540096949902363,
+    "max": 0.6565420190163422,
+    "repeat": [
+     {
+      "mae": 0.0,
+      "maxRGB": 0.0,
+      "pixels": 12871,
+      "idMismatch": 0,
+      "normalMax": 0.0,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 0.0,
+      "maxRGB": 0.0,
+      "pixels": 12871,
+      "idMismatch": 0,
+      "normalMax": 0.0,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 0.0,
+      "maxRGB": 0.0,
+      "pixels": 12871,
+      "idMismatch": 0,
+      "normalMax": 0.0,
+      "depthMax": 0.0
+     }
+    ],
+    "resources": [
+     {
+      "device": "CPU",
+      "job": "CPU_complex_1",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 0.6565420190163422,
+      "queue": 0.00037442799657583237,
+      "stage": 0.0332315,
+      "convergence": 0.436172,
+      "rssKiB": 126412,
+      "cpuSeconds": 1.37,
+      "peakMiB": null,
+      "rgb": [
+       10.758699417114258,
+       0.09149063378572464,
+       15652
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Ball": 1,
+       "/World/Props/Floor/Visual": 2,
+       "/World/Props/Group/Proto": 3
+      },
+      "receipt": "11b1424c7c2c2cf19091d1f67e6c770e69781d1a869c95dd8808fd0cad94749c"
+     },
+     {
+      "device": "CPU",
+      "job": "CPU_complex_2",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 0.6540096949902363,
+      "queue": 0.0004130199959035963,
+      "stage": 0.0417868,
+      "convergence": 0.346006,
+      "rssKiB": 125164,
+      "cpuSeconds": 1.35,
+      "peakMiB": null,
+      "rgb": [
+       10.758699417114258,
+       0.09149063378572464,
+       15652
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Ball": 1,
+       "/World/Props/Floor/Visual": 2,
+       "/World/Props/Group/Proto": 3
+      },
+      "receipt": "0125e9b63613e5b24d6a3d805cdf07af2b811ab4b60cd2c07362508004527a7e"
+     },
+     {
+      "device": "CPU",
+      "job": "CPU_complex_3",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 0.5534587189904414,
+      "queue": 0.0002611110103316605,
+      "stage": 0.0339763,
+      "convergence": 0.324286,
+      "rssKiB": 126540,
+      "cpuSeconds": 1.2000000000000002,
+      "peakMiB": null,
+      "rgb": [
+       10.758699417114258,
+       0.09149063378572464,
+       15652
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Ball": 1,
+       "/World/Props/Floor/Visual": 2,
+       "/World/Props/Group/Proto": 3
+      },
+      "receipt": "aabdf4d96b1c629779cd5ccab4e31e89da52feed277355095e7fe0c8aee9fac5"
+     }
+    ]
+   },
+   "CUDA": {
+    "n": 3,
+    "min": 0.8972664210014045,
+    "median": 0.9055262359906919,
+    "max": 0.9387605230149347,
+    "repeat": [
+     {
+      "mae": 2.7477391473240687e-09,
+      "maxRGB": 9.5367431640625e-07,
+      "pixels": 12871,
+      "idMismatch": 0,
+      "normalMax": 1.365714012990793e-07,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 2.731187720428352e-09,
+      "maxRGB": 9.5367431640625e-07,
+      "pixels": 12871,
+      "idMismatch": 0,
+      "normalMax": 1.3328003944934608e-07,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 2.702591039849267e-09,
+      "maxRGB": 9.5367431640625e-07,
+      "pixels": 12871,
+      "idMismatch": 0,
+      "normalMax": 1.365714012990793e-07,
+      "depthMax": 0.0
+     }
+    ],
+    "resources": [
+     {
+      "device": "CUDA",
+      "job": "CUDA_complex_1",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 0.9387605230149347,
+      "queue": 0.10192128099151887,
+      "stage": 0.0355069,
+      "convergence": 0.305821,
+      "rssKiB": 262136,
+      "cpuSeconds": 0.9099999999999999,
+      "peakMiB": 948,
+      "rgb": [
+       10.759675025939941,
+       0.09149069339036942,
+       15652
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Ball": 1,
+       "/World/Props/Floor/Visual": 2,
+       "/World/Props/Group/Proto": 3
+      },
+      "receipt": "59c2d94a37755b45c4139ca24ceffd32bfaedd61337d0b572512bd11b21f2c9c"
+     },
+     {
+      "device": "CUDA",
+      "job": "CUDA_complex_2",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 0.9055262359906919,
+      "queue": 0.11039248801534995,
+      "stage": 0.0365754,
+      "convergence": 0.281539,
+      "rssKiB": 262596,
+      "cpuSeconds": 0.86,
+      "peakMiB": 1080,
+      "rgb": [
+       10.759675025939941,
+       0.09149069339036942,
+       15652
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Ball": 1,
+       "/World/Props/Floor/Visual": 2,
+       "/World/Props/Group/Proto": 3
+      },
+      "receipt": "0eb12e9e87d5fe4a97df9821bd176038a89755a46596ca92c839afc5001b92e7"
+     },
+     {
+      "device": "CUDA",
+      "job": "CUDA_complex_3",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 0.8972664210014045,
+      "queue": 0.10464644897729158,
+      "stage": 0.0434601,
+      "convergence": 0.248525,
+      "rssKiB": 262364,
+      "cpuSeconds": 0.87,
+      "peakMiB": 1106,
+      "rgb": [
+       10.759675025939941,
+       0.09149069339036942,
+       15652
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Ball": 1,
+       "/World/Props/Floor/Visual": 2,
+       "/World/Props/Group/Proto": 3
+      },
+      "receipt": "942daa5233f7a0a7ecec060f51787d98e91262718600abad32d4854364e087d6"
+     }
+    ]
+   },
+   "OPTIX": {
+    "n": 3,
+    "min": 1.2258198389899917,
+    "median": 1.37348648198531,
+    "max": 1.4349274600099307,
+    "repeat": [
+     {
+      "mae": 2.650065500375831e-09,
+      "maxRGB": 9.5367431640625e-07,
+      "pixels": 12871,
+      "idMismatch": 0,
+      "normalMax": 1.365714012990793e-07,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 2.8076216906924856e-09,
+      "maxRGB": 9.5367431640625e-07,
+      "pixels": 12871,
+      "idMismatch": 0,
+      "normalMax": 1.4600097131278744e-07,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 2.760379702593241e-09,
+      "maxRGB": 1.9073486328125e-06,
+      "pixels": 12871,
+      "idMismatch": 0,
+      "normalMax": 1.365714012990793e-07,
+      "depthMax": 0.0
+     }
+    ],
+    "resources": [
+     {
+      "device": "OPTIX",
+      "job": "OPTIX_complex_1",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 1.2258198389899917,
+      "queue": 0.112350248004077,
+      "stage": 0.0467506,
+      "convergence": 0.293385,
+      "rssKiB": 450920,
+      "cpuSeconds": 1.21,
+      "peakMiB": 1064,
+      "rgb": [
+       10.759554862976074,
+       0.0914907157421112,
+       15652
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Ball": 1,
+       "/World/Props/Floor/Visual": 2,
+       "/World/Props/Group/Proto": 3
+      },
+      "receipt": "e2bf6f7de3cb46c0263646068fd4a757e39796582b95141d8ee55a2b7a9e84eb"
+     },
+     {
+      "device": "OPTIX",
+      "job": "OPTIX_complex_2",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 1.37348648198531,
+      "queue": 0.11292424501152709,
+      "stage": 0.0473135,
+      "convergence": 0.400722,
+      "rssKiB": 450520,
+      "cpuSeconds": 1.38,
+      "peakMiB": 918,
+      "rgb": [
+       10.75955581665039,
+       0.0914907306432724,
+       15652
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Ball": 1,
+       "/World/Props/Floor/Visual": 2,
+       "/World/Props/Group/Proto": 3
+      },
+      "receipt": "960b3f99b77e410b1391a1516eab9cfb92e4efcfd262641b1f588fc574d9e94a"
+     },
+     {
+      "device": "OPTIX",
+      "job": "OPTIX_complex_3",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 1.4349274600099307,
+      "queue": 0.11946556600742042,
+      "stage": 0.0411531,
+      "convergence": 0.327099,
+      "rssKiB": 450644,
+      "cpuSeconds": 1.31,
+      "peakMiB": 1120,
+      "rgb": [
+       10.75955581665039,
+       0.0914907157421112,
+       15652
+      ],
+      "paths": {
+       "/World/Props/Box/Visual": 0,
+       "/World/Props/Ball": 1,
+       "/World/Props/Floor/Visual": 2,
+       "/World/Props/Group/Proto": 3
+      },
+      "receipt": "9af4ccdfb1b5229e397b3a31f5ed2c3cffdfe7b0e7fef33a4084267fd21e718d"
+     }
+    ]
+   }
+  },
+  "pairs": {
+   "CPU-CUDA": {
+    "mae": 4.375721800897736e-06,
+    "maxRGB": 0.006253600120544434,
+    "pixels": 12871,
+    "idMismatch": 0,
+    "normalMax": 8.018984658519912e-07,
+    "depthMax": 2.86102294921875e-06,
+    "strict": true,
+    "colorWithinBudget": true
+   },
+   "CPU-OPTIX": {
+    "mae": 4.378499397716951e-06,
+    "maxRGB": 0.006253570318222046,
+    "pixels": 12871,
+    "idMismatch": 0,
+    "normalMax": 9.902266810968285e-07,
+    "depthMax": 5.7220458984375e-06,
+    "strict": true,
+    "colorWithinBudget": true
+   },
+   "CUDA-OPTIX": {
+    "mae": 1.7173915978219156e-07,
+    "maxRGB": 0.0007877349853515625,
+    "pixels": 12871,
+    "idMismatch": 0,
+    "normalMax": 8.365910275642818e-07,
+    "depthMax": 3.814697265625e-06,
+    "strict": true,
+    "colorWithinBudget": true
+   }
+  },
+  "ratios": {
+   "CPU-CUDA": 0.7222426794456335,
+   "CPU-OPTIX": 0.47616755138710654,
+   "CUDA-OPTIX": 0.6592902426544427
+  },
+  "CPU": {
+   "device": "CPU",
+   "job": "CPU_complex_0",
+   "status": "ACCEPTED_BUFFER",
+   "profile": "EXPLICIT_ADAPTER",
+   "wall": 0.5532954079972114,
+   "queue": 0.0003199530183337629,
+   "stage": 0.0334579,
+   "convergence": 0.31785,
+   "rssKiB": 127000,
+   "cpuSeconds": 1.1500000000000001,
+   "peakMiB": null,
+   "rgb": [
+    10.758699417114258,
+    0.09149063378572464,
+    15652
+   ],
+   "paths": {
+    "/World/Props/Box/Visual": 0,
+    "/World/Props/Ball": 1,
+    "/World/Props/Floor/Visual": 2,
+    "/World/Props/Group/Proto": 3
+   },
+   "receipt": "1f59db4ebe558c5dbcd23d04c565ae4061a6676fc5c6f397e18ac04fd9efc86f"
+  },
+  "CUDA": {
+   "device": "CUDA",
+   "job": "CUDA_complex_0",
+   "status": "ACCEPTED_BUFFER",
+   "profile": "EXPLICIT_ADAPTER",
+   "wall": 0.8475723640003707,
+   "queue": 0.10543823102489114,
+   "stage": 0.034363,
+   "convergence": 0.265385,
+   "rssKiB": 262392,
+   "cpuSeconds": 0.84,
+   "peakMiB": 1106,
+   "rgb": [
+    10.759675025939941,
+    0.09149069339036942,
+    15652
+   ],
+   "paths": {
+    "/World/Props/Box/Visual": 0,
+    "/World/Props/Ball": 1,
+    "/World/Props/Floor/Visual": 2,
+    "/World/Props/Group/Proto": 3
+   },
+   "receipt": "d84ad2cee6f7c101213e9fd5e10a78aca863f803a6b208903c56c0deb2615e07"
+  },
+  "OPTIX": {
+   "device": "OPTIX",
+   "job": "OPTIX_complex_0",
+   "status": "ACCEPTED_BUFFER",
+   "profile": "EXPLICIT_ADAPTER",
+   "wall": 1.4202514299831819,
+   "queue": 0.1281400130246766,
+   "stage": 0.0484655,
+   "convergence": 0.393848,
+   "rssKiB": 450912,
+   "cpuSeconds": 1.37,
+   "peakMiB": 1120,
+   "rgb": [
+    10.759554862976074,
+    0.0914907231926918,
+    15652
+   ],
+   "paths": {
+    "/World/Props/Box/Visual": 0,
+    "/World/Props/Ball": 1,
+    "/World/Props/Floor/Visual": 2,
+    "/World/Props/Group/Proto": 3
+   },
+   "receipt": "edc7737cd8ed86c4cb2f02f96541a26cff95c9e1ff18ccc832d4c1760407a8bb"
+  }
+ },
+ "physics": {
+  "warm": {
+   "CPU": {
+    "n": 3,
+    "min": 0.45266922999871895,
+    "median": 0.4529042080102954,
+    "max": 0.6052345490024891,
+    "repeat": [
+     {
+      "mae": 0.0,
+      "maxRGB": 0.0,
+      "pixels": 15537,
+      "idMismatch": 0,
+      "normalMax": 0.0,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 0.0,
+      "maxRGB": 0.0,
+      "pixels": 15537,
+      "idMismatch": 0,
+      "normalMax": 0.0,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 0.0,
+      "maxRGB": 0.0,
+      "pixels": 15537,
+      "idMismatch": 0,
+      "normalMax": 0.0,
+      "depthMax": 0.0
+     }
+    ],
+    "resources": [
+     {
+      "device": "CPU",
+      "job": "CPU_physics_1",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 0.6052345490024891,
+      "queue": 0.00043444300536066294,
+      "stage": 0.0352507,
+      "convergence": 0.0,
+      "rssKiB": 118292,
+      "cpuSeconds": 1.1700000000000002,
+      "peakMiB": null,
+      "rgb": [
+       0.9763806462287903,
+       0.0597936287522316,
+       17319
+      ],
+      "paths": {
+       "/World/Props/Ground/Visual": 0,
+       "/World/Props/LightBox/Visual": 2,
+       "/World/Props/HeavyBox/Visual": 4
+      },
+      "receipt": "8d3464b4d5ba62e82b692b9c2d9589ef2175f46b03b8d3b18466deca5ae25689"
+     },
+     {
+      "device": "CPU",
+      "job": "CPU_physics_2",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 0.4529042080102954,
+      "queue": 0.00024500899598933756,
+      "stage": 0.0294206,
+      "convergence": 0.247359,
+      "rssKiB": 118892,
+      "cpuSeconds": 1.12,
+      "peakMiB": null,
+      "rgb": [
+       0.9763806462287903,
+       0.0597936287522316,
+       17319
+      ],
+      "paths": {
+       "/World/Props/Ground/Visual": 0,
+       "/World/Props/LightBox/Visual": 2,
+       "/World/Props/HeavyBox/Visual": 4
+      },
+      "receipt": "eb66871d8d77a2335d1e4cd1eea63c7a6cae76aa821ae9ccf75dd958cfd55fb3"
+     },
+     {
+      "device": "CPU",
+      "job": "CPU_physics_3",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 0.45266922999871895,
+      "queue": 0.00024146700161509216,
+      "stage": 0.0312579,
+      "convergence": 0.241082,
+      "rssKiB": 119024,
+      "cpuSeconds": 1.07,
+      "peakMiB": null,
+      "rgb": [
+       0.9763806462287903,
+       0.0597936287522316,
+       17319
+      ],
+      "paths": {
+       "/World/Props/Ground/Visual": 0,
+       "/World/Props/LightBox/Visual": 2,
+       "/World/Props/HeavyBox/Visual": 4
+      },
+      "receipt": "0db109b6e0be9cd4d0931aedef404d08cb0f2984e3d66d089eea651a2f10ed20"
+     }
+    ]
+   },
+   "CUDA": {
+    "n": 3,
+    "min": 0.8766218220116571,
+    "median": 0.95357575599337,
+    "max": 1.008403849991737,
+    "repeat": [
+     {
+      "mae": 1.7433645638220696e-09,
+      "maxRGB": 1.1920928955078125e-07,
+      "pixels": 15537,
+      "idMismatch": 0,
+      "normalMax": 1.794337407545754e-07,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 1.8079178154550846e-09,
+      "maxRGB": 1.1920928955078125e-07,
+      "pixels": 15537,
+      "idMismatch": 0,
+      "normalMax": 1.7881393432617188e-07,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 1.7505671356943253e-09,
+      "maxRGB": 1.7881393432617188e-07,
+      "pixels": 15537,
+      "idMismatch": 0,
+      "normalMax": 1.794337407545754e-07,
+      "depthMax": 0.0
+     }
+    ],
+    "resources": [
+     {
+      "device": "CUDA",
+      "job": "CUDA_physics_1",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 0.95357575599337,
+      "queue": 0.11858899000799283,
+      "stage": 0.0365969,
+      "convergence": 0.216797,
+      "rssKiB": 261140,
+      "cpuSeconds": 0.88,
+      "peakMiB": 834,
+      "rgb": [
+       0.976381242275238,
+       0.059793621301651,
+       17319
+      ],
+      "paths": {
+       "/World/Props/Ground/Visual": 0,
+       "/World/Props/LightBox/Visual": 2,
+       "/World/Props/HeavyBox/Visual": 4
+      },
+      "receipt": "b750e64f7fd4088373f4e7003e1a50a7c51ecf9fae855191e3a52f1c66289dc1"
+     },
+     {
+      "device": "CUDA",
+      "job": "CUDA_physics_2",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 1.008403849991737,
+      "queue": 0.14437806900241412,
+      "stage": 0.0367835,
+      "convergence": 0.267477,
+      "rssKiB": 261844,
+      "cpuSeconds": 0.96,
+      "peakMiB": 928,
+      "rgb": [
+       0.9763811230659485,
+       0.059793621301651,
+       17319
+      ],
+      "paths": {
+       "/World/Props/Ground/Visual": 0,
+       "/World/Props/LightBox/Visual": 2,
+       "/World/Props/HeavyBox/Visual": 4
+      },
+      "receipt": "976b51a96eab7292b54cdc026c2e8d069d18ba1156c18c653b77846542fafadd"
+     },
+     {
+      "device": "CUDA",
+      "job": "CUDA_physics_3",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 0.8766218220116571,
+      "queue": 0.1305277420033235,
+      "stage": 0.0343017,
+      "convergence": 0.226527,
+      "rssKiB": 262032,
+      "cpuSeconds": 0.84,
+      "peakMiB": 1106,
+      "rgb": [
+       0.976381242275238,
+       0.059793621301651,
+       17319
+      ],
+      "paths": {
+       "/World/Props/Ground/Visual": 0,
+       "/World/Props/LightBox/Visual": 2,
+       "/World/Props/HeavyBox/Visual": 4
+      },
+      "receipt": "06da60df34cda5c68259a7bd45b62eb7ea7d296b83736e8ed2b28a6c76d7103b"
+     }
+    ]
+   },
+   "OPTIX": {
+    "n": 3,
+    "min": 1.1570243040041532,
+    "median": 1.2219608690065797,
+    "max": 1.3311861810216215,
+    "repeat": [
+     {
+      "mae": 1.7243777516995351e-09,
+      "maxRGB": 1.7881393432617188e-07,
+      "pixels": 15537,
+      "idMismatch": 0,
+      "normalMax": 1.365714012990793e-07,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 1.7579050437532828e-09,
+      "maxRGB": 1.7881393432617188e-07,
+      "pixels": 15537,
+      "idMismatch": 0,
+      "normalMax": 1.8371385124282824e-07,
+      "depthMax": 0.0
+     },
+     {
+      "mae": 1.7764735238401386e-09,
+      "maxRGB": 1.7881393432617188e-07,
+      "pixels": 15537,
+      "idMismatch": 0,
+      "normalMax": 1.365714012990793e-07,
+      "depthMax": 0.0
+     }
+    ],
+    "resources": [
+     {
+      "device": "OPTIX",
+      "job": "OPTIX_physics_1",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 1.1570243040041532,
+      "queue": 0.11065731299459003,
+      "stage": 0.030723,
+      "convergence": 0.23551,
+      "rssKiB": 443464,
+      "cpuSeconds": 1.1600000000000001,
+      "peakMiB": 1082,
+      "rgb": [
+       0.9763811230659485,
+       0.05979360640048981,
+       17319
+      ],
+      "paths": {
+       "/World/Props/Ground/Visual": 0,
+       "/World/Props/LightBox/Visual": 2,
+       "/World/Props/HeavyBox/Visual": 4
+      },
+      "receipt": "1e56f487ebc06e2354c6924800bddb87a2c19a27dd5e61d361d23998cd594d62"
+     },
+     {
+      "device": "OPTIX",
+      "job": "OPTIX_physics_2",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 1.3311861810216215,
+      "queue": 0.13859501798287965,
+      "stage": 0.0450703,
+      "convergence": 0.257978,
+      "rssKiB": 443428,
+      "cpuSeconds": 1.27,
+      "peakMiB": 1120,
+      "rgb": [
+       0.9763811230659485,
+       0.05979360640048981,
+       17319
+      ],
+      "paths": {
+       "/World/Props/Ground/Visual": 0,
+       "/World/Props/LightBox/Visual": 2,
+       "/World/Props/HeavyBox/Visual": 4
+      },
+      "receipt": "621144e82d368e471038d42ff1dd808ace316647b8410cb062f52094ecc07fd7"
+     },
+     {
+      "device": "OPTIX",
+      "job": "OPTIX_physics_3",
+      "status": "ACCEPTED_BUFFER",
+      "profile": "EXPLICIT_ADAPTER",
+      "wall": 1.2219608690065797,
+      "queue": 0.12067794598988257,
+      "stage": 0.03634,
+      "convergence": 0.242141,
+      "rssKiB": 443448,
+      "cpuSeconds": 1.22,
+      "peakMiB": 936,
+      "rgb": [
+       0.9763811230659485,
+       0.05979360640048981,
+       17319
+      ],
+      "paths": {
+       "/World/Props/Ground/Visual": 0,
+       "/World/Props/LightBox/Visual": 2,
+       "/World/Props/HeavyBox/Visual": 4
+      },
+      "receipt": "27dabc84c8b1a052f49261d2ccd271d580e487cb683fb6856661358aa75a8e92"
+     }
+    ]
+   }
+  },
+  "pairs": {
+   "CPU-CUDA": {
+    "mae": 2.8008562580339458e-08,
+    "maxRGB": 1.1861324310302734e-05,
+    "pixels": 15537,
+    "idMismatch": 0,
+    "normalMax": 2.4669699996593408e-05,
+    "depthMax": 3.814697265625e-06,
+    "strict": true,
+    "colorWithinBudget": true
+   },
+   "CPU-OPTIX": {
+    "mae": 4.594625480081049e-08,
+    "maxRGB": 0.0013853833079338074,
+    "pixels": 15537,
+    "idMismatch": 0,
+    "normalMax": 2.462438351358287e-05,
+    "depthMax": 3.814697265625e-06,
+    "strict": true,
+    "colorWithinBudget": true
+   },
+   "CUDA-OPTIX": {
+    "mae": 2.3480765776184853e-08,
+    "maxRGB": 0.0013855360448360443,
+    "pixels": 15537,
+    "idMismatch": 0,
+    "normalMax": 1.0150305342904176e-06,
+    "depthMax": 2.86102294921875e-06,
+    "strict": true,
+    "colorWithinBudget": true
+   }
+  },
+  "ratios": {
+   "CPU-CUDA": 0.47495356835964314,
+   "CPU-OPTIX": 0.3706372433828376,
+   "CUDA-OPTIX": 0.7803652147786047
+  },
+  "CPU": {
+   "device": "CPU",
+   "job": "CPU_physics_0",
+   "status": "ACCEPTED_BUFFER",
+   "profile": "EXPLICIT_ADAPTER",
+   "wall": 0.5030427449964918,
+   "queue": 0.00024038201081566513,
+   "stage": 0.0336194,
+   "convergence": 0.247152,
+   "rssKiB": 118328,
+   "cpuSeconds": 1.1400000000000001,
+   "peakMiB": null,
+   "rgb": [
+    0.9763806462287903,
+    0.0597936287522316,
+    17319
+   ],
+   "paths": {
+    "/World/Props/Ground/Visual": 0,
+    "/World/Props/LightBox/Visual": 2,
+    "/World/Props/HeavyBox/Visual": 4
+   },
+   "receipt": "630e687dceafd1a3c372f2c4182501600f567cd4ca29ff221ad4201ed0a96b44"
+  },
+  "CUDA": {
+   "device": "CUDA",
+   "job": "CUDA_physics_0",
+   "status": "ACCEPTED_BUFFER",
+   "profile": "EXPLICIT_ADAPTER",
+   "wall": 0.9388951699947938,
+   "queue": 0.11132276500575244,
+   "stage": 0.0365668,
+   "convergence": 0.231294,
+   "rssKiB": 261584,
+   "cpuSeconds": 0.8899999999999999,
+   "peakMiB": 676,
+   "rgb": [
+    0.9763811230659485,
+    0.059793621301651,
+    17319
+   ],
+   "paths": {
+    "/World/Props/Ground/Visual": 0,
+    "/World/Props/LightBox/Visual": 2,
+    "/World/Props/HeavyBox/Visual": 4
+   },
+   "receipt": "72f20744f279eb0053cafae78ada9f1ae0565f8c14dcaef70fcf2878449a9a9c"
+  },
+  "OPTIX": {
+   "device": "OPTIX",
+   "job": "OPTIX_physics_0",
+   "status": "ACCEPTED_BUFFER",
+   "profile": "EXPLICIT_ADAPTER",
+   "wall": 1.1587582580104936,
+   "queue": 0.1178848090057727,
+   "stage": 0.0311406,
+   "convergence": 0.284823,
+   "rssKiB": 443724,
+   "cpuSeconds": 1.1099999999999999,
+   "peakMiB": 1120,
+   "rgb": [
+    0.9763811230659485,
+    0.05979360640048981,
+    17319
+   ],
+   "paths": {
+    "/World/Props/Ground/Visual": 0,
+    "/World/Props/LightBox/Visual": 2,
+    "/World/Props/HeavyBox/Visual": 4
+   },
+   "receipt": "0aee8ccb494d8d3962ea4602dcaa89256fa89044670c334103d619603697ab93"
+  }
+ }
+}

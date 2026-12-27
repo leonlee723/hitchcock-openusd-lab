@@ -251,3 +251,57 @@ def test_scalar():
             t, i, u, v = min(candidates)
             assert hit["triangle"] == i and np.isclose(hit["distance"], t, atol=1e-5, rtol=1e-5)
             np.testing.assert_allclose(hit["barycentric"], [1 - u - v, u, v], atol=1e-5)
+
+
+def test_discovery_and_reproducibility():
+    path = CurveData([[0, 0, 0], [0, 0, 1]])
+    calls = dict(
+        meshdata=dict(points=square.points, faces=square.faces),
+        curvedata=dict(points=path.points),
+        frame=dict(points=cube.points, axis="Y", mpu=1),
+        normal_transform=dict(normals=[[0, 0, 1]], matrix=np.eye(3)),
+        analyze=dict(mesh=cube),
+        outline=dict(width=0.5, depth=0.4, radius=0.03),
+        bezier=dict(controls=[[0, 0, 0], [0, 1, 0], [1, 1, 0], [1, 0, 0]]),
+        loft=dict(profile=outline(1, 1), sections=[[0, 0, 0, 1], [0, 0, 1, 0.8]]),
+        sweep=dict(path=path, radius=0.1),
+        padded=dict(width=0.6, depth=0.5, thickness=0.15, radius=0.08, edge=0.04, crown=0.01),
+        revolve=dict(profile=[[0, 1], [1, 0.7]]),
+        frames=dict(path=path),
+        chart=dict(mesh=square, mode="planar"),
+        deform=dict(mesh=cube, mask=[0] * 4 + [1] * 4, direction=[0, 0, 1], amplitude=0.1),
+        field=dict(kind="ease", x=[0, 0.5, 1]),
+        refine=dict(mesh=square, level=1),
+        seam=dict(mesh=square, loop=[0, 1, 2, 3], pitch=0.1),
+        proxy=dict(mesh=cube, kind="box"),
+        uv_metrics=dict(mesh=chart(square, "planar")),
+        igl=dict(mesh=cube),
+        far=dict(mesh=cube, level=1),
+        trace=dict(meshes=[cube], query=query([cube], [[0, 0, 2]], [[0, 0, -1]]), revision="r"),
+    )
+    assert {"geometry." + k + "@1" for k in calls} == set(
+        world.effective(geometry=True)["schema"]["geometry"]
+    )
+    for k, params in calls.items():
+        name = "geometry." + k + "@1"
+        results = [invoke(name, Context("r"), **params) for _ in range(3)]
+        assert len({x.digest for x in results}) == 1 and results[0].status == "unpublished"
+        print(name, results[0].digest)
+
+
+def test_rebuild_and_attribute_rejections():
+    q = query([cube], [[0, 0, 3]], [[0, 0, -1]])
+    moved = deform(cube, [0] * 4 + [1] * 4, [0, 0, 1], 0.2)
+    for m in [moved, refine(cube, 1)["mesh"]]:
+        with pytest.raises(ValueError):
+            trace([m], q, "r")
+        hit = trace([m], replace(q, hashes=(m.digest,)), "r")["hits"][0]
+        assert abs(hit["distance"] - (1.8 if m is moved else 2)) < 1e-5
+    with pytest.raises(ValueError):
+        igl(MeshData([[1, 0, 0], [2, 0, 0], [3, 0, 0]], [[0, 1, 2]]))
+    with pytest.raises(ValueError):
+        refine(MeshData(square.points[:3], [[0, 1, 2]]), 1)
+    with pytest.raises(ValueError):
+        square.attribute("faceVarying", [1], [0, 0, 0, 2])
+    with pytest.raises(ValueError):
+        frames(CurveData([[0, 0, 0], [1, 0, 0], [0.1, 0, 0]]))

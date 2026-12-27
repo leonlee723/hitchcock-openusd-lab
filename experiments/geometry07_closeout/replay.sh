@@ -4,7 +4,7 @@ set -euo pipefail
 export CACHE=$PWD CLOSEOUT=$(realpath "$1") CHECKOUT=$(cd "$(dirname "$0")/../.." && pwd -P)
 [[ $CLOSEOUT == "$CACHE"/.lab/phase07-closeout.* && $CLOSEOUT == "$1" ]]
 case $2 in
- hard) [[ $CHECKOUT == "$CLOSEOUT/hardening" ]];;
+ hard|hard2) [[ $CHECKOUT == "$CLOSEOUT/hardening" ]];;
  merge) [[ $CHECKOUT == "$CLOSEOUT/merge-review" ]];;
  main) [[ $CHECKOUT == "$CACHE" ]];;
  *) exit 2;;
@@ -46,30 +46,10 @@ bash "$b/regression" "$w" final world & world=$!
 bash "$b/render" assets
 py=$CACHE/.lab/phase06r1.shVCGEgq/envs/SOURCE_PRISTINE/bin/python
 run render-check "$py" -B "$e/metrics.py" render "$b/assets"
-bash "$b/solver" solver assets
+bash "$b/solver" genesis assets
 wait "$entry"
-for axis in Y Z;do
- group=screen$axis
- bash "$b/window" "$w" "$group" "$axis" full
- dir=$(cat "$b/logs/$group.root")
- run "$group-pixels" "$py" -B "$e/metrics.py" window "$dir/$group"
- (
-  bash "$b/direct" "$w" "$group" "$axis"
-  cd "$w"
-  sdk "$group-verify" "$e/verify.py" "$dir" "$(cat "$b/logs/$group.task")" "$(cat "$b/logs/$group.direct")"
- ) & mirrors+=($!)
-done
-bash "$b/gui" "$w" faults Y fault
-for pid in "${mirrors[@]}" "$managed" "$core" "$world";do wait "$pid";done
-if [[ $w != "$CACHE" ]];then
- bash "$b/race_test" "$w" finalrace
- bash "$b/gui" "$w" priorUI Y full
- bash "$b/direct" "$w" priorUI Y
- bash "$b/verify" "$w" priorUI check
- run old-host bash "$b/legacy-readonly" "$b/legacy-final"
-fi
+(
 cd "$w"
-run limit timeout -k 3 70 .venv/bin/python -B experiments/world06b1_closeout/replay.py "$(basename "$SPACE")" "$(cat "$SPACE/final.capacity")" final-limit limit
 for axis in Y Z;do
  name=direct$axis
  space=$name
@@ -82,6 +62,29 @@ for axis in Y Z;do
    sdk "$name-negative" "$e/negative.py" "$w/.lab/$space" "$task"
  fi
 done
+) & sessions=$!
+for axis in Y Z;do
+ group=screen$axis
+ bash "$b/window" "$w" "$group" "$axis" full
+ dir=$(cat "$b/logs/$group.root")
+ run "$group-pixels" "$py" -B "$e/metrics.py" window "$dir/$group"
+ (
+  bash "$b/direct" "$w" "$group" "$axis"
+  cd "$w"
+  sdk "$group-verify" "$e/verify.py" "$dir" "$(cat "$b/logs/$group.task")" "$(cat "$b/logs/$group.direct")"
+ ) & mirrors+=($!)
+done
+bash "$b/gui" "$w" faults Y fault
+for pid in "$sessions" "${mirrors[@]}" "$managed" "$core" "$world";do wait "$pid";done
+if [[ $w != "$CACHE" ]];then
+ bash "$b/race_test" "$w" finalrace
+ bash "$b/gui" "$w" priorUI Y full
+ (bash "$b/direct" "$w" priorUI Y && bash "$b/verify" "$w" priorUI check) & prior=$!
+ run old-host bash "$b/legacy-readonly" "$b/legacy-final"
+fi
+cd "$w"
+run limit timeout -k 3 70 .venv/bin/python -B experiments/world06b1_closeout/replay.py "$(basename "$SPACE")" "$(cat "$SPACE/final.capacity")" final-limit limit
+if [[ $w != "$CACHE" ]];then wait "$prior";fi
 for i in cold1 cold2 cold3 hot;do
  n=1
  if [[ $i == hot ]];then n=10;fi

@@ -12,7 +12,7 @@ from worker import digest, environment, read, save, PASSES
 root = Path(sys.argv[1])
 assert (
     root.resolve() == root
-    and root.parent.name in ("hard","merge","main") and root.parent.parent.name.startswith("phase07-closeout.")
+    and root.parent.name in ("hard","hard2","merge","main") and root.parent.parent.name.startswith("phase07-closeout.")
     and root.parent.parent.parent == Path.cwd() / ".lab"
 )
 pins = load(REPORT + "build-identity.json")["second"]

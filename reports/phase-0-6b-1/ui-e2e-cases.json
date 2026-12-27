@@ -1,0 +1,482 @@
+{
+  "repeat1Y": {
+    "task": "session38eff79f19d24e96b65edd274933c966",
+    "direct": "session4b7fcf37e9e04a9b8ef9b587bf46f640",
+    "events": "repeat1Y/events.jsonl",
+    "current": "worktree/.lab/world-lab/session38eff79f19d24e96b65edd274933c966/session38eff79f19d24e96b65edd274933c966/current.json",
+    "mirror": "repeat1Y-mirror",
+    "oracle": "logs/repeat1Y-verify",
+    "main": 418248,
+    "reopen": 424948,
+    "prim": "/Assembly/Rack/Box_Rack",
+    "revisions": 14,
+    "directMatch": true,
+    "layers": [
+      3,
+      5,
+      7,
+      9,
+      7,
+      5,
+      3,
+      5,
+      7,
+      9,
+      7,
+      9,
+      11,
+      13
+    ],
+    "commands": [
+      {
+        "kind": "create_box@1",
+        "target": "/Assembly/Rack/Box_Rack",
+        "size": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "create_box@1",
+        "target": "/Assembly/Rack/Box_Rack",
+        "size": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "create_box@1",
+        "target": "/Assembly/Rack/Box_Rack",
+        "size": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "translate@1",
+        "target": "/Assembly/Rack/Box_Rack",
+        "center": [
+          0.6990115467286475,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "visibility@1",
+        "target": "/Assembly/Rack/Box_Rack",
+        "value": "invisible"
+      },
+      {
+        "restore": 2,
+        "reason": "undo"
+      },
+      {
+        "restore": 1,
+        "reason": "undo"
+      },
+      {
+        "restore": 0,
+        "reason": "undo"
+      },
+      {
+        "restore": 1,
+        "reason": "redo"
+      },
+      {
+        "restore": 2,
+        "reason": "redo"
+      },
+      {
+        "restore": 3,
+        "reason": "redo"
+      },
+      {
+        "restore": 2,
+        "reason": "undo"
+      },
+      {
+        "kind": "visibility@1",
+        "target": "/Assembly/Rack/Box_Rack",
+        "value": "invisible"
+      }
+    ]
+  },
+  "final1Z": {
+    "task": "session722f3dc638fa441ab4cf2c6cb630c83c",
+    "direct": "session293afe7afe2a4a7d879d777220304101",
+    "events": "final1Z/events.jsonl",
+    "current": "worktree/.lab/world-lab/session722f3dc638fa441ab4cf2c6cb630c83c/session722f3dc638fa441ab4cf2c6cb630c83c/current.json",
+    "mirror": "final1Z-mirror",
+    "oracle": "logs/final1Z-verify",
+    "main": 393362,
+    "reopen": 402741,
+    "prim": "/Item/Container/Box_Container",
+    "revisions": 14,
+    "directMatch": true,
+    "layers": [
+      3,
+      5,
+      7,
+      9,
+      7,
+      5,
+      3,
+      5,
+      7,
+      9,
+      7,
+      9,
+      11,
+      13
+    ],
+    "commands": [
+      {
+        "kind": "create_box@1",
+        "target": "/Item/Container/Box_Container",
+        "size": [
+          0.72,
+          0.72,
+          0.72
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "create_box@1",
+        "target": "/Item/Container/Box_Container",
+        "size": [
+          0.72,
+          0.72,
+          0.72
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "create_box@1",
+        "target": "/Item/Container/Box_Container",
+        "size": [
+          0.72,
+          0.72,
+          0.72
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "translate@1",
+        "target": "/Item/Container/Box_Container",
+        "center": [
+          0.6990115467286477,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "visibility@1",
+        "target": "/Item/Container/Box_Container",
+        "value": "invisible"
+      },
+      {
+        "restore": 2,
+        "reason": "undo"
+      },
+      {
+        "restore": 1,
+        "reason": "undo"
+      },
+      {
+        "restore": 0,
+        "reason": "undo"
+      },
+      {
+        "restore": 1,
+        "reason": "redo"
+      },
+      {
+        "restore": 2,
+        "reason": "redo"
+      },
+      {
+        "restore": 3,
+        "reason": "redo"
+      },
+      {
+        "restore": 2,
+        "reason": "undo"
+      },
+      {
+        "kind": "visibility@1",
+        "target": "/Item/Container/Box_Container",
+        "value": "invisible"
+      }
+    ]
+  },
+  "final2Y": {
+    "task": "session27e209314e594269a15050f1ce131338",
+    "direct": "session287af13d4272450cb37a6dd66b05da50",
+    "events": "final2Y/events.jsonl",
+    "current": "worktree/.lab/world-lab/session27e209314e594269a15050f1ce131338/session27e209314e594269a15050f1ce131338/current.json",
+    "mirror": "final2Y-mirror",
+    "oracle": "logs/final2Y-verify",
+    "main": 410936,
+    "reopen": 417586,
+    "prim": "/Assembly/Rack/Box_Rack",
+    "revisions": 14,
+    "directMatch": true,
+    "layers": [
+      3,
+      5,
+      7,
+      9,
+      7,
+      5,
+      3,
+      5,
+      7,
+      9,
+      7,
+      9,
+      11,
+      13
+    ],
+    "commands": [
+      {
+        "kind": "create_box@1",
+        "target": "/Assembly/Rack/Box_Rack",
+        "size": [
+          0.64,
+          0.64,
+          0.64
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "create_box@1",
+        "target": "/Assembly/Rack/Box_Rack",
+        "size": [
+          0.64,
+          0.64,
+          0.64
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "create_box@1",
+        "target": "/Assembly/Rack/Box_Rack",
+        "size": [
+          0.64,
+          0.64,
+          0.64
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "translate@1",
+        "target": "/Assembly/Rack/Box_Rack",
+        "center": [
+          0.6990115467286475,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "visibility@1",
+        "target": "/Assembly/Rack/Box_Rack",
+        "value": "invisible"
+      },
+      {
+        "restore": 2,
+        "reason": "undo"
+      },
+      {
+        "restore": 1,
+        "reason": "undo"
+      },
+      {
+        "restore": 0,
+        "reason": "undo"
+      },
+      {
+        "restore": 1,
+        "reason": "redo"
+      },
+      {
+        "restore": 2,
+        "reason": "redo"
+      },
+      {
+        "restore": 3,
+        "reason": "redo"
+      },
+      {
+        "restore": 2,
+        "reason": "undo"
+      },
+      {
+        "kind": "visibility@1",
+        "target": "/Assembly/Rack/Box_Rack",
+        "value": "invisible"
+      }
+    ]
+  },
+  "round2Z": {
+    "task": "session91cd6ece14e645c38c36b19f8ca8ccab",
+    "direct": "session7c52c21d4f344e5c84c4484c4ed0a00a",
+    "events": "round2Z/events.jsonl",
+    "current": "worktree/.lab/world-lab/session91cd6ece14e645c38c36b19f8ca8ccab/session91cd6ece14e645c38c36b19f8ca8ccab/current.json",
+    "mirror": "round2Z-mirror",
+    "oracle": "logs/round2Z-verify",
+    "main": 380056,
+    "reopen": 386098,
+    "prim": "/Item/Container/Box_Container",
+    "revisions": 14,
+    "directMatch": true,
+    "layers": [
+      3,
+      5,
+      7,
+      9,
+      7,
+      5,
+      3,
+      5,
+      7,
+      9,
+      7,
+      9,
+      11,
+      13
+    ],
+    "commands": [
+      {
+        "kind": "create_box@1",
+        "target": "/Item/Container/Box_Container",
+        "size": [
+          0.88,
+          0.88,
+          0.88
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "create_box@1",
+        "target": "/Item/Container/Box_Container",
+        "size": [
+          0.88,
+          0.88,
+          0.88
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "create_box@1",
+        "target": "/Item/Container/Box_Container",
+        "size": [
+          0.88,
+          0.88,
+          0.88
+        ],
+        "center": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "translate@1",
+        "target": "/Item/Container/Box_Container",
+        "center": [
+          0.6990115467286477,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "kind": "visibility@1",
+        "target": "/Item/Container/Box_Container",
+        "value": "invisible"
+      },
+      {
+        "restore": 2,
+        "reason": "undo"
+      },
+      {
+        "restore": 1,
+        "reason": "undo"
+      },
+      {
+        "restore": 0,
+        "reason": "undo"
+      },
+      {
+        "restore": 1,
+        "reason": "redo"
+      },
+      {
+        "restore": 2,
+        "reason": "redo"
+      },
+      {
+        "restore": 3,
+        "reason": "redo"
+      },
+      {
+        "restore": 2,
+        "reason": "undo"
+      },
+      {
+        "kind": "visibility@1",
+        "target": "/Item/Container/Box_Container",
+        "value": "invisible"
+      }
+    ]
+  }
+}

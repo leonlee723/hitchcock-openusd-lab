@@ -1,0 +1,117 @@
+{
+  "digest": "09e6970caf23a1d9582006aaa7e576fabcf58e861c5a96bfcd0a286504bb6da7",
+  "legacyCount": 97,
+  "gaps": 61,
+  "legacyDigest": "b0183b71f0d6725fcb709a2444c1ec187e6bdff644893b345e9ced66451a2324",
+  "schema": {
+    "protocol": "3",
+    "specs": {
+      "world.inspect": {
+        "inputs": [],
+        "outputs": [
+          "stage",
+          "revision",
+          "identity"
+        ],
+        "effect": "read",
+        "permission": "inspect",
+        "version": "0.6.0",
+        "provider": "ordinary.cpu",
+        "lifecycle": "LIMITED",
+        "tool": false
+      },
+      "world.plan_patch": {
+        "inputs": [
+          "ops"
+        ],
+        "outputs": [
+          "manifest",
+          "review"
+        ],
+        "effect": "derive",
+        "permission": "derive",
+        "version": "0.6.0",
+        "provider": "ordinary.cpu",
+        "lifecycle": "LIMITED",
+        "tool": false
+      },
+      "world.review_patch": {
+        "inputs": [
+          "manifest"
+        ],
+        "outputs": [
+          "review",
+          "changes"
+        ],
+        "effect": "read",
+        "permission": "review",
+        "version": "0.6.0",
+        "provider": "ordinary.cpu",
+        "lifecycle": "LIMITED",
+        "tool": false
+      },
+      "world.publish_patch": {
+        "inputs": [
+          "manifest",
+          "approval"
+        ],
+        "outputs": [
+          "revision",
+          "stage"
+        ],
+        "effect": "stage-write",
+        "permission": "publish",
+        "version": "0.6.0",
+        "provider": "ordinary.cpu",
+        "lifecycle": "LIMITED",
+        "tool": false
+      },
+      "world.rollback_revision": {
+        "inputs": [
+          "restore",
+          "reason",
+          "approval"
+        ],
+        "outputs": [
+          "revision",
+          "stage"
+        ],
+        "effect": "stage-write",
+        "permission": "rollback",
+        "version": "0.6.0",
+        "provider": "ordinary.cpu",
+        "lifecycle": "LIMITED",
+        "tool": false
+      }
+    },
+    "op": {
+      "target": "absolute prim",
+      "size": "local float3 m",
+      "center": "parent float3 m",
+      "physics": "null | homogeneous box SI"
+    },
+    "limits": {
+      "ops": 4,
+      "layers": 40,
+      "bytes": 65536
+    },
+    "managed": {
+      "profile": "managed-lab@1",
+      "operation": {
+        "create_box@1": [
+          "size",
+          "center"
+        ],
+        "translate@1": [
+          "center"
+        ],
+        "visibility@1": [
+          "value"
+        ]
+      },
+      "permission": "review+publish",
+      "lifecycle": "LIMITED",
+      "tool": false
+    }
+  }
+}

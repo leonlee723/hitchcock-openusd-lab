@@ -1,0 +1,1486 @@
+{
+  "host": "Qt6 OpenDCC",
+  "actions": [
+    {
+      "text": "Viewport",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Select Camera",
+      "object": "viewport_set_select _camera_select_camera",
+      "type": "QAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Create Camera From View",
+      "object": "viewport_set_create _camera _from _view_create_camera_from_view",
+      "type": "QAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Isolate Selection",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Layout",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Single",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Four Panes",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Two Stacked",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Two Side by Side",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Maximize Pane",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Points",
+      "object": "viewport_set_points_draw_mode",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Wireframe",
+      "object": "viewport_set_wireframe_draw_mode",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Wireframe on Surface",
+      "object": "viewport_set_wireframe on _surface_draw_mode",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Shaded Smooth",
+      "object": "viewport_set_shaded _smooth_draw_mode",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Shaded Flat",
+      "object": "viewport_set_shaded _flat_draw_mode",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Disabled",
+      "object": "viewport_set_disabled_color_mode",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "sRGB",
+      "object": "viewport_set_s_rgb_color_mode",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "OpenColorIO",
+      "object": "viewport_set_open_color_io_color_mode",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Render Settings",
+      "object": "viewport_show_render_settings",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Guide",
+      "object": "viewport_set_guide_display_purpose",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Proxy",
+      "object": "viewport_set_proxy_display_purpose",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Render",
+      "object": "viewport_set_render_display_purpose",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Use Default Lighting",
+      "object": "viewport_use _default _lighting",
+      "type": "QAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Use All Lights",
+      "object": "viewport_use _all _lights",
+      "type": "QAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "USD",
+      "object": "viewport_usd",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Five Mode Action",
+      "object": "viewport_five _mode _action",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Six Mode Action",
+      "object": "viewport_six _mode _action",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Seven Mode Action",
+      "object": "viewport_seven _mode _action",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Clear Refine Level Selection",
+      "object": "viewport_clear _refine _level _selection",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Set Refine Level1 Selection",
+      "object": "viewport_set _refine _level1 _selection",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Set Refine Level2 Selection",
+      "object": "viewport_set _refine _level2 _selection",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Decrease Global Scale",
+      "object": "viewport_decrease _global _scale",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Increase Global Scale",
+      "object": "viewport_increase _global _scale",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Render Region",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Toggle Pane Layout",
+      "object": "viewport_toggle_pane_layout",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Storm",
+      "object": "viewport_set_storm_hydra_renderer",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "persp",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "top",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "front",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "side",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Look Through Selected",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Eye",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Show View",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Timeline Slider",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Timeline",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Step Forward One Key",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Step Back One Key",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Time Display",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "File",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "",
+      "object": "new_stage_action",
+      "type": "NewStageAction",
+      "policy": "other"
+    },
+    {
+      "text": "",
+      "object": "open_stage_action",
+      "type": "OpenStageAction",
+      "policy": "other"
+    },
+    {
+      "text": "Recent Files",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "",
+      "object": "add_stage_to_session_action",
+      "type": "AddStageAction",
+      "policy": "other"
+    },
+    {
+      "text": "Save Current Layer",
+      "object": "save_current_layer_action",
+      "type": "QAction",
+      "policy": "files"
+    },
+    {
+      "text": "Save Current Layer As",
+      "object": "save_current_layer_as_action",
+      "type": "QAction",
+      "policy": "files"
+    },
+    {
+      "text": "Export All",
+      "object": "export_all_action",
+      "type": "QAction",
+      "policy": "files"
+    },
+    {
+      "text": "",
+      "object": "export_selection_action",
+      "type": "ExportSelectionAction",
+      "policy": "other"
+    },
+    {
+      "text": "",
+      "object": "export_usdz_action",
+      "type": "ExportUSDZAction",
+      "policy": "other"
+    },
+    {
+      "text": "Reload Current Stage",
+      "object": "reload_current_stage_action",
+      "type": "QAction",
+      "policy": "files"
+    },
+    {
+      "text": "Close Current Stage",
+      "object": "close_current_stage_action",
+      "type": "QAction",
+      "policy": "files"
+    },
+    {
+      "text": "Close All Stages",
+      "object": "close_all_stages_action",
+      "type": "QAction",
+      "policy": "files"
+    },
+    {
+      "text": "Quit",
+      "object": "quit_action",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Edit",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "",
+      "object": "reparent_action",
+      "type": "ReparentAction",
+      "policy": "other"
+    },
+    {
+      "text": "",
+      "object": "unparent_action",
+      "type": "UnparentAction",
+      "policy": "other"
+    },
+    {
+      "text": "",
+      "object": "group_action",
+      "type": "GroupAction",
+      "policy": "other"
+    },
+    {
+      "text": "",
+      "object": "duplicate_action",
+      "type": "DuplicateAction",
+      "policy": "other"
+    },
+    {
+      "text": "",
+      "object": "set_visible_action",
+      "type": "VisibilityAction",
+      "policy": "other"
+    },
+    {
+      "text": "",
+      "object": "set_invisible_action",
+      "type": "VisibilityAction",
+      "policy": "other"
+    },
+    {
+      "text": "Redo",
+      "object": "redo_action",
+      "type": "QAction",
+      "policy": "history"
+    },
+    {
+      "text": "Undo",
+      "object": "undo_action",
+      "type": "QAction",
+      "policy": "history"
+    },
+    {
+      "text": "Create",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Geometry",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Cube",
+      "object": "",
+      "type": "CreatePrimAction",
+      "policy": "create"
+    },
+    {
+      "text": "Sphere",
+      "object": "",
+      "type": "CreatePrimAction",
+      "policy": "model"
+    },
+    {
+      "text": "Cylinder",
+      "object": "",
+      "type": "CreatePrimAction",
+      "policy": "model"
+    },
+    {
+      "text": "Cone",
+      "object": "",
+      "type": "CreatePrimAction",
+      "policy": "model"
+    },
+    {
+      "text": "Capsule",
+      "object": "",
+      "type": "CreatePrimAction",
+      "policy": "model"
+    },
+    {
+      "text": "Lights",
+      "object": "",
+      "type": "QAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Cylinder Light",
+      "object": "",
+      "type": "CreateLightPrimAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Disk Light",
+      "object": "",
+      "type": "CreateLightPrimAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Distant Light",
+      "object": "",
+      "type": "CreateLightPrimAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Dome Light",
+      "object": "",
+      "type": "CreateLightPrimAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Rect Light",
+      "object": "",
+      "type": "CreateLightPrimAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Sphere Light",
+      "object": "",
+      "type": "CreateLightPrimAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Reference",
+      "object": "",
+      "type": "CreateReferenceAction",
+      "policy": "files"
+    },
+    {
+      "text": "Camera",
+      "object": "",
+      "type": "CreatePrimAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Modify",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Center Pivot",
+      "object": "center_pivot_action",
+      "type": "CenterPivotAction",
+      "policy": "model"
+    },
+    {
+      "text": "Set Instanceable",
+      "object": "set_instanceable_action",
+      "type": "SetInstanceableAction",
+      "policy": "other"
+    },
+    {
+      "text": "Render",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Open RenderView",
+      "object": "",
+      "type": "OpenRenderViewAction",
+      "policy": "other"
+    },
+    {
+      "text": "Preview Render",
+      "object": "",
+      "type": "PreviewRenderAction",
+      "policy": "other"
+    },
+    {
+      "text": "Ipr Render",
+      "object": "",
+      "type": "IprRenderAction",
+      "policy": "other"
+    },
+    {
+      "text": "Disk Render",
+      "object": "",
+      "type": "DiskRenderAction",
+      "policy": "other"
+    },
+    {
+      "text": "Stop Render",
+      "object": "",
+      "type": "StopRenderAction",
+      "policy": "other"
+    },
+    {
+      "text": "Windows",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Plug-in Manager",
+      "object": "show_plugin_manager_action",
+      "type": "QAction",
+      "policy": "plugins"
+    },
+    {
+      "text": "Preferences",
+      "object": "preferences_action",
+      "type": "QAction",
+      "policy": "files"
+    },
+    {
+      "text": "Panels",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Logger",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Render Log",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Script Editor",
+      "object": "",
+      "type": "QAction",
+      "policy": "plugins"
+    },
+    {
+      "text": "Tool Settings",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "USD Layer Text",
+      "object": "",
+      "type": "QAction",
+      "policy": "files"
+    },
+    {
+      "text": "USD Layers",
+      "object": "",
+      "type": "QAction",
+      "policy": "files"
+    },
+    {
+      "text": "USD Outliner",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Viewport",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "USD Details View",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Layouts",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Default",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Scripting",
+      "object": "",
+      "type": "QAction",
+      "policy": "plugins"
+    },
+    {
+      "text": "",
+      "object": "layouts_menu_separator",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Save Layout",
+      "object": "",
+      "type": "QAction",
+      "policy": "files"
+    },
+    {
+      "text": "Delete Layout",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Help",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "About",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Session",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Open RenderView",
+      "object": "",
+      "type": "OpenRenderViewAction",
+      "policy": "other"
+    },
+    {
+      "text": "Preview Render",
+      "object": "",
+      "type": "PreviewRenderAction",
+      "policy": "other"
+    },
+    {
+      "text": "Ipr Render",
+      "object": "",
+      "type": "IprRenderAction",
+      "policy": "other"
+    },
+    {
+      "text": "Stop Render",
+      "object": "",
+      "type": "StopRenderAction",
+      "policy": "other"
+    },
+    {
+      "text": "Disk Render",
+      "object": "",
+      "type": "DiskRenderAction",
+      "policy": "other"
+    },
+    {
+      "text": "Render",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Edit Target",
+      "object": "",
+      "type": "QAction",
+      "policy": "files"
+    },
+    {
+      "text": "Shelf",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Render",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Open RenderView",
+      "object": "",
+      "type": "OpenRenderViewAction",
+      "policy": "other"
+    },
+    {
+      "text": "Preview Render",
+      "object": "",
+      "type": "PreviewRenderAction",
+      "policy": "other"
+    },
+    {
+      "text": "Ipr Render",
+      "object": "",
+      "type": "IprRenderAction",
+      "policy": "other"
+    },
+    {
+      "text": "Disk Render",
+      "object": "",
+      "type": "DiskRenderAction",
+      "policy": "other"
+    },
+    {
+      "text": "Stop Render",
+      "object": "",
+      "type": "StopRenderAction",
+      "policy": "other"
+    },
+    {
+      "text": "Light",
+      "object": "",
+      "type": "QAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Cylinder Light",
+      "object": "",
+      "type": "CreateLightPrimAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Disk Light",
+      "object": "",
+      "type": "CreateLightPrimAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Distant Light",
+      "object": "",
+      "type": "CreateLightPrimAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Dome Light",
+      "object": "",
+      "type": "CreateLightPrimAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Rect Light",
+      "object": "",
+      "type": "CreateLightPrimAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Sphere Light",
+      "object": "",
+      "type": "CreateLightPrimAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Geometry",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Plane",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Sphere",
+      "object": "",
+      "type": "QAction",
+      "policy": "model"
+    },
+    {
+      "text": "Cube",
+      "object": "",
+      "type": "CreatePrimAction",
+      "policy": "create"
+    },
+    {
+      "text": "Sphere",
+      "object": "",
+      "type": "CreatePrimAction",
+      "policy": "model"
+    },
+    {
+      "text": "Cylinder",
+      "object": "",
+      "type": "CreatePrimAction",
+      "policy": "model"
+    },
+    {
+      "text": "Cone",
+      "object": "",
+      "type": "CreatePrimAction",
+      "policy": "model"
+    },
+    {
+      "text": "Capsule",
+      "object": "",
+      "type": "CreatePrimAction",
+      "policy": "model"
+    },
+    {
+      "text": "General",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Create reference",
+      "object": "",
+      "type": "CreateReferenceAction",
+      "policy": "files"
+    },
+    {
+      "text": "Camera",
+      "object": "",
+      "type": "CreatePrimAction",
+      "policy": "appearance"
+    },
+    {
+      "text": "Tools",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Prim",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Point",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Edge",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Face",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Instance",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "model",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "group",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "assembly",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "component",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "subcomponent",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    },
+    {
+      "text": "Expression Variables",
+      "object": "",
+      "type": "QAction",
+      "policy": "other"
+    }
+  ],
+  "registrations": [
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/assign_material.cpp",
+      29,
+      "std::string commands::AssignMaterialCommand::cmd_name = \"assign_material\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/center_pivot.cpp",
+      36,
+      "std::string commands::CenterPivotCommand::cmd_name = \"center_pivot\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/clear_edits.cpp",
+      36,
+      "std::string commands::ClearEditsCommand::cmd_name = \"clear_edits\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/copy_attribute.cpp",
+      30,
+      "std::string commands::AECopyCommand::cmd_name = \"copy_attr\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/copy_prims.cpp",
+      22,
+      "std::string commands::CopyPrimsCommand::cmd_name = \"copy_prims\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/create_camera_from_view.cpp",
+      37,
+      "std::string commands::CreateCameraFromViewCommand::cmd_name = \"create_camera_from_view\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/create_material.cpp",
+      21,
+      "std::string commands::CreateMaterialCommand::cmd_name = \"create_material\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/create_mesh.cpp",
+      26,
+      "std::string commands::CreateMeshCommand::cmd_name = \"create_mesh\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/create_prim.cpp",
+      25,
+      "std::string commands::CreatePrimCommand::cmd_name = \"create_prim\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/cut_prims.cpp",
+      22,
+      "std::string commands::CutPrimsCommand::cmd_name = \"cut_prims\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/duplicate_prim.cpp",
+      22,
+      "std::string commands::DuplicatePrimCommand::cmd_name = \"duplicate_prim\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      45,
+      "CommandRegistry::register_command(SelectPrimCommand::cmd_name, SelectPrimCommand::cmd_syntax(), &SelectPrimCommand::create_cmd);"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      46,
+      "CommandRegistry::register_command(commands::AssignMaterialCommand::cmd_name, commands::AssignMaterialCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      48,
+      "CommandRegistry::register_command(commands::RenamePrimCommand::cmd_name, commands::RenamePrimCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      50,
+      "CommandRegistry::register_command(commands::RemovePrimsCommand::cmd_name, commands::RemovePrimsCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      52,
+      "CommandRegistry::register_command(commands::DuplicatePrimCommand::cmd_name, commands::DuplicatePrimCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      54,
+      "CommandRegistry::register_command(commands::ExportSelectionCommand::cmd_name, commands::ExportSelectionCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      56,
+      "CommandRegistry::register_command(commands::GroupPrimCommand::cmd_name, commands::GroupPrimCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      58,
+      "CommandRegistry::register_command(commands::ParentPrimCommand::cmd_name, commands::ParentPrimCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      60,
+      "CommandRegistry::register_command(commands::PickWalkCommand::cmd_name, commands::PickWalkCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      63,
+      "CommandRegistry::register_command(commands::CenterPivotCommand::cmd_name, commands::CenterPivotCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      66,
+      "CommandRegistry::register_command(commands::ClearEditsCommand::cmd_name, commands::ClearEditsCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      68,
+      "CommandRegistry::register_command(commands::AECopyCommand::cmd_name, commands::AECopyCommand::cmd_syntax(), &commands::AECopyCommand::create_cmd);"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      69,
+      "CommandRegistry::register_command(commands::AEPasteCommand::cmd_name, commands::AEPasteCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      72,
+      "CommandRegistry::register_command(commands::CreateCameraFromViewCommand::cmd_name, commands::CreateCameraFromViewCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      75,
+      "CommandRegistry::register_command(commands::CopyPrimsCommand::cmd_name, commands::CopyPrimsCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      77,
+      "CommandRegistry::register_command(commands::CutPrimsCommand::cmd_name, commands::CutPrimsCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      79,
+      "CommandRegistry::register_command(commands::PastePrimsCommand::cmd_name, commands::PastePrimsCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      82,
+      "CommandRegistry::register_command(commands::CreatePrimCommand::cmd_name, commands::CreatePrimCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      84,
+      "CommandRegistry::register_command(commands::CreateMaterialCommand::cmd_name, commands::CreateMaterialCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/entry_point.cpp",
+      86,
+      "CommandRegistry::register_command(commands::CreateMeshCommand::cmd_name, commands::CreateMeshCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/export_selection.cpp",
+      21,
+      "std::string commands::ExportSelectionCommand::cmd_name = \"export_selection\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/group_prim.cpp",
+      22,
+      "std::string commands::GroupPrimCommand::cmd_name = \"group_prim\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/parent_prim.cpp",
+      23,
+      "std::string commands::ParentPrimCommand::cmd_name = \"parent_prim\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/paste_attribute.cpp",
+      23,
+      "std::string commands::AEPasteCommand::cmd_name = \"paste_attr\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/paste_prims.cpp",
+      22,
+      "std::string commands::PastePrimsCommand::cmd_name = \"paste_prims\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/pick_walk.cpp",
+      24,
+      "std::string commands::PickWalkCommand::cmd_name = \"pick_walk\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/prim_properties.cpp",
+      58,
+      "{ \"set_prim_visibility\", Property::VISIBILITY, \"Makes imageable prims visible or invisible.\" },"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/prim_properties.cpp",
+      59,
+      "{ \"set_prim_active\", Property::ACTIVE, \"Activates or deactivates prims.\" },"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/prim_properties.cpp",
+      60,
+      "{ \"set_prim_type\", Property::TYPE, \"Sets a prim type; an empty token clears the opinion.\" },"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/prim_properties.cpp",
+      61,
+      "{ \"set_prim_kind\", Property::KIND, \"Sets a prim kind; an empty token clears the opinion.\" },"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/prim_properties.cpp",
+      62,
+      "{ \"set_prim_draw_mode\", Property::DRAW_MODE, \"Sets model draw mode, applying the model API if necessary.\" },"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/prim_properties.cpp",
+      310,
+      "CommandRegistry::register_command(descriptor.name, property_syntax(descriptor),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/remove_prims.cpp",
+      26,
+      "std::string commands::RemovePrimsCommand::cmd_name = \"remove_prims\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_tools/lib/opendcc/usd_editor/common_tools/entry_point.cpp",
+      33,
+      "CommandRegistry::register_command(ViewportMoveToolCommand::cmd_name, ViewportMoveToolCommand::cmd_syntax(), &ViewportMoveToolCommand::create_cmd);"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_tools/lib/opendcc/usd_editor/common_tools/entry_point.cpp",
+      37,
+      "CommandRegistry::register_command(ViewportRotateToolCommand::cmd_name, ViewportRotateToolCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_tools/lib/opendcc/usd_editor/common_tools/entry_point.cpp",
+      41,
+      "CommandRegistry::register_command(ViewportScaleToolCommand::cmd_name, ViewportScaleToolCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_tools/lib/opendcc/usd_editor/common_tools/entry_point.cpp",
+      45,
+      "CommandRegistry::register_command(ViewportChangePivotCommand::cmd_name, ViewportChangePivotCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_tools/lib/opendcc/usd_editor/common_tools/viewport_change_pivot_command.cpp",
+      24,
+      "std::string ViewportChangePivotCommand::cmd_name = \"change_pivot\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_tools/lib/opendcc/usd_editor/common_tools/viewport_move_tool_command.cpp",
+      26,
+      "std::string ViewportMoveToolCommand::cmd_name = \"move\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_tools/lib/opendcc/usd_editor/common_tools/viewport_rotate_tool_command.cpp",
+      29,
+      "std::string ViewportRotateToolCommand::cmd_name = \"rotate\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_tools/lib/opendcc/usd_editor/common_tools/viewport_scale_tool_command.cpp",
+      27,
+      "std::string ViewportScaleToolCommand::cmd_name = \"scale\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.layer_cmds/lib/opendcc/usd_editor/layer_cmds/add_sublayer.cpp",
+      25,
+      "std::string commands::AddSubLayerCommand::cmd_name = \"add_sublayer\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.layer_cmds/lib/opendcc/usd_editor/layer_cmds/apply_layer_text.cpp",
+      19,
+      "std::string commands::ApplyLayerTextCommand::cmd_name = \"apply_layer_text\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.layer_cmds/lib/opendcc/usd_editor/layer_cmds/entry_point.cpp",
+      25,
+      "CommandRegistry::register_command(commands::SetEditTargetCommand::cmd_name, commands::SetEditTargetCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.layer_cmds/lib/opendcc/usd_editor/layer_cmds/entry_point.cpp",
+      27,
+      "CommandRegistry::register_command(commands::MuteLayerCommand::cmd_name, commands::MuteLayerCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.layer_cmds/lib/opendcc/usd_editor/layer_cmds/entry_point.cpp",
+      29,
+      "CommandRegistry::register_command(commands::AddSubLayerCommand::cmd_name, commands::AddSubLayerCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.layer_cmds/lib/opendcc/usd_editor/layer_cmds/entry_point.cpp",
+      31,
+      "CommandRegistry::register_command(commands::RemoveSubLayerCommand::cmd_name, commands::RemoveSubLayerCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.layer_cmds/lib/opendcc/usd_editor/layer_cmds/entry_point.cpp",
+      33,
+      "CommandRegistry::register_command(commands::MoveSubLayerCommand::cmd_name, commands::MoveSubLayerCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.layer_cmds/lib/opendcc/usd_editor/layer_cmds/entry_point.cpp",
+      35,
+      "CommandRegistry::register_command(commands::ApplyLayerTextCommand::cmd_name, commands::ApplyLayerTextCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.layer_cmds/lib/opendcc/usd_editor/layer_cmds/entry_point.cpp",
+      37,
+      "CommandRegistry::register_command(commands::SaveLayerCommand::cmd_name, commands::SaveLayerCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.layer_cmds/lib/opendcc/usd_editor/layer_cmds/entry_point.cpp",
+      39,
+      "CommandRegistry::register_command(commands::RetargetLayerCommand::cmd_name, commands::RetargetLayerCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.layer_cmds/lib/opendcc/usd_editor/layer_cmds/entry_point.cpp",
+      41,
+      "CommandRegistry::register_command(commands::ReloadLayerCommand::cmd_name, commands::ReloadLayerCommand::cmd_syntax(),"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.layer_cmds/lib/opendcc/usd_editor/layer_cmds/layer_file_commands.cpp",
+      30,
+      "std::string commands::SaveLayerCommand::cmd_name = \"save_layer\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.layer_cmds/lib/opendcc/usd_editor/layer_cmds/layer_file_commands.cpp",
+      73,
+      "std::string commands::RetargetLayerCommand::cmd_name = \"retarget_layer\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.layer_cmds/lib/opendcc/usd_editor/layer_cmds/layer_file_commands.cpp",
+      186,
+      "std::string commands::ReloadLayerCommand::cmd_name = \"reload_layer\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.layer_cmds/lib/opendcc/usd_editor/layer_cmds/move_sublayer.cpp",
+      24,
+      "std::string commands::MoveSubLayerCommand::cmd_name = \"move_sublayer\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.layer_cmds/lib/opendcc/usd_editor/layer_cmds/mute_layer.cpp",
+      22,
+      "std::string commands::MuteLayerCommand::cmd_name = \"mute_layer\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.layer_cmds/lib/opendcc/usd_editor/layer_cmds/remove_sublayer.cpp",
+      22,
+      "std::string commands::RemoveSubLayerCommand::cmd_name = \"remove_sublayer\";"
+    ],
+    [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.layer_cmds/lib/opendcc/usd_editor/layer_cmds/set_edit_target.cpp",
+      21,
+      "std::string commands::SetEditTargetCommand::cmd_name = \"set_edit_target\";"
+    ]
+  ],
+  "policies": {
+    "create": {
+      "entry": "actions/create_prim.py → common_cmds/create_prim.cpp",
+      "native": "Create > Geometry > Cube",
+      "scope": "new immediate Xform and Visual mesh",
+      "sdk": "create_box@1",
+      "sideEffect": "World revision",
+      "authorization": "enrolled local test review",
+      "preview": null,
+      "undo": "reviewed restore",
+      "status": "LIMITED",
+      "managed": "reroute",
+      "followup": "0.7",
+      "evidence": "round1Y/events.jsonl"
+    },
+    "move": {
+      "entry": "common_tools/viewport_move_tool_context.cpp → viewport_move_tool_command.cpp",
+      "native": "W / move",
+      "scope": "single registered box, translation only",
+      "sdk": "translate@1",
+      "sideEffect": "World revision",
+      "authorization": "enrolled local test review",
+      "preview": "anonymous layer",
+      "undo": "reviewed restore",
+      "status": "LIMITED",
+      "managed": "reroute",
+      "followup": "0.7",
+      "evidence": "round1Y/events.jsonl"
+    },
+    "display": {
+      "entry": "usd_details_view.py VariantComboBox.updateVariantSelection",
+      "native": "Metadata > displayState",
+      "scope": "shown / hidden only",
+      "sdk": "visibility@1",
+      "sideEffect": "World revision",
+      "authorization": "enrolled local test review",
+      "preview": null,
+      "undo": "reviewed restore",
+      "status": "LIMITED",
+      "managed": "reroute",
+      "followup": "0.8",
+      "evidence": "round1Y/events.jsonl"
+    },
+    "history": {
+      "entry": "startup.py → app/core/undo/stack.cpp",
+      "native": "undo_action / redo_action",
+      "scope": "session navigation",
+      "sdk": "world.rollback_revision",
+      "sideEffect": "World revision",
+      "authorization": "enrolled local test review",
+      "preview": null,
+      "undo": "reviewed restore",
+      "status": "LIMITED",
+      "managed": "reroute",
+      "followup": "0.9a",
+      "evidence": "round1Y/events.jsonl"
+    },
+    "model": {
+      "entry": "common_cmds entry_point.cpp",
+      "native": "create_mesh / duplicate / remove / pivot / rotate / scale / parent",
+      "scope": "geometry or hierarchy",
+      "sdk": null,
+      "sideEffect": "potential native writes",
+      "authorization": "none",
+      "preview": null,
+      "undo": null,
+      "status": "NOT_MIGRATED",
+      "managed": "not allowed",
+      "followup": "0.7",
+      "evidence": "native inventory only"
+    },
+    "appearance": {
+      "entry": "common_cmds/assign_material.cpp and create_camera_from_view.cpp",
+      "native": "material / lights / camera",
+      "scope": "looks and optics",
+      "sdk": null,
+      "sideEffect": "potential native writes",
+      "authorization": "none",
+      "preview": null,
+      "undo": null,
+      "status": "NOT_MIGRATED",
+      "managed": "not allowed",
+      "followup": "0.8",
+      "evidence": "native inventory only"
+    },
+    "outliner": {
+      "entry": "usd_stage_data_source.cpp toggle_column / outliner.py",
+      "native": "Delete / cut / copy / paste / rename / visibility",
+      "scope": "direct prim edits",
+      "sdk": null,
+      "sideEffect": "potential native writes",
+      "authorization": "none",
+      "preview": null,
+      "undo": null,
+      "status": "NOT_MIGRATED",
+      "managed": "not allowed",
+      "followup": "0.9a",
+      "evidence": "native inventory only"
+    },
+    "files": {
+      "entry": "file_menu.py and layer_cmds",
+      "native": "save / export / new / open / reload / layer / edit target / reference",
+      "scope": "file, session or composition",
+      "sdk": null,
+      "sideEffect": "potential native writes",
+      "authorization": "none",
+      "preview": null,
+      "undo": null,
+      "status": "NOT_MIGRATED",
+      "managed": "not allowed",
+      "followup": "0.9a",
+      "evidence": "native inventory only"
+    },
+    "plugins": {
+      "entry": "startup.py and package entry points",
+      "native": "script editor / plug-in manager / layer text",
+      "scope": "external execution",
+      "sdk": null,
+      "sideEffect": "potential native writes",
+      "authorization": "none",
+      "preview": null,
+      "undo": null,
+      "status": "NOT_MIGRATED",
+      "managed": "not allowed",
+      "followup": "Phase 2 security review",
+      "evidence": "native inventory only"
+    },
+    "other": {
+      "entry": "OpenDCC packages",
+      "native": "unknown / render / expressions / timeline",
+      "scope": "unmigrated",
+      "sdk": null,
+      "sideEffect": "potential native writes",
+      "authorization": "none",
+      "preview": null,
+      "undo": null,
+      "status": "NOT_MIGRATED",
+      "managed": "not allowed",
+      "followup": "0.9c or animation",
+      "evidence": "native inventory only"
+    },
+    "view": {
+      "entry": "viewport_gl_widget.cpp",
+      "native": "camera navigation / select",
+      "scope": "UI interaction",
+      "sdk": null,
+      "sideEffect": "interaction",
+      "authorization": "none",
+      "preview": null,
+      "undo": null,
+      "status": "UI",
+      "managed": "viewport only",
+      "followup": "UI",
+      "evidence": "native inventory only"
+    }
+  },
+  "coverage": "Named actions in managed main window at attachment and literal common_cmds/common_tools/layer_cmds registrations. Not a census of dynamic menus, external code or every key combination."
+}

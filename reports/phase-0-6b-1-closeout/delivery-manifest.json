@@ -1,0 +1,146 @@
+{
+  "base": "de6bc639bcaad8fe187132a6384d07e2bbf7ce61",
+  "tested": "fa96af16e011ed87ed352a0674c09de0cdf82aaa",
+  "files": {
+    "docs/architecture/OPENDCC_WORLD_UI_INTEGRATION_CLOSEOUT_0_6B_1.md": [
+      2912,
+      "5367bf8cbbb148faa0bf7af89e84b902904b9d4faf051e70cceab36b29f91acc"
+    ],
+    "docs/decisions/phase06b1-closeout.md": [
+      769,
+      "f9e6db14cf79b3279672cb71b44bd6456444b13697a3d450a6287d9cf8e86f9e"
+    ],
+    "docs/learning_notes/phase-0-6b-1-closeout.md": [
+      1440,
+      "9f5c4084fd6bed7a653239b989a86dcf65a6ab6c5fe3d81964501cf7e750e1fa"
+    ],
+    "docs/sdk/WORLD_SDK_UI_INTEGRATION_GUIDE_0_6B_1_CLOSEOUT.md": [
+      3295,
+      "6e35d6c73a2d485b4444c13a2021554fbb14c9b96fb4c4faf94585e1e0bd672e"
+    ],
+    "experiments/world06b1_closeout/gui/dcc_user_setup.py": [
+      11363,
+      "baa7036227c63d81406cbc201e68157a2a24a882185dcbc108800a4acc8558ee"
+    ],
+    "experiments/world06b1_closeout/gui/gesture.py": [
+      679,
+      "3707a516f4ce40410f3422f61f48f1cf7481b507863020282d2aa1392febe83f"
+    ],
+    "experiments/world06b1_closeout/legacy.sh": [
+      1683,
+      "4f0357b6a87337279b6871a0dec63d674c60a1d805fb50960691ced1466e62c3"
+    ],
+    "experiments/world06b1_closeout/legacy/dcc_user_setup.py": [
+      1399,
+      "a1e4544082d56e447cdd2a6d4e32ae37c8841513a3df99ac50314b7072b237fb"
+    ],
+    "experiments/world06b1_closeout/metrics.py": [
+      3398,
+      "bb40c65c1c971978dd9858f981c14a05c8e392f6f1a14b99f2f187eb77ee04d2"
+    ],
+    "experiments/world06b1_closeout/replay.py": [
+      1298,
+      "9ceb87c76d72b6f6dc4e0f73028c613bd64c191d76effcc2cb6a22a5804cf348"
+    ],
+    "experiments/world06b1_closeout/test_entry.py": [
+      3401,
+      "cb93c50fa2fd5367600ebd5e0cce7ebb6b8d620b4f5e71ddfa3d7de83ddb137a"
+    ],
+    "experiments/world06b1_closeout/verify.py": [
+      5998,
+      "3cf2db5fee482f536f36078d3ee287a0eb8eb94cae85dcfb87f9f0ac816c7951"
+    ],
+    "reports/PHASE_0_6B_1_CLOSEOUT_REPORT.md": [
+      4325,
+      "8264d5c32afcc52042196f7d30ca280eabaefef3fc607ecc8357f35b0df63a10"
+    ],
+    "reports/phase-0-6b-1-closeout/contact.png": [
+      157197,
+      "4d3d5720f0b592623b61e1675bc4bd7896527aa5d50c5f2d7a535e4ac1881023"
+    ],
+    "reports/phase-0-6b-1-closeout/gates.json": [
+      7174,
+      "611a33871a4c3e80611becd5d0eb5c45ce998b0f13773d71de5a86283efb05f7"
+    ],
+    "reports/phase-0-6b-1-closeout/git-and-identity.json": [
+      1423,
+      "11bae9de568aecdcc5cbd72b35647383cdd490428e6c5d8091fab2612205678b"
+    ],
+    "reports/phase-0-6b-1-closeout/hardening-delta.json": [
+      3232,
+      "85d5d3baf6e6ead8752b262e6d252d2a5441505bd2c8389313bd3678f126d7bb"
+    ],
+    "reports/phase-0-6b-1-closeout/known-limitations.md": [
+      941,
+      "eceaffcc76d60c26e088a092bfd65c19e0d9a10849498b5d5ac5602a11598a91"
+    ],
+    "reports/phase-0-6b-1-closeout/latency-and-resources.json": [
+      6666,
+      "b88a431ba35017a67eb98c43b68e86816085bcebbc92653d23aeced297ba95e5"
+    ],
+    "reports/phase-0-6b-1-closeout/local-artifacts-manifest.json": [
+      413142,
+      "ff7c780185f69398f85e875d68d0fa0427b953931b8a9801b2c5b9be96cf1e37"
+    ],
+    "reports/phase-0-6b-1-closeout/multi-object-cases.json": [
+      47065,
+      "5a5d71fd1b639f7ec1dc68cdd02981dc7db48fc309c5ec4f3e1ec6ce7f85ff55"
+    ],
+    "reports/phase-0-6b-1-closeout/native-entry-and-command-evidence.json": [
+      21728,
+      "6b76c690dfdbfd24c8dd5403b6522376017f53cc386bb60509d485a8d7ace349"
+    ],
+    "reports/phase-0-6b-1-closeout/protection.json": [
+      5473,
+      "ef847544dc7dc9fce9c3ec66237cf33b78cc80d3dba9438678533f121a24ec55"
+    ],
+    "reports/phase-0-6b-1-closeout/stage-and-preview-recovery.json": [
+      25601,
+      "1cb7882e1a1d64a735421d04e0ce8cbe7e2365614f76fc006db9598f879ee147"
+    ],
+    "reports/phase-0-6b-1-closeout/summary.json": [
+      1110,
+      "94219a300cbe74c90d2fc43ac8d28aa0428cfa530efff1c362bb2b169dff30a2"
+    ],
+    "reports/phase-0-6b-1-closeout/test-results.json": [
+      20113,
+      "2b034a1cbbd1a62e327e3f43a0765642a9b895fde94c50c3f9ab2a2e38f557e3"
+    ],
+    "scripts/opendcc/managed_world.py": [
+      6756,
+      "4a96bbfcfeaedb2a161618d3d73600854abe66e63cedf24aba58274d25e5ee24"
+    ],
+    "scripts/opendcc/synthetic_world.py": [
+      3988,
+      "a51eae588fed63185ce8c391c342700754129baee2ef3aa3bd708a05b80913d0"
+    ],
+    "src/hitchcock/dcc/managed.py": [
+      7839,
+      "725ad56cd4f33196ee5035e9ad30d89326de8d08d3f417189db8c0e8831aab9f"
+    ],
+    "src/hitchcock/dcc/world_store.py": [
+      12141,
+      "b9a215beebce4c49e5470841f5fa58efc89a52eac3d442c6c9d99421e1aeb69c"
+    ],
+    "src/hitchcock/managed_client.py": [
+      5546,
+      "1bd55da0ab7fe7974d14903cb197e3e7ac38d6f44b629230567a36a8131b8681"
+    ],
+    "src/hitchcock/world.py": [
+      11437,
+      "6e8e7d8200b7d649a73b2a137b3d29cc94d53e21f99dcc53e11cce4310eebdec"
+    ],
+    "studio/packages/hitchcock/python/world/command_bridge.py": [
+      30203,
+      "9a55be65dfc398ce6afce82a5744221f68619c5268ff68f6de6474be0aa298e6"
+    ],
+    "studio/packages/hitchcock/python/world/dcc_user_setup.py": [
+      505,
+      "155fa91ff424b97a69c85b37b509414e5870301737bdcdb6de3bd77e65fb9d85"
+    ]
+  },
+  "excludes": [
+    "delivery-manifest.json",
+    "tracked-checksums.sha256"
+  ]
+}

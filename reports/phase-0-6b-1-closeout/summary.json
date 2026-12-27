@@ -1,0 +1,26 @@
+{
+  "snapshot": "MERGE_REVIEW_PASS",
+  "scope": "LIMITED",
+  "tested": "fa96af16e011ed87ed352a0674c09de0cdf82aaa",
+  "tests": 345,
+  "additional": 4,
+  "groups": 4,
+  "source": {
+    "abi": "cpython-312-x86_64-linux-gnu",
+    "code": "51abed00ccb5116b4c86dbe8d0d011d1e4088c1a36bdbf5159a3572b799969c4",
+    "device": "cpu",
+    "executable": "1ce364d379dff1fbdf5cef0ba079148daaa997edca9e6be0f8180743e573e8fa",
+    "launcher": "9b1768733ee3e780f5b5234db6c6107fc4ace9cdd09a5e06f6a9d29383fc69c6",
+    "manifest": "c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c",
+    "protocol": "3",
+    "provider": "ordinary.cpu",
+    "registry": "09e6970caf23a1d9582006aaa7e576fabcf58e861c5a96bfcd0a286504bb6da7",
+    "runtime": "dcc-worker",
+    "schema": "dc1e77ca938b7380a1ea81b8f75d4be2044abace02785729bf1ee70a11a1bebe",
+    "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+    "source": "cf3686326ec3b17f4897e4ab59e305793afb4f67"
+  },
+  "exitReceipt": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/git-exit/remote-receipt.json",
+  "CX1": "NOT_RUN",
+  "CX2": "NOT_RUN"
+}

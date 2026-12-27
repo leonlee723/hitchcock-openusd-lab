@@ -1,0 +1,127 @@
+{
+  "users": {
+    ".vscode/settings.json": [
+      563,
+      "fc9cd8d67c8698686153f8c68cb5bf426d8bfcb6285830fe1fb9c3583b7e782e"
+    ],
+    "prompts/OPENUSD_PHASE_0_6B_1_CLOSEOUT_PROMPT.md": [
+      58440,
+      "4122026b457550ef64055f3b82ef5fe0f5efaae1d53db370b219ec010fe1d437"
+    ],
+    "prompts/OPENUSD_PHASE_0_6B_1_PROMPT.md": [
+      63211,
+      "88fbcc68855f64e191f175610e666d136654086b36585a6efc19a6988d4598e3"
+    ],
+    "prompts/OPENUSD_PHASE_0_6B_PROMPT.md": [
+      64257,
+      "57dad7238ae25c73bdd3fc967034715914f92c73b6ba791567845e53bf6e9e94"
+    ],
+    "prompts/OPENUSD_PHASE_0_6R_1_CLOSEOUT_PROMPT.md": [
+      36212,
+      "840a72ab56193e8b6eb003fd1138a21cc84e64ffedddb34cf9c206a908507509"
+    ]
+  },
+  "initialStatus": [
+    " M .vscode/settings.json",
+    "?? prompts/OPENUSD_PHASE_0_6B_1_CLOSEOUT_PROMPT.md",
+    "?? prompts/OPENUSD_PHASE_0_6B_1_PROMPT.md",
+    "?? prompts/OPENUSD_PHASE_0_6B_PROMPT.md",
+    "?? prompts/OPENUSD_PHASE_0_6R_1_CLOSEOUT_PROMPT.md"
+  ],
+  "history": [
+    "44 697 42 7d29099f9b89b4b70f4a5939636f89d4bc2bae2ec7fd0d4b781e4c4a3573e5d4",
+    "4 111 110 105",
+    "5 110 109 595",
+    "6a 402 401 784",
+    "6a-1 177 176 1676",
+    "6r 226 225 1623",
+    "6r-1 1169 1168 4928",
+    "Newton 14",
+    "SOURCE_PRISTINE 10",
+    "SOURCE_CUSTOM 10",
+    "verified 28 590",
+    "verified 348",
+    "verified 291",
+    "a931ac742a01e3fb12221f87473cb7662eefbf5dadc73b37e55e571fba167065  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/audit/cb101.stat",
+    "6627d217ddc5dbfcda3c0ccfb85c79879c98cb130d084521be2790b58f11ecee  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/audit/critical.sha",
+    "protected"
+  ],
+  "recheck": [
+    "44 697 42 7d29099f9b89b4b70f4a5939636f89d4bc2bae2ec7fd0d4b781e4c4a3573e5d4",
+    "4 111 110 105",
+    "5 110 109 595",
+    "6a 402 401 784",
+    "6a-1 177 176 1676",
+    "6r 226 225 1623",
+    "6r-1 1169 1168 4928",
+    "Newton 14",
+    "SOURCE_PRISTINE 10",
+    "SOURCE_CUSTOM 10",
+    "verified 28 590",
+    "verified 348",
+    "verified 291",
+    "49 2355",
+    "45",
+    "a931ac742a01e3fb12221f87473cb7662eefbf5dadc73b37e55e571fba167065  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/audit/final.stat",
+    "6627d217ddc5dbfcda3c0ccfb85c79879c98cb130d084521be2790b58f11ecee  /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/audit/critical.sha",
+    "protected"
+  ],
+  "thirdPartyDiff": [],
+  "historicalReportsDiff": [],
+  "candidateReceipt": [
+    11878,
+    "9828b36f8f912702cfd5e91d7efae9c457edcaa60aad663cff25d974273d6b12"
+  ],
+  "candidate": "49 2355\n45\n",
+  "checksums": [
+    "docs/architecture/OPENDCC_MANAGED_WORLD_POLICY_0_6B_1.md: 成功",
+    "docs/architecture/OPENDCC_STAGE_SYNC_AND_PREVIEW_0_6B_1.md: 成功",
+    "docs/architecture/OPENDCC_WORLD_COMMAND_BRIDGE_0_6B_1.md: 成功",
+    "docs/architecture/WORLD_NATIVE_UNDO_REDO_0_6B_1.md: 成功",
+    "docs/decisions/phase06b1-opendcc-world-sdk.md: 成功",
+    "docs/learning_notes/phase-0-6b-1-ui-world.md: 成功",
+    "docs/sdk/OPENDCC_COMMAND_MIGRATION_MATRIX_0_6B_1.json: 成功",
+    "docs/sdk/WORLD_CAPABILITY_MIGRATION_0_6B_1.json: 成功",
+    "docs/sdk/WORLD_SDK_API_REFERENCE_0_6B_1.md: 成功",
+    "docs/sdk/WORLD_SDK_UI_INTEGRATION_GUIDE_0_6B_1.md: 成功",
+    "experiments/world06b1/README.md: 成功",
+    "experiments/world06b1/catalog.py: 成功",
+    "experiments/world06b1/client_cli.py: 成功",
+    "experiments/world06b1/gui/bridge.py: 成功",
+    "experiments/world06b1/gui/dcc_user_setup.py: 成功",
+    "experiments/world06b1/gui/gesture.py: 成功",
+    "experiments/world06b1/gui/guard_cases.py: 成功",
+    "experiments/world06b1/launch.sh: 成功",
+    "experiments/world06b1/matrix.sh: 成功",
+    "experiments/world06b1/metrics.py: 成功",
+    "experiments/world06b1/migration.py: 成功",
+    "experiments/world06b1/mirror.py: 成功",
+    "experiments/world06b1/preflight.py: 成功",
+    "experiments/world06b1/provision.py: 成功",
+    "experiments/world06b1/record.sh: 成功",
+    "experiments/world06b1/session.sh: 成功",
+    "experiments/world06b1/test_contract.py: 成功",
+    "experiments/world06b1/test_managed.py: 成功",
+    "experiments/world06b1/verify.py: 成功",
+    "reports/PHASE_0_6B_1_REPORT.md: 成功",
+    "reports/phase-0-6b-1/baseline-and-protection.json: 成功",
+    "reports/phase-0-6b-1/bridge-and-runtime-identity.json: 成功",
+    "reports/phase-0-6b-1/command-migration-summary.json: 成功",
+    "reports/phase-0-6b-1/delivery-manifest.json: 成功",
+    "reports/phase-0-6b-1/gates.json: 成功",
+    "reports/phase-0-6b-1/jobs.json: 成功",
+    "reports/phase-0-6b-1/known-limitations.md: 成功",
+    "reports/phase-0-6b-1/latency-and-resources.json: 成功",
+    "reports/phase-0-6b-1/local-artifacts-manifest.json: 成功",
+    "reports/phase-0-6b-1/review.png: 成功",
+    "reports/phase-0-6b-1/sheet.png: 成功",
+    "reports/phase-0-6b-1/summary.json: 成功",
+    "reports/phase-0-6b-1/tests.json: 成功",
+    "reports/phase-0-6b-1/ui-e2e-cases.json: 成功",
+    "src/hitchcock/dcc/managed.py: 成功",
+    "src/hitchcock/dcc/world_store.py: 成功",
+    "src/hitchcock/managed_client.py: 成功",
+    "src/hitchcock/world.py: 成功"
+  ],
+  "scope": "Historical commits and original evidence. SDK / release inventory stat + critical SHA-256. No user files staged."
+}

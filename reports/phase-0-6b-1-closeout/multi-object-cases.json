@@ -1,0 +1,1474 @@
+[
+  {
+    "approved": "session6063a3ce85224eb782a14fad242f6781",
+    "direct": "session4c4f443395a74184ad8441ae85db95dc",
+    "frames": [
+      {
+        "event": "frame",
+        "t": 304934.407253927,
+        "utc": 1798381285.6425433,
+        "pid": 673909,
+        "name": "initial",
+        "rev": 0,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbY/world-lab/session6063a3ce85224eb782a14fad242f6781/session6063a3ce85224eb782a14fad242f6781/entry.usda",
+        "selection": [],
+        "state": {},
+        "win": 88080414,
+        "stack": 0,
+        "cursor": 0,
+        "sha": "fee57a2e3ef6f026e0194825a42a7b2364e128da526282a317ad3ff0cdb3ed0d"
+      },
+      {
+        "event": "frame",
+        "t": 304940.471324283,
+        "utc": 1798381291.7066138,
+        "pid": 673909,
+        "name": "r1",
+        "rev": 1,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbY/world-lab/session6063a3ce85224eb782a14fad242f6781/session6063a3ce85224eb782a14fad242f6781/snapshot-16d7c0eedc154a9cb38f5bc17cccc478.usda",
+        "selection": [
+          "/Assembly/Rack/Leg_A"
+        ],
+        "state": {
+          "/Assembly/Rack/Leg_A": {
+            "xyz": [
+              -1.25,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 1,
+        "cursor": 1,
+        "sha": "7e1f4a77c64e51cbe37dfece01f4ebdfe7c1658767577ca7097ac3a966a762df"
+      },
+      {
+        "event": "frame",
+        "t": 304946.624101776,
+        "utc": 1798381297.8593915,
+        "pid": 673909,
+        "name": "r2",
+        "rev": 2,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbY/world-lab/session6063a3ce85224eb782a14fad242f6781/session6063a3ce85224eb782a14fad242f6781/snapshot-c663696f419b4b399d9d107670001ef5.usda",
+        "selection": [
+          "/Assembly/Rack/Brace_B"
+        ],
+        "state": {
+          "/Assembly/Rack/Leg_A": {
+            "xyz": [
+              -1.25,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          },
+          "/Assembly/Rack/Brace_B": {
+            "xyz": [
+              0.35,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 2,
+        "cursor": 2,
+        "sha": "934eb7d741561a96d09772558f00be4b049c66730e2c0c0f30d17cdb3903bcce"
+      },
+      {
+        "event": "frame",
+        "t": 304951.798140218,
+        "utc": 1798381303.0334299,
+        "pid": 673909,
+        "name": "r3",
+        "rev": 3,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbY/world-lab/session6063a3ce85224eb782a14fad242f6781/session6063a3ce85224eb782a14fad242f6781/snapshot-16d7c0eedc154a9cb38f5bc17cccc478.usda",
+        "selection": [],
+        "state": {
+          "/Assembly/Rack/Leg_A": {
+            "xyz": [
+              -1.25,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 2,
+        "cursor": 1,
+        "sha": "923951a24c6a7b4d280afe859d873869827b0f8a8f29240d63fa460b6bf241ef"
+      },
+      {
+        "event": "frame",
+        "t": 304957.047251435,
+        "utc": 1798381308.282541,
+        "pid": 673909,
+        "name": "r4",
+        "rev": 4,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbY/world-lab/session6063a3ce85224eb782a14fad242f6781/session6063a3ce85224eb782a14fad242f6781/snapshot-c663696f419b4b399d9d107670001ef5.usda",
+        "selection": [],
+        "state": {
+          "/Assembly/Rack/Leg_A": {
+            "xyz": [
+              -1.25,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          },
+          "/Assembly/Rack/Brace_B": {
+            "xyz": [
+              0.35,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 2,
+        "cursor": 2,
+        "sha": "4c89bc4b6792e18cadb74b3b2fcf261f4e7edcf23a36f7d30ea8a8675131be5d"
+      },
+      {
+        "event": "frame",
+        "t": 304976.450978995,
+        "utc": 1798381327.6862686,
+        "pid": 673909,
+        "name": "r5",
+        "rev": 5,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbY/world-lab/session6063a3ce85224eb782a14fad242f6781/session6063a3ce85224eb782a14fad242f6781/snapshot-3c7fed071ba74b81bf874bb67ba02fd0.usda",
+        "selection": [
+          "/Assembly/Rack/Leg_A"
+        ],
+        "state": {
+          "/Assembly/Rack/Leg_A": {
+            "xyz": [
+              -0.5509884532713525,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          },
+          "/Assembly/Rack/Brace_B": {
+            "xyz": [
+              0.35,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 3,
+        "cursor": 3,
+        "sha": "0a1ab860262b42dddfd8fd957df4dfd967bb6a20952d74754a62fe8fdc92f6f3"
+      },
+      {
+        "event": "frame",
+        "t": 304988.318281029,
+        "utc": 1798381339.5535705,
+        "pid": 673909,
+        "name": "r6",
+        "rev": 6,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbY/world-lab/session6063a3ce85224eb782a14fad242f6781/session6063a3ce85224eb782a14fad242f6781/snapshot-33d1173e83f04de09c37f75b9c78f39d.usda",
+        "selection": [
+          "/Assembly/Rack/Brace_B"
+        ],
+        "state": {
+          "/Assembly/Rack/Leg_A": {
+            "xyz": [
+              -0.5509884532713525,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          },
+          "/Assembly/Rack/Brace_B": {
+            "xyz": [
+              1.049011546728647,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 4,
+        "cursor": 4,
+        "sha": "6223f3b22a2997697020de955c07ed4e64dbae8df6bb03480d0f88fb317daae6"
+      },
+      {
+        "event": "frame",
+        "t": 304994.594752408,
+        "utc": 1798381345.830042,
+        "pid": 673909,
+        "name": "r7",
+        "rev": 7,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbY/world-lab/session6063a3ce85224eb782a14fad242f6781/session6063a3ce85224eb782a14fad242f6781/snapshot-187723efa82d42438c5c13c218250811.usda",
+        "selection": [
+          "/Assembly/Rack/Leg_A"
+        ],
+        "state": {
+          "/Assembly/Rack/Leg_A": {
+            "xyz": [
+              -0.5509884532713525,
+              0.0,
+              0.0
+            ],
+            "value": "invisible"
+          },
+          "/Assembly/Rack/Brace_B": {
+            "xyz": [
+              1.049011546728647,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 5,
+        "cursor": 5,
+        "sha": "24671236e2bee7741b829c06e39b70eeaee3e7cde2e298070fdf5ed7ba93de2e"
+      },
+      {
+        "event": "frame",
+        "t": 305001.185609539,
+        "utc": 1798381352.4208994,
+        "pid": 673909,
+        "name": "r8",
+        "rev": 8,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbY/world-lab/session6063a3ce85224eb782a14fad242f6781/session6063a3ce85224eb782a14fad242f6781/snapshot-c8a35ff5dd624ed79f9a2a1f41e2a684.usda",
+        "selection": [
+          "/Assembly/Rack/Brace_B"
+        ],
+        "state": {
+          "/Assembly/Rack/Leg_A": {
+            "xyz": [
+              -0.5509884532713525,
+              0.0,
+              0.0
+            ],
+            "value": "invisible"
+          },
+          "/Assembly/Rack/Brace_B": {
+            "xyz": [
+              1.049011546728647,
+              0.0,
+              0.0
+            ],
+            "value": "invisible"
+          }
+        },
+        "win": 88080414,
+        "stack": 6,
+        "cursor": 6,
+        "sha": "1549f764a1a17e8d6304b14d24241e3074e13e5d55a05b5f97db78642dc4bdf4"
+      },
+      {
+        "event": "frame",
+        "t": 305007.143439154,
+        "utc": 1798381358.378729,
+        "pid": 673909,
+        "name": "r9",
+        "rev": 9,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbY/world-lab/session6063a3ce85224eb782a14fad242f6781/session6063a3ce85224eb782a14fad242f6781/snapshot-9c9c915cdec34a55b3a136b1ace0e67b.usda",
+        "selection": [
+          "/Assembly/Rack/Brace_B"
+        ],
+        "state": {
+          "/Assembly/Rack/Leg_A": {
+            "xyz": [
+              -0.5509884532713525,
+              0.0,
+              0.0
+            ],
+            "value": "invisible"
+          },
+          "/Assembly/Rack/Brace_B": {
+            "xyz": [
+              1.049011546728647,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 0,
+        "cursor": 0,
+        "sha": "4d6cddfb5fe26da725d88870725fd1f7328259a0b688a6a261763264c43dd555"
+      }
+    ],
+    "retained": [
+      {
+        "event": "denied",
+        "t": 304940.47180159,
+        "utc": 1798381291.7070906,
+        "pid": 673909,
+        "why": "CONFLICT"
+      },
+      {
+        "event": "denied",
+        "t": 304940.47220113,
+        "utc": 1798381291.7074902,
+        "pid": 673909,
+        "why": "Invalid name"
+      },
+      {
+        "event": "denied",
+        "t": 304940.472439434,
+        "utc": 1798381291.7077286,
+        "pid": 673909,
+        "why": "Expected three finite metre values"
+      },
+      {
+        "event": "guard",
+        "t": 304940.474255838,
+        "utc": 1798381291.7095451,
+        "pid": 673909,
+        "denied": [
+          "Save Current Layer",
+          "Save Current Layer As",
+          "Script Editor",
+          "USD Layer Text",
+          "USD Layers",
+          "Scripting",
+          "Save Layout",
+          "Delete Layout"
+        ]
+      },
+      {
+        "event": "injection",
+        "t": 304960.913885805,
+        "utc": 1798381312.1491754,
+        "pid": 673909,
+        "session": "#usda 1.0\n(\n    customLayerData = {\n        string foreign = \"retain\"\n    }\n    subLayers = [\n        @anon:0x5b2f9ce1a3b0:preview-4e2e12ab6c5a438497bc2cffb255cc98@,\n        @anon:0x5b2fa9c448c0:independent@\n    ]\n)\n\n",
+        "other": "#usda 1.0\n(\n    customLayerData = {\n        string source = \"independent\"\n    }\n)\n\n"
+      },
+      {
+        "event": "retained",
+        "t": 304962.92542793,
+        "utc": 1798381314.1607175,
+        "pid": 673909,
+        "session": "#usda 1.0\n(\n    customLayerData = {\n        string foreign = \"retain\"\n    }\n    subLayers = [\n        @anon:0x5b2fa9c448c0:independent@\n    ]\n)\n\n",
+        "other": "#usda 1.0\n(\n    customLayerData = {\n        string source = \"independent\"\n    }\n)\n\n"
+      }
+    ],
+    "dragUpdates": [
+      105,
+      105,
+      105
+    ],
+    "events": "hardening/.lab/hbY/hbY/events.jsonl"
+  },
+  {
+    "approved": "session2ac5bdb48e234404863e673b47cbb590",
+    "direct": "session969c19e1657044e397d302427cd554da",
+    "frames": [
+      {
+        "event": "frame",
+        "t": 305027.649499667,
+        "utc": 1798381378.8847892,
+        "pid": 685373,
+        "name": "initial",
+        "rev": 0,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbZ/world-lab/session2ac5bdb48e234404863e673b47cbb590/session2ac5bdb48e234404863e673b47cbb590/entry.usda",
+        "selection": [],
+        "state": {},
+        "win": 88080414,
+        "stack": 0,
+        "cursor": 0,
+        "sha": "c4d0add53bb49a61c0661291bfc679e5ad87cbb5f92cfe397ff3469beeba4910"
+      },
+      {
+        "event": "frame",
+        "t": 305034.702519796,
+        "utc": 1798381385.937811,
+        "pid": 685373,
+        "name": "r1",
+        "rev": 1,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbZ/world-lab/session2ac5bdb48e234404863e673b47cbb590/session2ac5bdb48e234404863e673b47cbb590/snapshot-a9a505a1cf21444898b4fbc0275257ca.usda",
+        "selection": [
+          "/Item/Container/Leg_A"
+        ],
+        "state": {
+          "/Item/Container/Leg_A": {
+            "xyz": [
+              -1.25,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 1,
+        "cursor": 1,
+        "sha": "c686c8f8138d876a07d222671390b9017f06224516365077623dbb8128a63592"
+      },
+      {
+        "event": "frame",
+        "t": 305042.213136084,
+        "utc": 1798381393.4484258,
+        "pid": 685373,
+        "name": "r2",
+        "rev": 2,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbZ/world-lab/session2ac5bdb48e234404863e673b47cbb590/session2ac5bdb48e234404863e673b47cbb590/snapshot-6d15c2fa0d5446a6a1bbe3bce3d7a3db.usda",
+        "selection": [
+          "/Item/Container/Brace_B"
+        ],
+        "state": {
+          "/Item/Container/Leg_A": {
+            "xyz": [
+              -1.25,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          },
+          "/Item/Container/Brace_B": {
+            "xyz": [
+              0.35000000000000003,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 2,
+        "cursor": 2,
+        "sha": "41f17ead3fe54ff2c301072c48ba56a52d662d52ca71b0fcfb39963edbd66045"
+      },
+      {
+        "event": "frame",
+        "t": 305047.915414927,
+        "utc": 1798381399.1507046,
+        "pid": 685373,
+        "name": "r3",
+        "rev": 3,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbZ/world-lab/session2ac5bdb48e234404863e673b47cbb590/session2ac5bdb48e234404863e673b47cbb590/snapshot-a9a505a1cf21444898b4fbc0275257ca.usda",
+        "selection": [],
+        "state": {
+          "/Item/Container/Leg_A": {
+            "xyz": [
+              -1.25,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 2,
+        "cursor": 1,
+        "sha": "3c3c272c19b2fa9985b98dafe448fd79b8db339228125c54af8d54de431052b8"
+      },
+      {
+        "event": "frame",
+        "t": 305053.301766941,
+        "utc": 1798381404.5370564,
+        "pid": 685373,
+        "name": "r4",
+        "rev": 4,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbZ/world-lab/session2ac5bdb48e234404863e673b47cbb590/session2ac5bdb48e234404863e673b47cbb590/snapshot-6d15c2fa0d5446a6a1bbe3bce3d7a3db.usda",
+        "selection": [],
+        "state": {
+          "/Item/Container/Leg_A": {
+            "xyz": [
+              -1.25,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          },
+          "/Item/Container/Brace_B": {
+            "xyz": [
+              0.35000000000000003,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 2,
+        "cursor": 2,
+        "sha": "a33610c14423f9dc1d7e004a1f9cfbe5278bea554e1f5a83648be7b6d97856d0"
+      },
+      {
+        "event": "frame",
+        "t": 305074.638818142,
+        "utc": 1798381425.8741076,
+        "pid": 685373,
+        "name": "r5",
+        "rev": 5,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbZ/world-lab/session2ac5bdb48e234404863e673b47cbb590/session2ac5bdb48e234404863e673b47cbb590/snapshot-6f2b5584a139432582300a1a92bb18b4.usda",
+        "selection": [
+          "/Item/Container/Leg_A"
+        ],
+        "state": {
+          "/Item/Container/Leg_A": {
+            "xyz": [
+              -0.5509884532713527,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          },
+          "/Item/Container/Brace_B": {
+            "xyz": [
+              0.35000000000000003,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 3,
+        "cursor": 3,
+        "sha": "7659b3b43edc7dcfdb981886d03b0f19c975ddc7ea3da1f69c4ccdee808ba519"
+      },
+      {
+        "event": "frame",
+        "t": 305087.879577186,
+        "utc": 1798381439.114867,
+        "pid": 685373,
+        "name": "r6",
+        "rev": 6,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbZ/world-lab/session2ac5bdb48e234404863e673b47cbb590/session2ac5bdb48e234404863e673b47cbb590/snapshot-eb91d295dd3a417697242b516bdf426a.usda",
+        "selection": [
+          "/Item/Container/Brace_B"
+        ],
+        "state": {
+          "/Item/Container/Leg_A": {
+            "xyz": [
+              -0.5509884532713527,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          },
+          "/Item/Container/Brace_B": {
+            "xyz": [
+              1.0490115467286472,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 4,
+        "cursor": 4,
+        "sha": "9d6c6d5f97387c61bc305e539eee546ab09278fb1f4185b0ff4e19bcdac2ce69"
+      },
+      {
+        "event": "frame",
+        "t": 305094.246953997,
+        "utc": 1798381445.4822435,
+        "pid": 685373,
+        "name": "r7",
+        "rev": 7,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbZ/world-lab/session2ac5bdb48e234404863e673b47cbb590/session2ac5bdb48e234404863e673b47cbb590/snapshot-c6bc6af2f36444f394821e4e338a61b8.usda",
+        "selection": [
+          "/Item/Container/Leg_A"
+        ],
+        "state": {
+          "/Item/Container/Leg_A": {
+            "xyz": [
+              -0.5509884532713527,
+              0.0,
+              0.0
+            ],
+            "value": "invisible"
+          },
+          "/Item/Container/Brace_B": {
+            "xyz": [
+              1.0490115467286472,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 5,
+        "cursor": 5,
+        "sha": "7fd8fe0d35d24b1ae2cb366888495f7bb53ae94d263aa7942f300ac15739bbe5"
+      },
+      {
+        "event": "frame",
+        "t": 305100.843148101,
+        "utc": 1798381452.0784376,
+        "pid": 685373,
+        "name": "r8",
+        "rev": 8,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbZ/world-lab/session2ac5bdb48e234404863e673b47cbb590/session2ac5bdb48e234404863e673b47cbb590/snapshot-0a6ad3d236f447418134a35b0cdb7e2d.usda",
+        "selection": [
+          "/Item/Container/Brace_B"
+        ],
+        "state": {
+          "/Item/Container/Leg_A": {
+            "xyz": [
+              -0.5509884532713527,
+              0.0,
+              0.0
+            ],
+            "value": "invisible"
+          },
+          "/Item/Container/Brace_B": {
+            "xyz": [
+              1.0490115467286472,
+              0.0,
+              0.0
+            ],
+            "value": "invisible"
+          }
+        },
+        "win": 88080414,
+        "stack": 6,
+        "cursor": 6,
+        "sha": "6dc65c3a98bc00d8ac271826bdf87e3651441828ba2c0980bd594e720567cc3e"
+      },
+      {
+        "event": "frame",
+        "t": 305106.516975948,
+        "utc": 1798381457.7522655,
+        "pid": 685373,
+        "name": "r9",
+        "rev": 9,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbZ/world-lab/session2ac5bdb48e234404863e673b47cbb590/session2ac5bdb48e234404863e673b47cbb590/snapshot-84de796f5e5343e8aeef3f9e92f45709.usda",
+        "selection": [
+          "/Item/Container/Brace_B"
+        ],
+        "state": {
+          "/Item/Container/Leg_A": {
+            "xyz": [
+              -0.5509884532713527,
+              0.0,
+              0.0
+            ],
+            "value": "invisible"
+          },
+          "/Item/Container/Brace_B": {
+            "xyz": [
+              1.0490115467286472,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 0,
+        "cursor": 0,
+        "sha": "cfa053ac382f08e95ba986db1d7ee540975ead3805137b671c2b30442c953c2f"
+      }
+    ],
+    "retained": [
+      {
+        "event": "denied",
+        "t": 305034.703318295,
+        "utc": 1798381385.938608,
+        "pid": 685373,
+        "why": "CONFLICT"
+      },
+      {
+        "event": "denied",
+        "t": 305034.70403836,
+        "utc": 1798381385.9393277,
+        "pid": 685373,
+        "why": "Invalid name"
+      },
+      {
+        "event": "denied",
+        "t": 305034.704396094,
+        "utc": 1798381385.9396853,
+        "pid": 685373,
+        "why": "Expected three finite metre values"
+      },
+      {
+        "event": "guard",
+        "t": 305034.707441063,
+        "utc": 1798381385.9427307,
+        "pid": 685373,
+        "denied": [
+          "Save Current Layer",
+          "Save Current Layer As",
+          "Script Editor",
+          "USD Layer Text",
+          "USD Layers",
+          "Scripting",
+          "Save Layout",
+          "Delete Layout"
+        ]
+      },
+      {
+        "event": "injection",
+        "t": 305057.657402928,
+        "utc": 1798381408.8926928,
+        "pid": 685373,
+        "session": "#usda 1.0\n(\n    customLayerData = {\n        string foreign = \"retain\"\n    }\n    subLayers = [\n        @anon:0x62fd968e5b40:preview-a89114d902ed4a0b931366a7eeaaa1f6@,\n        @anon:0x62fd95783c70:independent@\n    ]\n)\n\n",
+        "other": "#usda 1.0\n(\n    customLayerData = {\n        string source = \"independent\"\n    }\n)\n\n"
+      },
+      {
+        "event": "retained",
+        "t": 305060.129176619,
+        "utc": 1798381411.3644662,
+        "pid": 685373,
+        "session": "#usda 1.0\n(\n    customLayerData = {\n        string foreign = \"retain\"\n    }\n    subLayers = [\n        @anon:0x62fd95783c70:independent@\n    ]\n)\n\n",
+        "other": "#usda 1.0\n(\n    customLayerData = {\n        string source = \"independent\"\n    }\n)\n\n"
+      }
+    ],
+    "dragUpdates": [
+      105,
+      105,
+      105
+    ],
+    "events": "hardening/.lab/hbZ/hbZ/events.jsonl"
+  },
+  {
+    "approved": "session7e1dabdd839b4883978bb4c45475782e",
+    "direct": "session5fce212d5e564cb69bc1d953b73949be",
+    "frames": [
+      {
+        "event": "frame",
+        "t": 305245.852042028,
+        "utc": 1798381597.0873318,
+        "pid": 705935,
+        "name": "initial",
+        "rev": 0,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeY/world-lab/session7e1dabdd839b4883978bb4c45475782e/session7e1dabdd839b4883978bb4c45475782e/entry.usda",
+        "selection": [],
+        "state": {},
+        "win": 88080414,
+        "stack": 0,
+        "cursor": 0,
+        "sha": "fee57a2e3ef6f026e0194825a42a7b2364e128da526282a317ad3ff0cdb3ed0d"
+      },
+      {
+        "event": "frame",
+        "t": 305252.789382611,
+        "utc": 1798381604.0246723,
+        "pid": 705935,
+        "name": "r1",
+        "rev": 1,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeY/world-lab/session7e1dabdd839b4883978bb4c45475782e/session7e1dabdd839b4883978bb4c45475782e/snapshot-e79a0eacb38646c4a5f336e3e044813c.usda",
+        "selection": [
+          "/Assembly/Rack/Rail_X"
+        ],
+        "state": {
+          "/Assembly/Rack/Rail_X": {
+            "xyz": [
+              -1.25,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 1,
+        "cursor": 1,
+        "sha": "9787f269c6910428d4570dbbcc1fd78509a2a30576ce9e151ef280560908e1cf"
+      },
+      {
+        "event": "frame",
+        "t": 305259.388014758,
+        "utc": 1798381610.6233044,
+        "pid": 705935,
+        "name": "r2",
+        "rev": 2,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeY/world-lab/session7e1dabdd839b4883978bb4c45475782e/session7e1dabdd839b4883978bb4c45475782e/snapshot-3fd4308c114e4f2a857764147cf92dfa.usda",
+        "selection": [
+          "/Assembly/Rack/Post_Y"
+        ],
+        "state": {
+          "/Assembly/Rack/Rail_X": {
+            "xyz": [
+              -1.25,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          },
+          "/Assembly/Rack/Post_Y": {
+            "xyz": [
+              0.35,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 2,
+        "cursor": 2,
+        "sha": "bbbc6e2851e70480a8e1144f55c7cb7248fb21d93623c7356ad1be35de2da75d"
+      },
+      {
+        "event": "frame",
+        "t": 305265.363783205,
+        "utc": 1798381616.5990727,
+        "pid": 705935,
+        "name": "r3",
+        "rev": 3,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeY/world-lab/session7e1dabdd839b4883978bb4c45475782e/session7e1dabdd839b4883978bb4c45475782e/snapshot-e79a0eacb38646c4a5f336e3e044813c.usda",
+        "selection": [],
+        "state": {
+          "/Assembly/Rack/Rail_X": {
+            "xyz": [
+              -1.25,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 2,
+        "cursor": 1,
+        "sha": "1ed7a11c0042f37971a8d94c7652964c402d37a67e795bcfd58e387c5804c465"
+      },
+      {
+        "event": "frame",
+        "t": 305271.38080318,
+        "utc": 1798381622.6160927,
+        "pid": 705935,
+        "name": "r4",
+        "rev": 4,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeY/world-lab/session7e1dabdd839b4883978bb4c45475782e/session7e1dabdd839b4883978bb4c45475782e/snapshot-3fd4308c114e4f2a857764147cf92dfa.usda",
+        "selection": [],
+        "state": {
+          "/Assembly/Rack/Rail_X": {
+            "xyz": [
+              -1.25,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          },
+          "/Assembly/Rack/Post_Y": {
+            "xyz": [
+              0.35,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 2,
+        "cursor": 2,
+        "sha": "dcfa62228fc17dbd9010d35c56c428742b6be1bd958da4b21a31f88e08efc702"
+      },
+      {
+        "event": "frame",
+        "t": 305294.661823955,
+        "utc": 1798381645.8971136,
+        "pid": 705935,
+        "name": "r5",
+        "rev": 5,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeY/world-lab/session7e1dabdd839b4883978bb4c45475782e/session7e1dabdd839b4883978bb4c45475782e/snapshot-6fddb6e4734f469ba28a2b277ea6aa53.usda",
+        "selection": [
+          "/Assembly/Rack/Rail_X"
+        ],
+        "state": {
+          "/Assembly/Rack/Rail_X": {
+            "xyz": [
+              -0.5509884532713525,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          },
+          "/Assembly/Rack/Post_Y": {
+            "xyz": [
+              0.35,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 3,
+        "cursor": 3,
+        "sha": "57054a01523b62061dcc3160f678119b78165e819c843809c513e06acca812ed"
+      },
+      {
+        "event": "frame",
+        "t": 305309.032667735,
+        "utc": 1798381660.2679574,
+        "pid": 705935,
+        "name": "r6",
+        "rev": 6,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeY/world-lab/session7e1dabdd839b4883978bb4c45475782e/session7e1dabdd839b4883978bb4c45475782e/snapshot-9d2db5470ce34e4aa264ca3692cc513c.usda",
+        "selection": [
+          "/Assembly/Rack/Post_Y"
+        ],
+        "state": {
+          "/Assembly/Rack/Rail_X": {
+            "xyz": [
+              -0.5509884532713525,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          },
+          "/Assembly/Rack/Post_Y": {
+            "xyz": [
+              1.049011546728647,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 4,
+        "cursor": 4,
+        "sha": "1d0d4efd380a299b3e79b422833ca70cd8af2d6e32a90cc70becef3e4370e733"
+      },
+      {
+        "event": "frame",
+        "t": 305316.361042756,
+        "utc": 1798381667.5963326,
+        "pid": 705935,
+        "name": "r7",
+        "rev": 7,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeY/world-lab/session7e1dabdd839b4883978bb4c45475782e/session7e1dabdd839b4883978bb4c45475782e/snapshot-9edd5d9d841e44c7b6dbc90e3f94ceb1.usda",
+        "selection": [
+          "/Assembly/Rack/Rail_X"
+        ],
+        "state": {
+          "/Assembly/Rack/Rail_X": {
+            "xyz": [
+              -0.5509884532713525,
+              0.0,
+              0.0
+            ],
+            "value": "invisible"
+          },
+          "/Assembly/Rack/Post_Y": {
+            "xyz": [
+              1.049011546728647,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 5,
+        "cursor": 5,
+        "sha": "045c53d06dff7a1929979f9368f094596d25ca4fb3191fa58b651cd0b00ad545"
+      },
+      {
+        "event": "frame",
+        "t": 305323.914847656,
+        "utc": 1798381675.1501374,
+        "pid": 705935,
+        "name": "r8",
+        "rev": 8,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeY/world-lab/session7e1dabdd839b4883978bb4c45475782e/session7e1dabdd839b4883978bb4c45475782e/snapshot-eddc82bf2c3544c1a04fe18e5f69e7ee.usda",
+        "selection": [
+          "/Assembly/Rack/Post_Y"
+        ],
+        "state": {
+          "/Assembly/Rack/Rail_X": {
+            "xyz": [
+              -0.5509884532713525,
+              0.0,
+              0.0
+            ],
+            "value": "invisible"
+          },
+          "/Assembly/Rack/Post_Y": {
+            "xyz": [
+              1.049011546728647,
+              0.0,
+              0.0
+            ],
+            "value": "invisible"
+          }
+        },
+        "win": 88080414,
+        "stack": 6,
+        "cursor": 6,
+        "sha": "1549f764a1a17e8d6304b14d24241e3074e13e5d55a05b5f97db78642dc4bdf4"
+      },
+      {
+        "event": "frame",
+        "t": 305330.242640642,
+        "utc": 1798381681.4779303,
+        "pid": 705935,
+        "name": "r9",
+        "rev": 9,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeY/world-lab/session7e1dabdd839b4883978bb4c45475782e/session7e1dabdd839b4883978bb4c45475782e/snapshot-214fee60df6542409e73590617556957.usda",
+        "selection": [
+          "/Assembly/Rack/Post_Y"
+        ],
+        "state": {
+          "/Assembly/Rack/Rail_X": {
+            "xyz": [
+              -0.5509884532713525,
+              0.0,
+              0.0
+            ],
+            "value": "invisible"
+          },
+          "/Assembly/Rack/Post_Y": {
+            "xyz": [
+              1.049011546728647,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 0,
+        "cursor": 0,
+        "sha": "a45aef9ce935c46893176868f785998dc301d021e91e960d4c4d43e78b201d0d"
+      }
+    ],
+    "retained": [
+      {
+        "event": "denied",
+        "t": 305252.789916162,
+        "utc": 1798381604.0252051,
+        "pid": 705935,
+        "why": "CONFLICT"
+      },
+      {
+        "event": "denied",
+        "t": 305252.790322611,
+        "utc": 1798381604.0256119,
+        "pid": 705935,
+        "why": "Invalid name"
+      },
+      {
+        "event": "denied",
+        "t": 305252.790548069,
+        "utc": 1798381604.0258374,
+        "pid": 705935,
+        "why": "Expected three finite metre values"
+      },
+      {
+        "event": "guard",
+        "t": 305252.792355737,
+        "utc": 1798381604.0276449,
+        "pid": 705935,
+        "denied": [
+          "Save Current Layer",
+          "Save Current Layer As",
+          "Script Editor",
+          "USD Layer Text",
+          "USD Layers",
+          "Scripting",
+          "Save Layout",
+          "Delete Layout"
+        ]
+      },
+      {
+        "event": "injection",
+        "t": 305276.460867445,
+        "utc": 1798381627.6961572,
+        "pid": 705935,
+        "session": "#usda 1.0\n(\n    customLayerData = {\n        string foreign = \"retain\"\n    }\n    subLayers = [\n        @anon:0x60de2577a4d0:preview-e6ba05a638f44e349de618ed125417e5@,\n        @anon:0x60de288eab30:independent@\n    ]\n)\n\n",
+        "other": "#usda 1.0\n(\n    customLayerData = {\n        string source = \"independent\"\n    }\n)\n\n"
+      },
+      {
+        "event": "retained",
+        "t": 305278.953300594,
+        "utc": 1798381630.1885903,
+        "pid": 705935,
+        "session": "#usda 1.0\n(\n    customLayerData = {\n        string foreign = \"retain\"\n    }\n    subLayers = [\n        @anon:0x60de288eab30:independent@\n    ]\n)\n\n",
+        "other": "#usda 1.0\n(\n    customLayerData = {\n        string source = \"independent\"\n    }\n)\n\n"
+      }
+    ],
+    "dragUpdates": [
+      105,
+      105,
+      105
+    ],
+    "events": "merge-review/.lab/mergeY/mergeY/events.jsonl"
+  },
+  {
+    "approved": "session024bb2075aa547caa99db244d3c8db8f",
+    "direct": "session82bdf3004acb4384bff87d82f8cf797a",
+    "frames": [
+      {
+        "event": "frame",
+        "t": 305354.159205626,
+        "utc": 1798381705.3944952,
+        "pid": 719917,
+        "name": "initial",
+        "rev": 0,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeZ/world-lab/session024bb2075aa547caa99db244d3c8db8f/session024bb2075aa547caa99db244d3c8db8f/entry.usda",
+        "selection": [],
+        "state": {},
+        "win": 88080414,
+        "stack": 0,
+        "cursor": 0,
+        "sha": "c4d0add53bb49a61c0661291bfc679e5ad87cbb5f92cfe397ff3469beeba4910"
+      },
+      {
+        "event": "frame",
+        "t": 305361.509448239,
+        "utc": 1798381712.7447379,
+        "pid": 719917,
+        "name": "r1",
+        "rev": 1,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeZ/world-lab/session024bb2075aa547caa99db244d3c8db8f/session024bb2075aa547caa99db244d3c8db8f/snapshot-6a2e6d3e0fe840e5a9c0c5e5630f5ece.usda",
+        "selection": [
+          "/Item/Container/Rail_X"
+        ],
+        "state": {
+          "/Item/Container/Rail_X": {
+            "xyz": [
+              -1.25,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 1,
+        "cursor": 1,
+        "sha": "4fe1bebd2fcd2ffa08d282ee556750ef5c572e0b90496d3173d7881f4337e666"
+      },
+      {
+        "event": "frame",
+        "t": 305368.196165421,
+        "utc": 1798381719.431455,
+        "pid": 719917,
+        "name": "r2",
+        "rev": 2,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeZ/world-lab/session024bb2075aa547caa99db244d3c8db8f/session024bb2075aa547caa99db244d3c8db8f/snapshot-d8299dd8500a4e46aefd013b597f1e12.usda",
+        "selection": [
+          "/Item/Container/Post_Y"
+        ],
+        "state": {
+          "/Item/Container/Rail_X": {
+            "xyz": [
+              -1.25,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          },
+          "/Item/Container/Post_Y": {
+            "xyz": [
+              0.35000000000000003,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 2,
+        "cursor": 2,
+        "sha": "46b929bf8e58f1efa68dc59902d5af0fcf14c6f66bd06284289a702ba579838c"
+      },
+      {
+        "event": "frame",
+        "t": 305374.066025016,
+        "utc": 1798381725.3013146,
+        "pid": 719917,
+        "name": "r3",
+        "rev": 3,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeZ/world-lab/session024bb2075aa547caa99db244d3c8db8f/session024bb2075aa547caa99db244d3c8db8f/snapshot-6a2e6d3e0fe840e5a9c0c5e5630f5ece.usda",
+        "selection": [],
+        "state": {
+          "/Item/Container/Rail_X": {
+            "xyz": [
+              -1.25,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 2,
+        "cursor": 1,
+        "sha": "54d99ffe674f8df18c963f65df097fc49f7b0af15b783e0b1501578cdb8b636e"
+      },
+      {
+        "event": "frame",
+        "t": 305379.910619817,
+        "utc": 1798381731.1459093,
+        "pid": 719917,
+        "name": "r4",
+        "rev": 4,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeZ/world-lab/session024bb2075aa547caa99db244d3c8db8f/session024bb2075aa547caa99db244d3c8db8f/snapshot-d8299dd8500a4e46aefd013b597f1e12.usda",
+        "selection": [],
+        "state": {
+          "/Item/Container/Rail_X": {
+            "xyz": [
+              -1.25,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          },
+          "/Item/Container/Post_Y": {
+            "xyz": [
+              0.35000000000000003,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 2,
+        "cursor": 2,
+        "sha": "fa8b340aa9fde46036bb4a355a5ce3aeadd581ba0566401cb1d21e68165ebccc"
+      },
+      {
+        "event": "frame",
+        "t": 305401.440566457,
+        "utc": 1798381752.6758559,
+        "pid": 719917,
+        "name": "r5",
+        "rev": 5,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeZ/world-lab/session024bb2075aa547caa99db244d3c8db8f/session024bb2075aa547caa99db244d3c8db8f/snapshot-d9894484cc0e4300a641b0a04a2e5372.usda",
+        "selection": [
+          "/Item/Container/Rail_X"
+        ],
+        "state": {
+          "/Item/Container/Rail_X": {
+            "xyz": [
+              -0.5509884532713527,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          },
+          "/Item/Container/Post_Y": {
+            "xyz": [
+              0.35000000000000003,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 3,
+        "cursor": 3,
+        "sha": "f2e4fe0d53b2a4cfa79bdbaeba07e0b39600ea74658dd31609f422770110b700"
+      },
+      {
+        "event": "frame",
+        "t": 305414.2501964,
+        "utc": 1798381765.4854858,
+        "pid": 719917,
+        "name": "r6",
+        "rev": 6,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeZ/world-lab/session024bb2075aa547caa99db244d3c8db8f/session024bb2075aa547caa99db244d3c8db8f/snapshot-17fb826f074546409a7fb9d4130bdbb5.usda",
+        "selection": [
+          "/Item/Container/Post_Y"
+        ],
+        "state": {
+          "/Item/Container/Rail_X": {
+            "xyz": [
+              -0.5509884532713527,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          },
+          "/Item/Container/Post_Y": {
+            "xyz": [
+              1.0490115467286472,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 4,
+        "cursor": 4,
+        "sha": "0574c231bd54d29c889279d78740ccbe781941dfdd34c1c0cbc96966dc16e763"
+      },
+      {
+        "event": "frame",
+        "t": 305420.820225179,
+        "utc": 1798381772.0555146,
+        "pid": 719917,
+        "name": "r7",
+        "rev": 7,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeZ/world-lab/session024bb2075aa547caa99db244d3c8db8f/session024bb2075aa547caa99db244d3c8db8f/snapshot-c258f86f70ca4a1db8daaf7e1d806098.usda",
+        "selection": [
+          "/Item/Container/Rail_X"
+        ],
+        "state": {
+          "/Item/Container/Rail_X": {
+            "xyz": [
+              -0.5509884532713527,
+              0.0,
+              0.0
+            ],
+            "value": "invisible"
+          },
+          "/Item/Container/Post_Y": {
+            "xyz": [
+              1.0490115467286472,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 5,
+        "cursor": 5,
+        "sha": "ba4f81b936ca18d1e0508d4e4154d143bdf26ec8ec6e25c1ceb10bc4980d5745"
+      },
+      {
+        "event": "frame",
+        "t": 305427.392282618,
+        "utc": 1798381778.6275728,
+        "pid": 719917,
+        "name": "r8",
+        "rev": 8,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeZ/world-lab/session024bb2075aa547caa99db244d3c8db8f/session024bb2075aa547caa99db244d3c8db8f/snapshot-1873a43504d64fe18ebd1b7dc64283a7.usda",
+        "selection": [
+          "/Item/Container/Post_Y"
+        ],
+        "state": {
+          "/Item/Container/Rail_X": {
+            "xyz": [
+              -0.5509884532713527,
+              0.0,
+              0.0
+            ],
+            "value": "invisible"
+          },
+          "/Item/Container/Post_Y": {
+            "xyz": [
+              1.0490115467286472,
+              0.0,
+              0.0
+            ],
+            "value": "invisible"
+          }
+        },
+        "win": 88080414,
+        "stack": 6,
+        "cursor": 6,
+        "sha": "6dc65c3a98bc00d8ac271826bdf87e3651441828ba2c0980bd594e720567cc3e"
+      },
+      {
+        "event": "frame",
+        "t": 305433.171997042,
+        "utc": 1798381784.4072874,
+        "pid": 719917,
+        "name": "r9",
+        "rev": 9,
+        "stage": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeZ/world-lab/session024bb2075aa547caa99db244d3c8db8f/session024bb2075aa547caa99db244d3c8db8f/snapshot-fc673ef5242543dd934644ec1d858150.usda",
+        "selection": [
+          "/Item/Container/Post_Y"
+        ],
+        "state": {
+          "/Item/Container/Rail_X": {
+            "xyz": [
+              -0.5509884532713527,
+              0.0,
+              0.0
+            ],
+            "value": "invisible"
+          },
+          "/Item/Container/Post_Y": {
+            "xyz": [
+              1.0490115467286472,
+              0.0,
+              0.0
+            ],
+            "value": "inherited"
+          }
+        },
+        "win": 88080414,
+        "stack": 0,
+        "cursor": 0,
+        "sha": "40acc7ef9509be71aeee8c9b0b04e17c69a63f67fe0254b978c17465004df7d4"
+      }
+    ],
+    "retained": [
+      {
+        "event": "denied",
+        "t": 305361.509955698,
+        "utc": 1798381712.7452447,
+        "pid": 719917,
+        "why": "CONFLICT"
+      },
+      {
+        "event": "denied",
+        "t": 305361.510388589,
+        "utc": 1798381712.7456775,
+        "pid": 719917,
+        "why": "Invalid name"
+      },
+      {
+        "event": "denied",
+        "t": 305361.510637261,
+        "utc": 1798381712.7459264,
+        "pid": 719917,
+        "why": "Expected three finite metre values"
+      },
+      {
+        "event": "guard",
+        "t": 305361.512574389,
+        "utc": 1798381712.7478638,
+        "pid": 719917,
+        "denied": [
+          "Save Current Layer",
+          "Save Current Layer As",
+          "Script Editor",
+          "USD Layer Text",
+          "USD Layers",
+          "Scripting",
+          "Save Layout",
+          "Delete Layout"
+        ]
+      },
+      {
+        "event": "injection",
+        "t": 305384.299145965,
+        "utc": 1798381735.5344355,
+        "pid": 719917,
+        "session": "#usda 1.0\n(\n    customLayerData = {\n        string foreign = \"retain\"\n    }\n    subLayers = [\n        @anon:0x5d0f0171fdf0:preview-24b88d02301a45da9d97c7f18555d692@,\n        @anon:0x5d0f01599600:independent@\n    ]\n)\n\n",
+        "other": "#usda 1.0\n(\n    customLayerData = {\n        string source = \"independent\"\n    }\n)\n\n"
+      },
+      {
+        "event": "retained",
+        "t": 305386.864204631,
+        "utc": 1798381738.0994945,
+        "pid": 719917,
+        "session": "#usda 1.0\n(\n    customLayerData = {\n        string foreign = \"retain\"\n    }\n    subLayers = [\n        @anon:0x5d0f01599600:independent@\n    ]\n)\n\n",
+        "other": "#usda 1.0\n(\n    customLayerData = {\n        string source = \"independent\"\n    }\n)\n\n"
+      }
+    ],
+    "dragUpdates": [
+      105,
+      105,
+      105
+    ],
+    "events": "merge-review/.lab/mergeZ/mergeZ/events.jsonl"
+  }
+]

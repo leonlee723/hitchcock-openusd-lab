@@ -1,0 +1,471 @@
+{
+  "hard": {
+    "original": {
+      "log": "logs/hard-original",
+      "sha256": "cfc92487e51cf33748fd10662fe39e044a31ae52c8b5e172e6700549b6014349",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:20:57+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening",
+        "bash environments/core.sh python -B -m pytest -p no:cacheprovider -q tests --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b.hard/original.xml "
+      ],
+      "time": "wall=101.05 RSS_KB=283024",
+      "tests": 236,
+      "junit": ".lab/phase06b.hard/original.xml",
+      "junitHash": "323efdaa87f2298dc919b5e137e92d5f4493283be9506118962c4ed2b2c45340",
+      "outcome": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "236",
+        "time": "100.501",
+        "timestamp": "2026-12-27T22:20:57.836412+08:00",
+        "hostname": "lile3080"
+      }
+    },
+    "contract": {
+      "log": "logs/hard-contract",
+      "sha256": "69a6189c48734d0c9cf7438baa4466818a96d0621e13d0ad47927cf54e8780d0",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:22:38+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        "env PHASE_JOB=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second .venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/experiments/render06r1/test_contract.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b.hard/contract.xml "
+      ],
+      "time": "wall=0.89 RSS_KB=36340",
+      "tests": 31,
+      "junit": ".lab/phase06b.hard/contract.xml",
+      "junitHash": "a23f141c315db65bb84158fc9dd881910a06ddde5af9773a5ac31d6b4b9e3754",
+      "outcome": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "31",
+        "time": "0.521",
+        "timestamp": "2026-12-27T22:22:38.953811+08:00",
+        "hostname": "lile3080"
+      }
+    },
+    "prior": {
+      "log": "logs/hard-prior",
+      "sha256": "bf8889602bf85c8088c130c0e2099f83a3fc6abced599fed008bb1cd126f80f4",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:22:39+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        ".venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/experiments/render06r1_closeout/test_closeout.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b.hard/prior.xml "
+      ],
+      "time": "wall=2.15 RSS_KB=37920",
+      "tests": 29,
+      "junit": ".lab/phase06b.hard/prior.xml",
+      "junitHash": "a3e405ed3bf80b712531487c1eaa462938036f7311990db09bc497d6d731adef",
+      "outcome": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "29",
+        "time": "1.714",
+        "timestamp": "2026-12-27T22:22:39.936129+08:00",
+        "hostname": "lile3080"
+      }
+    },
+    "world": {
+      "log": "logs/hard-world",
+      "sha256": "9d6bdbb160e8ecba20ea8e54cddab3b825f5c8822fa1da19e1a1bc22f8f7c23e",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:22:42+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening",
+        ".venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/experiments/world06b/test_world.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b.hard/world.xml "
+      ],
+      "time": "wall=85.55 RSS_KB=167916",
+      "tests": 22,
+      "junit": ".lab/phase06b.hard/world.xml",
+      "junitHash": "43d1c3cb64d24c7dc2734536bb73d4fbb9c4d71018722b43fe130c13e932f50d",
+      "outcome": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "22",
+        "time": "85.177",
+        "timestamp": "2026-12-27T22:22:43.090454+08:00",
+        "hostname": "lile3080"
+      }
+    },
+    "state": {
+      "log": "logs/hard-state",
+      "sha256": "68587daf15e0e823b9ac77ce26be72d048ec22b62b04b1daa8a48139ffd8eaaa",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:24:08+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening",
+        "env EVIDENCE_ROOT=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab .venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/experiments/world06b/test_runtime.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b.hard/state.xml "
+      ],
+      "time": "wall=1.20 RSS_KB=41052",
+      "tests": 15,
+      "junit": ".lab/phase06b.hard/state.xml",
+      "junitHash": "4604ca01fbe4f3f12bf77181b26d91837959dcda4688ee590f035ab8c585b1d3",
+      "outcome": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "15",
+        "time": "0.823",
+        "timestamp": "2026-12-27T22:24:08.619390+08:00",
+        "hostname": "lile3080"
+      }
+    },
+    "managed": {
+      "log": "logs/hard-managed",
+      "sha256": "68b345316dafe0eeccfecb21218e8d0c5bedd04187c54db5a96db775d1e8f92a",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:21:15+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b1.hard/worktree",
+        ".venv/bin/python -B -m pytest -s -q -p no:cacheprovider experiments/world06b1 --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b1.hard/managed.xml "
+      ],
+      "time": "wall=125.29 RSS_KB=168588",
+      "tests": 12,
+      "junit": ".lab/phase06b1.hard/managed.xml",
+      "junitHash": "78ae92a1dbe8d5e783e56440e394e99f43fbacc070e3f03ed5e574ecc4bc0237",
+      "outcome": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "12",
+        "time": "124.962",
+        "timestamp": "2026-12-27T22:21:15.873347+08:00",
+        "hostname": "lile3080"
+      }
+    },
+    "new": {
+      "log": "logs/hard2-new",
+      "sha256": "bb2a0fdb1a8642dbc01344ed1937c7d9f16f345e0557df7f2d1e44a5519d6aea",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:23:23+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening",
+        "env CLOSEOUT_LAB=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW RUN_LABEL=hard2 .venv/bin/python -B -m pytest -q -s -p no:cacheprovider experiments/world06b1_closeout/test_entry.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hard2.xml "
+      ],
+      "time": "wall=74.21 RSS_KB=168044",
+      "tests": 4,
+      "junit": "hard2.xml",
+      "junitHash": "e08dd77347caba639cae092a5bf463991b4d56b3d2f9e81700394762a20669a2",
+      "outcome": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "4",
+        "time": "73.843",
+        "timestamp": "2026-12-27T22:23:23.620678+08:00",
+        "hostname": "lile3080"
+      }
+    }
+  },
+  "merge": {
+    "original": {
+      "log": "logs/merge-original",
+      "sha256": "1656f92f7af281a11ea23ceafecc5b13c6d7a62635a189142619d05f7d816a86",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:26:27+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        "bash environments/core.sh python -B -m pytest -p no:cacheprovider -q tests --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b.merge/original.xml "
+      ],
+      "time": "wall=110.95 RSS_KB=283740",
+      "tests": 236,
+      "junit": ".lab/phase06b.merge/original.xml",
+      "junitHash": "b63cd7aed422f3311bd6d35558e33108a794eb3a823361c47fbdcee0df27249e",
+      "outcome": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "236",
+        "time": "110.440",
+        "timestamp": "2026-12-27T22:26:27.610837+08:00",
+        "hostname": "lile3080"
+      }
+    },
+    "contract": {
+      "log": "logs/merge-contract",
+      "sha256": "8e7a89924bb15485704096f234e21ee43a347d3cb35696d153b7f46e7ddd3271",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:28:18+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        "env PHASE_JOB=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second .venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/experiments/render06r1/test_contract.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b.merge/contract.xml "
+      ],
+      "time": "wall=1.17 RSS_KB=36396",
+      "tests": 31,
+      "junit": ".lab/phase06b.merge/contract.xml",
+      "junitHash": "59c438bc80c73611147eca6971e601dd5cdffb93af3e1623aa51621d9506fc25",
+      "outcome": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "31",
+        "time": "0.785",
+        "timestamp": "2026-12-27T22:28:18.625051+08:00",
+        "hostname": "lile3080"
+      }
+    },
+    "prior": {
+      "log": "logs/merge-prior",
+      "sha256": "9aa80f26f51be267acc583578e2609aa89603be86814103f2a16ce262f15ab9c",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:28:19+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        ".venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/experiments/render06r1_closeout/test_closeout.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b.merge/prior.xml "
+      ],
+      "time": "wall=2.59 RSS_KB=38168",
+      "tests": 29,
+      "junit": ".lab/phase06b.merge/prior.xml",
+      "junitHash": "680343205c59401aa90b4f8153fc24466eb02fa42ee451aa3045612dab6e5c59",
+      "outcome": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "29",
+        "time": "2.217",
+        "timestamp": "2026-12-27T22:28:19.799857+08:00",
+        "hostname": "lile3080"
+      }
+    },
+    "world": {
+      "log": "logs/merge-world",
+      "sha256": "724798096368be199a3c5ccee0ebbf519711db0279d984ae4a4096c014f47818",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:28:23+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        ".venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/experiments/world06b/test_world.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b.merge/world.xml "
+      ],
+      "time": "wall=83.97 RSS_KB=168572",
+      "tests": 22,
+      "junit": ".lab/phase06b.merge/world.xml",
+      "junitHash": "d787bc67a0ff8be1882b609f218a6a04206e734f46ec36144ab2ceaa39eed72a",
+      "outcome": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "22",
+        "time": "83.553",
+        "timestamp": "2026-12-27T22:28:23.983989+08:00",
+        "hostname": "lile3080"
+      }
+    },
+    "state": {
+      "log": "logs/merge-state",
+      "sha256": "a0425ddbf18b123bd2a7dc0f199973d193ac0587b6f8fb930e927c27d862aec4",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:29:47+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        "env EVIDENCE_ROOT=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab .venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/experiments/world06b/test_runtime.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b.merge/state.xml "
+      ],
+      "time": "wall=1.15 RSS_KB=40888",
+      "tests": 15,
+      "junit": ".lab/phase06b.merge/state.xml",
+      "junitHash": "c267e0284e8fe57e43addea67ec65bbc0ac41973ad8f4550cf5364a1bf845d9d",
+      "outcome": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "15",
+        "time": "0.813",
+        "timestamp": "2026-12-27T22:29:47.882011+08:00",
+        "hostname": "lile3080"
+      }
+    },
+    "managed": {
+      "log": "logs/merge-managed",
+      "sha256": "ef311b19ce990dd6573108d1a3e276d54b005207449f9180b3e50cda8a33df8e",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:26:31+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b1.merge/worktree",
+        ".venv/bin/python -B -m pytest -s -q -p no:cacheprovider experiments/world06b1 --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b1.merge/managed.xml "
+      ],
+      "time": "wall=137.44 RSS_KB=168820",
+      "tests": 12,
+      "junit": ".lab/phase06b1.merge/managed.xml",
+      "junitHash": "4cbc5e64658caed3e030998c785579add734ba3d6d70f55e1bc38400a113dae4",
+      "outcome": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "12",
+        "time": "137.048",
+        "timestamp": "2026-12-27T22:26:31.693475+08:00",
+        "hostname": "lile3080"
+      }
+    },
+    "new": {
+      "log": "logs/merge-new",
+      "sha256": "02e0fab34956d9ab52ea74c7403b5d2d8aefe11cc4ce32b44d54dfe835d15b34",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:26:27+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        "env CLOSEOUT_LAB=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW RUN_LABEL=merge .venv/bin/python -B -m pytest -q -s -p no:cacheprovider experiments/world06b1_closeout/test_entry.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge.xml "
+      ],
+      "time": "wall=85.91 RSS_KB=168708",
+      "tests": 4,
+      "junit": "merge.xml",
+      "junitHash": "30b8c996edca24f0e709f36422312b34ca53ee85a2f068bd635bf18f7884b499",
+      "outcome": {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "4",
+        "time": "85.573",
+        "timestamp": "2026-12-27T22:26:27.605287+08:00",
+        "hostname": "lile3080"
+      }
+    }
+  },
+  "hardExtra": {
+    "limit": {
+      "pid": 701530,
+      "revision": 20,
+      "maxMs": 392.42957602255046
+    },
+    "limitLog": {
+      "log": "logs/hard2-limit",
+      "sha256": "2008dda0db26d14b28f3b57032a1c0ba3d7c9034b37bdad97be639b9829587b0",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:25:08+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening",
+        "timeout -k 3 70 .venv/bin/python -B experiments/world06b1_closeout/replay.py phase06b1-closeout.p8gVK8pW session2ea833991afd4bf1981eff2607f7ccd2 hard2-limit limit "
+      ],
+      "time": "wall=8.94 RSS_KB=615084"
+    },
+    "legacy": {
+      "pid": 701162,
+      "path": "/Cube",
+      "stack": 1,
+      "undo": true,
+      "redo": true
+    },
+    "legacyLog": {
+      "log": "logs/hard2-legacy",
+      "sha256": "be1ef89bd7782e0949c17475e01d07a50059e633429e4e97b8019ba46b5adceb",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:25:02+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening",
+        "bash experiments/world06b1_closeout/legacy.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/legacy-hard2 "
+      ],
+      "time": "wall=6.00 RSS_KB=587644"
+    }
+  },
+  "mergeExtra": {
+    "limit": {
+      "pid": 735186,
+      "revision": 20,
+      "maxMs": 394.31167900329456
+    },
+    "limitLog": {
+      "log": "logs/merge-limit",
+      "sha256": "d88b8e9fd7d2c21337b3f966335b20c14ba17a9d697cfbe9353c946154b5f28a",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:30:36+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        "timeout -k 3 70 .venv/bin/python -B experiments/world06b1_closeout/replay.py phase06b1-closeout.p8gVK8pW session492791cf610c475084289887e37bf927 merge-limit limit "
+      ],
+      "time": "wall=12.75 RSS_KB=602200"
+    },
+    "legacy": {
+      "pid": 734767,
+      "path": "/Cube",
+      "stack": 1,
+      "undo": true,
+      "redo": true
+    },
+    "legacyLog": {
+      "log": "logs/merge-legacy",
+      "sha256": "129df1b2b10f8cd3d74628e9e8c4838a49afb67cdc88902de52d5c69ed50e125",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:30:28+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        "bash experiments/world06b1_closeout/legacy.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/legacy-merge "
+      ],
+      "time": "wall=7.51 RSS_KB=593656"
+    }
+  },
+  "hardCPU": [
+    {
+      "device": "CPU",
+      "scene": "fixtures2/adapt.usda",
+      "time": 0,
+      "elf": "4214ec24ce09c9f56c2380aa27728ba83b9c757a",
+      "rc": 0,
+      "delta": {
+        "rgbMAE": 0.0,
+        "depthMax": 0.0,
+        "idMismatch": 0
+      },
+      "wall": 0.4016648449469358,
+      "gpuMiB": 0,
+      "publish": false,
+      "hashes": {
+        "color": "a9e83a4b6e20b47f18101c19dbfdb34e2d0ddc234e8d91fc487fed79f22bddfb",
+        "depth": "160787782fba6e7bd911e67be3171abac9931548a6178a2de54de16606e8edb8",
+        "normal": "15e0c809a8c9300ea17bdcacbd4cf53b97ef36e9ab1ba59330cc0e8eafa38d4b",
+        "primId": "dbc200ddfdef07740d1cd1306b8f7d2202a1fa4cbb91c9da53a96f24ebe9efdb",
+        "instanceId": "602939f9145bef5cbbb75ba3d4d193014abb5863b064b1798a13ec4c144f0baf"
+      }
+    }
+  ],
+  "mergeCPU": [
+    {
+      "device": "CPU",
+      "scene": "fixtures2/adapt.usda",
+      "time": 0,
+      "elf": "4214ec24ce09c9f56c2380aa27728ba83b9c757a",
+      "rc": 0,
+      "delta": {
+        "rgbMAE": 0.0,
+        "depthMax": 0.0,
+        "idMismatch": 0
+      },
+      "wall": 0.3212584670400247,
+      "gpuMiB": 0,
+      "publish": false,
+      "hashes": {
+        "color": "a9e83a4b6e20b47f18101c19dbfdb34e2d0ddc234e8d91fc487fed79f22bddfb",
+        "depth": "160787782fba6e7bd911e67be3171abac9931548a6178a2de54de16606e8edb8",
+        "normal": "15e0c809a8c9300ea17bdcacbd4cf53b97ef36e9ab1ba59330cc0e8eafa38d4b",
+        "primId": "dbc200ddfdef07740d1cd1306b8f7d2202a1fa4cbb91c9da53a96f24ebe9efdb",
+        "instanceId": "602939f9145bef5cbbb75ba3d4d193014abb5863b064b1798a13ec4c144f0baf"
+      }
+    }
+  ],
+  "initialFailures": {
+    "probe2": 2,
+    "haY-ui": 2,
+    "probe1": 2,
+    "manual": 124,
+    "hard-new": 2,
+    "hbZ-usd": 1
+  },
+  "notes": "Manual window lifetime bounded by timeout. Hard legacy profile checkout 5eea9cb; same service source. Merge profile on exact merge. Only latest passed attempts counted."
+}

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "CB101",
+    "status": "PASS",
+    "expected": "基线、十阶段与用户保护",
+    "actual": "49 项、2355 工件、45 日志及历史清单复核",
+    "identity": "git-and-identity.json",
+    "run": {
+      "rc": 0,
+      "command": "bash recheck/guard final; python verify.py PRIOR; bash protect merge-review final",
+      "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+      "log": "logs/recheck",
+      "sha256": "9d12fd2fe3d26f3fcbbca18c28e50020bc2300335f6d9acd0b76c3315c524afc"
+    },
+    "detail": "protection.json",
+    "sha256": "ef847544dc7dc9fce9c3ec66237cf33b78cc80d3dba9438678533f121a24ec55",
+    "limits": "known-limitations.md",
+    "next": "正式路径复验与回执"
+  },
+  {
+    "id": "CB102",
+    "status": "PASS",
+    "expected": "正式入口与受管权限",
+    "actual": "普通 setup 实际加载，Qt6 / Storm，四项新增检查",
+    "identity": "git-and-identity.json",
+    "run": {
+      "log": "logs/mergeY-ui",
+      "sha256": "db3b2dc40144dc83beadc3d299b8018315edec414988ea18aac12ad4f85db89e",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:26:27+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        "timeout -k 4 180 .venv/bin/python -B experiments/world06b1_closeout/replay.py mergeY session7e1dabdd839b4883978bb4c45475782e mergeY alt "
+      ],
+      "time": "wall=93.75 RSS_KB=608896"
+    },
+    "detail": "native-entry-and-command-evidence.json",
+    "sha256": "6b76c690dfdbfd24c8dd5403b6522376017f53cc386bb60509d485a8d7ace349",
+    "limits": "known-limitations.md",
+    "next": "正式路径复验与回执"
+  },
+  {
+    "id": "CB103",
+    "status": "PASS",
+    "expected": "多对象与直接调用",
+    "actual": "4 组 r0–9，两物体、撤销创建、移动、隐藏、外部更新与独立重开",
+    "identity": "git-and-identity.json",
+    "run": {
+      "log": "logs/mergeZ-usd",
+      "sha256": "cd25f3ef49c5f232b2365227b9d334bd82816e4954d6b3a505c215fc1bd9d649",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:30:25+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW experiments/world06b1_closeout/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeZ session024bb2075aa547caa99db244d3c8db8f session82bdf3004acb4384bff87d82f8cf797a mergeZ "
+      ],
+      "time": "wall=0.42 RSS_KB=107780"
+    },
+    "detail": "multi-object-cases.json",
+    "sha256": "5a5d71fd1b639f7ec1dc68cdd02981dc7db48fc309c5ec4f3e1ec6ce7f85ff55",
+    "limits": "known-limitations.md",
+    "next": "正式路径复验与回执"
+  },
+  {
+    "id": "CB104",
+    "status": "PASS",
+    "expected": "切换与预览异常",
+    "actual": "实际缺失输入、未登记层、切换后故障，保留匿名意见与竞争提交",
+    "identity": "git-and-identity.json",
+    "run": {
+      "log": "logs/mergeF-ui",
+      "sha256": "907ae69026948b2672a11e4ea0dfc29093a99c95fa0e62cd9d6893a7e77a70b3",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:29:56+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        "timeout -k 4 180 .venv/bin/python -B experiments/world06b1_closeout/replay.py mergeF session3253c99933ba4af2a5a9a66bd7f20384 mergeF fault "
+      ],
+      "time": "wall=31.83 RSS_KB=607872"
+    },
+    "detail": "stage-and-preview-recovery.json",
+    "sha256": "1cb7882e1a1d64a735421d04e0ce8cbe7e2365614f76fc006db9598f879ee147",
+    "limits": "known-limitations.md",
+    "next": "正式路径复验与回执"
+  },
+  {
+    "id": "CB105",
+    "status": "PASS",
+    "expected": "兼容与上限",
+    "actual": "第 19 次普通提交拒绝，恢复至 r20，Legacy 与 CPU 实跑",
+    "identity": "git-and-identity.json",
+    "run": {
+      "log": "logs/merge-limit",
+      "sha256": "d88b8e9fd7d2c21337b3f966335b20c14ba17a9d697cfbe9353c946154b5f28a",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:30:36+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        "timeout -k 3 70 .venv/bin/python -B experiments/world06b1_closeout/replay.py phase06b1-closeout.p8gVK8pW session492791cf610c475084289887e37bf927 merge-limit limit "
+      ],
+      "time": "wall=12.75 RSS_KB=602200"
+    },
+    "detail": "test-results.json",
+    "sha256": "2b034a1cbbd1a62e327e3f43a0765642a9b895fde94c50c3f9ab2a2e38f557e3",
+    "limits": "known-limitations.md",
+    "next": "正式路径复验与回执"
+  },
+  {
+    "id": "CB106",
+    "status": "PASS",
+    "expected": "实际回归",
+    "actual": "合并树 345 + 4，四组同窗、像素、重开与独立读回",
+    "identity": "git-and-identity.json",
+    "run": {
+      "log": "logs/mergeY-metrics",
+      "sha256": "ac414641513596c6a6bfd2c9c6414609315646032e4561067123d92c1e404641",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:28:49+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/envs/SOURCE_PRISTINE/bin/python -B experiments/world06b1_closeout/metrics.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeY/mergeY "
+      ],
+      "time": "wall=0.69 RSS_KB=50756"
+    },
+    "detail": "latency-and-resources.json",
+    "sha256": "b88a431ba35017a67eb98c43b68e86816085bcebbc92653d23aeced297ba95e5",
+    "limits": "known-limitations.md",
+    "next": "正式路径复验与回执"
+  },
+  {
+    "id": "CB107",
+    "status": "PASS",
+    "expected": "双亲合并复核",
+    "actual": "树相同，增量限定 20 个文件，保留原候选",
+    "identity": "git-and-identity.json",
+    "run": {
+      "log": "logs/merge-source",
+      "sha256": "17948dda4281ae793762acb7e9e2af6de5ce22864b3fb4f9d1730445cf6486fc",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:28:22+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        ".venv/bin/python -B experiments/render06r1_closeout/verify_registry.py "
+      ],
+      "time": "wall=0.68 RSS_KB=19072"
+    },
+    "detail": "git-and-identity.json",
+    "sha256": "11bae9de568aecdcc5cbd72b35647383cdd490428e6c5d8091fab2612205678b",
+    "limits": "known-limitations.md",
+    "next": "正式路径复验与回执"
+  },
+  {
+    "id": "CB108",
+    "status": "NOT_RUN",
+    "reason": "NOT_RUN_PENDING_GIT_EXIT",
+    "next": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/git-exit/remote-receipt.json"
+  },
+  {
+    "id": "CB109",
+    "status": "NOT_RUN",
+    "reason": "NOT_RUN_PENDING_GIT_EXIT",
+    "next": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/git-exit/remote-receipt.json"
+  }
+]

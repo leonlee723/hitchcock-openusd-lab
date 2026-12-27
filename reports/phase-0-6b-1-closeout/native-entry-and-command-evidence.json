@@ -1,0 +1,444 @@
+[
+  {
+    "window": 88080414,
+    "menu": [
+      "CreateGeometryMenu",
+      "QToolBar"
+    ],
+    "cube": "<class 'opendcc.actions.create_prim.CreatePrimAction'>",
+    "module": {
+      "event": "module",
+      "t": 304932.00445679,
+      "utc": 1798381283.239747,
+      "pid": 673909,
+      "path": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/studio/packages/hitchcock/python/world/command_bridge.py",
+      "digest": "9a55be65dfc398ce6afce82a5744221f68619c5268ff68f6de6474be0aa298e6",
+      "thread": "<PySide6.QtCore.QThread(0x5b2f9b976bb0, name = \"Qt mainThread\") at 0x79df99543a00>"
+    },
+    "session": {
+      "repo": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening",
+      "name": "hbY",
+      "scene": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbY/world-lab/session6063a3ce85224eb782a14fad242f6781/session6063a3ce85224eb782a14fad242f6781/entry.usda",
+      "identity": {
+        "abi": "cpython-312-x86_64-linux-gnu",
+        "code": "51abed00ccb5116b4c86dbe8d0d011d1e4088c1a36bdbf5159a3572b799969c4",
+        "device": "cpu",
+        "executable": "1ce364d379dff1fbdf5cef0ba079148daaa997edca9e6be0f8180743e573e8fa",
+        "launcher": "9b1768733ee3e780f5b5234db6c6107fc4ace9cdd09a5e06f6a9d29383fc69c6",
+        "manifest": "c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c",
+        "protocol": "3",
+        "provider": "ordinary.cpu",
+        "registry": "09e6970caf23a1d9582006aaa7e576fabcf58e861c5a96bfcd0a286504bb6da7",
+        "runtime": "dcc-worker",
+        "schema": "dc1e77ca938b7380a1ea81b8f75d4be2044abace02785729bf1ee70a11a1bebe",
+        "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+        "source": "cf3686326ec3b17f4897e4ab59e305793afb4f67"
+      },
+      "release": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage",
+      "manifest": "51674cd96a4b27750393342b385db4e07599c7be545a0a4160311efaadca55b4",
+      "bridge": "9a55be65dfc398ce6afce82a5744221f68619c5268ff68f6de6474be0aa298e6"
+    },
+    "identity": "hardening/.lab/hbY/hbY/identity.json",
+    "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+    "events": "hardening/.lab/hbY/hbY/events.jsonl",
+    "eventsHash": "c8f17fd8418d8a4cd9adb3ad0a805d8b07faf2328961342aa4f9b511497f7e5f",
+    "host": {
+      "pid": 673909,
+      "revision": 9,
+      "maxMs": 489.8927040048875
+    },
+    "ui": {
+      "log": "logs/hbY-ui",
+      "sha256": "b0b4e3280a22d2a47a844a45d4ab300e3ddce012a27f4c39252a05c143cd55b2",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:21:17+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening",
+        "timeout -k 4 180 .venv/bin/python -B experiments/world06b1_closeout/replay.py hbY session6063a3ce85224eb782a14fad242f6781 hbY full "
+      ],
+      "time": "wall=81.27 RSS_KB=621548"
+    },
+    "reopen": {
+      "log": "logs/hbY-reopen",
+      "sha256": "2192361a291bf0a9bbb913b015c7cc52a63d68f34123363cb49c71f58a6fa4dc",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:22:38+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening",
+        "timeout -k 4 50 .venv/bin/python -B experiments/world06b1_closeout/replay.py hbY session6063a3ce85224eb782a14fad242f6781 hbY-reopen reopen "
+      ],
+      "time": "wall=8.70 RSS_KB=599368"
+    },
+    "mirror": {
+      "log": "logs/hbY-mirror",
+      "sha256": "08818498e1da3696c37b5042d1670a3db236564e4069ff8f1d3d853bcaa5e435",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:22:48+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening",
+        ".venv/bin/python -B experiments/world06b1_closeout/replay.py hbY session6063a3ce85224eb782a14fad242f6781 mirror session4c4f443395a74184ad8441ae85db95dc "
+      ],
+      "time": "wall=34.28 RSS_KB=167916"
+    },
+    "usd2": {
+      "log": "logs/hbY-usd2",
+      "sha256": "7047e502b3caa94b07c9b1105187f3470b5d92e04e9671f130f638126512c91f",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:25:55+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening",
+        "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW experiments/world06b1_closeout/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbY session6063a3ce85224eb782a14fad242f6781 session4c4f443395a74184ad8441ae85db95dc hbY "
+      ],
+      "time": "wall=0.34 RSS_KB=107324"
+    },
+    "metrics2": {
+      "log": "logs/hbY-metrics2",
+      "sha256": "587f65757424ae712394b8d680af6e7a1e37b30512add07635bd3232ac8d01e6",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:25:55+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/envs/SOURCE_PRISTINE/bin/python -B experiments/world06b1_closeout/metrics.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbY/hbY "
+      ],
+      "time": "wall=0.51 RSS_KB=51032"
+    },
+    "reopenHost": {
+      "pid": 683761,
+      "revision": 9,
+      "maxMs": 375.871429045219
+    },
+    "dragUpdates": [
+      105,
+      105,
+      105
+    ],
+    "approved": "session6063a3ce85224eb782a14fad242f6781",
+    "direct": "session4c4f443395a74184ad8441ae85db95dc"
+  },
+  {
+    "window": 88080414,
+    "menu": [
+      "CreateGeometryMenu",
+      "QToolBar"
+    ],
+    "cube": "<class 'opendcc.actions.create_prim.CreatePrimAction'>",
+    "module": {
+      "event": "module",
+      "t": 305024.937748502,
+      "utc": 1798381376.1730378,
+      "pid": 685373,
+      "path": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/studio/packages/hitchcock/python/world/command_bridge.py",
+      "digest": "9a55be65dfc398ce6afce82a5744221f68619c5268ff68f6de6474be0aa298e6",
+      "thread": "<PySide6.QtCore.QThread(0x62fd916cbbb0, name = \"Qt mainThread\") at 0x77c8454dae80>"
+    },
+    "session": {
+      "repo": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening",
+      "name": "hbZ",
+      "scene": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbZ/world-lab/session2ac5bdb48e234404863e673b47cbb590/session2ac5bdb48e234404863e673b47cbb590/entry.usda",
+      "identity": {
+        "abi": "cpython-312-x86_64-linux-gnu",
+        "code": "51abed00ccb5116b4c86dbe8d0d011d1e4088c1a36bdbf5159a3572b799969c4",
+        "device": "cpu",
+        "executable": "1ce364d379dff1fbdf5cef0ba079148daaa997edca9e6be0f8180743e573e8fa",
+        "launcher": "9b1768733ee3e780f5b5234db6c6107fc4ace9cdd09a5e06f6a9d29383fc69c6",
+        "manifest": "c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c",
+        "protocol": "3",
+        "provider": "ordinary.cpu",
+        "registry": "09e6970caf23a1d9582006aaa7e576fabcf58e861c5a96bfcd0a286504bb6da7",
+        "runtime": "dcc-worker",
+        "schema": "dc1e77ca938b7380a1ea81b8f75d4be2044abace02785729bf1ee70a11a1bebe",
+        "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+        "source": "cf3686326ec3b17f4897e4ab59e305793afb4f67"
+      },
+      "release": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage",
+      "manifest": "51674cd96a4b27750393342b385db4e07599c7be545a0a4160311efaadca55b4",
+      "bridge": "9a55be65dfc398ce6afce82a5744221f68619c5268ff68f6de6474be0aa298e6"
+    },
+    "identity": "hardening/.lab/hbZ/hbZ/identity.json",
+    "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+    "events": "hardening/.lab/hbZ/hbZ/events.jsonl",
+    "eventsHash": "7f0c72cfffe89e27589d430e58b63ab9967b63a83451021cda2082ee0ca00a88",
+    "host": {
+      "pid": 685373,
+      "revision": 9,
+      "maxMs": 523.9677549689077
+    },
+    "ui": {
+      "log": "logs/hbZ-ui",
+      "sha256": "55de03a3f42fb664a51198f31cb49a3ead5452217b6baa2fe5010ecb3a5b87d5",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:22:48+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening",
+        "timeout -k 4 180 .venv/bin/python -B experiments/world06b1_closeout/replay.py hbZ session2ac5bdb48e234404863e673b47cbb590 hbZ full "
+      ],
+      "time": "wall=89.88 RSS_KB=608480"
+    },
+    "reopen": {
+      "log": "logs/hbZ-reopen",
+      "sha256": "2a8b6864af194c31eac370cae9a5053c852e31e44e946a8aeba26a1f323bcc32",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:24:17+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening",
+        "timeout -k 4 50 .venv/bin/python -B experiments/world06b1_closeout/replay.py hbZ session2ac5bdb48e234404863e673b47cbb590 hbZ-reopen reopen "
+      ],
+      "time": "wall=11.79 RSS_KB=605104"
+    },
+    "mirror": {
+      "log": "logs/hbZ-mirror",
+      "sha256": "9e2d4304cd283c1f82b1c17585536d01c8a23deac8e8cbb64d0e5e001a0e93ff",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:24:30+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening",
+        ".venv/bin/python -B experiments/world06b1_closeout/replay.py hbZ session2ac5bdb48e234404863e673b47cbb590 mirror session969c19e1657044e397d302427cd554da "
+      ],
+      "time": "wall=28.73 RSS_KB=168044"
+    },
+    "usd2": {
+      "log": "logs/hbZ-usd2",
+      "sha256": "569c35d4023c0f3bc897b0950517812284eaf79651f5f2235ca49f16d01a3b7c",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:25:54+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening",
+        "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW experiments/world06b1_closeout/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbZ session2ac5bdb48e234404863e673b47cbb590 session969c19e1657044e397d302427cd554da hbZ "
+      ],
+      "time": "wall=0.32 RSS_KB=107224"
+    },
+    "metrics2": {
+      "log": "logs/hbZ-metrics2",
+      "sha256": "5b2eda2128c4a555fee42a843f71eebe9a0f1e4d2d3b89e7bfdfe0b07c5f01be",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:25:54+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/envs/SOURCE_PRISTINE/bin/python -B experiments/world06b1_closeout/metrics.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/hardening/.lab/hbZ/hbZ "
+      ],
+      "time": "wall=0.56 RSS_KB=50500"
+    },
+    "reopenHost": {
+      "pid": 696918,
+      "revision": 9,
+      "maxMs": 460.6338220182806
+    },
+    "dragUpdates": [
+      105,
+      105,
+      105
+    ],
+    "approved": "session2ac5bdb48e234404863e673b47cbb590",
+    "direct": "session969c19e1657044e397d302427cd554da"
+  },
+  {
+    "window": 88080414,
+    "menu": [
+      "CreateGeometryMenu",
+      "QToolBar"
+    ],
+    "cube": "<class 'opendcc.actions.create_prim.CreatePrimAction'>",
+    "module": {
+      "event": "module",
+      "t": 305243.217368814,
+      "utc": 1798381594.4526582,
+      "pid": 705935,
+      "path": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/studio/packages/hitchcock/python/world/command_bridge.py",
+      "digest": "9a55be65dfc398ce6afce82a5744221f68619c5268ff68f6de6474be0aa298e6",
+      "thread": "<PySide6.QtCore.QThread(0x60de232dfe40, name = \"Qt mainThread\") at 0x74d8d2ff9ac0>"
+    },
+    "session": {
+      "repo": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+      "name": "mergeY",
+      "scene": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeY/world-lab/session7e1dabdd839b4883978bb4c45475782e/session7e1dabdd839b4883978bb4c45475782e/entry.usda",
+      "identity": {
+        "abi": "cpython-312-x86_64-linux-gnu",
+        "code": "51abed00ccb5116b4c86dbe8d0d011d1e4088c1a36bdbf5159a3572b799969c4",
+        "device": "cpu",
+        "executable": "1ce364d379dff1fbdf5cef0ba079148daaa997edca9e6be0f8180743e573e8fa",
+        "launcher": "9b1768733ee3e780f5b5234db6c6107fc4ace9cdd09a5e06f6a9d29383fc69c6",
+        "manifest": "c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c",
+        "protocol": "3",
+        "provider": "ordinary.cpu",
+        "registry": "09e6970caf23a1d9582006aaa7e576fabcf58e861c5a96bfcd0a286504bb6da7",
+        "runtime": "dcc-worker",
+        "schema": "dc1e77ca938b7380a1ea81b8f75d4be2044abace02785729bf1ee70a11a1bebe",
+        "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+        "source": "cf3686326ec3b17f4897e4ab59e305793afb4f67"
+      },
+      "release": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage",
+      "manifest": "51674cd96a4b27750393342b385db4e07599c7be545a0a4160311efaadca55b4",
+      "bridge": "9a55be65dfc398ce6afce82a5744221f68619c5268ff68f6de6474be0aa298e6"
+    },
+    "identity": "merge-review/.lab/mergeY/mergeY/identity.json",
+    "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+    "events": "merge-review/.lab/mergeY/mergeY/events.jsonl",
+    "eventsHash": "096c179f0884f56547e51c9cd3d6151e5809229e552ea01f4b72a5b6a50457a9",
+    "host": {
+      "pid": 705935,
+      "revision": 9,
+      "maxMs": 550.5476290127262
+    },
+    "ui": {
+      "log": "logs/mergeY-ui",
+      "sha256": "db3b2dc40144dc83beadc3d299b8018315edec414988ea18aac12ad4f85db89e",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:26:27+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        "timeout -k 4 180 .venv/bin/python -B experiments/world06b1_closeout/replay.py mergeY session7e1dabdd839b4883978bb4c45475782e mergeY alt "
+      ],
+      "time": "wall=93.75 RSS_KB=608896"
+    },
+    "reopen": {
+      "log": "logs/mergeY-reopen",
+      "sha256": "d05d4876744c1d037731aaa03ce55ddc304412ae0412b62d99e2b60cd857a3a4",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:28:01+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        "timeout -k 4 50 .venv/bin/python -B experiments/world06b1_closeout/replay.py mergeY session7e1dabdd839b4883978bb4c45475782e mergeY-reopen reopen "
+      ],
+      "time": "wall=11.62 RSS_KB=613684"
+    },
+    "mirror": {
+      "log": "logs/mergeY-mirror",
+      "sha256": "2f9979a29728d571d99592e13abd968b5dcf0eac22dbc093497b42c7edb4fc27",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:28:14+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        ".venv/bin/python -B experiments/world06b1_closeout/replay.py mergeY session7e1dabdd839b4883978bb4c45475782e mirror session5fce212d5e564cb69bc1d953b73949be "
+      ],
+      "time": "wall=34.63 RSS_KB=168572"
+    },
+    "usd": {
+      "log": "logs/mergeY-usd",
+      "sha256": "e5c9c7e61295aa3a0ac00ca2bfe7b7a330cce76ac56a97296e08d64c9d5801f9",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:28:48+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW experiments/world06b1_closeout/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeY session7e1dabdd839b4883978bb4c45475782e session5fce212d5e564cb69bc1d953b73949be mergeY "
+      ],
+      "time": "wall=0.43 RSS_KB=107488"
+    },
+    "reopenHost": {
+      "pid": 717672,
+      "revision": 9,
+      "maxMs": 531.2942269956693
+    },
+    "dragUpdates": [
+      105,
+      105,
+      105
+    ],
+    "approved": "session7e1dabdd839b4883978bb4c45475782e",
+    "direct": "session5fce212d5e564cb69bc1d953b73949be"
+  },
+  {
+    "window": 88080414,
+    "menu": [
+      "CreateGeometryMenu",
+      "QToolBar"
+    ],
+    "cube": "<class 'opendcc.actions.create_prim.CreatePrimAction'>",
+    "module": {
+      "event": "module",
+      "t": 305351.288672028,
+      "utc": 1798381702.5239615,
+      "pid": 719917,
+      "path": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/studio/packages/hitchcock/python/world/command_bridge.py",
+      "digest": "9a55be65dfc398ce6afce82a5744221f68619c5268ff68f6de6474be0aa298e6",
+      "thread": "<PySide6.QtCore.QThread(0x5d0efc07fe40, name = \"Qt mainThread\") at 0x721e58840400>"
+    },
+    "session": {
+      "repo": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+      "name": "mergeZ",
+      "scene": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeZ/world-lab/session024bb2075aa547caa99db244d3c8db8f/session024bb2075aa547caa99db244d3c8db8f/entry.usda",
+      "identity": {
+        "abi": "cpython-312-x86_64-linux-gnu",
+        "code": "51abed00ccb5116b4c86dbe8d0d011d1e4088c1a36bdbf5159a3572b799969c4",
+        "device": "cpu",
+        "executable": "1ce364d379dff1fbdf5cef0ba079148daaa997edca9e6be0f8180743e573e8fa",
+        "launcher": "9b1768733ee3e780f5b5234db6c6107fc4ace9cdd09a5e06f6a9d29383fc69c6",
+        "manifest": "c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c",
+        "protocol": "3",
+        "provider": "ordinary.cpu",
+        "registry": "09e6970caf23a1d9582006aaa7e576fabcf58e861c5a96bfcd0a286504bb6da7",
+        "runtime": "dcc-worker",
+        "schema": "dc1e77ca938b7380a1ea81b8f75d4be2044abace02785729bf1ee70a11a1bebe",
+        "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+        "source": "cf3686326ec3b17f4897e4ab59e305793afb4f67"
+      },
+      "release": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/release.T2sEL9k6/stage",
+      "manifest": "51674cd96a4b27750393342b385db4e07599c7be545a0a4160311efaadca55b4",
+      "bridge": "9a55be65dfc398ce6afce82a5744221f68619c5268ff68f6de6474be0aa298e6"
+    },
+    "identity": "merge-review/.lab/mergeZ/mergeZ/identity.json",
+    "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+    "events": "merge-review/.lab/mergeZ/mergeZ/events.jsonl",
+    "eventsHash": "98d2238fabb622db43ad4151ebbe5be24b29bf2b9da97f83315a97a29ea1c1a1",
+    "host": {
+      "pid": 719917,
+      "revision": 9,
+      "maxMs": 498.63966496195644
+    },
+    "ui": {
+      "log": "logs/mergeZ-ui",
+      "sha256": "23573a43827d43124756e070d125c0b39e7d90286e0c179196752d8deb03ed68",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:28:14+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        "timeout -k 4 180 .venv/bin/python -B experiments/world06b1_closeout/replay.py mergeZ session024bb2075aa547caa99db244d3c8db8f mergeZ alt "
+      ],
+      "time": "wall=90.50 RSS_KB=606488"
+    },
+    "reopen": {
+      "log": "logs/mergeZ-reopen",
+      "sha256": "556644ce48bd5ed5344c54aad79fbac86f80733214bbcf5de8eb126002eb888c",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:29:44+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        "timeout -k 4 50 .venv/bin/python -B experiments/world06b1_closeout/replay.py mergeZ session024bb2075aa547caa99db244d3c8db8f mergeZ-reopen reopen "
+      ],
+      "time": "wall=11.50 RSS_KB=601504"
+    },
+    "mirror": {
+      "log": "logs/mergeZ-mirror",
+      "sha256": "245d31dcc9b42172efb4aa2f93775a56aa335d7bb4c2542574f39a0630740abc",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:29:56+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        ".venv/bin/python -B experiments/world06b1_closeout/replay.py mergeZ session024bb2075aa547caa99db244d3c8db8f mirror session82bdf3004acb4384bff87d82f8cf797a "
+      ],
+      "time": "wall=29.26 RSS_KB=168572"
+    },
+    "usd": {
+      "log": "logs/mergeZ-usd",
+      "sha256": "cd25f3ef49c5f232b2365227b9d334bd82816e4954d6b3a505c215fc1bd9d649",
+      "rc": 0,
+      "command": [
+        "2026-12-27T22:30:25+08:00",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review",
+        "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW experiments/world06b1_closeout/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/merge-review/.lab/mergeZ session024bb2075aa547caa99db244d3c8db8f session82bdf3004acb4384bff87d82f8cf797a mergeZ "
+      ],
+      "time": "wall=0.42 RSS_KB=107780"
+    },
+    "reopenHost": {
+      "pid": 730376,
+      "revision": 9,
+      "maxMs": 436.8439760291949
+    },
+    "dragUpdates": [
+      105,
+      105,
+      105
+    ],
+    "approved": "session024bb2075aa547caa99db244d3c8db8f",
+    "direct": "session82bdf3004acb4384bff87d82f8cf797a"
+  }
+]

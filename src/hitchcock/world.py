@@ -120,6 +120,40 @@ def refresh_policy(dirty: bool | None) -> str:
     return "NEW_PROCESS_ONLY"
 
 
+def managed_store(store: Path) -> Path:
+    """Accept the original lab or an explicitly enrolled isolated synthetic store."""
+    lab = ROOT / ".lab"
+    require(store.resolve() == store and store.name == "world-lab", "BAD_PATH")
+    if store.parent != lab:
+        require(
+            store.parent.parent == lab and re.fullmatch(r"[A-Za-z0-9._-]{1,80}", store.parent.name),
+            "BAD_SCOPE",
+        )
+        grant = store / "enrollment.json"
+        require(
+            grant.is_file()
+            and grant.resolve() == grant
+            and grant.stat().st_nlink == 1
+            and not grant.stat().st_mode & 0o222
+            and grant.stat().st_size < 4096
+            and json.loads(grant.read_bytes())
+            == dict(
+                profile="synthetic-ui@1", store=str(store), sdk=BUILD_ID, identity=key(identity())
+            ),
+            "BAD_SCOPE",
+        )
+    return store
+
+
+def restore_scope(spec: dict, row: dict) -> list[str]:
+    # A rollback switches the entire validated revision, including added children.
+    return (
+        [spec["allowed"], row["root"]]
+        if spec.get("profile") == "managed-lab@1"
+        else spec["targets"]
+    )
+
+
 def identity() -> dict:
     sources = [
         "world.py",

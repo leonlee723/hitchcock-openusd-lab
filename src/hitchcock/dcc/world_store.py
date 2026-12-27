@@ -194,7 +194,7 @@ class WorldProject(Project):
         else:
             target = self.state["history"][self.p["restore"]]
             self.check_files(target)
-            scope = self.spec["targets"]
+            scope = managed.restore_scope(self.spec, target)
             review = key(target)
         token = self.p["approval"]
         ticket = self.dir.parent / ("approval-" + token + ".json")

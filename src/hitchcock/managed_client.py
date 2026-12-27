@@ -3,7 +3,7 @@
 from dataclasses import asdict
 import json, re, time
 from uuid import uuid4
-from .world import ROOT, InvocationContext, canonical, key, identity
+from .world import ROOT, InvocationContext, canonical, key, identity, managed_store, restore_scope
 from .gateway import dispatch
 from .protocol import Failure, require
 
@@ -21,10 +21,10 @@ def read(p):
 
 
 class Session:
-    def __init__(self, task: str):
+    def __init__(self, task: str, *, store=ROOT / ".lab/world-lab"):
         require(re.fullmatch("session[0-9a-f]{32}", task), "BAD_SCOPE")
         self.task = task
-        self.root = ROOT / ".lab/world-lab" / task
+        self.root = managed_store(store) / task
         self.dir = self.root / task
         self.spec = read(self.root / f"project-{task}.json")
         grant = read(self.root.parent / "grants" / task)
@@ -76,7 +76,7 @@ class Session:
             report = dict(
                 review=key(row),
                 changes=[dict(fromRevision=expected, toContent=op["restore"], root=row["root"])],
-                scope=self.spec["targets"],
+                scope=restore_scope(self.spec, row),
             )
         else:
             plan = self.call("plan_patch", expected, ops=[op])

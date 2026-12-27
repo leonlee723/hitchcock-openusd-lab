@@ -3,7 +3,7 @@
 from pathlib import Path
 import time, re
 from pxr import Usd, UsdGeom as G, Sdf, Gf
-from ..world import key, box, ROOT, MANAGED, identity
+from ..world import key, box, managed_store, restore_scope, MANAGED, identity
 from ..protocol import require
 from .world_usd import metadata, source
 
@@ -12,7 +12,7 @@ def grant(project):
     from .world_store import load
 
     s = project.spec
-    store = ROOT / ".lab/world-lab"
+    store = managed_store(project.dir.parent.parent)
     task = project.task
     require(
         re.fullmatch("session[0-9a-f]{32}", task)
@@ -59,7 +59,10 @@ def history(project):
         )
         if "restore" in a["params"]:
             target = rows[a["params"]["restore"]]
-            require(key(target) == r["review"], "INTEGRITY")
+            require(
+                key(target) == r["review"] and a["scope"] == restore_scope(project.spec, target),
+                "INTEGRITY",
+            )
         else:
             mid = a["params"]["manifest"]
             target = load(project.dir / (mid + ".json"))

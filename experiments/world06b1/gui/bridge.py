@@ -211,6 +211,7 @@ class Bridge(C.QObject):
             s == self.stage
             and s.GetEditTarget().GetLayer() == s.GetSessionLayer()
             and s.GetSessionLayer().empty
+            and s.GetSessionLayer().ExportToString() == self.session_base
             and all(not l.dirty for l in s.GetUsedLayers() if not l.anonymous)
         )
 
@@ -429,6 +430,7 @@ class Bridge(C.QObject):
         if old != stage:
             self.host.close_stage(old)
         self.stage = stage
+        self.session_base = stage.GetSessionLayer().ExportToString()
         self.revision = v["revision"]
         if self.pending:
             a = self.pending

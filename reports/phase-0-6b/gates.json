@@ -1,0 +1,422 @@
+{
+  "B01": {
+    "priority": "P0",
+    "expected": "冻结基线、历史和现场不变",
+    "actual": "两轮核查及入口快照相符",
+    "status": "PASS",
+    "limitations": "仅本机保护范围",
+    "followUp": "Closeout 再核对远端",
+    "impact": "candidate",
+    "identities": "build-runtime-identity.json",
+    "inputTree": "dfb6a657be431c5b42a903ebd1abe761296e6fb6",
+    "inputs": "local-artifacts-manifest.json",
+    "runs": [
+      {
+        "run_id": "entry",
+        "command": "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/protect /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree before",
+        "output": "logs/entry",
+        "sha256": "841fe05c67679c0e9d08d62d43014bcfd611139f5f2187ee5aab818b2da6e082"
+      },
+      {
+        "run_id": "exit",
+        "command": "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/protect /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree after",
+        "output": "logs/exit",
+        "sha256": "1ccdc7ed3ebe5d325352f4c9c030d7e3ff3986794b0e3566cc0954c6ac64174f"
+      },
+      {
+        "run_id": "finalHistory",
+        "command": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12 -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1-closeout.Ggorw7Ac/chain.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree",
+        "output": "logs/finalHistory",
+        "sha256": "ea95e2315f88d90eaa778736a31980ba9fc8996828061300ef5522bc2075b866"
+      },
+      {
+        "run_id": "finalCloseout",
+        "command": "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1-closeout.Ggorw7Ac/verify-closeout /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        "output": "logs/finalCloseout",
+        "sha256": "0f3b093137a70b9e2f509f6529e8c465e3d1aeab0902e93b2ceead95c8cf00c0"
+      },
+      {
+        "run_id": "sources",
+        "command": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12 -B experiments/render06r1_closeout/verify_registry.py",
+        "output": "logs/sources",
+        "sha256": "17948dda4281ae793762acb7e9e2af6de5ce22864b3fb4f9d1730445cf6486fc"
+      }
+    ]
+  },
+  "B02": {
+    "priority": "P0",
+    "expected": "旧 ID 全覆盖和身份拒绝",
+    "actual": "97 项、61 gap、5 LIMITED",
+    "status": "PASS",
+    "limitations": "无等价别名",
+    "followUp": "新增能力逐一补 oracle",
+    "impact": "candidate",
+    "identities": "build-runtime-identity.json",
+    "inputTree": "dfb6a657be431c5b42a903ebd1abe761296e6fb6",
+    "inputs": "local-artifacts-manifest.json",
+    "runs": [
+      {
+        "run_id": "world",
+        "command": ".venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/test_world.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/world.xml",
+        "output": "logs/world",
+        "sha256": "f6e19046c0d091ab5ab3061723e0089f4966975eef9ede8dfe62bff05d952de1"
+      },
+      {
+        "run_id": "original2",
+        "command": "bash environments/core.sh python -B -m pytest -p no:cacheprovider -q tests --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/original2.xml",
+        "output": "logs/original2",
+        "sha256": "43ddb19230fa736cfe44f0f117c8f3d0fede8ab83eeb2443288e59292a56013a"
+      },
+      {
+        "run_id": "finalContract",
+        "command": "env PHASE_JOB=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second .venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/render06r1/test_contract.py",
+        "output": "logs/finalContract",
+        "sha256": "0cd0264f9b38e31d35c2cbc2f62664616fa6d5df32f6abbb2f0be71fe57e5de0"
+      }
+    ]
+  },
+  "B03": {
+    "priority": "P0",
+    "expected": "不同组合、单位与扩展",
+    "actual": "两个项目各两轮，保留样本、覆盖与变体",
+    "status": "PASS",
+    "limitations": "平级本地 USDA",
+    "followUp": "0.9a 扩展 resolver",
+    "impact": "candidate",
+    "identities": "build-runtime-identity.json",
+    "inputTree": "dfb6a657be431c5b42a903ebd1abe761296e6fb6",
+    "inputs": "local-artifacts-manifest.json",
+    "runs": [
+      {
+        "run_id": "world",
+        "command": ".venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/test_world.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/world.xml",
+        "output": "logs/world",
+        "sha256": "f6e19046c0d091ab5ab3061723e0089f4966975eef9ede8dfe62bff05d952de1"
+      },
+      {
+        "run_id": "witnessA",
+        "command": "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/run.m1nt1s6_ 1",
+        "output": "logs/witnessA",
+        "sha256": "a21eb083f00196cd390cc9ed6b20fded9bbd09bbe6aaed325ad16525ae67b7ec"
+      },
+      {
+        "run_id": "witnessB",
+        "command": "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/run.n5yc48et .85",
+        "output": "logs/witnessB",
+        "sha256": "df4766b4fc6870e28125c45af50d188ba2647105885596f1266742f4ebb8b08a"
+      }
+    ]
+  },
+  "B04": {
+    "priority": "P0",
+    "expected": "同一路径多目标普通计算",
+    "actual": "4 组参数化双目标，独立读取几何",
+    "status": "PASS",
+    "limitations": "静态箱体",
+    "followUp": "0.7 曲面",
+    "impact": "candidate",
+    "identities": "build-runtime-identity.json",
+    "inputTree": "dfb6a657be431c5b42a903ebd1abe761296e6fb6",
+    "inputs": "local-artifacts-manifest.json",
+    "runs": [
+      {
+        "run_id": "primary",
+        "command": "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/replay.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa 1",
+        "output": "logs/primary",
+        "sha256": "255e50da9727c1b4f4c19ecff54511425ccb61d05714bbf688e1c2fc6307b77f"
+      },
+      {
+        "run_id": "varied",
+        "command": "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/replay.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa .85",
+        "output": "logs/varied",
+        "sha256": "6c600c46d5cb45fbb6b0dadc8d151a63282732bafbdfd4d9e60f29cae9e1fb26"
+      },
+      {
+        "run_id": "witnessA",
+        "command": "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/run.m1nt1s6_ 1",
+        "output": "logs/witnessA",
+        "sha256": "a21eb083f00196cd390cc9ed6b20fded9bbd09bbe6aaed325ad16525ae67b7ec"
+      },
+      {
+        "run_id": "witnessB",
+        "command": "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/run.n5yc48et .85",
+        "output": "logs/witnessB",
+        "sha256": "df4766b4fc6870e28125c45af50d188ba2647105885596f1266742f4ebb8b08a"
+      }
+    ]
+  },
+  "B05": {
+    "priority": "P0",
+    "expected": "原子切换、拒绝、重开和回退",
+    "actual": "竞争、篡改、中断通过，4 组修订 1→2→3",
+    "status": "PASS",
+    "limitations": "协作式锁与合成票",
+    "followUp": "用户接入前评估持久性",
+    "impact": "candidate",
+    "identities": "build-runtime-identity.json",
+    "inputTree": "dfb6a657be431c5b42a903ebd1abe761296e6fb6",
+    "inputs": "local-artifacts-manifest.json",
+    "runs": [
+      {
+        "run_id": "world",
+        "command": ".venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/test_world.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/world.xml",
+        "output": "logs/world",
+        "sha256": "f6e19046c0d091ab5ab3061723e0089f4966975eef9ede8dfe62bff05d952de1"
+      },
+      {
+        "run_id": "primary",
+        "command": "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/replay.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa 1",
+        "output": "logs/primary",
+        "sha256": "255e50da9727c1b4f4c19ecff54511425ccb61d05714bbf688e1c2fc6307b77f"
+      },
+      {
+        "run_id": "varied",
+        "command": "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/replay.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa .85",
+        "output": "logs/varied",
+        "sha256": "6c600c46d5cb45fbb6b0dadc8d151a63282732bafbdfd4d9e60f29cae9e1fb26"
+      }
+    ]
+  },
+  "B06": {
+    "priority": "P0",
+    "expected": "质量来源和未知保持，V1 解析验证",
+    "actual": "2 kg 保留，未知→3 kg→未知",
+    "status": "PASS",
+    "limitations": "均质局部箱体",
+    "followUp": "0.9d 动态实验",
+    "impact": "candidate",
+    "identities": "build-runtime-identity.json",
+    "inputTree": "dfb6a657be431c5b42a903ebd1abe761296e6fb6",
+    "inputs": "local-artifacts-manifest.json",
+    "runs": [
+      {
+        "run_id": "world",
+        "command": ".venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/test_world.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/world.xml",
+        "output": "logs/world",
+        "sha256": "f6e19046c0d091ab5ab3061723e0089f4966975eef9ede8dfe62bff05d952de1"
+      },
+      {
+        "run_id": "witnessA",
+        "command": "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/run.m1nt1s6_ 1",
+        "output": "logs/witnessA",
+        "sha256": "a21eb083f00196cd390cc9ed6b20fded9bbd09bbe6aaed325ad16525ae67b7ec"
+      },
+      {
+        "run_id": "witnessB",
+        "command": "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/run.n5yc48et .85",
+        "output": "logs/witnessB",
+        "sha256": "df4766b4fc6870e28125c45af50d188ba2647105885596f1266742f4ebb8b08a"
+      },
+      {
+        "run_id": "learn",
+        "command": "env lab=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa run=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/run.m1nt1s6_ bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/learn",
+        "output": "logs/learn",
+        "sha256": "2c3281577372e0ab468d9cc50febd715996a1db6e5b17ec92c8466ec2efb4869"
+      }
+    ]
+  },
+  "B07": {
+    "priority": "P0",
+    "expected": "可信回执与状态文件拒绝",
+    "actual": "15 项通过，Genesis 状态和 Cycles 文件实读",
+    "status": "PASS",
+    "limitations": "固定历史 profile",
+    "followUp": "0.9c–e 扩展",
+    "impact": "candidate",
+    "identities": "build-runtime-identity.json",
+    "inputTree": "dfb6a657be431c5b42a903ebd1abe761296e6fb6",
+    "inputs": "local-artifacts-manifest.json",
+    "runs": [
+      {
+        "run_id": "state2",
+        "command": "env EVIDENCE_ROOT=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab .venv/bin/python -B -m pytest -q -s -p no:cacheprovider /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/test_runtime.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/state2.xml",
+        "output": "logs/state2",
+        "sha256": "5715112cb65ce1b3e0ffa66e839ae971ff8eac715841cc54a5f1d623aa598f89"
+      },
+      {
+        "run_id": "finalContract",
+        "command": "env PHASE_JOB=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second .venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/render06r1/test_contract.py",
+        "output": "logs/finalContract",
+        "sha256": "0cd0264f9b38e31d35c2cbc2f62664616fa6d5df32f6abbb2f0be71fe57e5de0"
+      }
+    ]
+  },
+  "B08": {
+    "priority": "P0",
+    "expected": "实际 OpenDCC 重开与回退",
+    "actual": "12 个新进程，4 对回退 PNG 相同",
+    "status": "PASS",
+    "limitations": "指定相机和设备",
+    "followUp": "交互热刷新另验",
+    "impact": "candidate",
+    "identities": "build-runtime-identity.json",
+    "inputTree": "dfb6a657be431c5b42a903ebd1abe761296e6fb6",
+    "inputs": "local-artifacts-manifest.json",
+    "runs": [
+      {
+        "run_id": "primary",
+        "command": "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/replay.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa 1",
+        "output": "logs/primary",
+        "sha256": "255e50da9727c1b4f4c19ecff54511425ccb61d05714bbf688e1c2fc6307b77f"
+      },
+      {
+        "run_id": "varied",
+        "command": "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/replay.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa .85",
+        "output": "logs/varied",
+        "sha256": "6c600c46d5cb45fbb6b0dadc8d151a63282732bafbdfd4d9e60f29cae9e1fb26"
+      },
+      {
+        "run_id": "witnessA",
+        "command": "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/run.m1nt1s6_ 1",
+        "output": "logs/witnessA",
+        "sha256": "a21eb083f00196cd390cc9ed6b20fded9bbd09bbe6aaed325ad16525ae67b7ec"
+      },
+      {
+        "run_id": "witnessB",
+        "command": "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/run.n5yc48et .85",
+        "output": "logs/witnessB",
+        "sha256": "df4766b4fc6870e28125c45af50d188ba2647105885596f1266742f4ebb8b08a"
+      }
+    ]
+  },
+  "B09": {
+    "priority": "P0",
+    "expected": "可运行文档及兼容",
+    "actual": "两个示例执行，登记与源锁复核",
+    "status": "PASS",
+    "limitations": "C++ 示例未编译",
+    "followUp": "随 SDK 修订",
+    "impact": "candidate",
+    "identities": "build-runtime-identity.json",
+    "inputTree": "dfb6a657be431c5b42a903ebd1abe761296e6fb6",
+    "inputs": "local-artifacts-manifest.json",
+    "runs": [
+      {
+        "run_id": "example",
+        "command": "bash -e /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/example",
+        "output": "logs/example",
+        "sha256": "6925b145ff38a85848af8693c29fb2d4d080ee9fddbac9bc17a0ada91b53e5eb"
+      },
+      {
+        "run_id": "learn",
+        "command": "env lab=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa run=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/run.m1nt1s6_ bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/learn",
+        "output": "logs/learn",
+        "sha256": "2c3281577372e0ab468d9cc50febd715996a1db6e5b17ec92c8466ec2efb4869"
+      },
+      {
+        "run_id": "static2",
+        "command": "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/static2 /home/lile-3080/.vscode/extensions/charliermarsh.ruff-2026.102.0-linux-x64/bundled/libs/bin/ruff",
+        "output": "logs/static2",
+        "sha256": "ad260a275b60786bf24bb4f1addd4adc58597fb5d4407588e92b4f927a6e6b62"
+      },
+      {
+        "run_id": "sources",
+        "command": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12 -B experiments/render06r1_closeout/verify_registry.py",
+        "output": "logs/sources",
+        "sha256": "17948dda4281ae793762acb7e9e2af6de5ce22864b3fb4f9d1730445cf6486fc"
+      }
+    ]
+  },
+  "B10": {
+    "priority": "P0",
+    "expected": "全部原回归与新门、保护检查",
+    "actual": "五套 333 项次通过，历史复核一致",
+    "status": "PASS",
+    "limitations": "单 Linux 工作站",
+    "followUp": "独立 Closeout",
+    "impact": "candidate",
+    "identities": "build-runtime-identity.json",
+    "inputTree": "dfb6a657be431c5b42a903ebd1abe761296e6fb6",
+    "inputs": "local-artifacts-manifest.json",
+    "runs": [
+      {
+        "run_id": "original2",
+        "command": "bash environments/core.sh python -B -m pytest -p no:cacheprovider -q tests --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/original2.xml",
+        "output": "logs/original2",
+        "sha256": "43ddb19230fa736cfe44f0f117c8f3d0fede8ab83eeb2443288e59292a56013a"
+      },
+      {
+        "run_id": "finalContract",
+        "command": "env PHASE_JOB=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second .venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/render06r1/test_contract.py",
+        "output": "logs/finalContract",
+        "sha256": "0cd0264f9b38e31d35c2cbc2f62664616fa6d5df32f6abbb2f0be71fe57e5de0"
+      },
+      {
+        "run_id": "finalPrior",
+        "command": ".venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/render06r1_closeout/test_closeout.py",
+        "output": "logs/finalPrior",
+        "sha256": "108e93090d6141e40031df5ae139154aec77c7422ccb144872d744ba045b17cc"
+      },
+      {
+        "run_id": "world",
+        "command": ".venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/test_world.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/world.xml",
+        "output": "logs/world",
+        "sha256": "f6e19046c0d091ab5ab3061723e0089f4966975eef9ede8dfe62bff05d952de1"
+      },
+      {
+        "run_id": "state2",
+        "command": "env EVIDENCE_ROOT=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab .venv/bin/python -B -m pytest -q -s -p no:cacheprovider /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/test_runtime.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/state2.xml",
+        "output": "logs/state2",
+        "sha256": "5715112cb65ce1b3e0ffa66e839ae971ff8eac715841cc54a5f1d623aa598f89"
+      },
+      {
+        "run_id": "exit",
+        "command": "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/protect /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree after",
+        "output": "logs/exit",
+        "sha256": "1ccdc7ed3ebe5d325352f4c9c030d7e3ff3986794b0e3566cc0954c6ac64174f"
+      },
+      {
+        "run_id": "finalHistory",
+        "command": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12 -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1-closeout.Ggorw7Ac/chain.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree",
+        "output": "logs/finalHistory",
+        "sha256": "ea95e2315f88d90eaa778736a31980ba9fc8996828061300ef5522bc2075b866"
+      },
+      {
+        "run_id": "finalCloseout",
+        "command": "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1-closeout.Ggorw7Ac/verify-closeout /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        "output": "logs/finalCloseout",
+        "sha256": "0f3b093137a70b9e2f509f6529e8c465e3d1aeab0902e93b2ceead95c8cf00c0"
+      }
+    ]
+  },
+  "BX1": {
+    "priority": "P1",
+    "expected": "隔离普通与 OpenExec 对照",
+    "actual": "18 个输出一致，1 m 参数已发布",
+    "status": "PASS",
+    "limitations": "隔离 SDK",
+    "followUp": "保持可选",
+    "impact": "optional",
+    "identities": "build-runtime-identity.json",
+    "inputTree": "dfb6a657be431c5b42a903ebd1abe761296e6fb6",
+    "inputs": "local-artifacts-manifest.json",
+    "runs": [
+      {
+        "run_id": "bx1",
+        "command": ".venv/bin/python -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/compare.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        "output": "logs/bx1",
+        "sha256": "90c158832d7741a0402cdb926336d6718c703dfae769002ca6d52b52952c9c0e"
+      }
+    ]
+  },
+  "BX2": {
+    "priority": "P1",
+    "expected": "已有受限输入真实重放",
+    "actual": "四次渲染通过，零发布",
+    "status": "PASS",
+    "limitations": "仅旧 fixture",
+    "followUp": "不扩大能力",
+    "impact": "optional",
+    "identities": "build-runtime-identity.json",
+    "inputTree": "dfb6a657be431c5b42a903ebd1abe761296e6fb6",
+    "inputs": "local-artifacts-manifest.json",
+    "runs": [
+      {
+        "run_id": "bx2",
+        "command": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/envs/SOURCE_PRISTINE/bin/python -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/worktree/experiments/world06b/sidecar.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa/sidecar",
+        "output": "logs/bx2",
+        "sha256": "a09ffbf1e0ade3143cfadd16ed77f8397da86a5b378788724d32f54a2bfc4452"
+      }
+    ]
+  }
+}

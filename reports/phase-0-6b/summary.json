@@ -1,0 +1,17 @@
+{
+  "status": "REVIEW_READY",
+  "base": "3ce67d89f779451f36b98fc31f176fe3b46c4ddb",
+  "candidateCodeAndDocs": "e91be0a77de345c086da557fadbc3b7862d33991",
+  "testRunCommit": "1dc9bbecd5f39154db4977ff6bead31b9cbb9256",
+  "source": "18586f1098937f6344ccf2e205503e691d7beea6",
+  "branch": "feature/phase-0.6b-world-sdk",
+  "local": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b.ohtXLSHa",
+  "protocol": 3,
+  "SDK": "usd-v26.11.1-ec284aa60e6c60ce",
+  "P0": 10,
+  "P1": 2,
+  "pytest": 333,
+  "frames": 12,
+  "viewerPeakBoardMiB": 1281,
+  "exit": "exit-receipt.json"
+}

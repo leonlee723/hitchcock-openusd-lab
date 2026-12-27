@@ -19,7 +19,7 @@ for scale in 1 .85; do
 done
 ```
 
-依次查 trace.jsonl 的请求与响应、projects 下的 current.json 及其 history、每个进程的 viewport.json 和 frame.png。检查两目标、米制尺寸、法向、中心、来源、时间、惯量及未知属性。对照 summary.json 中实测和期望宽度，容差 5 px。检查回退 hash、PID、层集合。verify.py 可单独重读归档，不写旧目录。失败留存整个 run，检查 DISPLAY、GPU 租约和程序 stderr，禁止切换渲染器或沿用审批票。
+依次查 trace.jsonl 的请求与响应、projects 下的 current.json 及其 history、每个进程的 viewport.json 和 frame.png。检查两目标、米制尺寸、法向、中心、来源、时间、惯量及未知属性。summary.json 的 pixels 是左右两个目标的实测宽度。按 replay.py 的相机投影计算期望值，允许误差小于 5 px。检查回退 hash、PID、层集合。verify.py 可单独重读归档，不写旧目录。失败留存整个 run，检查 DISPLAY、GPU 租约和程序 stderr，禁止切换渲染器或沿用审批票。
 
 可选对照依赖本机已冻结的 0.5、0.6R.1。只在新 lab 各执行一次。
 

@@ -1,0 +1,222 @@
+[
+  {
+    "path": "docs/architecture/WORLD_AUTHORING_REVISION_CONTRACT_0_6B.md",
+    "action": "add",
+    "reason": "API, contracts, mapping and learning notes"
+  },
+  {
+    "path": "docs/architecture/WORLD_CORE_0_6B.md",
+    "action": "add",
+    "reason": "API, contracts, mapping and learning notes"
+  },
+  {
+    "path": "docs/architecture/WORLD_PHYSICAL_EVIDENCE_CONTRACT_0_6B.md",
+    "action": "add",
+    "reason": "API, contracts, mapping and learning notes"
+  },
+  {
+    "path": "docs/architecture/WORLD_PROJECT_EXTENSION_CONTRACT_0_6B.md",
+    "action": "add",
+    "reason": "API, contracts, mapping and learning notes"
+  },
+  {
+    "path": "docs/architecture/WORLD_RUNTIME_CONTRACT_0_6B.md",
+    "action": "add",
+    "reason": "API, contracts, mapping and learning notes"
+  },
+  {
+    "path": "docs/decisions/phase06b-world-sdk.md",
+    "action": "add",
+    "reason": "API, contracts, mapping and learning notes"
+  },
+  {
+    "path": "docs/learning_notes/phase-0-6b-world.md",
+    "action": "add",
+    "reason": "API, contracts, mapping and learning notes"
+  },
+  {
+    "path": "docs/sdk/WORLD_CAPABILITY_MIGRATION_0_6B.json",
+    "action": "add",
+    "reason": "API, contracts, mapping and learning notes"
+  },
+  {
+    "path": "docs/sdk/WORLD_SDK_0_6B.md",
+    "action": "add",
+    "reason": "API, contracts, mapping and learning notes"
+  },
+  {
+    "path": "docs/sdk/WORLD_SDK_API_REFERENCE_0_6B.md",
+    "action": "add",
+    "reason": "API, contracts, mapping and learning notes"
+  },
+  {
+    "path": "docs/sdk/WORLD_SDK_TESTING_GUIDE_0_6B.md",
+    "action": "add",
+    "reason": "API, contracts, mapping and learning notes"
+  },
+  {
+    "path": "experiments/world06b/README.md",
+    "action": "add",
+    "reason": "replay, comparison, fixtures and negative tests"
+  },
+  {
+    "path": "experiments/world06b/catalog.py",
+    "action": "add",
+    "reason": "replay, comparison, fixtures and negative tests"
+  },
+  {
+    "path": "experiments/world06b/client.py",
+    "action": "add",
+    "reason": "replay, comparison, fixtures and negative tests"
+  },
+  {
+    "path": "experiments/world06b/compare.py",
+    "action": "add",
+    "reason": "replay, comparison, fixtures and negative tests"
+  },
+  {
+    "path": "experiments/world06b/fault.py",
+    "action": "add",
+    "reason": "replay, comparison, fixtures and negative tests"
+  },
+  {
+    "path": "experiments/world06b/fixtures.py",
+    "action": "add",
+    "reason": "replay, comparison, fixtures and negative tests"
+  },
+  {
+    "path": "experiments/world06b/gui/dcc_user_setup.py",
+    "action": "add",
+    "reason": "replay, comparison, fixtures and negative tests"
+  },
+  {
+    "path": "experiments/world06b/replay.py",
+    "action": "add",
+    "reason": "replay, comparison, fixtures and negative tests"
+  },
+  {
+    "path": "experiments/world06b/replay.sh",
+    "action": "add",
+    "reason": "replay, comparison, fixtures and negative tests"
+  },
+  {
+    "path": "experiments/world06b/sidecar.py",
+    "action": "add",
+    "reason": "replay, comparison, fixtures and negative tests"
+  },
+  {
+    "path": "experiments/world06b/test_runtime.py",
+    "action": "add",
+    "reason": "replay, comparison, fixtures and negative tests"
+  },
+  {
+    "path": "experiments/world06b/test_world.py",
+    "action": "add",
+    "reason": "replay, comparison, fixtures and negative tests"
+  },
+  {
+    "path": "experiments/world06b/verify.py",
+    "action": "add",
+    "reason": "replay, comparison, fixtures and negative tests"
+  },
+  {
+    "path": "experiments/world06b/viewport.sh",
+    "action": "add",
+    "reason": "replay, comparison, fixtures and negative tests"
+  },
+  {
+    "path": "reports/PHASE_0_6B_REPORT.md",
+    "action": "add",
+    "reason": "review and evidence"
+  },
+  {
+    "path": "reports/phase-0-6b/baseline-and-protection.json",
+    "action": "add",
+    "reason": "review and evidence"
+  },
+  {
+    "path": "reports/phase-0-6b/build-runtime-identity.json",
+    "action": "add",
+    "reason": "review and evidence"
+  },
+  {
+    "path": "reports/phase-0-6b/cases-and-evidence.json",
+    "action": "add",
+    "reason": "review and evidence"
+  },
+  {
+    "path": "reports/phase-0-6b/delivery-manifest.json",
+    "action": "add",
+    "reason": "review and evidence"
+  },
+  {
+    "path": "reports/phase-0-6b/gates.json",
+    "action": "add",
+    "reason": "review and evidence"
+  },
+  {
+    "path": "reports/phase-0-6b/limitations-and-next-steps.md",
+    "action": "add",
+    "reason": "review and evidence"
+  },
+  {
+    "path": "reports/phase-0-6b/local-artifacts-manifest.json",
+    "action": "add",
+    "reason": "review and evidence"
+  },
+  {
+    "path": "reports/phase-0-6b/migration-summary.json",
+    "action": "add",
+    "reason": "review and evidence"
+  },
+  {
+    "path": "reports/phase-0-6b/summary.json",
+    "action": "add",
+    "reason": "review and evidence"
+  },
+  {
+    "path": "reports/phase-0-6b/test-results.json",
+    "action": "add",
+    "reason": "review and evidence"
+  },
+  {
+    "path": "reports/phase-0-6b/tracked-checksums.sha256",
+    "action": "add",
+    "reason": "review and evidence"
+  },
+  {
+    "path": "reports/phase-0-6b/viewports.png",
+    "action": "add",
+    "reason": "review and evidence"
+  },
+  {
+    "path": "src/hitchcock/dcc/authoring.py",
+    "action": "modify",
+    "reason": "Gateway v3, registry, authoring and typed evidence"
+  },
+  {
+    "path": "src/hitchcock/dcc/world_store.py",
+    "action": "add",
+    "reason": "Gateway v3, registry, authoring and typed evidence"
+  },
+  {
+    "path": "src/hitchcock/dcc/world_usd.py",
+    "action": "add",
+    "reason": "Gateway v3, registry, authoring and typed evidence"
+  },
+  {
+    "path": "src/hitchcock/gateway.py",
+    "action": "modify",
+    "reason": "Gateway v3, registry, authoring and typed evidence"
+  },
+  {
+    "path": "src/hitchcock/world.py",
+    "action": "add",
+    "reason": "Gateway v3, registry, authoring and typed evidence"
+  },
+  {
+    "path": "src/hitchcock/world_state.py",
+    "action": "add",
+    "reason": "Gateway v3, registry, authoring and typed evidence"
+  }
+]

@@ -21,7 +21,10 @@ if mode == "legacy":
     with scene.open("x") as f:
         f.write('#usda 1.0\n( upAxis = "Y" )\n')
 else:
-    require(mode in ("manual", "full", "reopen", "limit") and scene.resolve() == scene, "BAD_SCOPE")
+    require(
+        mode in ("manual", "full", "reopen", "limit", "denials") and scene.resolve() == scene,
+        "BAD_SCOPE",
+    )
     c = Session(scene.parent.name)
     v = c.inspect()
     require(scene == c.dir / v["record"]["root"] and v["writable"], "BAD_SCOPE")

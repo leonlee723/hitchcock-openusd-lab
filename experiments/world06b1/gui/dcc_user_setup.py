@@ -124,6 +124,11 @@ def exercise():
     capture("initial")
     if mode == "reopen":
         return
+    if mode == "denials":
+        import guard_cases
+
+        yield from guard_cases.run(b, wait_for, approve)
+        return
     if mode == "limit":
         initial = sha(b.pointer)
         b.cubes[0].trigger()

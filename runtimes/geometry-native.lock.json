@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+  "cache": {
+    ".lab/studio-deps/src/igl/LICENSE.MPL2": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85",
+    ".lab/studio-deps/root/usr/share/doc/libeigen3-dev/copyright": "d86a43829b598ef251601455af9c6a05027aec31f6380266890ea016c7ba5fb7",
+    ".lab/studio-deps/src/igl/include/igl/boundary_loop.h": "8dbb6e9f6863d0f5300d2783a3fa1396977ed7738bd3b5eea27f550b60059dc9",
+    ".lab/studio-deps/src/igl/include/igl/per_face_normals.h": "549f22ce569cc9e7cb2f8b75d499fbf0bb5f81bc4a129bc99bac1f5f479fb827",
+    ".lab/studio-deps/root/usr/include/eigen3/Eigen/Core": "b8ae5f77a30d48bcaf622a56f7047baa8b2fb790f5db7361aa1d57f424fa3c1e",
+    ".lab/h/embree.tar.gz": "b8c22d275d9128741265537c559d0ea73074adbf2f2b66b0a766ca52c52d665b",
+    ".lab/studio-deps/archives/libeigen3-dev_3.4.0-2ubuntu2_all.deb": "04ee3759712a0f003fb186edf83724947826d7a43f3ef8d858cd359ca38a25ef",
+    ".lab/studio-deps/archives/igl.tar.gz": "1d9d8c3a3a6a269cf22612bbe24d7fd1c5f84838231d299d712969ad294f945f",
+    ".lab/osd.tar.gz": "e9d99a480d80e999667643747c76eb0138d36c418fc154fd71b4bd65be103d52",
+    ".lab/h/embree/LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    ".lab/h/embree/third-party-programs.txt": "a5ebc6ed8730e0cb6c11fbc77028782509e01b78256abe2ade67f6652c73f807",
+    ".lab/h/embree/third-party-programs-TBB.txt": "dbc2ae66527dbcf000127e54b1c89cf85eaf685d60c806c0eb754e49c377c11f",
+    ".lab/src/osd/LICENSE.txt": "c52718780b46e8c7ea48b9ae0406061d4918761e385b6e024571a37c6d02dd95",
+    ".lab/src/osd/NOTICE.txt": "c9a283f0d3752b74d348a57e1d45e71cf69651ce6cbdce866983e459f6422c7c",
+    ".lab/src/tbb/LICENSE.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "local": {
+    ".lab/h/extra/share/doc/embree3/LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    ".lab/h/sdk/include/opensubdiv/far/topologyDescriptor.h": "015c5ba53bd3bb7f7f2ae436273131fcebfe6e8b86c409338bc9f699ebc74853",
+    ".lab/h/extra/lib/libembree3.so.3.13.5": "19a524050f80d177f7bb15c05bff192916d110e7ab3915bf1796ce1fb33aa8f5",
+    ".lab/h/sdk/lib/libosdCPU.so.3.6.1": "79e42a120155c9dcb3fcedf3791e022ee565f93ced56e007c4161d3e98dd131c",
+    ".lab/h/sdk/lib/libtbb.so.12": "aae29bb856307543b0ba4cc7057b268a18f2b4e256e6647b3db4da40cc7a9a7f",
+    ".lab/h/extra/include/embree3/rtcore_config.h": "212e3e2d644c8046a40c787e1af1854029c3a2d15b6d93abe41f13ce523d72c3",
+    ".lab/h/sdk/usd-sdk-manifest.json": "c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c",
+    "runtimes/native-deps.lock.yaml": "dd3b47fb38d18bed82dfc4b2f11afed451b8f9e204a14cc81c746aa025d8771c",
+    ".lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12": "869ff4b1d2d51e48d4b8cbba2decabccf5a4dc1c57c3890079dd486070eb6dff",
+    ".lab/h/usd-worker/bin/python": "1ce364d379dff1fbdf5cef0ba079148daaa997edca9e6be0f8180743e573e8fa",
+    "src/hitchcock/geometry/native/kernel.cpp": "f27c4ae0ba537c7c6aefc42e253ca227295165f7823ea4417a398ed0ff4b7544",
+    "src/hitchcock/geometry/native/lock.json": "95215c48c67664022b4bab3a466ea007508b235d2be9c420d4e2770f7d759bec",
+    "src/hitchcock/geometry/native/CMakeLists.txt": "35312ee5a4e1e5289175478348409c121a915d90cabd4f5304a8ec05e70a5eef"
+  },
+  "trees": {
+    ".lab/h/sdk/include": "444b06e824e8fc6e56fb754a3fcf5256ee6cdcab7081451304a275cbf8ddc2e6",
+    ".lab/h/extra/include": "cf12a30b3b6da0186578f092f8d79a39aafbe3324e3ac0cd01b84281ebc4706a",
+    ".lab/studio-deps/src/igl/include": "3d78ff61e48b61cb9ee3232bb8bd71d1ac462cdb78b5198c55f354c4c5f229ee",
+    ".lab/studio-deps/root/usr/include/eigen3": "2999a464ea2c48f6b1766ab0be539a2fbec670d4a793dfde019dfa03332f3288",
+    ".lab/studio-deps/root/usr/share/eigen3/cmake": "b4ddb8dff7600edc1bd02c966d697077672ea15093aa4996a4db7a9a8823468e"
+  },
+  "tools": {
+    "/usr/bin/c++": "e9db31bf36a49663b346f82ae0b38c97837e854393750591ee6bb976f5c9bd36",
+    "/usr/bin/ld": "368d3dde114da59ee3344e4b96d5cdbfc39a363f6ede0abd16921af3c7cd9c16",
+    "/usr/bin/as": "6fdf35548b73e3752788a214752842e3f75df0242fa8a5373146ca2e3d2bba23",
+    ".venv/lib/python3.12/site-packages/cmake/data/bin/cmake": "576c050dab1e1418b6703b5cfb523330567683dad0c60a5ff9cc23128143812e",
+    ".venv/bin/ninja": "08639e194fffa7f08b259fc4abfa4803aff66b64de52549cee42ec527d55cea6"
+  }
+}

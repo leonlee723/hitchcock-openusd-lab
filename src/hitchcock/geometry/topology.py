@@ -2,7 +2,7 @@
 
 from dataclasses import dataclass
 from collections import defaultdict
-import numpy as np
+from .arrays import np
 from .model import MeshData, EPS, check, unit
 
 

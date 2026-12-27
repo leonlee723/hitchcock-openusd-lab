@@ -1,38 +1,24 @@
 """Single-flight RTC, libigl and Far. No scene cache or external input paths."""
 
 from dataclasses import dataclass
-import json
 from pathlib import Path
 import subprocess
-import numpy as np
-from ..sdk_identity import ROOT, digest
+from .arrays import np
+from .installation import installed
 from .model import MeshData, array, check, count, number, unit
 from .topology import analyze, validated
-
-LOCK = json.loads(Path(__file__).with_name("native").joinpath("lock.json").read_bytes())
-
 
 def lines(a):
     return "\n".join(" ".join(map(str, row)) for row in a) + "\n"
 
 
 def _run(op, p, f, suffix=""):
-    for path, sha in LOCK.items():
-        file = ROOT / path
-        check(
-            file.is_file()
-            and file.resolve().is_relative_to(ROOT)
-            and (file.resolve() == file or path.endswith("libtbb.so.12"))
-            and digest(file) == sha,
-            "NATIVE_IDENTITY",
-        )
-    lib = ROOT / ".lab/h"
+    binary, paths, env = installed()
     data = f"{op} {len(p)} {len(f)}\n" + lines(p) + lines(f) + suffix
     check(len(data) < 32 * 1024**2, "RESOURCE_LIMIT")
     # Shared RTC vertex buffers can read padding beyond the last z value.
-    env = dict(LD_LIBRARY_PATH=f"{lib}/sdk/lib:{lib}/extra/lib", LC_ALL="C")
     r = subprocess.run(
-        [ROOT / ".lab/geometry07/geometry07"],
+        [binary],
         input=data,
         capture_output=True,
         text=True,
@@ -40,8 +26,8 @@ def _run(op, p, f, suffix=""):
         timeout=30,
     )
     check(r.returncode == 0 and len(r.stdout) < 32 * 1024**2, "NATIVE_FAILURE")
-    for path in list(LOCK)[1:]:
-        check(str((ROOT / path).resolve()) in r.stderr, "WRONG_LIBRARY")
+    mapped = {Path(x.split(maxsplit=5)[-1]) for x in r.stderr.splitlines() if "/" in x}
+    check(set(paths.values()) <= mapped, "WRONG_LIBRARY")
     return iter(r.stdout.splitlines()), r.stderr
 
 

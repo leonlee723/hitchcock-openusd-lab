@@ -4,7 +4,7 @@ import inspect
 import hashlib
 from dataclasses import fields, is_dataclass
 from time import monotonic
-import numpy as np
+from .arrays import np
 from ..protocol import require, identifier
 from .contract import Context, GeometryResult, VERSION, LIMITS
 from .model import MeshData, CurveData, normal_transform, frame

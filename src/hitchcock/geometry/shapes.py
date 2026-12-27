@@ -1,6 +1,6 @@
 """Ordered sections, sampled curves and static surfaces in SI."""
 
-import numpy as np
+from .arrays import np
 from .model import CurveData, MeshData, array, check, count, number, unit, EPS
 from .topology import validated
 

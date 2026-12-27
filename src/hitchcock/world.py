@@ -186,6 +186,11 @@ def identity() -> dict:
     geometry = ROOT / "src/hitchcock/geometry"
     files.extend(sorted(geometry.glob("*.py")))
     files.extend(sorted((geometry / "native").glob("*")))
+    files.extend(ROOT / name for name in (
+        "runtimes/runtime_manifest.yaml", "runtimes/geometry-native.lock.json",
+        "runtimes/native-deps.lock.yaml", "scripts/geometry/prepare.sh",
+        "scripts/geometry/probe.sh", "scripts/geometry/job.py",
+    ))
     source = subprocess.check_output(
         ["git", "-C", ROOT, "log", "-1", "--format=%H", "--", *files], text=True
     ).strip()

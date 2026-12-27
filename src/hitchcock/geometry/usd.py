@@ -1,6 +1,6 @@
 """Author only into caller-owned anonymous patches or isolated fixture stages."""
 
-import numpy as np
+from .arrays import np
 from pxr import UsdGeom as G, Sdf, UsdPhysics as P, Gf
 from .model import frame, MeshData, CurveData, check
 from .topology import analyze

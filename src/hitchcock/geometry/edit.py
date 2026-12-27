@@ -1,7 +1,7 @@
 """Value operations. No topology change with untransported attributes."""
 
 from dataclasses import replace, dataclass
-import numpy as np
+from .arrays import np
 from .model import MeshData, CurveData, check, count, number, array, unit, EPS
 from .shapes import frames
 from .topology import analyze

@@ -3,7 +3,7 @@
 from dataclasses import dataclass
 from hashlib import sha256
 import re
-import numpy as np
+from .arrays import np
 
 MAX = 65536
 EPS = 1e-9

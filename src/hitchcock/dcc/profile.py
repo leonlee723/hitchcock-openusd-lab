@@ -2,24 +2,15 @@
 
 import json
 from pathlib import Path
-import sys
 from pxr import UsdGeom as G
 from ..protocol import require
 from ..world import canonical
 from .world_usd import source
 
 # The isolated worker starts with -I -S. Use the already provisioned CPU runtime.
-from ..geometry.runtime import RUNTIME as runtime, package_hash, NUMPY_SHA256
+from ..geometry.arrays import np
+from ..geometry.installation import installed
 
-require(package_hash() == NUMPY_SHA256, "IDENTITY_MISMATCH")
-if str(runtime) not in sys.path:
-    sys.path.append(str(runtime))
-import numpy as np
-
-require(
-    np.__version__ == "1.26.4" and Path(np.__file__).resolve().is_relative_to(runtime),
-    "IDENTITY_MISMATCH",
-)
 from ..geometry.usd import units, verify_mesh, write_mesh
 from ..geometry.shapes import loft, outline
 from ..geometry.edit import deform, chart
@@ -76,6 +67,7 @@ def recipe_of(m):
 
 
 def apply(stage, dest, op):
+    installed()
     path = op["target"] + "/Visual"
     axis, unit = units(stage)
     edit = op["kind"] == "deform_mesh@1"

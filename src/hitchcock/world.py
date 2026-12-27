@@ -45,6 +45,11 @@ SPECS = {
         ("restore", "reason", "approval"), ("revision", "stage"), "stage-write", "rollback"
     ),
 }
+MANAGED = {
+    "create_box@1": ["size", "center"],
+    "translate@1": ["center"],
+    "visibility@1": ["value"],
+}
 SCHEMA = {
     "protocol": "3",
     "specs": {k: asdict(v) for k, v in SPECS.items()},
@@ -58,7 +63,7 @@ SCHEMA = {
 }
 
 
-def effective() -> dict:
+def effective(managed: bool = False) -> dict:
     path = ROOT / "docs/sdk/CAPABILITY_REGISTRY.yaml"
     old = json.loads(path.read_bytes(), object_pairs_hook=unique)
     require(old["schema_version"] == 1, "VERSION_MISMATCH")
@@ -90,7 +95,19 @@ def effective() -> dict:
             set(topic["ids"]) == {k for k, v in legacy.items() if int(i) in v["references"]},
             "BAD_REGISTRY",
         )
-    return dict(legacy=legacy, gaps=len(old["gap_index"]), registry=digest(path), schema=SCHEMA)
+    schema = SCHEMA
+    if managed:
+        schema = dict(
+            SCHEMA,
+            managed=dict(
+                profile="managed-lab@1",
+                operation=MANAGED,
+                permission="review+publish",
+                lifecycle="LIMITED",
+                tool=False,
+            ),
+        )
+    return dict(legacy=legacy, gaps=len(old["gap_index"]), registry=digest(path), schema=schema)
 
 
 def resolve(name: str) -> CapabilitySpec:
@@ -106,6 +123,8 @@ def refresh_policy(dirty: bool | None) -> str:
 def identity() -> dict:
     sources = [
         "world.py",
+        "dcc/managed.py",
+        "managed_client.py",
         "world_state.py",
         "gateway.py",
         "protocol.py",
@@ -129,8 +148,8 @@ def identity() -> dict:
         executable=digest(Path(rt["executable"])),
         abi=LOCK["soabi"],
         launcher=digest(Path(rt["launcher"])),
-        schema=key(SCHEMA),
-        registry=key(effective()),
+        schema=key(effective(True)["schema"]),
+        registry=key(effective(True)),
         code=key([digest(f) for f in files]),
         source=source,
     )
@@ -191,6 +210,24 @@ def validate(req: dict) -> None:
     if "ops" in p:
         require(type(p["ops"]) is list and 0 < len(p["ops"]) <= 4, "RESOURCE_LIMIT")
         for op in p["ops"]:
+            if isinstance(op, dict) and "kind" in op:
+                kind = op["kind"]
+                require(
+                    len(p["ops"]) == 1 and type(kind) is str and kind in MANAGED,
+                    "UNSUPPORTED_CAPABILITY",
+                )
+                require(
+                    set(op) == {"kind", "target", *MANAGED[kind]}
+                    and isinstance(op["target"], str)
+                    and len(op["target"]) <= 200,
+                    "INVALID_INPUT",
+                )
+                if "value" in op:
+                    require(op["value"] in ("inherited", "invisible"), "INVALID_INPUT")
+                for field in ("size", "center"):
+                    if field in op:
+                        vector(op[field], field == "size")
+                continue
             require(
                 type(op) is dict and set(op) == set(SCHEMA["op"]) and isinstance(op["target"], str),
                 "INVALID_INPUT",

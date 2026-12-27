@@ -34,3 +34,5 @@ bash "$B/last"
 - display-suite 先用旧 preflight 检查新 fixtures2，再使用 storm.sh 和 cycles.py。对旧 smoke 的兼容边界为 identity、environment、observe、raw 和冻结 CPU host，旧 request 只作构建 pin，不沿用其场景身份。新源必须符合独立研究合同，不能写回旧 profile。metrics.py 验证投影。UI 通过 scripts/opendcc/managed_world.py 的 launch 注入测试事件，保留正式 bridge。两个项目逐提交对照，原故障、race、旧 UI、legacy 和容量满额测试独立执行。
 - solver.py 用旧 Genesis CPU 包及 0.6A valid 的 box-v1，输入来自读回几何包围盒，重力、阻尼等沿用合成模型，明确赋予 2 kg。只算一步，不消费未批准的 World 物理提案。CPU 成功不代表 GPU 验证。
 - 详细命令、用例数和 XML 摘要见 [test-results](../../reports/phase-0-7/test-results.json)。原始证据摆放以 [local-artifacts-manifest](../../reports/phase-0-7/local-artifacts-manifest.json) 为准。仓库跟踪文件校验使用 sha256sum -c reports/phase-0-7/tracked-checksums.sha256。
+
+正式研发运行时和复验命令见 [0.7 Runtime Guide](GEOMETRY_SDK_RUNTIME_GUIDE_0_7.md)。

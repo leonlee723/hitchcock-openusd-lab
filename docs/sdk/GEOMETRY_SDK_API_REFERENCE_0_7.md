@@ -66,3 +66,5 @@ Context 的调用者指定不可变输入 revision 标识。固定 local.Z.RH.m�
 create_profile_mesh@1 在授权父 Xform 下接收 target、size=[局部宽,深,高]、center=父空间 Stage 轴的米值和 radius。边长 0.05–3 m，角半径至少 .005 m，严格小于较小横截面半边减 .001 m。生成 Xform/Visual、displayState、160 点 82 面、uniform 法向和带缝 faceVarying st。deform_mesh@1 使用 target、source=当前 Visual 的 hitchcock:geometry SHA、delta 米。上环 80–159 加高，底部不动，单步绝对值 1e-5–.25，累计绝对值不超过 .25 和初高的 60%。重生成已登记 recipe 验证旧几何，仅覆盖点、法向、extent 和 provenance。仅支持该原生合成 profile，拒绝目标已有其它属性、非标准变换和外来绑定。
 
 两者只经 Session.review → 人工确认 → Session.confirm → receipt。见 experiments/geometry07/session.py 的可重放测试审批。取消不发送 confirm，结果未知先按 gesture 核对历史，禁止自动重发。UI 选择同一对象后使用 Loft 和 Lift top，输入单位为米。复杂变形没有逐帧预览。新写操作不直接作为独立 wire 请求，不修改 world.inspect 等既有五个 capability ID。
+
+正式研发运行时和复验命令见 [0.7 Runtime Guide](GEOMETRY_SDK_RUNTIME_GUIDE_0_7.md)。

@@ -45,6 +45,11 @@ SPECS = {
         ("restore", "reason", "approval"), ("revision", "stage"), "stage-write", "rollback"
     ),
 }
+MANAGED = {
+    "create_box@1": ["size", "center"],
+    "translate@1": ["center"],
+    "visibility@1": ["value"],
+}
 SCHEMA = {
     "protocol": "3",
     "specs": {k: asdict(v) for k, v in SPECS.items()},
@@ -58,7 +63,7 @@ SCHEMA = {
 }
 
 
-def effective() -> dict:
+def effective(managed: bool = False) -> dict:
     path = ROOT / "docs/sdk/CAPABILITY_REGISTRY.yaml"
     old = json.loads(path.read_bytes(), object_pairs_hook=unique)
     require(old["schema_version"] == 1, "VERSION_MISMATCH")
@@ -90,7 +95,19 @@ def effective() -> dict:
             set(topic["ids"]) == {k for k, v in legacy.items() if int(i) in v["references"]},
             "BAD_REGISTRY",
         )
-    return dict(legacy=legacy, gaps=len(old["gap_index"]), registry=digest(path), schema=SCHEMA)
+    schema = SCHEMA
+    if managed:
+        schema = dict(
+            SCHEMA,
+            managed=dict(
+                profile="managed-lab@1",
+                operation=MANAGED,
+                permission="review+publish",
+                lifecycle="LIMITED",
+                tool=False,
+            ),
+        )
+    return dict(legacy=legacy, gaps=len(old["gap_index"]), registry=digest(path), schema=schema)
 
 
 def resolve(name: str) -> CapabilitySpec:
@@ -103,9 +120,45 @@ def refresh_policy(dirty: bool | None) -> str:
     return "NEW_PROCESS_ONLY"
 
 
+def managed_store(store: Path) -> Path:
+    """Accept the original lab or an explicitly enrolled isolated synthetic store."""
+    lab = ROOT / ".lab"
+    require(store.resolve() == store and store.name == "world-lab", "BAD_PATH")
+    if store.parent != lab:
+        require(
+            store.parent.parent == lab and re.fullmatch(r"[A-Za-z0-9._-]{1,80}", store.parent.name),
+            "BAD_SCOPE",
+        )
+        grant = store / "enrollment.json"
+        require(
+            grant.is_file()
+            and grant.resolve() == grant
+            and grant.stat().st_nlink == 1
+            and not grant.stat().st_mode & 0o222
+            and grant.stat().st_size < 4096
+            and json.loads(grant.read_bytes())
+            == dict(
+                profile="synthetic-ui@1", store=str(store), sdk=BUILD_ID, identity=key(identity())
+            ),
+            "BAD_SCOPE",
+        )
+    return store
+
+
+def restore_scope(spec: dict, row: dict) -> list[str]:
+    # A rollback switches the entire validated revision, including added children.
+    return (
+        [spec["allowed"], row["root"]]
+        if spec.get("profile") == "managed-lab@1"
+        else spec["targets"]
+    )
+
+
 def identity() -> dict:
     sources = [
         "world.py",
+        "dcc/managed.py",
+        "managed_client.py",
         "world_state.py",
         "gateway.py",
         "protocol.py",
@@ -129,8 +182,8 @@ def identity() -> dict:
         executable=digest(Path(rt["executable"])),
         abi=LOCK["soabi"],
         launcher=digest(Path(rt["launcher"])),
-        schema=key(SCHEMA),
-        registry=key(effective()),
+        schema=key(effective(True)["schema"]),
+        registry=key(effective(True)),
         code=key([digest(f) for f in files]),
         source=source,
     )
@@ -191,6 +244,24 @@ def validate(req: dict) -> None:
     if "ops" in p:
         require(type(p["ops"]) is list and 0 < len(p["ops"]) <= 4, "RESOURCE_LIMIT")
         for op in p["ops"]:
+            if isinstance(op, dict) and "kind" in op:
+                kind = op["kind"]
+                require(
+                    len(p["ops"]) == 1 and type(kind) is str and kind in MANAGED,
+                    "UNSUPPORTED_CAPABILITY",
+                )
+                require(
+                    set(op) == {"kind", "target", *MANAGED[kind]}
+                    and isinstance(op["target"], str)
+                    and len(op["target"]) <= 200,
+                    "INVALID_INPUT",
+                )
+                if "value" in op:
+                    require(op["value"] in ("inherited", "invisible"), "INVALID_INPUT")
+                for field in ("size", "center"):
+                    if field in op:
+                        vector(op[field], field == "size")
+                continue
             require(
                 type(op) is dict and set(op) == set(SCHEMA["op"]) and isinstance(op["target"], str),
                 "INVALID_INPUT",

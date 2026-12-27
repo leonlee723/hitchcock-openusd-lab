@@ -1,0 +1,23 @@
+{
+  "status": "REVIEW_READY",
+  "scope": "LIMITED managed-lab@1 only",
+  "baseline": "9e4be21397f81be22adc1b903f01dc65e95fb59c",
+  "source": "3c559c28cc0ed7ba9bfab93e5675299e19eb5c87",
+  "bridge": "9a308d414ae79113683ed6cde17c2e2063b7582f",
+  "deliveryParent": "9392d4cfbe1873c59a14d354ffab9fadc16a0eaf",
+  "branch": "feature/phase-0.6b1-opendcc-world-sdk",
+  "localRoot": ".lab/phase06b1.pGgbHcUc",
+  "worktree": "worktree",
+  "receipt": "exit-receipt.json",
+  "required": 333,
+  "newTests": 12,
+  "ui": [
+    "repeat1Y",
+    "final1Z",
+    "final2Y",
+    "round2Z"
+  ],
+  "cycles": "unchanged fixture scope",
+  "openExec": "isolated comparison only",
+  "push": false
+}

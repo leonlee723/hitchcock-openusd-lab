@@ -1,0 +1,516 @@
+[
+  {
+    "id": "U01",
+    "name": "Protection",
+    "status": "PASS",
+    "expected": "Formal remote and nine protected deliveries unchanged",
+    "result": "Receipt, user files, source and inventory matched",
+    "detail": "baseline-and-protection.json",
+    "identity": "bridge-and-runtime-identity.json",
+    "limits": "known-limitations.md",
+    "next": "independent review",
+    "runs": [
+      {
+        "job": "protection",
+        "rc": 0,
+        "command": "logs/protection.cmd",
+        "when": "2026-12-27T20:40:36+08:00",
+        "time": "wall=12.10 RSS_KB=23792",
+        "logHash": "152cd274b38c903ee4481644808a7b275adc75c8712fb198665db9eb803d0ec0"
+      },
+      {
+        "job": "finalInventory",
+        "rc": 0,
+        "command": "logs/finalInventory.cmd",
+        "when": "2026-12-27T20:51:03+08:00",
+        "time": "wall=163.70 RSS_KB=22500",
+        "logHash": "925e92c42c59c7425579e3eb6966b7fec2ff6301bf6dd099e3a111b442b9eaaf"
+      },
+      {
+        "job": "postProtection",
+        "rc": 0,
+        "command": "logs/postProtection.cmd",
+        "when": "2026-12-27T20:57:53+08:00",
+        "time": "wall=11.04 RSS_KB=23776",
+        "logHash": "152cd274b38c903ee4481644808a7b275adc75c8712fb198665db9eb803d0ec0"
+      }
+    ]
+  },
+  {
+    "id": "U02",
+    "name": "Native audit",
+    "status": "PASS",
+    "expected": "Resolve Qt, C++ and write paths",
+    "result": "Real menu, move, details, native history and deny map",
+    "detail": "command-migration-summary.json",
+    "identity": "bridge-and-runtime-identity.json",
+    "limits": "known-limitations.md",
+    "next": "independent review",
+    "runs": [
+      {
+        "job": "baseline-source",
+        "rc": 0,
+        "command": "logs/baseline-source.cmd",
+        "when": "2026-12-27T20:38:44+08:00",
+        "time": "wall=0.18 RSS_KB=19200",
+        "logHash": "17948dda4281ae793762acb7e9e2af6de5ce22864b3fb4f9d1730445cf6486fc"
+      },
+      {
+        "job": "legacy",
+        "rc": 0,
+        "command": "logs/legacy.cmd",
+        "when": "2026-12-27T20:49:39+08:00",
+        "time": "wall=6.09 RSS_KB=590864",
+        "logHash": "1c46339ff53a6375aa813074eff3c5bf6666167f3611ee79e9762829516b335e"
+      }
+    ]
+  },
+  {
+    "id": "U03",
+    "name": "Authority",
+    "status": "PASS",
+    "expected": "Reviewed scoped grants and legacy separation",
+    "result": "Boundary tests, denial/retry and legacy passed",
+    "detail": "tests.json",
+    "identity": "bridge-and-runtime-identity.json",
+    "limits": "known-limitations.md",
+    "next": "independent review",
+    "runs": [
+      {
+        "job": "finalManaged",
+        "rc": 0,
+        "command": "logs/finalManaged.cmd",
+        "when": "2026-12-27T20:50:28+08:00",
+        "time": "wall=116.08 RSS_KB=168708",
+        "logHash": "567e0ab6fee9656e7010dd6234a2dd81a26c16d0cbd5706abd95d5bd3709c724"
+      },
+      {
+        "job": "denials",
+        "rc": 0,
+        "command": "logs/denials.cmd",
+        "when": "2026-12-27T20:49:56+08:00",
+        "time": "wall=56.31 RSS_KB=606780",
+        "logHash": "4424fb0e1cd63c6fd17e85e1031c60dd039c3c88fdd0ee150e23abd3344c62af"
+      },
+      {
+        "job": "legacy",
+        "rc": 0,
+        "command": "logs/legacy.cmd",
+        "when": "2026-12-27T20:49:39+08:00",
+        "time": "wall=6.09 RSS_KB=590864",
+        "logHash": "1c46339ff53a6375aa813074eff3c5bf6666167f3611ee79e9762829516b335e"
+      }
+    ]
+  },
+  {
+    "id": "U04",
+    "name": "Native edits",
+    "status": "PASS",
+    "expected": "Three native edit routes equal direct SDK",
+    "result": "Four independent USD comparisons passed",
+    "detail": "ui-e2e-cases.json",
+    "identity": "bridge-and-runtime-identity.json",
+    "limits": "known-limitations.md",
+    "next": "independent review",
+    "runs": [
+      {
+        "job": "repeat1Y-mirror",
+        "rc": 0,
+        "command": "logs/repeat1Y-mirror.cmd",
+        "when": "2026-12-27T20:57:53+08:00",
+        "time": "wall=8.64 RSS_KB=168548",
+        "logHash": "ded606d15833849fa3ad38a186353735218cf290a6a59d97c089d945058f95b9"
+      },
+      {
+        "job": "final1Z-mirror",
+        "rc": 0,
+        "command": "logs/final1Z-mirror.cmd",
+        "when": "2026-12-27T20:52:42+08:00",
+        "time": "wall=9.39 RSS_KB=168676",
+        "logHash": "1ce59959ee71eba93af4a6b6ef5abb3677440d6eb599c6d5ee61e938e5cfaccc"
+      },
+      {
+        "job": "final2Y-mirror",
+        "rc": 0,
+        "command": "logs/final2Y-mirror.cmd",
+        "when": "2026-12-27T20:56:07+08:00",
+        "time": "wall=10.03 RSS_KB=168300",
+        "logHash": "ae8e16134b486ab08486c142f95e6dd5ec38b328b7fd80a81ed4ddfda109cfb1"
+      },
+      {
+        "job": "round2Z-mirror",
+        "rc": 0,
+        "command": "logs/round2Z-mirror.cmd",
+        "when": "2026-12-27T20:49:37+08:00",
+        "time": "wall=9.39 RSS_KB=168676",
+        "logHash": "d6107cb52ceeacacac4b84426fc0547144f8623b84c07f13fb590c31aa1dd5c0"
+      },
+      {
+        "job": "repeat1Y-verify",
+        "rc": 0,
+        "command": "logs/repeat1Y-verify.cmd",
+        "when": "2026-12-27T20:58:01+08:00",
+        "time": "wall=0.27 RSS_KB=107084",
+        "logHash": "22b4f3e53dba93fce249523ddba765b8ec31d594e2250ef8895298eac4626b7b"
+      },
+      {
+        "job": "final1Z-verify",
+        "rc": 0,
+        "command": "logs/final1Z-verify.cmd",
+        "when": "2026-12-27T20:52:52+08:00",
+        "time": "wall=0.30 RSS_KB=107680",
+        "logHash": "5e5fb21fc7dea337fa3d7666dfe5eeb8febbff24f121e9c1d632e9da52b8b47f"
+      },
+      {
+        "job": "final2Y-verify",
+        "rc": 0,
+        "command": "logs/final2Y-verify.cmd",
+        "when": "2026-12-27T20:56:17+08:00",
+        "time": "wall=0.31 RSS_KB=107104",
+        "logHash": "72e33d053cf019b557a0251b3018666642310ec601c25056e7ebf533522f5a40"
+      },
+      {
+        "job": "round2Z-verify",
+        "rc": 0,
+        "command": "logs/round2Z-verify.cmd",
+        "when": "2026-12-27T20:49:47+08:00",
+        "time": "wall=0.31 RSS_KB=107184",
+        "logHash": "8ed1e861ba96d601a06bd8046a65f2d993513bf89a720dae8ec71c28d42e8662"
+      }
+    ]
+  },
+  {
+    "id": "U05",
+    "name": "Preview",
+    "status": "PASS",
+    "expected": "100 or more updates, no per-event calls and heartbeat below 1000 ms",
+    "result": "105 cancel + 105 commit, one translation plan per case",
+    "detail": "latency-and-resources.json",
+    "identity": "bridge-and-runtime-identity.json",
+    "limits": "known-limitations.md",
+    "next": "independent review",
+    "runs": [
+      {
+        "job": "metricsrepeat1Y",
+        "rc": 0,
+        "command": "logs/metricsrepeat1Y.cmd",
+        "when": "2026-12-27T20:58:02+08:00",
+        "time": "wall=0.53 RSS_KB=50684",
+        "logHash": "d9c9af2e64b0e695e42ce48ce7d1d7126065e6065a30d399df3acdc8c27934ad"
+      },
+      {
+        "job": "metricsfinal1Z",
+        "rc": 0,
+        "command": "logs/metricsfinal1Z.cmd",
+        "when": "2026-12-27T20:52:52+08:00",
+        "time": "wall=0.56 RSS_KB=50840",
+        "logHash": "1a1ecae7ad0a24728b643521e8573af56a3a841bcaf71c490cf3bbf457dd5c72"
+      },
+      {
+        "job": "metricsfinal2Y",
+        "rc": 0,
+        "command": "logs/metricsfinal2Y.cmd",
+        "when": "2026-12-27T20:56:17+08:00",
+        "time": "wall=0.61 RSS_KB=50776",
+        "logHash": "e0ffe63976dd527a1ca80ed809accdc1f67a9c27da848c1b8603b7e638c0cd28"
+      },
+      {
+        "job": "metricsround2Z",
+        "rc": 0,
+        "command": "logs/metricsround2Z.cmd",
+        "when": "2026-12-27T20:50:01+08:00",
+        "time": "wall=0.48 RSS_KB=50544",
+        "logHash": "52169f689aa00334fce26a842bfd485f24ec446e6256ba4dc92e36d2eccb6101"
+      }
+    ]
+  },
+  {
+    "id": "U06",
+    "name": "Stage sync",
+    "status": "PASS",
+    "expected": "Same window per project, external commit and dirty guard",
+    "result": "14 revisions in one PID, new host verified r13",
+    "detail": "ui-e2e-cases.json",
+    "identity": "bridge-and-runtime-identity.json",
+    "limits": "known-limitations.md",
+    "next": "independent review",
+    "runs": [
+      {
+        "job": "repeat1Y-full",
+        "rc": 0,
+        "command": "logs/repeat1Y-full.cmd",
+        "when": "2026-12-27T20:56:06+08:00",
+        "time": "wall=90.30 RSS_KB=606804",
+        "logHash": "036ee9af5e446b5441640836695c2cd3fdb98d0061cf619eea99d39cbd33e116"
+      },
+      {
+        "job": "final1Z-full",
+        "rc": 0,
+        "command": "logs/final1Z-full.cmd",
+        "when": "2026-12-27T20:50:53+08:00",
+        "time": "wall=99.19 RSS_KB=603896",
+        "logHash": "3b36c8743db7a4c1ab7dec82b6945f37fae7ff8ea2c9b9184635d49aa5f02a3c"
+      },
+      {
+        "job": "final2Y-full",
+        "rc": 0,
+        "command": "logs/final2Y-full.cmd",
+        "when": "2026-12-27T20:54:22+08:00",
+        "time": "wall=94.66 RSS_KB=614212",
+        "logHash": "8bf5269af393be56847903e9820879e628d447e73bab6aa5fe004a048b868b4e"
+      },
+      {
+        "job": "round2Z-full",
+        "rc": 0,
+        "command": "logs/round2Z-full.cmd",
+        "when": "2026-12-27T20:48:00+08:00",
+        "time": "wall=86.78 RSS_KB=599512",
+        "logHash": "ff56be3176f0b965a19167b69fc42cfaeed54d95967e8fd37f3d877ffe41d5a8"
+      },
+      {
+        "job": "repeat1Y-reopen",
+        "rc": 0,
+        "command": "logs/repeat1Y-reopen.cmd",
+        "when": "2026-12-27T20:57:36+08:00",
+        "time": "wall=15.84 RSS_KB=599060",
+        "logHash": "14d99d2378c0294cb8a9040d9fbd6c0ccd1d217fdfacecf0171a94003d449fa4"
+      },
+      {
+        "job": "final1Z-reopen",
+        "rc": 0,
+        "command": "logs/final1Z-reopen.cmd",
+        "when": "2026-12-27T20:52:32+08:00",
+        "time": "wall=9.57 RSS_KB=598012",
+        "logHash": "d1cd93f0f87fae7204b8cb2c059d4eb5425815549267359011cc4eff886c25af"
+      },
+      {
+        "job": "final2Y-reopen",
+        "rc": 0,
+        "command": "logs/final2Y-reopen.cmd",
+        "when": "2026-12-27T20:55:57+08:00",
+        "time": "wall=9.11 RSS_KB=598836",
+        "logHash": "e055bd4535df99b8aa282c0e05aa95a9d2f34a3454037a80d3c2e6bc18f88133"
+      },
+      {
+        "job": "round2Z-reopen",
+        "rc": 0,
+        "command": "logs/round2Z-reopen.cmd",
+        "when": "2026-12-27T20:49:27+08:00",
+        "time": "wall=9.76 RSS_KB=594200",
+        "logHash": "b09353ca85533ff3f8cd5c527788d8fe39c413bcc88c41fb69545288ec2f4f4f"
+      }
+    ]
+  },
+  {
+    "id": "U07",
+    "name": "Undo/Redo",
+    "status": "PASS",
+    "expected": "Exactly one logical entry, restore by revision and deny stale",
+    "result": "Three undos, three redos, fork, external conflict, ten denial cases",
+    "detail": "tests.json",
+    "identity": "bridge-and-runtime-identity.json",
+    "limits": "known-limitations.md",
+    "next": "independent review",
+    "runs": [
+      {
+        "job": "denials",
+        "rc": 0,
+        "command": "logs/denials.cmd",
+        "when": "2026-12-27T20:49:56+08:00",
+        "time": "wall=56.31 RSS_KB=606780",
+        "logHash": "4424fb0e1cd63c6fd17e85e1031c60dd039c3c88fdd0ee150e23abd3344c62af"
+      },
+      {
+        "job": "legacy",
+        "rc": 0,
+        "command": "logs/legacy.cmd",
+        "when": "2026-12-27T20:49:39+08:00",
+        "time": "wall=6.09 RSS_KB=590864",
+        "logHash": "1c46339ff53a6375aa813074eff3c5bf6666167f3611ee79e9762829516b335e"
+      },
+      {
+        "job": "repeat1Y-verify",
+        "rc": 0,
+        "command": "logs/repeat1Y-verify.cmd",
+        "when": "2026-12-27T20:58:01+08:00",
+        "time": "wall=0.27 RSS_KB=107084",
+        "logHash": "22b4f3e53dba93fce249523ddba765b8ec31d594e2250ef8895298eac4626b7b"
+      },
+      {
+        "job": "final1Z-verify",
+        "rc": 0,
+        "command": "logs/final1Z-verify.cmd",
+        "when": "2026-12-27T20:52:52+08:00",
+        "time": "wall=0.30 RSS_KB=107680",
+        "logHash": "5e5fb21fc7dea337fa3d7666dfe5eeb8febbff24f121e9c1d632e9da52b8b47f"
+      },
+      {
+        "job": "final2Y-verify",
+        "rc": 0,
+        "command": "logs/final2Y-verify.cmd",
+        "when": "2026-12-27T20:56:17+08:00",
+        "time": "wall=0.31 RSS_KB=107104",
+        "logHash": "72e33d053cf019b557a0251b3018666642310ec601c25056e7ebf533522f5a40"
+      },
+      {
+        "job": "round2Z-verify",
+        "rc": 0,
+        "command": "logs/round2Z-verify.cmd",
+        "when": "2026-12-27T20:49:47+08:00",
+        "time": "wall=0.31 RSS_KB=107184",
+        "logHash": "8ed1e861ba96d601a06bd8046a65f2d993513bf89a720dae8ec71c28d42e8662"
+      }
+    ]
+  },
+  {
+    "id": "U08",
+    "name": "Capacity",
+    "status": "PASS",
+    "expected": "Bounded closure, safe refusal",
+    "result": "18 commits, 39 layers, next refused. Restored and reopened r20",
+    "detail": "tests.json",
+    "identity": "bridge-and-runtime-identity.json",
+    "limits": "known-limitations.md",
+    "next": "independent review",
+    "runs": [
+      {
+        "job": "finalManaged",
+        "rc": 0,
+        "command": "logs/finalManaged.cmd",
+        "when": "2026-12-27T20:50:28+08:00",
+        "time": "wall=116.08 RSS_KB=168708",
+        "logHash": "567e0ab6fee9656e7010dd6234a2dd81a26c16d0cbd5706abd95d5bd3709c724"
+      },
+      {
+        "job": "ceiling",
+        "rc": 0,
+        "command": "logs/ceiling.cmd",
+        "when": "2026-12-27T20:49:45+08:00",
+        "time": "wall=10.88 RSS_KB=591280",
+        "logHash": "cac83dc0205248c32b56c7231c4dcd715f04066952bfaacc52064b17d645ac97"
+      }
+    ]
+  },
+  {
+    "id": "U09",
+    "name": "SDK-first",
+    "status": "PASS",
+    "expected": "Documented operation contract, native scan and replay",
+    "result": "Generated catalog and policies, ADR and developer replay",
+    "detail": "command-migration-summary.json",
+    "identity": "bridge-and-runtime-identity.json",
+    "limits": "known-limitations.md",
+    "next": "independent review",
+    "runs": [
+      {
+        "job": "lintFinal",
+        "rc": 0,
+        "command": "logs/lintFinal.cmd",
+        "when": "2026-12-27T20:50:42+08:00",
+        "time": "wall=0.01 RSS_KB=21504",
+        "logHash": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+      },
+      {
+        "job": "baseline-registry",
+        "rc": 0,
+        "command": "logs/baseline-registry.cmd",
+        "when": "2026-12-27T20:38:44+08:00",
+        "time": "wall=0.12 RSS_KB=26240",
+        "logHash": "fc634b167d68ef60fcf1cee377f351d24f35284d9084eef8568216f5dacd078b"
+      }
+    ]
+  },
+  {
+    "id": "U10",
+    "name": "Regression",
+    "status": "PASS",
+    "expected": "333 original plus new tests and two rounds with both axes",
+    "result": "345 passed, separate UI evidence",
+    "detail": "tests.json",
+    "identity": "bridge-and-runtime-identity.json",
+    "limits": "known-limitations.md",
+    "next": "independent review",
+    "runs": [
+      {
+        "job": "baseline-original",
+        "rc": 0,
+        "command": "logs/baseline-original.cmd",
+        "when": "2026-12-27T20:37:11+08:00",
+        "time": "wall=90.33 RSS_KB=283520",
+        "logHash": "d417a85f16dcea95008b8b25d5ce43b06ab850898974c6da87e051833d369215"
+      },
+      {
+        "job": "baseline-contract",
+        "rc": 0,
+        "command": "logs/baseline-contract.cmd",
+        "when": "2026-12-27T20:38:42+08:00",
+        "time": "wall=0.75 RSS_KB=36700",
+        "logHash": "0cd0264f9b38e31d35c2cbc2f62664616fa6d5df32f6abbb2f0be71fe57e5de0"
+      },
+      {
+        "job": "baseline-prior",
+        "rc": 0,
+        "command": "logs/baseline-prior.cmd",
+        "when": "2026-12-27T20:38:42+08:00",
+        "time": "wall=1.54 RSS_KB=38296",
+        "logHash": "79b8986b046caad4c117db0df1163164327862dc1ca983d60432704d0898b062"
+      },
+      {
+        "job": "baseline-world",
+        "rc": 0,
+        "command": "logs/baseline-world.cmd",
+        "when": "2026-12-27T20:38:45+08:00",
+        "time": "wall=75.08 RSS_KB=168680",
+        "logHash": "1312eb9547ef0e9e115e6eefece6a2000e4b003b260709569b581d34950946e5"
+      },
+      {
+        "job": "baseline-state",
+        "rc": 0,
+        "command": "logs/baseline-state.cmd",
+        "when": "2026-12-27T20:40:00+08:00",
+        "time": "wall=1.06 RSS_KB=40804",
+        "logHash": "0165bfe2c275b921c1f6278f30b198be5da9e71c21fc3704eafb08913fd5a1a6"
+      },
+      {
+        "job": "baseline-probe",
+        "rc": 0,
+        "command": "logs/baseline-probe.cmd",
+        "when": "2026-12-27T20:38:44+08:00",
+        "time": "wall=0.37 RSS_KB=141404",
+        "logHash": "2739a273fe342e2e6e7fc939e57d75c373f5caef8fe64c2276bb3bdb4e7cb8e9"
+      },
+      {
+        "job": "finalManaged",
+        "rc": 0,
+        "command": "logs/finalManaged.cmd",
+        "when": "2026-12-27T20:50:28+08:00",
+        "time": "wall=116.08 RSS_KB=168708",
+        "logHash": "567e0ab6fee9656e7010dd6234a2dd81a26c16d0cbd5706abd95d5bd3709c724"
+      }
+    ]
+  },
+  {
+    "id": "UX1",
+    "name": "Rotation and scale",
+    "status": "NOT_RUN",
+    "expected": "Optional",
+    "result": "Not enabled",
+    "detail": null,
+    "identity": "bridge-and-runtime-identity.json",
+    "limits": "known-limitations.md",
+    "next": "future scope",
+    "runs": []
+  },
+  {
+    "id": "UX2",
+    "name": "Persistent worker",
+    "status": "NOT_RUN",
+    "expected": "Optional",
+    "result": "No performance claim",
+    "detail": null,
+    "identity": "bridge-and-runtime-identity.json",
+    "limits": "known-limitations.md",
+    "next": "future scope",
+    "runs": []
+  }
+]

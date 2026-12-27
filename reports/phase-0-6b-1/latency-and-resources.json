@@ -1,0 +1,1000 @@
+{
+  "sampling": "resource.jsonl, ~0.55 s plus nvidia-smi. /proc host + reaped child CPU, host RSS. System GPU totals. Worker count includes preflight, external and reopen, excludes failed replies without PID. No persistent worker.",
+  "device": [
+    "GPU-ccc05549-2d20-c1c9-c900-d7130d285192"
+  ],
+  "maxUsedMiB": 848,
+  "minFreeMiB": 15135,
+  "freeBytes": 97445941248,
+  "cases": {
+    "repeat1Y": {
+      "pid": 418248,
+      "win": 88080414,
+      "reopen": 424948,
+      "target": {
+        "xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "value": "inherited",
+        "variant": "shown"
+      },
+      "width": 0.8,
+      "offset": [
+        0.6990115467286475,
+        0.0,
+        0.0
+      ],
+      "heartbeatMs": {
+        "p50": 32.0790049736388,
+        "p95": 64.79213041020557,
+        "max": 440.41080499300733
+      },
+      "dragIntervalsMs": [
+        {
+          "p50": 55.69332747836597,
+          "p95": 96.80887810827699,
+          "max": 144.1128349979408
+        },
+        {
+          "p50": 54.02425298234448,
+          "p95": 92.93830782698933,
+          "max": 114.92819397244602
+        }
+      ],
+      "updates": [
+        105,
+        105
+      ],
+      "requests": 39,
+      "firstInspectMs": 942.481878970284,
+      "elapsedMs": {
+        "inspect": {
+          "p50": 901.6822520061396,
+          "p95": 947.678412386449,
+          "max": 959.8036570241675
+        },
+        "plan": {
+          "p50": 961.0918909893371,
+          "p95": 2240.317192603832,
+          "max": 3038.3199009811506
+        },
+        "confirm": {
+          "p50": 1705.6388189666905,
+          "p95": 1749.7081629990134,
+          "max": 1757.5663109892048
+        }
+      },
+      "refreshMs": {
+        "p50": 70.9514279733412,
+        "p95": 99.29237691976596,
+        "max": 105.16989597817883
+      },
+      "pixels": {
+        "initial": null,
+        "created": {
+          "bounds": [
+            371,
+            528
+          ],
+          "delta": 0.9473684210526017
+        },
+        "moved": {
+          "bounds": [
+            509,
+            666
+          ],
+          "delta": 0.9101736964436213
+        },
+        "hidden": null,
+        "nav4": {
+          "bounds": [
+            509,
+            666
+          ],
+          "delta": 0.9101736964436213
+        },
+        "nav5": {
+          "bounds": [
+            371,
+            528
+          ],
+          "delta": 0.9473684210526017
+        },
+        "nav6": null,
+        "nav7": {
+          "bounds": [
+            371,
+            528
+          ],
+          "delta": 0.9473684210526017
+        },
+        "nav8": {
+          "bounds": [
+            509,
+            666
+          ],
+          "delta": 0.9101736964436213
+        },
+        "nav9": null,
+        "branch": {
+          "bounds": [
+            509,
+            666
+          ],
+          "delta": 0.9101736964436213
+        },
+        "fork": null,
+        "external": {
+          "bounds": [
+            509,
+            666
+          ],
+          "delta": 0.9101736964436213
+        },
+        "resolved": null
+      },
+      "layers": [
+        3,
+        5,
+        7,
+        9,
+        7,
+        5,
+        3,
+        5,
+        7,
+        9,
+        7,
+        9,
+        11,
+        13
+      ],
+      "hostCPUSecondsSample": 80.3,
+      "hostRSSBytesSample": 621236224,
+      "observedSuccessfulWorkerPids": 67,
+      "workerCalls": 67,
+      "job": "wall=90.30 RSS_KB=606804",
+      "startUTC": 1798376172.700217,
+      "endUTC": 1798376256.5934927,
+      "perGesture": [
+        {
+          "operation": "create_box@1",
+          "expected": 0,
+          "planMs": 1707.6,
+          "confirmMs": 1757.57,
+          "rc": 0
+        },
+        {
+          "operation": "translate@1",
+          "expected": 1,
+          "planMs": 1672.66,
+          "confirmMs": 1741.85,
+          "rc": 92
+        },
+        {
+          "operation": "visibility@1",
+          "expected": 2,
+          "planMs": 1658.92,
+          "confirmMs": 1708.38,
+          "rc": 0
+        },
+        {
+          "operation": "undo",
+          "expected": 3,
+          "planMs": 887.47,
+          "confirmMs": 1701.85,
+          "rc": 0
+        },
+        {
+          "operation": "undo",
+          "expected": 4,
+          "planMs": 887.69,
+          "confirmMs": 1674.96,
+          "rc": 0
+        },
+        {
+          "operation": "undo",
+          "expected": 5,
+          "planMs": 861.02,
+          "confirmMs": 1722.96,
+          "rc": 0
+        },
+        {
+          "operation": "redo",
+          "expected": 6,
+          "planMs": 890.27,
+          "confirmMs": 1664.54,
+          "rc": 0
+        },
+        {
+          "operation": "redo",
+          "expected": 7,
+          "planMs": 961.09,
+          "confirmMs": 1705.64,
+          "rc": 0
+        },
+        {
+          "operation": "redo",
+          "expected": 8,
+          "planMs": 948.11,
+          "confirmMs": 1691.84,
+          "rc": 0
+        },
+        {
+          "operation": "undo",
+          "expected": 9,
+          "planMs": 930.86,
+          "confirmMs": 1699.55,
+          "rc": 0
+        },
+        {
+          "operation": "visibility@1",
+          "expected": 10,
+          "planMs": 1654.58,
+          "confirmMs": 1730.97,
+          "rc": 0
+        }
+      ],
+      "laterInspectMs": [
+        918.42,
+        881.25,
+        926.51,
+        879.93,
+        877.56,
+        905.75,
+        886.61,
+        896.73,
+        901.68,
+        901.31,
+        901.29,
+        934.51,
+        959.8,
+        927.3
+      ]
+    },
+    "final1Z": {
+      "pid": 393362,
+      "win": 88080414,
+      "reopen": 402741,
+      "target": {
+        "xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "value": "inherited",
+        "variant": "shown"
+      },
+      "width": 0.72,
+      "offset": [
+        0.6990115467286477,
+        0.0,
+        0.0
+      ],
+      "heartbeatMs": {
+        "p50": 32.02924400102347,
+        "p95": 66.52244081487878,
+        "max": 492.47451801784337
+      },
+      "dragIntervalsMs": [
+        {
+          "p50": 57.241373986471444,
+          "p95": 97.9277697537327,
+          "max": 103.68537600152194
+        },
+        {
+          "p50": 57.2770930302795,
+          "p95": 98.78775121178478,
+          "max": 119.32525300653651
+        }
+      ],
+      "updates": [
+        105,
+        105
+      ],
+      "requests": 39,
+      "firstInspectMs": 932.2166180354543,
+      "elapsedMs": {
+        "inspect": {
+          "p50": 978.6687959567644,
+          "p95": 1109.5962774939835,
+          "max": 1110.1528439903632
+        },
+        "plan": {
+          "p50": 1016.8390030157752,
+          "p95": 2376.7577492282708,
+          "max": 3052.5868460536003
+        },
+        "confirm": {
+          "p50": 1877.022759988904,
+          "p95": 2002.4020664859563,
+          "max": 2006.1811509658583
+        }
+      },
+      "refreshMs": {
+        "p50": 85.7162430183962,
+        "p95": 126.13573153794277,
+        "max": 138.1748059648089
+      },
+      "pixels": {
+        "initial": null,
+        "created": {
+          "bounds": [
+            380,
+            519
+          ],
+          "delta": 1.6806282722512833
+        },
+        "moved": {
+          "bounds": [
+            517,
+            656
+          ],
+          "delta": 1.9211151954151546
+        },
+        "hidden": null,
+        "nav4": {
+          "bounds": [
+            517,
+            656
+          ],
+          "delta": 1.9211151954151546
+        },
+        "nav5": {
+          "bounds": [
+            380,
+            519
+          ],
+          "delta": 1.6806282722512833
+        },
+        "nav6": null,
+        "nav7": {
+          "bounds": [
+            380,
+            519
+          ],
+          "delta": 1.6806282722512833
+        },
+        "nav8": {
+          "bounds": [
+            517,
+            656
+          ],
+          "delta": 1.9211151954151546
+        },
+        "nav9": null,
+        "branch": {
+          "bounds": [
+            517,
+            656
+          ],
+          "delta": 1.9211151954151546
+        },
+        "fork": null,
+        "external": {
+          "bounds": [
+            517,
+            656
+          ],
+          "delta": 1.9211151954151546
+        },
+        "resolved": null
+      },
+      "layers": [
+        3,
+        5,
+        7,
+        9,
+        7,
+        5,
+        3,
+        5,
+        7,
+        9,
+        7,
+        9,
+        11,
+        13
+      ],
+      "hostCPUSecondsSample": 86.67,
+      "hostRSSBytesSample": 618389504,
+      "observedSuccessfulWorkerPids": 67,
+      "workerCalls": 67,
+      "job": "wall=99.19 RSS_KB=603896",
+      "startUTC": 1798375859.5210545,
+      "endUTC": 1798375949.9554763,
+      "perGesture": [
+        {
+          "operation": "create_box@1",
+          "expected": 0,
+          "planMs": 1806.54,
+          "confirmMs": 1877.02,
+          "rc": 0
+        },
+        {
+          "operation": "translate@1",
+          "expected": 1,
+          "planMs": 1891.55,
+          "confirmMs": 1836.77,
+          "rc": 92
+        },
+        {
+          "operation": "visibility@1",
+          "expected": 2,
+          "planMs": 1822.99,
+          "confirmMs": 1998.62,
+          "rc": 0
+        },
+        {
+          "operation": "undo",
+          "expected": 3,
+          "planMs": 1003.88,
+          "confirmMs": 1818.28,
+          "rc": 0
+        },
+        {
+          "operation": "undo",
+          "expected": 4,
+          "planMs": 952.05,
+          "confirmMs": 1917.59,
+          "rc": 0
+        },
+        {
+          "operation": "undo",
+          "expected": 5,
+          "planMs": 1016.84,
+          "confirmMs": 2006.18,
+          "rc": 0
+        },
+        {
+          "operation": "redo",
+          "expected": 6,
+          "planMs": 991.17,
+          "confirmMs": 1825.52,
+          "rc": 0
+        },
+        {
+          "operation": "redo",
+          "expected": 7,
+          "planMs": 1006.38,
+          "confirmMs": 1883.84,
+          "rc": 0
+        },
+        {
+          "operation": "redo",
+          "expected": 8,
+          "planMs": 1002.72,
+          "confirmMs": 1865.07,
+          "rc": 0
+        },
+        {
+          "operation": "undo",
+          "expected": 9,
+          "planMs": 975.0,
+          "confirmMs": 1872.07,
+          "rc": 0
+        },
+        {
+          "operation": "visibility@1",
+          "expected": 10,
+          "planMs": 1817.43,
+          "confirmMs": 1882.35,
+          "rc": 0
+        }
+      ],
+      "laterInspectMs": [
+        990.77,
+        1110.15,
+        1055.74,
+        978.67,
+        939.97,
+        993.42,
+        955.43,
+        1023.98,
+        968.59,
+        975.26,
+        987.24,
+        1109.36,
+        957.84,
+        927.64
+      ]
+    },
+    "final2Y": {
+      "pid": 410936,
+      "win": 88080414,
+      "reopen": 417586,
+      "target": {
+        "xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "value": "inherited",
+        "variant": "shown"
+      },
+      "width": 0.64,
+      "offset": [
+        0.6990115467286475,
+        0.0,
+        0.0
+      ],
+      "heartbeatMs": {
+        "p50": 32.09714201511815,
+        "p95": 64.77897448348813,
+        "max": 488.7578219641
+      },
+      "dragIntervalsMs": [
+        {
+          "p50": 54.7947529994417,
+          "p95": 89.35243600280954,
+          "max": 100.04072199808434
+        },
+        {
+          "p50": 54.92390651488677,
+          "p95": 84.69003302452619,
+          "max": 107.09644999587908
+        }
+      ],
+      "updates": [
+        105,
+        105
+      ],
+      "requests": 39,
+      "firstInspectMs": 1040.1280090445653,
+      "elapsedMs": {
+        "inspect": {
+          "p50": 911.1267609987408,
+          "p95": 1005.2181725099217,
+          "max": 1040.1280090445653
+        },
+        "plan": {
+          "p50": 965.0477329851128,
+          "p95": 2216.48066381458,
+          "max": 2928.3944650087506
+        },
+        "confirm": {
+          "p50": 1713.732607953716,
+          "p95": 1776.2967430171557,
+          "max": 1789.921565039549
+        }
+      },
+      "refreshMs": {
+        "p50": 72.14039450627752,
+        "p95": 94.40077669278253,
+        "max": 107.51334496308118
+      },
+      "pixels": {
+        "initial": null,
+        "created": {
+          "bounds": [
+            388,
+            511
+          ],
+          "delta": 1.5
+        },
+        "moved": {
+          "bounds": [
+            524,
+            648
+          ],
+          "delta": 1.0256927204389967
+        },
+        "hidden": null,
+        "nav4": {
+          "bounds": [
+            524,
+            648
+          ],
+          "delta": 1.0256927204389967
+        },
+        "nav5": {
+          "bounds": [
+            388,
+            511
+          ],
+          "delta": 1.5
+        },
+        "nav6": null,
+        "nav7": {
+          "bounds": [
+            388,
+            511
+          ],
+          "delta": 1.5
+        },
+        "nav8": {
+          "bounds": [
+            524,
+            648
+          ],
+          "delta": 1.0256927204389967
+        },
+        "nav9": null,
+        "branch": {
+          "bounds": [
+            524,
+            648
+          ],
+          "delta": 1.0256927204389967
+        },
+        "fork": null,
+        "external": {
+          "bounds": [
+            524,
+            648
+          ],
+          "delta": 1.0256927204389967
+        },
+        "resolved": null
+      },
+      "layers": [
+        3,
+        5,
+        7,
+        9,
+        7,
+        5,
+        3,
+        5,
+        7,
+        9,
+        7,
+        9,
+        11,
+        13
+      ],
+      "hostCPUSecondsSample": 82.21,
+      "hostRSSBytesSample": 628953088,
+      "observedSuccessfulWorkerPids": 67,
+      "workerCalls": 67,
+      "job": "wall=94.66 RSS_KB=614212",
+      "startUTC": 1798376070.2582343,
+      "endUTC": 1798376155.1286027,
+      "perGesture": [
+        {
+          "operation": "create_box@1",
+          "expected": 0,
+          "planMs": 1630.09,
+          "confirmMs": 1709.4,
+          "rc": 0
+        },
+        {
+          "operation": "translate@1",
+          "expected": 1,
+          "planMs": 1649.03,
+          "confirmMs": 1677.8,
+          "rc": 92
+        },
+        {
+          "operation": "visibility@1",
+          "expected": 2,
+          "planMs": 1685.83,
+          "confirmMs": 1744.37,
+          "rc": 0
+        },
+        {
+          "operation": "undo",
+          "expected": 3,
+          "planMs": 965.05,
+          "confirmMs": 1789.92,
+          "rc": 0
+        },
+        {
+          "operation": "undo",
+          "expected": 4,
+          "planMs": 959.83,
+          "confirmMs": 1654.02,
+          "rc": 0
+        },
+        {
+          "operation": "undo",
+          "expected": 5,
+          "planMs": 881.45,
+          "confirmMs": 1720.03,
+          "rc": 0
+        },
+        {
+          "operation": "redo",
+          "expected": 6,
+          "planMs": 951.88,
+          "confirmMs": 1713.73,
+          "rc": 0
+        },
+        {
+          "operation": "redo",
+          "expected": 7,
+          "planMs": 911.14,
+          "confirmMs": 1735.24,
+          "rc": 0
+        },
+        {
+          "operation": "redo",
+          "expected": 8,
+          "planMs": 942.45,
+          "confirmMs": 1689.68,
+          "rc": 0
+        },
+        {
+          "operation": "undo",
+          "expected": 9,
+          "planMs": 919.07,
+          "confirmMs": 1684.17,
+          "rc": 0
+        },
+        {
+          "operation": "visibility@1",
+          "expected": 10,
+          "planMs": 1741.87,
+          "confirmMs": 1762.67,
+          "rc": 0
+        }
+      ],
+      "laterInspectMs": [
+        875.56,
+        895.93,
+        936.01,
+        990.26,
+        941.94,
+        919.95,
+        910.89,
+        930.26,
+        911.13,
+        916.08,
+        883.64,
+        911.08,
+        892.36,
+        908.35
+      ]
+    },
+    "round2Z": {
+      "pid": 380056,
+      "win": 88080414,
+      "reopen": 386098,
+      "target": {
+        "xyz": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "value": "inherited",
+        "variant": "shown"
+      },
+      "width": 0.88,
+      "offset": [
+        0.6990115467286477,
+        0.0,
+        0.0
+      ],
+      "heartbeatMs": {
+        "p50": 32.07204199861735,
+        "p95": 54.60238541127182,
+        "max": 414.3366140197031
+      },
+      "dragIntervalsMs": [
+        {
+          "p50": 46.04263251530938,
+          "p95": 71.0383224824909,
+          "max": 97.92063198983669
+        },
+        {
+          "p50": 41.98808551882394,
+          "p95": 72.94875903462524,
+          "max": 98.7545779789798
+        }
+      ],
+      "updates": [
+        105,
+        105
+      ],
+      "requests": 39,
+      "firstInspectMs": 906.2966320198029,
+      "elapsedMs": {
+        "inspect": {
+          "p50": 916.6020340053365,
+          "p95": 925.9969478996936,
+          "max": 931.1687249573879
+        },
+        "plan": {
+          "p50": 949.3677230202593,
+          "p95": 2183.737773995379,
+          "max": 2868.033225997351
+        },
+        "confirm": {
+          "p50": 1690.83957496332,
+          "p95": 1721.7286830127705,
+          "max": 1722.3135060048662
+        }
+      },
+      "refreshMs": {
+        "p50": 68.63425247138366,
+        "p95": 77.96334943559486,
+        "max": 78.30061297863722
+      },
+      "pixels": {
+        "initial": null,
+        "created": {
+          "bounds": [
+            363,
+            536
+          ],
+          "delta": 1.3015873015873467
+        },
+        "moved": {
+          "bounds": [
+            501,
+            674
+          ],
+          "delta": 1.9943545096523394
+        },
+        "hidden": null,
+        "nav4": {
+          "bounds": [
+            501,
+            674
+          ],
+          "delta": 1.9943545096523394
+        },
+        "nav5": {
+          "bounds": [
+            363,
+            536
+          ],
+          "delta": 1.3015873015873467
+        },
+        "nav6": null,
+        "nav7": {
+          "bounds": [
+            363,
+            536
+          ],
+          "delta": 1.3015873015873467
+        },
+        "nav8": {
+          "bounds": [
+            501,
+            674
+          ],
+          "delta": 1.9943545096523394
+        },
+        "nav9": null,
+        "branch": {
+          "bounds": [
+            501,
+            674
+          ],
+          "delta": 1.9943545096523394
+        },
+        "fork": null,
+        "external": {
+          "bounds": [
+            501,
+            674
+          ],
+          "delta": 1.9943545096523394
+        },
+        "resolved": null
+      },
+      "layers": [
+        3,
+        5,
+        7,
+        9,
+        7,
+        5,
+        3,
+        5,
+        7,
+        9,
+        7,
+        9,
+        11,
+        13
+      ],
+      "hostCPUSecondsSample": 79.25,
+      "hostRSSBytesSample": 613900288,
+      "observedSuccessfulWorkerPids": 67,
+      "workerCalls": 67,
+      "job": "wall=86.78 RSS_KB=599512",
+      "startUTC": 1798375686.2958798,
+      "endUTC": 1798375767.0861068,
+      "perGesture": [
+        {
+          "operation": "create_box@1",
+          "expected": 0,
+          "planMs": 1609.1,
+          "confirmMs": 1687.55,
+          "rc": 0
+        },
+        {
+          "operation": "translate@1",
+          "expected": 1,
+          "planMs": 1684.97,
+          "confirmMs": 1622.33,
+          "rc": 92
+        },
+        {
+          "operation": "visibility@1",
+          "expected": 2,
+          "planMs": 1591.07,
+          "confirmMs": 1711.14,
+          "rc": 0
+        },
+        {
+          "operation": "undo",
+          "expected": 3,
+          "planMs": 939.41,
+          "confirmMs": 1682.61,
+          "rc": 0
+        },
+        {
+          "operation": "undo",
+          "expected": 4,
+          "planMs": 876.0,
+          "confirmMs": 1689.45,
+          "rc": 0
+        },
+        {
+          "operation": "undo",
+          "expected": 5,
+          "planMs": 929.73,
+          "confirmMs": 1684.74,
+          "rc": 0
+        },
+        {
+          "operation": "redo",
+          "expected": 6,
+          "planMs": 871.38,
+          "confirmMs": 1722.31,
+          "rc": 0
+        },
+        {
+          "operation": "redo",
+          "expected": 7,
+          "planMs": 949.37,
+          "confirmMs": 1694.78,
+          "rc": 0
+        },
+        {
+          "operation": "redo",
+          "expected": 8,
+          "planMs": 893.17,
+          "confirmMs": 1721.14,
+          "rc": 0
+        },
+        {
+          "operation": "undo",
+          "expected": 9,
+          "planMs": 919.04,
+          "confirmMs": 1690.84,
+          "rc": 0
+        },
+        {
+          "operation": "visibility@1",
+          "expected": 10,
+          "planMs": 1702.63,
+          "confirmMs": 1694.31,
+          "rc": 0
+        }
+      ],
+      "laterInspectMs": [
+        858.1,
+        916.76,
+        916.98,
+        905.95,
+        882.97,
+        923.7,
+        899.83,
+        931.17,
+        891.7,
+        923.78,
+        916.6,
+        898.74,
+        918.57,
+        923.66
+      ]
+    }
+  },
+  "allocatedKiB": "2120916\tphase06b-closeout.y77yvJag\n2036508\tphase06b1.pGgbHcUc\n"
+}

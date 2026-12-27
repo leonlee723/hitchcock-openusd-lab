@@ -1,0 +1,31 @@
+{
+  "base": "9e4be21397f81be22adc1b903f01dc65e95fb59c",
+  "tree": "0e0be27128c9f959e5b39258cc6cb7885a08b7a5",
+  "tag": "ba39ede53e77cb3f6b8c989c3915a8f013caec33",
+  "receipt": ".lab/phase06b-closeout.y77yvJag/git-exit/remote-receipt.json",
+  "receiptStat": [
+    41773,
+    "59bf0bb7195da62050c01753664c54754f8de87b4aadd0610d01e8a45e874a2d"
+  ],
+  "userFiles": 4,
+  "protectedStages": 9,
+  "checks": [
+    "44 697 42 7d29099f9b89b4b70f4a5939636f89d4bc2bae2ec7fd0d4b781e4c4a3573e5d4",
+    "4 111 110 105",
+    "5 110 109 595",
+    "6a 402 401 784",
+    "6a-1 177 176 1676",
+    "6r 226 225 1623",
+    "6r-1 1169 1168 4928",
+    "Newton 14",
+    "SOURCE_PRISTINE 10",
+    "SOURCE_CUSTOM 10",
+    "verified 28 590",
+    "verified 348",
+    "verified 291"
+  ],
+  "inventory": 630562,
+  "critical": 25385,
+  "original": "integration/opendcc-phase0",
+  "thirdPartyDiff": ""
+}

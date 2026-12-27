@@ -1,0 +1,140 @@
+{
+  "original": {
+    "xml": ".lab/phase06b.baseline/original.xml",
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "236",
+    "time": "89.870",
+    "timestamp": "2026-12-27T20:37:12.091073+08:00",
+    "hostname": "lile3080"
+  },
+  "contract": {
+    "xml": ".lab/phase06b.baseline/contract.xml",
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "31",
+    "time": "0.437",
+    "timestamp": "2026-12-27T20:38:42.424862+08:00",
+    "hostname": "lile3080"
+  },
+  "prior": {
+    "xml": ".lab/phase06b.baseline/prior.xml",
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "29",
+    "time": "1.223",
+    "timestamp": "2026-12-27T20:38:43.207652+08:00",
+    "hostname": "lile3080"
+  },
+  "world": {
+    "xml": ".lab/phase06b.baseline/world.xml",
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "22",
+    "time": "74.832",
+    "timestamp": "2026-12-27T20:38:45.364574+08:00",
+    "hostname": "lile3080"
+  },
+  "state": {
+    "xml": ".lab/phase06b.baseline/state.xml",
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "15",
+    "time": "0.726",
+    "timestamp": "2026-12-27T20:40:00.511031+08:00",
+    "hostname": "lile3080"
+  },
+  "finalManaged": {
+    "xml": "finalManaged.xml",
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "12",
+    "time": "115.746",
+    "timestamp": "2026-12-27T20:50:28.895596+08:00",
+    "hostname": "lile3080"
+  },
+  "legacy": {
+    "result": {
+      "pid": 386827,
+      "path": "/Cube",
+      "stack": 1,
+      "undo": true,
+      "redo": true
+    },
+    "trace": "legacy/legacy.png"
+  },
+  "ceiling": {
+    "result": {
+      "pid": 387509,
+      "revision": 20
+    },
+    "trace": "ceiling/events.jsonl"
+  },
+  "denials": {
+    "result": {
+      "pid": 388237,
+      "revision": 3
+    },
+    "trace": "denials/events.jsonl",
+    "tested": [
+      [
+        "undo",
+        "cancel"
+      ],
+      [
+        "undo",
+        "expire"
+      ],
+      [
+        "undo",
+        "locked"
+      ],
+      [
+        "undo",
+        "receipt"
+      ],
+      [
+        "undo",
+        "dependency"
+      ],
+      [
+        "redo",
+        "cancel"
+      ],
+      [
+        "redo",
+        "expire"
+      ],
+      [
+        "redo",
+        "locked"
+      ],
+      [
+        "redo",
+        "receipt"
+      ],
+      [
+        "redo",
+        "dependency"
+      ]
+    ]
+  },
+  "ui": [
+    "repeat1Y",
+    "final1Z",
+    "final2Y",
+    "round2Z"
+  ]
+}

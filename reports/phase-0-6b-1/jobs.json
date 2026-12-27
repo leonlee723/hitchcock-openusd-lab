@@ -1,0 +1,452 @@
+{
+  "baseline-contract": {
+    "rc": 0,
+    "command": "logs/baseline-contract.cmd",
+    "when": "2026-12-27T20:38:42+08:00",
+    "time": "wall=0.75 RSS_KB=36700"
+  },
+  "baseline-original": {
+    "rc": 0,
+    "command": "logs/baseline-original.cmd",
+    "when": "2026-12-27T20:37:11+08:00",
+    "time": "wall=90.33 RSS_KB=283520"
+  },
+  "baseline-prior": {
+    "rc": 0,
+    "command": "logs/baseline-prior.cmd",
+    "when": "2026-12-27T20:38:42+08:00",
+    "time": "wall=1.54 RSS_KB=38296"
+  },
+  "baseline-probe": {
+    "rc": 0,
+    "command": "logs/baseline-probe.cmd",
+    "when": "2026-12-27T20:38:44+08:00",
+    "time": "wall=0.37 RSS_KB=141404"
+  },
+  "baseline-registry": {
+    "rc": 0,
+    "command": "logs/baseline-registry.cmd",
+    "when": "2026-12-27T20:38:44+08:00",
+    "time": "wall=0.12 RSS_KB=26240"
+  },
+  "baseline-source": {
+    "rc": 0,
+    "command": "logs/baseline-source.cmd",
+    "when": "2026-12-27T20:38:44+08:00",
+    "time": "wall=0.18 RSS_KB=19200"
+  },
+  "baseline-state": {
+    "rc": 0,
+    "command": "logs/baseline-state.cmd",
+    "when": "2026-12-27T20:40:00+08:00",
+    "time": "wall=1.06 RSS_KB=40804"
+  },
+  "baseline-world": {
+    "rc": 0,
+    "command": "logs/baseline-world.cmd",
+    "when": "2026-12-27T20:38:45+08:00",
+    "time": "wall=75.08 RSS_KB=168680"
+  },
+  "ceiling": {
+    "rc": 0,
+    "command": "logs/ceiling.cmd",
+    "when": "2026-12-27T20:49:45+08:00",
+    "time": "wall=10.88 RSS_KB=591280"
+  },
+  "contractNew": {
+    "rc": 0,
+    "command": "logs/contractNew.cmd",
+    "when": "2026-12-27T20:47:34+08:00",
+    "time": "wall=4.23 RSS_KB=167392"
+  },
+  "denials": {
+    "rc": 0,
+    "command": "logs/denials.cmd",
+    "when": "2026-12-27T20:49:56+08:00",
+    "time": "wall=56.31 RSS_KB=606780"
+  },
+  "final1Z-full": {
+    "rc": 0,
+    "command": "logs/final1Z-full.cmd",
+    "when": "2026-12-27T20:50:53+08:00",
+    "time": "wall=99.19 RSS_KB=603896"
+  },
+  "final1Z-mirror": {
+    "rc": 0,
+    "command": "logs/final1Z-mirror.cmd",
+    "when": "2026-12-27T20:52:42+08:00",
+    "time": "wall=9.39 RSS_KB=168676"
+  },
+  "final1Z-new": {
+    "rc": 0,
+    "command": "logs/final1Z-new.cmd",
+    "when": "2026-12-27T20:52:42+08:00",
+    "time": "wall=0.58 RSS_KB=129396"
+  },
+  "final1Z-reopen": {
+    "rc": 0,
+    "command": "logs/final1Z-reopen.cmd",
+    "when": "2026-12-27T20:52:32+08:00",
+    "time": "wall=9.57 RSS_KB=598012"
+  },
+  "final1Z-verify": {
+    "rc": 0,
+    "command": "logs/final1Z-verify.cmd",
+    "when": "2026-12-27T20:52:52+08:00",
+    "time": "wall=0.30 RSS_KB=107680"
+  },
+  "final2Y-full": {
+    "rc": 0,
+    "command": "logs/final2Y-full.cmd",
+    "when": "2026-12-27T20:54:22+08:00",
+    "time": "wall=94.66 RSS_KB=614212"
+  },
+  "final2Y-mirror": {
+    "rc": 0,
+    "command": "logs/final2Y-mirror.cmd",
+    "when": "2026-12-27T20:56:07+08:00",
+    "time": "wall=10.03 RSS_KB=168300"
+  },
+  "final2Y-new": {
+    "rc": 0,
+    "command": "logs/final2Y-new.cmd",
+    "when": "2026-12-27T20:56:06+08:00",
+    "time": "wall=0.53 RSS_KB=130288"
+  },
+  "final2Y-reopen": {
+    "rc": 0,
+    "command": "logs/final2Y-reopen.cmd",
+    "when": "2026-12-27T20:55:57+08:00",
+    "time": "wall=9.11 RSS_KB=598836"
+  },
+  "final2Y-verify": {
+    "rc": 0,
+    "command": "logs/final2Y-verify.cmd",
+    "when": "2026-12-27T20:56:17+08:00",
+    "time": "wall=0.31 RSS_KB=107104"
+  },
+  "finalInventory": {
+    "rc": 0,
+    "command": "logs/finalInventory.cmd",
+    "when": "2026-12-27T20:51:03+08:00",
+    "time": "wall=163.70 RSS_KB=22500"
+  },
+  "finalManaged": {
+    "rc": 0,
+    "command": "logs/finalManaged.cmd",
+    "when": "2026-12-27T20:50:28+08:00",
+    "time": "wall=116.08 RSS_KB=168708"
+  },
+  "init": {
+    "rc": 0,
+    "command": "logs/init.cmd",
+    "when": "2026-12-27T20:31:39+08:00",
+    "time": "wall=0.47 RSS_KB=129492"
+  },
+  "legacy": {
+    "rc": 0,
+    "command": "logs/legacy.cmd",
+    "when": "2026-12-27T20:49:39+08:00",
+    "time": "wall=6.09 RSS_KB=590864"
+  },
+  "lintEnd": {
+    "rc": 1,
+    "command": "logs/lintEnd.cmd",
+    "when": "2026-12-27T20:50:28+08:00",
+    "time": "Command exited with non-zero status 1\nwall=0.01 RSS_KB=21888"
+  },
+  "lintFinal": {
+    "rc": 0,
+    "command": "logs/lintFinal.cmd",
+    "when": "2026-12-27T20:50:42+08:00",
+    "time": "wall=0.01 RSS_KB=21504"
+  },
+  "managed": {
+    "rc": 0,
+    "command": "logs/managed.cmd",
+    "when": "2026-12-27T20:35:05+08:00",
+    "time": "wall=102.54 RSS_KB=168680"
+  },
+  "metrics1Y": {
+    "rc": 0,
+    "command": "logs/metrics1Y.cmd",
+    "when": "2026-12-27T20:45:40+08:00",
+    "time": "wall=0.49 RSS_KB=50776"
+  },
+  "metrics1Z": {
+    "rc": 1,
+    "command": "logs/metrics1Z.cmd",
+    "when": "2026-12-27T20:46:47+08:00",
+    "time": "Command exited with non-zero status 1\nwall=0.52 RSS_KB=44820"
+  },
+  "metricsfinal1Z": {
+    "rc": 0,
+    "command": "logs/metricsfinal1Z.cmd",
+    "when": "2026-12-27T20:52:52+08:00",
+    "time": "wall=0.56 RSS_KB=50840"
+  },
+  "metricsfinal2Y": {
+    "rc": 0,
+    "command": "logs/metricsfinal2Y.cmd",
+    "when": "2026-12-27T20:56:17+08:00",
+    "time": "wall=0.61 RSS_KB=50776"
+  },
+  "metricsrepeat1Y": {
+    "rc": 0,
+    "command": "logs/metricsrepeat1Y.cmd",
+    "when": "2026-12-27T20:58:02+08:00",
+    "time": "wall=0.53 RSS_KB=50684"
+  },
+  "metricsround2Y": {
+    "rc": 0,
+    "command": "logs/metricsround2Y.cmd",
+    "when": "2026-12-27T20:50:02+08:00",
+    "time": "wall=0.51 RSS_KB=50564"
+  },
+  "metricsround2Z": {
+    "rc": 0,
+    "command": "logs/metricsround2Z.cmd",
+    "when": "2026-12-27T20:50:01+08:00",
+    "time": "wall=0.48 RSS_KB=50544"
+  },
+  "postProtection": {
+    "rc": 0,
+    "command": "logs/postProtection.cmd",
+    "when": "2026-12-27T20:57:53+08:00",
+    "time": "wall=11.04 RSS_KB=23776"
+  },
+  "prepare": {
+    "rc": 0,
+    "command": "logs/prepare.cmd",
+    "when": "2026-12-27T20:28:35+08:00",
+    "time": "wall=8.64 RSS_KB=7552"
+  },
+  "probe1": {
+    "rc": 2,
+    "command": "logs/probe1.cmd",
+    "when": "2026-12-27T20:32:52+08:00",
+    "time": "Command exited with non-zero status 2\nwall=5.61 RSS_KB=563736"
+  },
+  "probe2": {
+    "rc": 0,
+    "command": "logs/probe2.cmd",
+    "when": "2026-12-27T20:33:03+08:00",
+    "time": "wall=8.25 RSS_KB=585880"
+  },
+  "probe3": {
+    "rc": 0,
+    "command": "logs/probe3.cmd",
+    "when": "2026-12-27T20:33:22+08:00",
+    "time": "wall=9.17 RSS_KB=589012"
+  },
+  "probe4": {
+    "rc": 0,
+    "command": "logs/probe4.cmd",
+    "when": "2026-12-27T20:33:53+08:00",
+    "time": "wall=8.33 RSS_KB=582412"
+  },
+  "protection": {
+    "rc": 0,
+    "command": "logs/protection.cmd",
+    "when": "2026-12-27T20:40:36+08:00",
+    "time": "wall=12.10 RSS_KB=23792"
+  },
+  "repeat1Y-full": {
+    "rc": 0,
+    "command": "logs/repeat1Y-full.cmd",
+    "when": "2026-12-27T20:56:06+08:00",
+    "time": "wall=90.30 RSS_KB=606804"
+  },
+  "repeat1Y-mirror": {
+    "rc": 0,
+    "command": "logs/repeat1Y-mirror.cmd",
+    "when": "2026-12-27T20:57:53+08:00",
+    "time": "wall=8.64 RSS_KB=168548"
+  },
+  "repeat1Y-new": {
+    "rc": 0,
+    "command": "logs/repeat1Y-new.cmd",
+    "when": "2026-12-27T20:57:52+08:00",
+    "time": "wall=0.42 RSS_KB=129644"
+  },
+  "repeat1Y-reopen": {
+    "rc": 0,
+    "command": "logs/repeat1Y-reopen.cmd",
+    "when": "2026-12-27T20:57:36+08:00",
+    "time": "wall=15.84 RSS_KB=599060"
+  },
+  "repeat1Y-verify": {
+    "rc": 0,
+    "command": "logs/repeat1Y-verify.cmd",
+    "when": "2026-12-27T20:58:01+08:00",
+    "time": "wall=0.27 RSS_KB=107084"
+  },
+  "round1Y-full": {
+    "rc": 0,
+    "command": "logs/round1Y-full.cmd",
+    "when": "2026-12-27T20:42:18+08:00",
+    "time": "wall=89.58 RSS_KB=613508"
+  },
+  "round1Y-mirror": {
+    "rc": 0,
+    "command": "logs/round1Y-mirror.cmd",
+    "when": "2026-12-27T20:43:57+08:00",
+    "time": "wall=9.33 RSS_KB=168416"
+  },
+  "round1Y-new": {
+    "rc": 0,
+    "command": "logs/round1Y-new.cmd",
+    "when": "2026-12-27T20:43:57+08:00",
+    "time": "wall=0.53 RSS_KB=129796"
+  },
+  "round1Y-reopen": {
+    "rc": 0,
+    "command": "logs/round1Y-reopen.cmd",
+    "when": "2026-12-27T20:43:48+08:00",
+    "time": "wall=9.18 RSS_KB=600332"
+  },
+  "round1Y-verify": {
+    "rc": 0,
+    "command": "logs/round1Y-verify.cmd",
+    "when": "2026-12-27T20:44:07+08:00",
+    "time": "wall=0.27 RSS_KB=107160"
+  },
+  "round1Z-full": {
+    "rc": 0,
+    "command": "logs/round1Z-full.cmd",
+    "when": "2026-12-27T20:44:07+08:00",
+    "time": "wall=94.27 RSS_KB=614588"
+  },
+  "round1Z-mirror": {
+    "rc": 0,
+    "command": "logs/round1Z-mirror.cmd",
+    "when": "2026-12-27T20:45:51+08:00",
+    "time": "wall=9.27 RSS_KB=168420"
+  },
+  "round1Z-new": {
+    "rc": 0,
+    "command": "logs/round1Z-new.cmd",
+    "when": "2026-12-27T20:45:50+08:00",
+    "time": "wall=0.55 RSS_KB=129520"
+  },
+  "round1Z-reopen": {
+    "rc": 0,
+    "command": "logs/round1Z-reopen.cmd",
+    "when": "2026-12-27T20:45:41+08:00",
+    "time": "wall=8.81 RSS_KB=599592"
+  },
+  "round1Z-verify": {
+    "rc": 0,
+    "command": "logs/round1Z-verify.cmd",
+    "when": "2026-12-27T20:46:00+08:00",
+    "time": "wall=0.31 RSS_KB=107680"
+  },
+  "round2Y-full": {
+    "rc": 0,
+    "command": "logs/round2Y-full.cmd",
+    "when": "2026-12-27T20:46:00+08:00",
+    "time": "wall=98.35 RSS_KB=615440"
+  },
+  "round2Y-mirror": {
+    "rc": 0,
+    "command": "logs/round2Y-mirror.cmd",
+    "when": "2026-12-27T20:47:50+08:00",
+    "time": "wall=9.37 RSS_KB=168684"
+  },
+  "round2Y-new": {
+    "rc": 0,
+    "command": "logs/round2Y-new.cmd",
+    "when": "2026-12-27T20:47:50+08:00",
+    "time": "wall=0.49 RSS_KB=129652"
+  },
+  "round2Y-reopen": {
+    "rc": 0,
+    "command": "logs/round2Y-reopen.cmd",
+    "when": "2026-12-27T20:47:39+08:00",
+    "time": "wall=11.22 RSS_KB=598316"
+  },
+  "round2Y-verify": {
+    "rc": 0,
+    "command": "logs/round2Y-verify.cmd",
+    "when": "2026-12-27T20:48:00+08:00",
+    "time": "wall=0.30 RSS_KB=107008"
+  },
+  "round2Z-full": {
+    "rc": 0,
+    "command": "logs/round2Z-full.cmd",
+    "when": "2026-12-27T20:48:00+08:00",
+    "time": "wall=86.78 RSS_KB=599512"
+  },
+  "round2Z-mirror": {
+    "rc": 0,
+    "command": "logs/round2Z-mirror.cmd",
+    "when": "2026-12-27T20:49:37+08:00",
+    "time": "wall=9.39 RSS_KB=168676"
+  },
+  "round2Z-new": {
+    "rc": 0,
+    "command": "logs/round2Z-new.cmd",
+    "when": "2026-12-27T20:49:37+08:00",
+    "time": "wall=0.49 RSS_KB=129244"
+  },
+  "round2Z-reopen": {
+    "rc": 0,
+    "command": "logs/round2Z-reopen.cmd",
+    "when": "2026-12-27T20:49:27+08:00",
+    "time": "wall=9.76 RSS_KB=594200"
+  },
+  "round2Z-verify": {
+    "rc": 0,
+    "command": "logs/round2Z-verify.cmd",
+    "when": "2026-12-27T20:49:47+08:00",
+    "time": "wall=0.31 RSS_KB=107184"
+  },
+  "trial": {
+    "rc": 0,
+    "command": "logs/trial.cmd",
+    "when": "2026-12-27T20:32:16+08:00",
+    "time": "wall=12.14 RSS_KB=168668"
+  },
+  "ui1": {
+    "rc": 2,
+    "command": "logs/ui1.cmd",
+    "when": "2026-12-27T20:36:46+08:00",
+    "time": "Command exited with non-zero status 2\nwall=7.21 RSS_KB=565596"
+  },
+  "ui2": {
+    "rc": 2,
+    "command": "logs/ui2.cmd",
+    "when": "2026-12-27T20:37:01+08:00",
+    "time": "Command exited with non-zero status 2\nwall=12.44 RSS_KB=596672"
+  },
+  "ui3": {
+    "rc": 0,
+    "command": "logs/ui3.cmd",
+    "when": "2026-12-27T20:37:24+08:00",
+    "time": "wall=60.16 RSS_KB=607692"
+  },
+  "ui4": {
+    "rc": 2,
+    "command": "logs/ui4.cmd",
+    "when": "2026-12-27T20:38:39+08:00",
+    "time": "Command exited with non-zero status 2\nwall=10.15 RSS_KB=580428"
+  },
+  "ui5": {
+    "rc": 2,
+    "command": "logs/ui5.cmd",
+    "when": "2026-12-27T20:38:53+08:00",
+    "time": "Command exited with non-zero status 2\nwall=80.11 RSS_KB=601736"
+  },
+  "ui6": {
+    "rc": 2,
+    "command": "logs/ui6.cmd",
+    "when": "2026-12-27T20:40:18+08:00",
+    "time": "Command exited with non-zero status 2\nwall=110.56 RSS_KB=605644"
+  },
+  "zup": {
+    "rc": 0,
+    "command": "logs/zup.cmd",
+    "when": "2026-12-27T20:34:18+08:00",
+    "time": "wall=11.95 RSS_KB=168492"
+  }
+}

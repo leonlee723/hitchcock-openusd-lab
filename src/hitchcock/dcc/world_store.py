@@ -1,5 +1,6 @@
 """Local cooperative transactions for owned, sealed fixture workspaces only."""
 
+from . import managed
 import fcntl
 import importlib.util
 import json
@@ -67,12 +68,17 @@ class WorldProject(Project):
         self.c = request["context"]
         self.action = request["capability_id"]
         self.spec = load(directory.parent / ("project-" + self.task + ".json"))
+        self.managed = self.spec["profile"] == "managed-lab@1"
+        if self.managed:
+            managed.grant(self)
         require(
-            self.spec["id"] == self.task and self.spec["profile"] == "synthetic-only@1", "BAD_SCOPE"
+            self.spec["id"] == self.task
+            and (self.managed or self.spec["profile"] == "synthetic-only@1"),
+            "BAD_SCOPE",
         )
         self.writable = capabilities(self.spec)
         # Only a locally provisioned lab can opt in to the synthetic approver.
-        self.writable &= any(
+        self.writable &= self.managed or any(
             p.name.startswith("phase06b.") and p.parent.name == ".lab" for p in directory.parents
         )
         self.state = load(directory / INDEX)
@@ -83,6 +89,8 @@ class WorldProject(Project):
             "INTEGRITY",
         )
         self.pin = key(self.state)
+        if self.managed:
+            managed.history(self)
         if "approval" in self.head:
             previous = load(directory.parent / ("approval-" + self.head["approval"] + ".json"))
             require(key(previous) == self.head["approval"], "INTEGRITY")
@@ -114,7 +122,11 @@ class WorldProject(Project):
         self.check_files(data)
         staged, files = open_stage(self.dir, data["root"])
         require(files == data["files"], "INTEGRITY")
-        report = verify_patch(self.stage, staged, data)
+        report = (
+            managed.verify(self.stage, staged, data, self.spec)
+            if self.managed
+            else verify_patch(self.stage, staged, data)
+        )
         require(key(report) == data["review"], "INTEGRITY")
         return data, report
 
@@ -123,7 +135,14 @@ class WorldProject(Project):
 
     def plan(self):
         ops = self.p["ops"]
-        text, evidence = derive(self.stage, self.spec, ops, self.current, self.view["closure"])
+        require(
+            self.managed == ("kind" in ops[0])
+            and all(("kind" in op) == self.managed for op in ops),
+            "BAD_SCOPE",
+        )
+        text, evidence = (managed.derive if self.managed else derive)(
+            self.stage, self.spec, ops, self.current, self.view["closure"]
+        )
         patch = self.put("patch", text)["file"]
         root = self.put("snapshot", compose(self.stage, patch, self.head["root"]))["file"]
         staged, files = open_stage(self.dir, root)
@@ -142,7 +161,11 @@ class WorldProject(Project):
             permission="publish",
             deterministic=True,
         )
-        report = verify_patch(self.stage, staged, data)
+        report = (
+            managed.verify(self.stage, staged, data, self.spec)
+            if self.managed
+            else verify_patch(self.stage, staged, data)
+        )
         data["review"] = key(report)
         token = key(data)
         path = self.dir / (token + ".json")
@@ -171,7 +194,7 @@ class WorldProject(Project):
         else:
             target = self.state["history"][self.p["restore"]]
             self.check_files(target)
-            scope = self.spec["targets"]
+            scope = managed.restore_scope(self.spec, target)
             review = key(target)
         token = self.p["approval"]
         ticket = self.dir.parent / ("approval-" + token + ".json")
@@ -190,6 +213,8 @@ class WorldProject(Project):
             review=review,
             expires=approved["expires"],
         )
+        if self.managed:
+            want.update(profile=key(self.spec), reviewer="local-test-confirm", request=self.command)
         require(key(approved) == token and approved == want, "STALE_APPROVAL")
         revision = self.current + 1
         record = dict(
@@ -230,6 +255,12 @@ class WorldProject(Project):
             self.check_files(self.head)
             self.check_files(target)
             check_time(self.c)
+            if self.managed:
+                managed.grant(self)
+                require(
+                    not any(i.get("request") == self.command for i in self.state["history"]),
+                    "CONFLICT",
+                )
             self.state["history"].append(record)
             self.commit()
             return reply

@@ -1,0 +1,127 @@
+{
+  "requested": [
+    "release.T2sEL9k6",
+    "usd-v26.11.1-ec284aa60e6c60ce",
+    "Qt 6.8.3",
+    "NVIDIA Storm",
+    "Protocol 3",
+    "ordinary.cpu"
+  ],
+  "source": {
+    "url": "https://github.com/opendccplatform/OpenDCC.git",
+    "commit": "270d2f69f8e74541662cb548473f9b0f62d7fdb0",
+    "installedTree": "0c5685fd6dfaa937084b4925a460016e5919d0f1",
+    "notices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_LICENSES.txt"
+    ],
+    "path": "third_party/opendcc",
+    "lock": "upstream.lock.yaml",
+    "guide": "scripts/unified/studio.patch",
+    "patch": "build overlay only"
+  },
+  "actual": {
+    "repeat1Y": {
+      "gl": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+      "host": "usd-v26.11.1-ec284aa60e6c60ce",
+      "runtime": {
+        "abi": "cpython-312-x86_64-linux-gnu",
+        "code": "25e818c654126ce21c5ca86d8a5c245d5bfb1c95fd9f4cd855e0c5f6d50e040b",
+        "device": "cpu",
+        "executable": "1ce364d379dff1fbdf5cef0ba079148daaa997edca9e6be0f8180743e573e8fa",
+        "launcher": "9b1768733ee3e780f5b5234db6c6107fc4ace9cdd09a5e06f6a9d29383fc69c6",
+        "manifest": "c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c",
+        "protocol": "3",
+        "provider": "ordinary.cpu",
+        "registry": "09e6970caf23a1d9582006aaa7e576fabcf58e861c5a96bfcd0a286504bb6da7",
+        "runtime": "dcc-worker",
+        "schema": "dc1e77ca938b7380a1ea81b8f75d4be2044abace02785729bf1ee70a11a1bebe",
+        "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+        "source": "3c559c28cc0ed7ba9bfab93e5675299e19eb5c87"
+      },
+      "raw": "repeat1Y/identity.json",
+      "trace": "worktree/.lab/world-lab/session38eff79f19d24e96b65edd274933c966/trace.jsonl",
+      "executable": [
+        912960,
+        "8be78abd03a5399ef42682d1bf1e9b81ecc48ecbd6301204a4e004315550eeac"
+      ]
+    },
+    "final1Z": {
+      "gl": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+      "host": "usd-v26.11.1-ec284aa60e6c60ce",
+      "runtime": {
+        "abi": "cpython-312-x86_64-linux-gnu",
+        "code": "25e818c654126ce21c5ca86d8a5c245d5bfb1c95fd9f4cd855e0c5f6d50e040b",
+        "device": "cpu",
+        "executable": "1ce364d379dff1fbdf5cef0ba079148daaa997edca9e6be0f8180743e573e8fa",
+        "launcher": "9b1768733ee3e780f5b5234db6c6107fc4ace9cdd09a5e06f6a9d29383fc69c6",
+        "manifest": "c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c",
+        "protocol": "3",
+        "provider": "ordinary.cpu",
+        "registry": "09e6970caf23a1d9582006aaa7e576fabcf58e861c5a96bfcd0a286504bb6da7",
+        "runtime": "dcc-worker",
+        "schema": "dc1e77ca938b7380a1ea81b8f75d4be2044abace02785729bf1ee70a11a1bebe",
+        "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+        "source": "3c559c28cc0ed7ba9bfab93e5675299e19eb5c87"
+      },
+      "raw": "final1Z/identity.json",
+      "trace": "worktree/.lab/world-lab/session722f3dc638fa441ab4cf2c6cb630c83c/trace.jsonl",
+      "executable": [
+        912960,
+        "8be78abd03a5399ef42682d1bf1e9b81ecc48ecbd6301204a4e004315550eeac"
+      ]
+    },
+    "final2Y": {
+      "gl": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+      "host": "usd-v26.11.1-ec284aa60e6c60ce",
+      "runtime": {
+        "abi": "cpython-312-x86_64-linux-gnu",
+        "code": "25e818c654126ce21c5ca86d8a5c245d5bfb1c95fd9f4cd855e0c5f6d50e040b",
+        "device": "cpu",
+        "executable": "1ce364d379dff1fbdf5cef0ba079148daaa997edca9e6be0f8180743e573e8fa",
+        "launcher": "9b1768733ee3e780f5b5234db6c6107fc4ace9cdd09a5e06f6a9d29383fc69c6",
+        "manifest": "c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c",
+        "protocol": "3",
+        "provider": "ordinary.cpu",
+        "registry": "09e6970caf23a1d9582006aaa7e576fabcf58e861c5a96bfcd0a286504bb6da7",
+        "runtime": "dcc-worker",
+        "schema": "dc1e77ca938b7380a1ea81b8f75d4be2044abace02785729bf1ee70a11a1bebe",
+        "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+        "source": "3c559c28cc0ed7ba9bfab93e5675299e19eb5c87"
+      },
+      "raw": "final2Y/identity.json",
+      "trace": "worktree/.lab/world-lab/session27e209314e594269a15050f1ce131338/trace.jsonl",
+      "executable": [
+        912960,
+        "8be78abd03a5399ef42682d1bf1e9b81ecc48ecbd6301204a4e004315550eeac"
+      ]
+    },
+    "round2Z": {
+      "gl": "NVIDIA GeForce RTX 3080 Laptop GPU/PCIe/SSE2",
+      "host": "usd-v26.11.1-ec284aa60e6c60ce",
+      "runtime": {
+        "abi": "cpython-312-x86_64-linux-gnu",
+        "code": "25e818c654126ce21c5ca86d8a5c245d5bfb1c95fd9f4cd855e0c5f6d50e040b",
+        "device": "cpu",
+        "executable": "1ce364d379dff1fbdf5cef0ba079148daaa997edca9e6be0f8180743e573e8fa",
+        "launcher": "9b1768733ee3e780f5b5234db6c6107fc4ace9cdd09a5e06f6a9d29383fc69c6",
+        "manifest": "c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c",
+        "protocol": "3",
+        "provider": "ordinary.cpu",
+        "registry": "09e6970caf23a1d9582006aaa7e576fabcf58e861c5a96bfcd0a286504bb6da7",
+        "runtime": "dcc-worker",
+        "schema": "dc1e77ca938b7380a1ea81b8f75d4be2044abace02785729bf1ee70a11a1bebe",
+        "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+        "source": "3c559c28cc0ed7ba9bfab93e5675299e19eb5c87"
+      },
+      "raw": "round2Z/identity.json",
+      "trace": "worktree/.lab/world-lab/session91cd6ece14e645c38c36b19f8ca8ccab/trace.jsonl",
+      "executable": [
+        912960,
+        "8be78abd03a5399ef42682d1bf1e9b81ecc48ecbd6301204a4e004315550eeac"
+      ]
+    }
+  },
+  "build": "existing pinned native ABI, session Python adapter only"
+}

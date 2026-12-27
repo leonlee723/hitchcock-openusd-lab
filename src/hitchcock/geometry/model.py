@@ -61,6 +61,7 @@ def unit(a):
 
 
 def frame(points, axis, mpu, *, inverse=False, normal=False):
+    check(type(inverse) == bool and type(normal) == bool, "BAD_FRAME")
     check(axis in ("Y", "Z") and number(mpu) in (1, 0.01), "BAD_FRAME")
     rot = np.eye(3) if axis == "Z" else np.array([[1, 0, 0], [0, 0, 1], [0, -1, 0]])
     scale = 1 if normal else mpu
@@ -149,6 +150,7 @@ class MeshData:
         object.__setattr__(self, "points", p)
         object.__setattr__(self, "faces", tuple(fs))
         if self.st is not None:
+            check(type(self.st) in (tuple, list) and len(self.st) == 2, "BAD_ST")
             v, ids = self.st
             v = array(v, 2, 300000)
             ids = array(ids, None, 300000, True)

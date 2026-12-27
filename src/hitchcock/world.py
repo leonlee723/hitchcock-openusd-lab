@@ -46,6 +46,8 @@ SPECS = {
     ),
 }
 MANAGED = {
+    "create_profile_mesh@1": ["size", "center", "radius"],
+    "deform_mesh@1": ["delta", "source"],
     "create_box@1": ["size", "center"],
     "translate@1": ["center"],
     "visibility@1": ["value"],
@@ -170,6 +172,7 @@ def identity() -> dict:
     sources = [
         "world.py",
         "dcc/managed.py",
+        "dcc/profile.py",
         "managed_client.py",
         "world_state.py",
         "gateway.py",
@@ -272,6 +275,19 @@ def validate(req: dict) -> None:
                     and len(op["target"]) <= 200,
                     "INVALID_INPUT",
                 )
+                if kind == "deform_mesh@1":
+                    require(
+                        type(op["source"]) == str
+                        and re.fullmatch("[0-9a-f]{64}", op["source"])
+                        and type(op["delta"]) in (int, float)
+                        and 1e-5 <= abs(op["delta"]) <= 0.25,
+                        "INVALID_INPUT",
+                    )
+                if kind == "create_profile_mesh@1":
+                    require(
+                        type(op["radius"]) in (int, float) and 0.005 <= op["radius"] <= 1.5,
+                        "INVALID_INPUT",
+                    )
                 if "value" in op:
                     require(op["value"] in ("inherited", "invisible"), "INVALID_INPUT")
                 for field in ("size", "center"):

@@ -9,6 +9,7 @@ def outline(width: float, depth: float, radius: float = 0) -> np.ndarray:
     a, b = number(width) / 2, number(depth) / 2
     r = number(radius, 0)
     check(r < min(a, b), "BAD_RADIUS")
+    check(min(a, b) > EPS and (r == 0 or min(r, a - r, b - r) > 1e-8), "ZERO_EDGE")
     if r == 0:
         return np.array([[a, b], [-a, b], [-a, -b], [a, -b]])
     centers = np.array([[1, 1], [-1, 1], [-1, -1], [1, -1]]) * [a - r, b - r]
@@ -52,7 +53,7 @@ def loft(profile, sections, caps: bool = True, part: str = "Visual") -> MeshData
     s = array(sections, 4)
     count(len(p), 3)
     count(len(s), 2)
-    count(len(p) * len(s))
+    count(len(p) * len(s), 1, 50000)
     check((np.diff(s[:, 2]) > EPS).all() and s[:, 3].min() > EPS, "BAD_SECTIONS")
     validated(MeshData(np.c_[p, np.zeros(len(p))], [tuple(range(len(p)))]))
     check((p[:, 0] @ np.roll(p[:, 1], -1) - p[:, 1] @ np.roll(p[:, 0], -1)) > EPS, "REVERSED")
@@ -66,7 +67,7 @@ def revolve(profile, segments: int = 32, part: str = "Visual") -> MeshData:
     p = array(profile, 2)
     n = count(segments, 3, 256)
     count(len(p), 2)
-    count(len(p) * n)
+    count(len(p) * n, 1, 50000)
     check(np.all(np.diff(p[:, 0]) > EPS) and (p[:-1, 1] > 0).all() and p[-1, 1] >= 0, "BAD_AXIS")
     a = np.arange(n) * 2 * np.pi / n
     ring = np.column_stack([np.cos(a), np.sin(a)])
@@ -96,7 +97,7 @@ def sweep(path: CurveData, radius: float, segments: int = 16, part: str = "Visua
     check(type(path) == CurveData and not path.closed, "OPEN_PATH_ONLY")
     n = count(segments, 3, 128)
     count(len(path.points), 2, 1024)
-    count(n * len(path.points))
+    count(n * len(path.points), 1, 50000)
     r = number(radius, EPS)
     p = path.points
     d = unit(np.diff(p, axis=0))

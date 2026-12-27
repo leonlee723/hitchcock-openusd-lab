@@ -120,7 +120,7 @@ def analyze(mesh: MeshData) -> TopologyReport:
     cross = np.cross(b - a, c - a)
     sizes = np.linalg.norm(cross, axis=1)
     check(sizes.min() > 1e-14, f"ZERO_AREA {src[sizes.argmin()]}")
-    check(np.min(np.linalg.norm(b - a, axis=1)) > EPS, "ZERO_EDGE")
+    check(all(np.min(np.linalg.norm(d, axis=1)) > EPS for d in (b - a, c - b, a - c)), "ZERO_EDGE")
     flat = unit(np.add.reduceat(cross, np.r_[0, np.cumsum(mesh.counts - 2)[:-1]]))
     check((np.einsum("ij,ij->i", cross, flat[src]) > 1e-14).all(), "FOLDED_FACE")
     quads = np.where(mesh.counts == 4)[0]

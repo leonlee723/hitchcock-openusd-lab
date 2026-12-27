@@ -124,8 +124,16 @@ def invoke(name: str, context: Context, **kwargs) -> GeometryResult:
     result = fn(**kwargs)
     if fn == MeshData:
         analyze(result)
+        if result.st is not None:
+            uv_metrics(result)
     if fn == CurveData:
         result.tangents
-    digest = fingerprint([VERSION, name, context.revision, args.arguments, result])
+    from ..world import identity, key
+
+    ident = key(identity())
+    params = fingerprint([args.arguments])
+    digest = fingerprint([VERSION, name, ident, context.revision, params, result])
     checkpoint()
-    return GeometryResult(result, name, context.revision, monotonic() - started, digest)
+    return GeometryResult(
+        result, name, context.revision, monotonic() - started, digest, ident, params
+    )

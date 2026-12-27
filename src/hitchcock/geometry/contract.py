@@ -26,6 +26,8 @@ class GeometryResult:
     revision: str
     elapsed: float
     digest: str
+    identity: str
+    parameters: str
     provider: str = "ordinary.cpu"
     version: str = VERSION
     status: str = "unpublished"

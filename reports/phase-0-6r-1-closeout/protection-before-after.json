@@ -1,0 +1,26 @@
+{
+  "before": {
+    "metadata": "a931ac742a01e3fb12221f87473cb7662eefbf5dadc73b37e55e571fba167065",
+    "inventory": "e351741684b0a8547e4dcf9ff7e16ed401d472e3891020724034e8e3a1f0cbf2",
+    "sha256list": "3b53bb64cee36a501337611839e98941d37844e5cf86827bddbf28c399167e23"
+  },
+  "after": {
+    "metadata": "a931ac742a01e3fb12221f87473cb7662eefbf5dadc73b37e55e571fba167065",
+    "inventory": "e351741684b0a8547e4dcf9ff7e16ed401d472e3891020724034e8e3a1f0cbf2",
+    "sha256list": "3b53bb64cee36a501337611839e98941d37844e5cf86827bddbf28c399167e23"
+  },
+  "critical": 25385,
+  "oldInventory": 329442,
+  "criticalIndex": "6627d217ddc5dbfcda3c0ccfb85c79879c98cb130d084521be2790b58f11ecee",
+  "ide": "fc9cd8d67c8698686153f8c68cb5bf426d8bfcb6285830fe1fb9c3583b7e782e",
+  "userSnapshot": "fdc6db3a1823bf37e0a92b0722b3c3913c9ff5b3b9042f1f40dbefbe62765054",
+  "historical": [
+    "delivery 1169 local 4928",
+    "4 111 110 105",
+    "5 110 109 595",
+    "6a 402 401 784",
+    "6a-1 177 176 1676",
+    "handoff 14",
+    "delivery 226 local 1623"
+  ]
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "device": "CPU",
+    "scene": "fixtures2/adapt.usda",
+    "time": 0,
+    "elf": "4214ec24ce09c9f56c2380aa27728ba83b9c757a",
+    "rc": 0,
+    "delta": {
+      "rgbMAE": 0.0,
+      "depthMax": 0.0,
+      "idMismatch": 0
+    },
+    "wall": 0.3613181519904174,
+    "gpuMiB": 0,
+    "publish": false,
+    "hashes": {
+      "color": "a9e83a4b6e20b47f18101c19dbfdb34e2d0ddc234e8d91fc487fed79f22bddfb",
+      "depth": "160787782fba6e7bd911e67be3171abac9931548a6178a2de54de16606e8edb8",
+      "normal": "15e0c809a8c9300ea17bdcacbd4cf53b97ef36e9ab1ba59330cc0e8eafa38d4b",
+      "primId": "dbc200ddfdef07740d1cd1306b8f7d2202a1fa4cbb91c9da53a96f24ebe9efdb",
+      "instanceId": "602939f9145bef5cbbb75ba3d4d193014abb5863b064b1798a13ec4c144f0baf"
+    }
+  },
+  {
+    "device": "CUDA",
+    "scene": "fixtures2/adapt.usda",
+    "time": 0,
+    "elf": "4214ec24ce09c9f56c2380aa27728ba83b9c757a",
+    "rc": 0,
+    "delta": {
+      "rgbMAE": 2.0811637147778164e-09,
+      "depthMax": 0.0,
+      "idMismatch": 0
+    },
+    "wall": 0.645394678984303,
+    "gpuMiB": 1106,
+    "publish": false,
+    "hashes": {
+      "color": "dc7059ef5ef64ebd5144fc24c1282af420f8a6cf1eda5bf2524f314371c2c738",
+      "depth": "10019b7ba49c6790d7f5c330d6777305500240f894537feeff49408a79c341cc",
+      "normal": "dd4785a820073192b92d07fe5f3c3333d87d1ec6fdc5cfe0fc06a88ca537f3da",
+      "primId": "dbc200ddfdef07740d1cd1306b8f7d2202a1fa4cbb91c9da53a96f24ebe9efdb",
+      "instanceId": "602939f9145bef5cbbb75ba3d4d193014abb5863b064b1798a13ec4c144f0baf"
+    }
+  },
+  {
+    "device": "OPTIX",
+    "scene": "fixtures2/adapt.usda",
+    "time": 0,
+    "elf": "4214ec24ce09c9f56c2380aa27728ba83b9c757a",
+    "rc": 0,
+    "delta": {
+      "rgbMAE": 2.067926187818456e-09,
+      "depthMax": 0.0,
+      "idMismatch": 0
+    },
+    "wall": 2.470793586981017,
+    "gpuMiB": 606,
+    "publish": false,
+    "hashes": {
+      "color": "c1fb721c71a0892eeba2632c86beb4f5fec6f00eb55ceeb68bab012a19dc5fdb",
+      "depth": "df6accc9fdb26d863c380fdce97dc5cfd4ad131d1a6e850749b6c5c59092c3df",
+      "normal": "cd397f4c2e79daaf74320b6161abaf3c284f869c24d0afc31ad9febfe4decef6",
+      "primId": "dbc200ddfdef07740d1cd1306b8f7d2202a1fa4cbb91c9da53a96f24ebe9efdb",
+      "instanceId": "602939f9145bef5cbbb75ba3d4d193014abb5863b064b1798a13ec4c144f0baf"
+    }
+  },
+  {
+    "device": "CPU",
+    "scene": "scenes0/SOURCE_PRISTINE/lit.usda",
+    "time": 8,
+    "elf": "4214ec24ce09c9f56c2380aa27728ba83b9c757a",
+    "rc": 0,
+    "delta": {
+      "rgbMAE": 0.0,
+      "depthMax": 0.0,
+      "idMismatch": 0
+    },
+    "wall": 0.3212839830084704,
+    "gpuMiB": 0,
+    "publish": false,
+    "hashes": {
+      "color": "47f9da6dce1acf78ec49dc1cd46a9d31ada8e96ef495b715cb15eb1d0a6da1f9",
+      "depth": "1dd6b86fd204ebd3299fdb94eb8994990de28086c7d79c8db5ca80a96a88266c",
+      "normal": "2b28c7d210b89d5057d2854962ff28827042f84939909c3996ebb1ab24059236",
+      "primId": "3de29ba3ad16c7a746ee7bdc767f16bf1b67ae1fb16ea123b020a89610dbf530",
+      "instanceId": "8eea2458f2eeec1871fc5a1ab241e56a78d9f15dcb4a648127a7461358a0c4ba"
+    }
+  }
+]

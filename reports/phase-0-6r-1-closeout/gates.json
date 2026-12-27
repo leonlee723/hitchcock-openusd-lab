@@ -1,0 +1,91 @@
+{
+  "CL01": {
+    "priority": "P0",
+    "scope": "entry",
+    "denominator": "1168+4928,1021+4783",
+    "research_status": "PASS",
+    "capability_status": "PASS",
+    "evidence": [
+      "entry.md",
+      "protection-before-after.json"
+    ],
+    "blocker": null,
+    "next": "preserve evidence",
+    "commands": "regression.json, merge-review.json and local git-exit",
+    "rc": 0
+  },
+  "CL02": {
+    "priority": "P0",
+    "scope": "source",
+    "denominator": "7 trees,1010 Cycles blobs",
+    "research_status": "PASS",
+    "capability_status": "PASS",
+    "evidence": [
+      "source-registry-verification.json"
+    ],
+    "blocker": null,
+    "next": "preserve evidence",
+    "commands": "regression.json, merge-review.json and local git-exit",
+    "rc": 0
+  },
+  "CL03": {
+    "priority": "P0",
+    "scope": "guard",
+    "denominator": "29 tests",
+    "research_status": "PASS",
+    "capability_status": "PASS",
+    "evidence": [
+      "capability-profile.json",
+      "regression.json"
+    ],
+    "blocker": null,
+    "next": "preserve evidence",
+    "commands": "regression.json, merge-review.json and local git-exit",
+    "rc": 0
+  },
+  "CL04": {
+    "priority": "P0",
+    "scope": "merge",
+    "denominator": "1169 unchanged,11 added",
+    "research_status": "PASS",
+    "capability_status": "PASS",
+    "evidence": [
+      "merge-review.json"
+    ],
+    "blocker": null,
+    "next": "preserve evidence",
+    "commands": "regression.json, merge-review.json and local git-exit",
+    "rc": 0
+  },
+  "CL05": {
+    "priority": "P0",
+    "scope": "regression",
+    "denominator": "236+31+29,48+12,3+1",
+    "research_status": "PASS",
+    "capability_status": "PASS",
+    "evidence": [
+      "regression.json",
+      "raw-review.json",
+      "device-smoke.json",
+      "protection-before-after.json"
+    ],
+    "blocker": null,
+    "next": "preserve evidence",
+    "commands": "regression.json, merge-review.json and local git-exit",
+    "rc": 0
+  },
+  "CL06": {
+    "priority": "P0",
+    "scope": "acceptance",
+    "denominator": "branch, tag object, peeled",
+    "research_status": "NOT_RUN",
+    "capability_status": "NOT_RUN",
+    "evidence": [
+      "git-exit/remote-receipt.json"
+    ],
+    "blocker": null,
+    "next": "see local exit record",
+    "commands": "regression.json, merge-review.json and local git-exit",
+    "rc": null
+  }
+}

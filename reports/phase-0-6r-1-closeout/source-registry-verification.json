@@ -1,0 +1,147 @@
+{
+  "opendcc": {
+    "url": "https://github.com/opendccplatform/OpenDCC.git",
+    "commit": "270d2f69f8e74541662cb548473f9b0f62d7fdb0",
+    "installedTree": "0c5685fd6dfaa937084b4925a460016e5919d0f1",
+    "notices": [
+      "LICENSE.txt",
+      "NOTICE.txt",
+      "THIRD_PARTY_LICENSES.txt"
+    ],
+    "path": "third_party/opendcc",
+    "lock": "upstream.lock.yaml",
+    "guide": "scripts/unified/studio.patch",
+    "patch": "build overlay only"
+  },
+  "strands-agents": {
+    "url": "https://github.com/strands-agents/harness-sdk.git",
+    "commit": "28fad81faac0d841153f224f3c7b8700755ff982",
+    "installedTree": "9d992aa8e3d493303427b7a85544f024b584a057",
+    "notices": [
+      "LICENSE"
+    ],
+    "path": "third_party/strands-agents",
+    "lock": "third_party/upstreams.json",
+    "key": "strands",
+    "guide": "scripts/subtrees.py",
+    "patch": "none"
+  },
+  "openhands-sdk": {
+    "url": "https://github.com/OpenHands/software-agent-sdk.git",
+    "commit": "4193e0421bc7cc2de24375888e46ff2985fbf751",
+    "installedTree": "760cf247cd65213b08b937d388b729e06f33a305",
+    "notices": [
+      "LICENSE"
+    ],
+    "path": "third_party/openhands-sdk",
+    "lock": "third_party/upstreams.json",
+    "key": "openhands",
+    "guide": "scripts/subtrees.py",
+    "patch": "none"
+  },
+  "openhands-tools": {
+    "url": "https://github.com/OpenHands/software-agent-sdk.git",
+    "commit": "4193e0421bc7cc2de24375888e46ff2985fbf751",
+    "installedTree": "a249351a6aeef49f4fd29843db281c7a8762a652",
+    "notices": [
+      "LICENSE"
+    ],
+    "path": "third_party/openhands-tools",
+    "lock": "third_party/upstreams.json",
+    "key": "openhands",
+    "guide": "scripts/subtrees.py",
+    "patch": "none"
+  },
+  "genesis-world": {
+    "url": "https://github.com/Genesis-Embodied-AI/genesis-world.git",
+    "commit": "1b0fa6340ec76f0b711b880cb9fc2cf4925807a6",
+    "installedTree": "1e6126864a0d06ed0226f51d1443e54c5bf94a3a",
+    "notices": [
+      "LICENSE",
+      "genesis/ext/pyrender/LICENSE"
+    ],
+    "path": "third_party/genesis-world",
+    "lock": "experiments/physical06a1/locks/genesis-world.json",
+    "guide": "docs/architecture/PHYSICAL_AI_SOURCE_INTEGRATION.md",
+    "patch": "reports/phase-0-6a-1/source-inventory.json"
+  },
+  "quadrants": {
+    "url": "https://github.com/Genesis-Embodied-AI/quadrants.git",
+    "commit": "fbf1db63b12f6e25b5e8dd16d911b907c1ceebcc",
+    "installedTree": "3793db8d6c4d7ac07726f2ad382d18baf0091709",
+    "notices": [
+      "LICENSE",
+      "misc/copyright.py"
+    ],
+    "path": "third_party/quadrants",
+    "lock": "experiments/physical06a1/locks/quadrants.json",
+    "guide": "docs/architecture/PHYSICAL_AI_SOURCE_INTEGRATION.md",
+    "patch": "reports/phase-0-6a-1/source-inventory.json"
+  },
+  "cycles": {
+    "url": "https://projects.blender.org/blender/cycles.git",
+    "commit": "7c48cb71e997a022595910549ab6c5a8bb6c0e8d",
+    "installedTree": "a49d75fa71bb6098167a43b95c487e88ab2b0c2a",
+    "notices": [
+      "AUTHORS",
+      "LICENSE",
+      "src/doc/license/Apache2-license.txt",
+      "src/doc/license/BSD-3-Clause-license.txt",
+      "src/doc/license/CMakeLists.txt",
+      "src/doc/license/MIT-license.txt",
+      "src/doc/license/SPDX-license-identifiers.txt",
+      "src/doc/license/Zlib-license.txt",
+      "src/doc/license/readme.txt",
+      "third_party/CMakeLists.txt",
+      "third_party/atomic/atomic_ops.h",
+      "third_party/atomic/intern/atomic_ops_ext.h",
+      "third_party/atomic/intern/atomic_ops_msvc.h",
+      "third_party/atomic/intern/atomic_ops_unix.h",
+      "third_party/atomic/intern/atomic_ops_utils.h",
+      "third_party/cuew/CMakeLists.txt",
+      "third_party/cuew/LICENSE",
+      "third_party/cuew/README",
+      "third_party/cuew/auto/cuda_errors.py",
+      "third_party/cuew/auto/cuda_extra.py",
+      "third_party/cuew/auto/cuew.template.c",
+      "third_party/cuew/auto/cuew.template.h",
+      "third_party/cuew/auto/cuew_gen.py",
+      "third_party/cuew/auto/cuew_gen.sh",
+      "third_party/cuew/auto/stdint.h",
+      "third_party/cuew/auto/stdlib.h",
+      "third_party/cuew/include/cuew.h",
+      "third_party/cuew/src/cuew.c",
+      "third_party/hipew/CMakeLists.txt",
+      "third_party/hipew/LICENSE",
+      "third_party/hipew/README",
+      "third_party/hipew/include/hipew.h",
+      "third_party/hipew/include/hipew5.h",
+      "third_party/hipew/include/hipew6.h",
+      "third_party/hipew/include/hiprtew.h",
+      "third_party/hipew/src/hipew.c",
+      "third_party/hipew/src/hiprtew.cc",
+      "third_party/hipew/src/util.h",
+      "third_party/libc_compat/CMakeLists.txt",
+      "third_party/libc_compat/libc_compat.c",
+      "third_party/mikktspace/README.md",
+      "third_party/mikktspace/mikk_atomic_hash_set.hh",
+      "third_party/mikktspace/mikk_float3.hh",
+      "third_party/mikktspace/mikk_util.hh",
+      "third_party/mikktspace/mikktspace.hh",
+      "third_party/sky/CMakeLists.txt",
+      "third_party/sky/include/sky_hosek.h",
+      "third_party/sky/include/sky_nishita.h",
+      "third_party/sky/source/sky_hosek.cpp",
+      "third_party/sky/source/sky_hosek_data.h",
+      "third_party/sky/source/sky_math.h",
+      "third_party/sky/source/sky_multiple_scattering.cpp",
+      "third_party/sky/source/sky_single_scattering.cpp"
+    ],
+    "path": "third_party/cycles",
+    "lock": "reports/phase-0-6r-1/source-lock.json",
+    "guide": "docs/architecture/CYCLES_SOURCE_INTEGRATION.md",
+    "patch": "reports/phase-0-6r-1/patch-ledger.json",
+    "filter": "reports/phase-0-6r-1/filter-manifest.json",
+    "license": "reports/phase-0-6r-1/dependency-license-inventory.json"
+  }
+}

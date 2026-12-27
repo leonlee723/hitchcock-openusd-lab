@@ -1,0 +1,242 @@
+{
+  "after": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T12:01:35+08:00",
+      "$ROOT",
+      "bash $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/protect $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge after"
+    ],
+    "resource": "wall=143.83 RSS_KB=22256",
+    "log": "94293af78e3cb016cc35acf8cbe5d6200346bf41c6ceb28a5a05438f4b6dd48d"
+  },
+  "agent": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T11:57:13+08:00",
+      "$ROOT",
+      "$ROOT/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12 -B $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge/scripts/subtrees.py verify"
+    ],
+    "resource": "wall=0.10 RSS_KB=14848",
+    "log": "d3762c4718869686a5c5ff4cccfc06258964f62c8e55c170279d3a8ebff917b7"
+  },
+  "authoring-slice": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T11:57:58+08:00",
+      "$ROOT/.lab/h/release.T2sEL9k6/stage",
+      "env HITCHCOCK_DATA=$ROOT/.lab/phase06r1-closeout.Ggorw7Ac/data bash scripts/unified/authoring-slice.sh headless"
+    ],
+    "resource": "wall=67.98 RSS_KB=162684",
+    "log": "8093d2f1b2affb93886436aac03b8d0cd1e340e06db26e81789b78e41c679ed4"
+  },
+  "bake": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T11:57:30+08:00",
+      "$ROOT",
+      "bash $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge/experiments/render06r/sdk.sh $ROOT/.lab/phase06r1-closeout.Ggorw7Ac $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge/experiments/render06r1/rebake.py $ROOT/.lab/phase06r1-closeout.Ggorw7Ac"
+    ],
+    "resource": "wall=0.63 RSS_KB=124744",
+    "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "chain": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T12:01:08+08:00",
+      "$ROOT",
+      "$ROOT/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12 -B $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/chain.py $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge"
+    ],
+    "resource": "wall=7.28 RSS_KB=23476",
+    "log": "ea95e2315f88d90eaa778736a31980ba9fc8996828061300ef5522bc2075b866"
+  },
+  "collect": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T11:58:29+08:00",
+      "$ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge",
+      "bash $ROOT/environments/core.sh python -B -m pytest -p no:cacheprovider -q --collect-only tests"
+    ],
+    "resource": "wall=1.00 RSS_KB=123944",
+    "log": "fa573bf84527e15ea743c6d8ff2b2d6813fe31489c16564dc6f52b6362e75272"
+  },
+  "complete": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T12:00:24+08:00",
+      "$ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge",
+      "bash environments/core.sh python -B -m pytest -p no:cacheprovider -q tests"
+    ],
+    "resource": "wall=69.50 RSS_KB=283380",
+    "log": "1909f9bf78bc86b5897b6bc13490d41dd344b5b554f819daa19938ae69eb277b",
+    "summary": "236 passed in 69.23s (0:01:09)"
+  },
+  "contract": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T11:57:11+08:00",
+      "$ROOT",
+      "env PHASE_JOB=$ROOT/.lab/phase06r1.shVCGEgq/second .venv/bin/python -B -m pytest -p no:cacheprovider -q $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge/experiments/render06r1/test_contract.py"
+    ],
+    "resource": "wall=0.57 RSS_KB=36676",
+    "log": "3eedbe82414342a80fee196f58a554020708a80039b66146ecf05e39cd1cca68",
+    "summary": "31 passed in 0.33s"
+  },
+  "graph": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T11:57:16+08:00",
+      "$ROOT",
+      "bash $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge/experiments/render06r/exec.sh $ROOT/.lab/phase06r1-closeout.Ggorw7Ac"
+    ],
+    "resource": "wall=0.10 RSS_KB=45840",
+    "log": "d2d74df2c27f609772d0b1a18984d29337c7cad36af2b97248d5f51cfbcc6fed"
+  },
+  "integrity": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T11:56:59+08:00",
+      "$ROOT",
+      "bash $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/integrity $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge"
+    ],
+    "resource": "wall=16.80 RSS_KB=16760",
+    "log": "69f9a08b87b697cd6b844b6369cce34c22c983c5dd2da395bed1c44cbaf5f5c6"
+  },
+  "native": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T11:57:17+08:00",
+      "$ROOT",
+      "bash $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge/experiments/render06r/old.sh $ROOT/.lab/phase06r1-closeout.Ggorw7Ac"
+    ],
+    "resource": "wall=35.02 RSS_KB=576212",
+    "log": "72346e9479a09ad74612c49a439d71edb8a59f5dc9d7696cdf7f3d8e82aab933",
+    "summary": [
+      "testExecUsdCallbacks 0 expected 0",
+      "testExecUsdCycleDetection 0 expected 0",
+      "testExecUsdInvalidation 0 expected 0",
+      "testExecUsdRecompilation 0 expected 0",
+      "testExecUsdRequest 0 expected 0",
+      "testExecUsdRequestExpiration 0 expected 0",
+      "testExecUsdRequestInvalidation 0 expected 0",
+      "geometry 0 expected 0",
+      "layers 0 expected 0",
+      "material 0 expected 0",
+      "preview 0 expected 0",
+      "discovery 2 expected 2",
+      "candidate 0 expected 0"
+    ]
+  },
+  "new": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T11:57:12+08:00",
+      "$ROOT",
+      ".venv/bin/python -B -m pytest -p no:cacheprovider -q $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge/experiments/render06r1_closeout/test_closeout.py"
+    ],
+    "resource": "wall=1.44 RSS_KB=38288",
+    "log": "bfccee734df0deb4f0db4c5962214a5c87d67f30fb5c77e790193fcae3de8e9e",
+    "summary": "29 passed in 1.16s"
+  },
+  "original": {
+    "rc": 1,
+    "command": [
+      "2026-12-27T11:57:17+08:00",
+      "$ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge",
+      "bash $ROOT/environments/core.sh python -B -m pytest -p no:cacheprovider -q tests"
+    ],
+    "resource": "Command exited with non-zero status 1\nwall=80.40 RSS_KB=283536",
+    "log": "4ff2e2021c639bd957346abec7c8ba05660b151bf0a5a343b1848f5eb488f0b8",
+    "summary": "3 failed, 220 passed, 13 skipped in 80.00s (0:01:20)"
+  },
+  "physical": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T11:57:13+08:00",
+      "$ROOT",
+      "$ROOT/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12 -B $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge/experiments/physical06a1/verify_source.py $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge custom"
+    ],
+    "resource": "wall=0.10 RSS_KB=19452",
+    "log": "1b71f79b4ffd58993afd8a5a2847a42ec02c3a2abdd6165e125215dd85f13071"
+  },
+  "raw": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T11:57:14+08:00",
+      "$ROOT",
+      "$ROOT/.lab/phase06r1.shVCGEgq/envs/SOURCE_PRISTINE/bin/python -B $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge/experiments/render06r1_closeout/evidence.py"
+    ],
+    "resource": "wall=2.78 RSS_KB=42924",
+    "log": "af11819605b6e0f1af1de1ea401ff977fe72532776b19c67b239704eb0134c0d"
+  },
+  "registry": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T11:57:13+08:00",
+      "$ROOT",
+      "$ROOT/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/bin/python3.12 -B $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge/experiments/render06r1_closeout/verify_registry.py"
+    ],
+    "resource": "wall=0.19 RSS_KB=19072",
+    "log": "17948dda4281ae793762acb7e9e2af6de5ce22864b3fb4f9d1730445cf6486fc"
+  },
+  "retry": {
+    "rc": 1,
+    "command": [
+      "2026-12-27T11:59:07+08:00",
+      "$ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge",
+      "bash environments/core.sh python -B -m pytest -p no:cacheprovider -q tests"
+    ],
+    "resource": "Command exited with non-zero status 1\nwall=69.01 RSS_KB=283824",
+    "log": "cf1499e96f37aeec613be5155742e3af0ff1177b7fd33ff8e23c69007a204ecb",
+    "summary": "1 failed, 235 passed in 68.71s (0:01:08)"
+  },
+  "serial": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T11:58:16+08:00",
+      "$ROOT",
+      "$ROOT/.lab/phase06r1.shVCGEgq/envs/SOURCE_PRISTINE/bin/python -B $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge/experiments/render06r1_closeout/smoke.py $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/serial"
+    ],
+    "resource": "wall=4.80 RSS_KB=522824",
+    "log": "925e280443a8586604ac4af8c72aaaef4ba9a727a285bb6a9e8be5cfb3940d9d"
+  },
+  "slice": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T11:57:52+08:00",
+      "$ROOT/.lab/h/release.T2sEL9k6/stage",
+      "env HITCHCOCK_DATA=$ROOT/.lab/phase06r1-closeout.Ggorw7Ac/data bash scripts/unified/slice.sh headless"
+    ],
+    "resource": "wall=5.78 RSS_KB=163896",
+    "log": "aeb74f6bc66de3f601214c956a2580eecb719631f81a7e5ba5bc27d548c8f294"
+  },
+  "smoke": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T11:57:31+08:00",
+      "$ROOT",
+      "$ROOT/.lab/phase06r1.shVCGEgq/envs/SOURCE_PRISTINE/bin/python -B $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge/experiments/render06r1_closeout/smoke.py $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/smoke"
+    ],
+    "resource": "wall=4.90 RSS_KB=518304",
+    "log": "fc6a361b533ca96aed25d5964c76516b2344ebdddb78519b8b068cd67526695d"
+  },
+  "stress": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T12:00:24+08:00",
+      "$ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge",
+      "bash scripts/unified/stress.sh 0"
+    ],
+    "resource": "wall=0.22 RSS_KB=56088",
+    "log": "e9c660a2313273dcb5d1f39a9d363b3427fde4654a308a6bb952b0fdf77b253b"
+  },
+  "studio": {
+    "rc": 0,
+    "command": [
+      "2026-12-27T11:57:36+08:00",
+      "$ROOT",
+      "bash $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/merge/experiments/render06r/viewport.sh $ROOT/.lab/phase06r1-closeout.Ggorw7Ac/scenes0/Newton $ROOT/.lab/phase06r1-closeout.Ggorw7Ac"
+    ],
+    "resource": "wall=16.06 RSS_KB=590428",
+    "log": "3496cce63d9f330fa6362b5806f09d59bdf9bb43deb837967eb1ab5505418ba0"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "merge": "61fb47a4bab99bb79716bbf0beb1de587a9ea2ce",
+  "parents": [
+    "8d1b7807c11354b1bf7fb878795b89337ece777c",
+    "81a24ab185d2092f94acd7df2bc89bbbd68e78b1"
+  ],
+  "candidate": "c3b7f5420b8c2a3affc26113f757eec6a2ed7c27",
+  "tree": "5886b8651586c39abaa45e316e292ba6740ea089",
+  "importCommit": "0b7cc9c70580e8dbdb53534394e2dd7ac0d4cfc7",
+  "cyclesTree": "a49d75fa71bb6098167a43b95c487e88ab2b0c2a",
+  "delta": [
+    "A\tdocs/architecture/RENDER_CAPABILITY_ACCEPTANCE_0_6R_1.md",
+    "A\tdocs/architecture/THIRD_PARTY_SOURCE_GOVERNANCE_0_6R_1.md",
+    "A\tdocs/decisions/phase06r1-closeout.md",
+    "A\texperiments/render06r1_closeout/README.md",
+    "A\texperiments/render06r1_closeout/capability_guard.py",
+    "A\texperiments/render06r1_closeout/evidence.py",
+    "A\texperiments/render06r1_closeout/smoke.py",
+    "A\texperiments/render06r1_closeout/test_closeout.py",
+    "A\texperiments/render06r1_closeout/verify_registry.py",
+    "A\treports/phase-0-6r-1-closeout/capability-profile.json",
+    "A\tthird_party/SOURCE_REGISTRY.json"
+  ],
+  "scan": "Counter({'largest': 1572137, 'blobs': 1183, 'png': 20})\n11:56AM INF 10 commits scanned.\n11:56AM INF scanned ~11889203 bytes (11.89 MB) in 1.82s\n11:56AM INF no leaks found",
+  "remoteBefore": [
+    "8d1b7807c11354b1bf7fb878795b89337ece777c\trefs/heads/integration/opendcc-phase0",
+    "a2a4fe89433f847729374ba979a045343028bf63\trefs/tags/baseline/pre-0.6R.1",
+    "8d1b7807c11354b1bf7fb878795b89337ece777c\trefs/tags/baseline/pre-0.6R.1^{}",
+    "168ce86a9a1a36250f3021e5b6c4d88d3e83e2c4\trefs/tags/phase-0.6R",
+    "2114438f9d06069de64c6f98533c7127fa0f79a8\trefs/tags/phase-0.6R^{}"
+  ],
+  "beforeStatus": [
+    "M .vscode/settings.json",
+    "?? prompts/OPENUSD_PHASE_0_6R_1_CLOSEOUT_PROMPT.md"
+  ],
+  "candidateFiles": 1169,
+  "unchangedModesAndBlobs": true
+}

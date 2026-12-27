@@ -88,7 +88,17 @@ def show(task, view, phase, width):
         assert v["extent"] == item["extent"] and v["mass"] == item["mass"]
         assert "keep" in item["labels"]["semantics:labels:legacy"]
         x0 = i * 480
-        ys, xs = np.where(img[:, x0 : x0 + 480, 2] > img[:, x0 : x0 + 480, 0] + 40)
+        half = img[:, x0 : x0 + 480]
+        # Isolate the lit front face. Dark side faces can have blue-red > 40.
+        ys, xs = np.where((half[:, :, 2] > half[:, :, 0] + 80) & (half[:, :, 2] > 140))
+        # Separately measure the whole silhouette at the equator against the background.
+        edge = np.flatnonzero(np.abs(half[270] - img[270, 0]).max(axis=1) > 8) + x0
+        projected = [
+            480 + 960 * 45 / 27 * (-0.95 + 1.9 * i + dx) / depth
+            for dx in (-width / 2, width / 2)
+            for depth in (7.7, 8.3)
+        ]
+        assert abs(edge.min() - min(projected)) < 5 and abs(edge.max() - max(projected)) < 5
         # Front face is 0.3 m closer than the origin. Allow 5 px raster/edge error.
         pixels = 960 * 45 / 27 / 7.7
         expected = 480 + (-0.95 + 1.9 * i) * pixels

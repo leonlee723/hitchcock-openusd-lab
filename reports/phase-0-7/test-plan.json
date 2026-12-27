@@ -1,0 +1,152 @@
+{
+  "base": "c54efcc1996c7472e377f3a5cec883854ed2f944",
+  "prompt": "a770dd1749cbb708626c6eea2c6ed9ca36b368ab7655f67482e34709cf93f136",
+  "seed": 707,
+  "limits": {
+    "jobs": 4,
+    "freeGiB": 55,
+    "diskGiB": 12,
+    "ramGiB": 12,
+    "managedLayers": 40,
+    "layerBytes": 262144,
+    "wire": 65536,
+    "points": 65536,
+    "triangles": 100000,
+    "rays": 10000,
+    "level": 2,
+    "seconds": {
+      "native": 30,
+      "build": 300,
+      "window": 240,
+      "render": 180,
+      "suite": 600
+    }
+  },
+  "tolerance": {
+    "si": [
+      1e-09,
+      1e-08
+    ],
+    "usd": [
+      2e-06,
+      2e-06
+    ],
+    "volumeRel": 1e-06,
+    "normal": 1e-05,
+    "ray": [
+      1e-05,
+      1e-05
+    ],
+    "uv": 1e-06,
+    "sofaMetres": 0.0005,
+    "angleDegrees": 0.01,
+    "heartbeatMaxMs": 1000,
+    "boundsPx": 5,
+    "topology": "exact; edge hits any incident triangle; circular area n*r²*sin(2π/n)/2"
+  },
+  "performance": {
+    "cold": 3,
+    "hot": 10,
+    "triangles": [
+      1000,
+      10000,
+      50000
+    ],
+    "slow": "single renderer and UI per fixture; report samples",
+    "metrics": [
+      "p50",
+      "p95"
+    ]
+  },
+  "gates": {
+    "G701": "check branch/tag and 11 inventories; compare SHA256 and git blobs",
+    "G702": "catalog 97/61; audit locked sources and actual installed native symbols",
+    "G703": "geometry.* versioned value contract, malformed/oversized/revision rejection",
+    "G704": "outline(1,.6,.1) 80 samples; loft h=.2 160/82; cubic midpoint .5,.75; revolve cylinder n=12; bend and straight sweep; two padded sizes",
+    "G705": "triangulated box + open annulus; IGL two loops, +Z unit normals; bowtie, reversed, disconnected and invalid input",
+    "G706": "unit square refine twice 16 faces, stable prefix; Far level 0..2 quad/grid/cube, semi-sharp and sharp, 6*4^L cube faces",
+    "G707": "101 ease/pressure/ridge samples, max pressure 1; masked displacement; unit square pitch .1 -> 40 stitches; invalid diagonal",
+    "G708": "planar and profile st, split seam, indexed float2 round trip; reject collapsed UV",
+    "G709": "RTC 100,1000,10000 rays, transformed meshes vs scalar triangle oracle; miss, range, occlusion, revision invalidation",
+    "G710": "box and sphere enclose 100% of closed samples; UsdPhysics and legacy validator, unknown mass; reject open",
+    "G711": "create_profile_mesh@1 and deform_mesh@1 in Y m 24 and Z cm 30; A/B independent; rejection, stale approval, restore exact closure",
+    "G712": "native two windows with A/B, cancel, edit, box move, visibility, undo/redo, sync failure, old replay, mirror and reopen; silhouette",
+    "G713": "sofa seat 0.5743 x .7004 x .159 m, seat crown .450, arm .650, 2/3/4 seats, gap .009 m, back 10 degrees, right-handed transform; industrial posts + pipe + cylinder, medium mesh; Storm and HdCycles CPU render of shared unpublished stage incl cage and bake",
+    "G714": "seven baseline suites plus independent new tests; validate JUnit; performance & budget",
+    "G715": "verify hashes, diff, user and upstream protection, local candidate only"
+  },
+  "baseline": [
+    {
+      "group": "original",
+      "count": 236,
+      "prior": [
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        "bash environments/core.sh python -B -m pytest -p no:cacheprovider -q tests --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b.main/original.xml "
+      ],
+      "candidate": "Render tests use archive cwd with candidate scripts. Managed runs detached at candidate commit under $B/.lab/phase06b1.final/worktree. Others use $W. All outputs under $B."
+    },
+    {
+      "group": "contract",
+      "count": 31,
+      "prior": [
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        "env PHASE_JOB=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second .venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/render06r1/test_contract.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b.main/contract.xml "
+      ],
+      "candidate": "Render tests use archive cwd with candidate scripts. Managed runs detached at candidate commit under $B/.lab/phase06b1.final/worktree. Others use $W. All outputs under $B."
+    },
+    {
+      "group": "prior",
+      "count": 29,
+      "prior": [
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        ".venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/render06r1_closeout/test_closeout.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b.main/prior.xml "
+      ],
+      "candidate": "Render tests use archive cwd with candidate scripts. Managed runs detached at candidate commit under $B/.lab/phase06b1.final/worktree. Others use $W. All outputs under $B."
+    },
+    {
+      "group": "world",
+      "count": 22,
+      "prior": [
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        ".venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/world06b/test_world.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b.main/world.xml "
+      ],
+      "candidate": "Render tests use archive cwd with candidate scripts. Managed runs detached at candidate commit under $B/.lab/phase06b1.final/worktree. Others use $W. All outputs under $B."
+    },
+    {
+      "group": "state",
+      "count": 15,
+      "prior": [
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        "env EVIDENCE_ROOT=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab .venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/experiments/world06b/test_runtime.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b.main/state.xml "
+      ],
+      "candidate": "Render tests use archive cwd with candidate scripts. Managed runs detached at candidate commit under $B/.lab/phase06b1.final/worktree. Others use $W. All outputs under $B."
+    },
+    {
+      "group": "managed",
+      "count": 12,
+      "prior": [
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b1.main/worktree",
+        ".venv/bin/python -B -m pytest -s -q -p no:cacheprovider experiments/world06b1 --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/.lab/phase06b1.main/managed.xml "
+      ],
+      "candidate": "Render tests use archive cwd with candidate scripts. Managed runs detached at candidate commit under $B/.lab/phase06b1.final/worktree. Others use $W. All outputs under $B."
+    },
+    {
+      "group": "new",
+      "count": 4,
+      "prior": [
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+        "env CLOSEOUT_LAB=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW RUN_LABEL=main .venv/bin/python -B -m pytest -q -s -p no:cacheprovider experiments/world06b1_closeout/test_entry.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW/main.xml "
+      ],
+      "candidate": "Render tests use archive cwd with candidate scripts. Managed runs detached at candidate commit under $B/.lab/phase06b1.final/worktree. Others use $W. All outputs under $B."
+    }
+  ],
+  "commands": [
+    "bash $B/history before",
+    "bash $B/all $W final",
+    "bash $B/legacy $W final",
+    "bash $B/new $W final",
+    "bash $B/history after",
+    "bash experiments/geometry07/run.sh $B"
+  ],
+  "expected": "all P0 pass; 0 fail/error/skip; three deterministic repeats; boundary and rejection per class"
+}

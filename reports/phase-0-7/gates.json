@@ -1,0 +1,824 @@
+{
+ "G701": {
+  "status": "PASS",
+  "priority": "P0",
+  "version": "0.7.0",
+  "tested": "53ec8cb66a7208d021d3a72bec2bc936b210d946",
+  "identity": "source-identity.json",
+  "input": "test-plan.json",
+  "expected": "check branch/tag and 11 inventories; compare SHA256 and git blobs",
+  "actual": "基线、退出回执、原始树、用户文件、329442 与 25385 清单一致",
+  "runs": [
+   {
+    "command": ".venv/bin/python -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/baseline.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06b1-closeout.p8gVK8pW",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+    "start": "2026-12-27T23:59:15+08:00",
+    "exit": 0,
+    "time": "wall=0.84 RSS_KB=17644",
+    "raw": "logs/receipts-final",
+    "sha256": "8d87d0a8849426c45681982d9786b82a85ac58b9710922ef5ef77f25edf36255"
+   },
+   {
+    "command": "timeout 540 bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/history after",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+    "start": "2026-12-27T23:53:44+08:00",
+    "exit": 0,
+    "time": "wall=171.88 RSS_KB=23376",
+    "raw": "logs/history-after",
+    "sha256": "9e36bb3f80ea352b05b3a654f46d6ed6d09d6b66e6d94674ac3533a8afa33172"
+   },
+   {
+    "command": ".venv/bin/python -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/tracked.py",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+    "start": "2026-12-27T23:56:54+08:00",
+    "exit": 0,
+    "time": "wall=1.90 RSS_KB=28996",
+    "raw": "logs/tracked",
+    "sha256": "18da1f943d72c408f09404b6dfa6ac6452f673febfd7d364552e2f46e8d6b3fe"
+   }
+  ],
+  "artifacts": "local-artifacts-manifest.json",
+  "next": "independent candidate review"
+ },
+ "G702": {
+  "status": "PASS",
+  "priority": "P0",
+  "version": "0.7.0",
+  "tested": "53ec8cb66a7208d021d3a72bec2bc936b210d946",
+  "identity": "source-identity.json",
+  "input": "test-plan.json",
+  "expected": "catalog 97/61; audit locked sources and actual installed native symbols",
+  "actual": "97/61，十类宿主模块，4 个计算依赖",
+  "runs": [
+   {
+    "command": ".venv/bin/python -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/symbols.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+    "start": "2026-12-27T23:56:30+08:00",
+    "exit": 0,
+    "time": "wall=0.14 RSS_KB=26616",
+    "raw": "logs/symbols",
+    "sha256": "f0146412f60dd4dea9646b979324fc7a0305f2384ad34aff27cedc71fefc9e4f"
+   },
+   {
+    "command": ".venv/bin/python -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/experiments/world06b/catalog.py",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:51:03+08:00",
+    "exit": 0,
+    "time": "wall=0.22 RSS_KB=26368",
+    "raw": "logs/final-registry",
+    "sha256": "fc634b167d68ef60fcf1cee377f351d24f35284d9084eef8568216f5dacd078b"
+   }
+  ],
+  "artifacts": "local-artifacts-manifest.json",
+  "next": "independent candidate review"
+ },
+ "G703": {
+  "status": "PASS",
+  "priority": "P0",
+  "version": "0.7.0",
+  "tested": "53ec8cb66a7208d021d3a72bec2bc936b210d946",
+  "identity": "source-identity.json",
+  "input": "test-plan.json",
+  "expected": "geometry.* versioned value contract, malformed/oversized/revision rejection",
+  "actual": "22 derive ×3，同名 wire 隔离",
+  "runs": [
+   {
+    "command": "timeout 180 .venv/bin/python -B -m pytest -s -q -p no:cacheprovider experiments/geometry07/test_values.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-values.xml",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:49:32+08:00",
+    "exit": 0,
+    "time": "wall=6.46 RSS_KB=69768",
+    "raw": "logs/final-values",
+    "sha256": "771b8390215e9f0b2db5bc6bfe2b53fb2b659b4bfaef67db12f552d2e26891d2"
+   },
+   {
+    "command": "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/example",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:59:16+08:00",
+    "exit": 0,
+    "time": "wall=0.70 RSS_KB=54068",
+    "raw": "logs/example",
+    "sha256": "898c29cf59d222ada739101526513d1c07928aaa5160365c13159e40e4d2fe48"
+   }
+  ],
+  "artifacts": "local-artifacts-manifest.json",
+  "next": "independent candidate review"
+ },
+ "G704": {
+  "status": "PASS",
+  "priority": "P0",
+  "version": "0.7.0",
+  "tested": "53ec8cb66a7208d021d3a72bec2bc936b210d946",
+  "identity": "source-identity.json",
+  "input": "test-plan.json",
+  "expected": "outline(1,.6,.1) 80 samples; loft h=.2 160/82; cubic midpoint .5,.75; revolve cylinder n=12; bend and straight sweep; two padded sizes",
+  "actual": "160/82 放样，旧软包最大差 8.33e-17 m",
+  "runs": [
+   {
+    "command": ".venv/bin/python -B experiments/geometry07/probe.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/golden.npz",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:49:38+08:00",
+    "exit": 0,
+    "time": "wall=1.14 RSS_KB=53680",
+    "raw": "logs/final-reference",
+    "sha256": "4b53c7d9a29fdb6853456d3bdc20b40b899f9ae65b31ae54ac84ea8c105275a8"
+   },
+   {
+    "command": "timeout 120 bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh experiments/geometry07/physical.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-physical",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:49:40+08:00",
+    "exit": 0,
+    "time": "wall=1.22 RSS_KB=156060",
+    "raw": "logs/final-physical",
+    "sha256": "67cbcb1f30dc4c9fb41f00d11d1eec62bdf8f4d87f2f8390d360ca0d348e377d"
+   }
+  ],
+  "artifacts": "local-artifacts-manifest.json",
+  "next": "independent candidate review"
+ },
+ "G705": {
+  "status": "PASS",
+  "priority": "P0",
+  "version": "0.7.0",
+  "tested": "53ec8cb66a7208d021d3a72bec2bc936b210d946",
+  "identity": "source-identity.json",
+  "input": "test-plan.json",
+  "expected": "triangulated box + open annulus; IGL two loops, +Z unit normals; bowtie, reversed, disconnected and invalid input",
+  "actual": "双边界、三角法向和负测",
+  "runs": [
+   {
+    "command": "timeout 180 .venv/bin/python -B -m pytest -s -q -p no:cacheprovider experiments/geometry07/test_values.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-values.xml",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:49:32+08:00",
+    "exit": 0,
+    "time": "wall=6.46 RSS_KB=69768",
+    "raw": "logs/final-values",
+    "sha256": "771b8390215e9f0b2db5bc6bfe2b53fb2b659b4bfaef67db12f552d2e26891d2"
+   },
+   {
+    "command": ".venv/bin/python -B experiments/geometry07/native.py",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:49:39+08:00",
+    "exit": 0,
+    "time": "wall=0.86 RSS_KB=45100",
+    "raw": "logs/final-native",
+    "sha256": "d7a783488c595a1777f2057ac15652ca69ee402fcade10cf082c1cf26e6e95d0"
+   }
+  ],
+  "artifacts": "local-artifacts-manifest.json",
+  "next": "independent candidate review"
+ },
+ "G706": {
+  "status": "PASS",
+  "priority": "P0",
+  "version": "0.7.0",
+  "tested": "53ec8cb66a7208d021d3a72bec2bc936b210d946",
+  "identity": "source-identity.json",
+  "input": "test-plan.json",
+  "expected": "unit square refine twice 16 faces, stable prefix; Far level 0..2 quad/grid/cube, semi-sharp and sharp, 6*4^L cube faces",
+  "actual": "Far 6/24/96 面，线性 16 面，独立笼和 bake",
+  "runs": [
+   {
+    "command": ".venv/bin/python -B experiments/geometry07/native.py",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:49:39+08:00",
+    "exit": 0,
+    "time": "wall=0.86 RSS_KB=45100",
+    "raw": "logs/final-native",
+    "sha256": "d7a783488c595a1777f2057ac15652ca69ee402fcade10cf082c1cf26e6e95d0"
+   },
+   {
+    "command": "timeout 120 bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh experiments/geometry07/physical.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-physical",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:49:40+08:00",
+    "exit": 0,
+    "time": "wall=1.22 RSS_KB=156060",
+    "raw": "logs/final-physical",
+    "sha256": "67cbcb1f30dc4c9fb41f00d11d1eec62bdf8f4d87f2f8390d360ca0d348e377d"
+   },
+   {
+    "command": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/envs/SOURCE_PRISTINE/bin/python -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/experiments/geometry07/metrics.py render /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-assets",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+    "start": "2026-12-27T23:50:06+08:00",
+    "exit": 0,
+    "time": "wall=0.56 RSS_KB=38224",
+    "raw": "logs/render-check",
+    "sha256": "2da4907fd113fc66cbf5f960a3c757f135b5e7d1573b88163554841c844fad2f"
+   }
+  ],
+  "artifacts": "local-artifacts-manifest.json",
+  "next": "independent candidate review"
+ },
+ "G707": {
+  "status": "PASS",
+  "priority": "P0",
+  "version": "0.7.0",
+  "tested": "53ec8cb66a7208d021d3a72bec2bc936b210d946",
+  "identity": "source-identity.json",
+  "input": "test-plan.json",
+  "expected": "101 ease/pressure/ridge samples, max pressure 1; masked displacement; unit square pitch .1 -> 40 stitches; invalid diagonal",
+  "actual": "针迹误差 0，旧场最大差 2.23e-16",
+  "runs": [
+   {
+    "command": ".venv/bin/python -B experiments/geometry07/probe.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/golden.npz",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:49:38+08:00",
+    "exit": 0,
+    "time": "wall=1.14 RSS_KB=53680",
+    "raw": "logs/final-reference",
+    "sha256": "4b53c7d9a29fdb6853456d3bdc20b40b899f9ae65b31ae54ac84ea8c105275a8"
+   },
+   {
+    "command": "timeout 180 bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh experiments/geometry07/assets.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-assets",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:49:41+08:00",
+    "exit": 0,
+    "time": "wall=9.44 RSS_KB=186620",
+    "raw": "logs/final-assets",
+    "sha256": "450236caa687da73ebf885c9d5f3ff4d8b6cc6e042897ab887cc087de20dc14c"
+   }
+  ],
+  "artifacts": "local-artifacts-manifest.json",
+  "next": "independent candidate review"
+ },
+ "G708": {
+  "status": "PASS",
+  "priority": "P0",
+  "version": "0.7.0",
+  "tested": "53ec8cb66a7208d021d3a72bec2bc936b210d946",
+  "identity": "source-identity.json",
+  "input": "test-plan.json",
+  "expected": "planar and profile st, split seam, indexed float2 round trip; reject collapsed UV",
+  "actual": "322 值 480 角索引，两种坐标重开",
+  "runs": [
+   {
+    "command": ".venv/bin/python -B experiments/geometry07/probe.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/golden.npz",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:49:38+08:00",
+    "exit": 0,
+    "time": "wall=1.14 RSS_KB=53680",
+    "raw": "logs/final-reference",
+    "sha256": "4b53c7d9a29fdb6853456d3bdc20b40b899f9ae65b31ae54ac84ea8c105275a8"
+   },
+   {
+    "command": "timeout 120 bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh experiments/geometry07/physical.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-physical",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:49:40+08:00",
+    "exit": 0,
+    "time": "wall=1.22 RSS_KB=156060",
+    "raw": "logs/final-physical",
+    "sha256": "67cbcb1f30dc4c9fb41f00d11d1eec62bdf8f4d87f2f8390d360ca0d348e377d"
+   }
+  ],
+  "artifacts": "local-artifacts-manifest.json",
+  "next": "independent candidate review"
+ },
+ "G709": {
+  "status": "PASS",
+  "priority": "P0",
+  "version": "0.7.0",
+  "tested": "53ec8cb66a7208d021d3a72bec2bc936b210d946",
+  "identity": "source-identity.json",
+  "input": "test-plan.json",
+  "expected": "RTC 100,1000,10000 rays, transformed meshes vs scalar triangle oracle; miss, range, occlusion, revision invalidation",
+  "actual": "100 随机射线与独立解，最大 5 万三角、1 万射线",
+  "runs": [
+   {
+    "command": "timeout 180 .venv/bin/python -B -m pytest -s -q -p no:cacheprovider experiments/geometry07/test_values.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-values.xml",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:49:32+08:00",
+    "exit": 0,
+    "time": "wall=6.46 RSS_KB=69768",
+    "raw": "logs/final-values",
+    "sha256": "771b8390215e9f0b2db5bc6bfe2b53fb2b659b4bfaef67db12f552d2e26891d2"
+   },
+   {
+    "command": "timeout 240 env PYTHONPATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/src:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/.lab/h/runtime OPENBLAS_NUM_THREADS=1 .venv/bin/python -B experiments/geometry07/performance.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/cold1 1",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:49:51+08:00",
+    "exit": 0,
+    "time": "wall=5.36 RSS_KB=135776",
+    "raw": "logs/cold1",
+    "sha256": "3d9b5887583b5969969cf8085cb8d398f515b450ff24624726ff03df1d6a0317"
+   },
+   {
+    "command": "timeout 240 env PYTHONPATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/src:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/.lab/h/runtime OPENBLAS_NUM_THREADS=1 .venv/bin/python -B experiments/geometry07/performance.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/cold2 1",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:49:56+08:00",
+    "exit": 0,
+    "time": "wall=5.46 RSS_KB=135380",
+    "raw": "logs/cold2",
+    "sha256": "fcc749b51b32c9358cef4355b39dae50a87c8476ccbae3904a08bb9a1bae84ef"
+   },
+   {
+    "command": "timeout 240 env PYTHONPATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/src:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/.lab/h/runtime OPENBLAS_NUM_THREADS=1 .venv/bin/python -B experiments/geometry07/performance.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/cold3 1",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:50:02+08:00",
+    "exit": 0,
+    "time": "wall=6.14 RSS_KB=135344",
+    "raw": "logs/cold3",
+    "sha256": "e80d7345204eac51764da3c5901ff9f59de5699ae127a5b2df11160cb9219cb5"
+   },
+   {
+    "command": "timeout 240 env PYTHONPATH=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/src:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/.lab/h/runtime OPENBLAS_NUM_THREADS=1 .venv/bin/python -B experiments/geometry07/performance.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/hot 10",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:50:08+08:00",
+    "exit": 0,
+    "time": "wall=47.45 RSS_KB=149748",
+    "raw": "logs/hot",
+    "sha256": "3697e16b92af2c42b21ce218c49b2b675451437a045cd8703a2a740a89b37b18"
+   }
+  ],
+  "artifacts": "local-artifacts-manifest.json",
+  "next": "independent candidate review"
+ },
+ "G710": {
+  "status": "PASS",
+  "priority": "P0",
+  "version": "0.7.0",
+  "tested": "53ec8cb66a7208d021d3a72bec2bc936b210d946",
+  "identity": "source-identity.json",
+  "input": "test-plan.json",
+  "expected": "box and sphere enclose 100% of closed samples; UsdPhysics and legacy validator, unknown mass; reject open",
+  "actual": "两类代理，7 项检查，Genesis CPU 单步",
+  "runs": [
+   {
+    "command": "timeout 120 bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh experiments/geometry07/physical.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-physical",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:49:40+08:00",
+    "exit": 0,
+    "time": "wall=1.22 RSS_KB=156060",
+    "raw": "logs/final-physical",
+    "sha256": "67cbcb1f30dc4c9fb41f00d11d1eec62bdf8f4d87f2f8390d360ca0d348e377d"
+   },
+   {
+    "command": "timeout 180 env -i HOME=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-solver TMPDIR=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-solver PATH=/usr/local/cuda-12.8/bin:/usr/bin:/bin LANG=C.UTF-8 CUDA_VISIBLE_DEVICES= CUDA_PATH=/usr/local/cuda-12.8 CUDA_HOME=/usr/local/cuda-12.8 LD_LIBRARY_PATH=/usr/local/cuda-12.8/lib64 OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1 NUMBA_NUM_THREADS=4 PXR_WORK_THREAD_LIMIT=4 NUMBA_CACHE_DIR=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-solver/numba NUMBA_CACHE_LOCATOR_CLASSES=UserProvidedCacheLocator PYOPENGL_PLATFORM=egl MPLBACKEND=Agg taskset -c 0-3 /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/physical06a/gen/bin/python -IB /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/experiments/geometry07/solver.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-assets",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-solver",
+    "start": "2026-12-27T23:57:29+08:00",
+    "exit": 0,
+    "time": "wall=90.11 RSS_KB=1638720",
+    "raw": "logs/final-solver",
+    "sha256": "74fbd09a0d33ac0d1dcade508148c85dbadca657f98e036cbf26c8a11384b8d1"
+   }
+  ],
+  "artifacts": "local-artifacts-manifest.json",
+  "next": "independent candidate review"
+ },
+ "G711": {
+  "status": "PASS",
+  "priority": "P0",
+  "version": "0.7.0",
+  "tested": "53ec8cb66a7208d021d3a72bec2bc936b210d946",
+  "identity": "source-identity.json",
+  "input": "test-plan.json",
+  "expected": "create_profile_mesh@1 and deform_mesh@1 in Y m 24 and Z cm 30; A/B independent; rejection, stale approval, restore exact closure",
+  "actual": "两个项目各 5 个版本，撤销重做复用原 closure",
+  "runs": [
+   {
+    "command": "timeout 160 .venv/bin/python -B experiments/geometry07/session.py directY sessionb1df506ecbdc45cabbd0b6e3736efb5c",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:50:56+08:00",
+    "exit": 0,
+    "time": "wall=37.66 RSS_KB=195884",
+    "raw": "logs/directY",
+    "sha256": "a2b251040802d7055420afb13fd2e94a3329ab8d92a510e78c041a3ca024c4ee"
+   },
+   {
+    "command": "timeout 160 .venv/bin/python -B experiments/geometry07/session.py directZ session4bfbbeab25934ea8ac7f91dde541620e",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:51:37+08:00",
+    "exit": 0,
+    "time": "wall=40.60 RSS_KB=195916",
+    "raw": "logs/directZ",
+    "sha256": "103013f98b6673223027c45f93f0a127df5fc58b1fe364f17c5b78dd2dfb05f0"
+   },
+   {
+    "command": "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh experiments/geometry07/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/.lab/directY sessionb1df506ecbdc45cabbd0b6e3736efb5c",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:51:34+08:00",
+    "exit": 0,
+    "time": "wall=0.89 RSS_KB=131452",
+    "raw": "logs/directY-verify",
+    "sha256": "e4f18ad9c8bc39440afce0ba8576101a1add228beb12bde90ec0294d5c5841cb"
+   },
+   {
+    "command": "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh experiments/geometry07/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/.lab/directZ session4bfbbeab25934ea8ac7f91dde541620e",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:52:17+08:00",
+    "exit": 0,
+    "time": "wall=1.01 RSS_KB=131752",
+    "raw": "logs/directZ-verify",
+    "sha256": "8afa126229730c5a2429b41b314063451f4c05bd5676ea6cb5f920b4dcef4619"
+   },
+   {
+    "command": "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh experiments/geometry07/negative.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/.lab/directY sessionb1df506ecbdc45cabbd0b6e3736efb5c",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:51:34+08:00",
+    "exit": 0,
+    "time": "wall=1.58 RSS_KB=158152",
+    "raw": "logs/directY-negative",
+    "sha256": "9d851f7c29ffdab85b1052c9387b91d704453fa98e0d8ea38e809d60fbb95776"
+   },
+   {
+    "command": "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh experiments/geometry07/negative.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/.lab/directZ session4bfbbeab25934ea8ac7f91dde541620e",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:52:18+08:00",
+    "exit": 0,
+    "time": "wall=1.48 RSS_KB=158324",
+    "raw": "logs/directZ-negative",
+    "sha256": "9d851f7c29ffdab85b1052c9387b91d704453fa98e0d8ea38e809d60fbb95776"
+   },
+   {
+    "command": ".venv/bin/python -B -m pytest -s -q -p no:cacheprovider experiments/world06b1 --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/.lab/phase06b1.final/managed.xml",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/.lab/phase06b1.final/worktree",
+    "start": "2026-12-27T23:49:52+08:00",
+    "exit": 0,
+    "time": "wall=133.30 RSS_KB=168680",
+    "raw": "logs/final-managed",
+    "sha256": "3dfc7c6b4316321be53cda7be1ab9b2e80dbd6cf90712f1e3a191f6c2fb78a52"
+   },
+   {
+    "command": "env CLOSEOUT_LAB=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh RUN_LABEL=final .venv/bin/python -B -m pytest -q -s -p no:cacheprovider experiments/world06b1_closeout/test_entry.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final.xml",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:52:05+08:00",
+    "exit": 0,
+    "time": "wall=73.14 RSS_KB=168164",
+    "raw": "logs/final-new",
+    "sha256": "0f0e2840780bfd698cfa31297570f8cb00cef15fa0ac87b4b4d56af930c566a4"
+   }
+  ],
+  "artifacts": "local-artifacts-manifest.json",
+  "next": "independent candidate review"
+ },
+ "G712": {
+  "status": "PASS",
+  "priority": "P0",
+  "version": "0.7.0",
+  "tested": "53ec8cb66a7208d021d3a72bec2bc936b210d946",
+  "identity": "source-identity.json",
+  "input": "test-plan.json",
+  "expected": "native two windows with A/B, cancel, edit, box move, visibility, undo/redo, sync failure, old replay, mirror and reopen; silhouette",
+  "actual": "两窗口各 8 次提交，故障、镜像、重开、旧入口和满额通过",
+  "runs": [
+   {
+    "command": "timeout -k 4 180 .venv/bin/python -B experiments/geometry07/replay.py screenY session45d6482ac7b840f38b081b43307b4118 screenY full",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:50:08+08:00",
+    "exit": 0,
+    "time": "wall=84.88 RSS_KB=612752",
+    "raw": "logs/screenY-ui",
+    "sha256": "ed35cee4c50c0987a102f71590522f09df763e12b7134997417216edf2b1f5d0"
+   },
+   {
+    "command": "timeout -k 4 50 .venv/bin/python -B experiments/geometry07/replay.py screenY session45d6482ac7b840f38b081b43307b4118 screenY-reopen reopen",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:51:33+08:00",
+    "exit": 0,
+    "time": "wall=12.46 RSS_KB=602296",
+    "raw": "logs/screenY-reopen",
+    "sha256": "215204dc346e055d162e17f7f885ed248484546678d0408930ee853fd2db0a72"
+   },
+   {
+    "command": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/envs/SOURCE_PRISTINE/bin/python -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/experiments/geometry07/metrics.py window /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/.lab/screenY/screenY",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+    "start": "2026-12-27T23:51:45+08:00",
+    "exit": 0,
+    "time": "wall=0.73 RSS_KB=63184",
+    "raw": "logs/screenY-pixels",
+    "sha256": "31f7bc347742cc1f256c8699c41204ed72e7e1e3b088789e1f4638eb1013a0a4"
+   },
+   {
+    "command": ".venv/bin/python -B experiments/world06b1_closeout/replay.py screenY session45d6482ac7b840f38b081b43307b4118 mirror sessione64d11b107054e8e8719e87b2c95bb01",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:51:46+08:00",
+    "exit": 0,
+    "time": "wall=36.87 RSS_KB=195928",
+    "raw": "logs/screenY-mirror",
+    "sha256": "5114e3bf6fb5a6a808e395ca606feefccf040d682dbeea2dcd657ce6adef30d6"
+   },
+   {
+    "command": "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/experiments/geometry07/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/.lab/screenY session45d6482ac7b840f38b081b43307b4118 sessione64d11b107054e8e8719e87b2c95bb01",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:52:23+08:00",
+    "exit": 0,
+    "time": "wall=0.92 RSS_KB=131536",
+    "raw": "logs/screenY-verify",
+    "sha256": "2e94ea8f6ca40a92a572ef0afb98fe66016edaa4967665dd454272810d18eb74"
+   },
+   {
+    "command": "timeout -k 4 180 .venv/bin/python -B experiments/geometry07/replay.py screenZ session7b5cab7bda904419b0bf4810e445e8e5 screenZ full",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:52:25+08:00",
+    "exit": 0,
+    "time": "wall=73.14 RSS_KB=621168",
+    "raw": "logs/screenZ-ui",
+    "sha256": "80f69b514ee17eb083761b72ab42763f56f6c2039c04b24bce95e822261cd798"
+   },
+   {
+    "command": "timeout -k 4 50 .venv/bin/python -B experiments/geometry07/replay.py screenZ session7b5cab7bda904419b0bf4810e445e8e5 screenZ-reopen reopen",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:53:38+08:00",
+    "exit": 0,
+    "time": "wall=10.11 RSS_KB=619640",
+    "raw": "logs/screenZ-reopen",
+    "sha256": "f667cfb753b499feb7d71746f56ffab35501308a2a0acd7dc4982e4038745a01"
+   },
+   {
+    "command": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/envs/SOURCE_PRISTINE/bin/python -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/experiments/geometry07/metrics.py window /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/.lab/screenZ/screenZ",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+    "start": "2026-12-27T23:53:48+08:00",
+    "exit": 0,
+    "time": "wall=0.57 RSS_KB=63128",
+    "raw": "logs/screenZ-pixels",
+    "sha256": "18001ba93b2a93725e73162151eb2df5d65e09849bac15648f5989e6e2ec311a"
+   },
+   {
+    "command": ".venv/bin/python -B experiments/world06b1_closeout/replay.py screenZ session7b5cab7bda904419b0bf4810e445e8e5 mirror session70d47f108308447b98030f10a169fafb",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:53:49+08:00",
+    "exit": 0,
+    "time": "wall=30.62 RSS_KB=195700",
+    "raw": "logs/screenZ-mirror",
+    "sha256": "e613382e5293c68f67519728e9285ea9dce03428a89c7c410eb7bb107d8fd813"
+   },
+   {
+    "command": "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/experiments/geometry07/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/.lab/screenZ session7b5cab7bda904419b0bf4810e445e8e5 session70d47f108308447b98030f10a169fafb",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:54:20+08:00",
+    "exit": 0,
+    "time": "wall=0.89 RSS_KB=131468",
+    "raw": "logs/screenZ-verify",
+    "sha256": "a15a86533e9973fe64b2f1fddb6ee0a094f5a6dbfba18af28ca930907862290f"
+   },
+   {
+    "command": "timeout -k 4 180 .venv/bin/python -B experiments/world06b1_closeout/replay.py faults sessionc5bb1a3cbef2455787cf941ae3d33d7c faults fault",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:54:21+08:00",
+    "exit": 0,
+    "time": "wall=27.48 RSS_KB=618264",
+    "raw": "logs/faults-ui",
+    "sha256": "e5ff14314a5c0d4a787ff9c8b89db08ec1f206bd4de5f2146de2b23d367c7769"
+   },
+   {
+    "command": "timeout -k 3 110 .venv/bin/python -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/race_run.py finalrace session1fcc3c034a734edc8fcfe2e3aef03c6b finalrace",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:54:49+08:00",
+    "exit": 0,
+    "time": "wall=31.94 RSS_KB=638600",
+    "raw": "logs/finalrace",
+    "sha256": "02f511b90725ec349af824f6acd6385c2a8abe1db2c5d5d99ab4abb36c89d4c8"
+   },
+   {
+    "command": "timeout -k 4 180 .venv/bin/python -B experiments/world06b1_closeout/replay.py priorUI session114c828e294e48d3893d2cbf2ba7c514 priorUI full",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:55:22+08:00",
+    "exit": 0,
+    "time": "wall=74.08 RSS_KB=634928",
+    "raw": "logs/priorUI-ui",
+    "sha256": "837a5617c8ca5d68893f20845346fb42dd6fb3de6f5864792079e7412ea83c9f"
+   },
+   {
+    "command": "timeout -k 4 50 .venv/bin/python -B experiments/world06b1_closeout/replay.py priorUI session114c828e294e48d3893d2cbf2ba7c514 priorUI-reopen reopen",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:56:36+08:00",
+    "exit": 0,
+    "time": "wall=7.20 RSS_KB=617568",
+    "raw": "logs/priorUI-reopen",
+    "sha256": "5be297e437856f17f324bd24d8e4fee01a2e68ce3ce47eed96300d2880caa30e"
+   },
+   {
+    "command": ".venv/bin/python -B experiments/world06b1_closeout/replay.py priorUI session114c828e294e48d3893d2cbf2ba7c514 mirror session15c5bf71247c4f178ffffe517efcebb5",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:56:44+08:00",
+    "exit": 0,
+    "time": "wall=27.56 RSS_KB=168056",
+    "raw": "logs/priorUI-mirror",
+    "sha256": "12d26be592f3c85a6f3b6e474cd635c3916ca2fd890d3984f5cd750c24fc0a23"
+   },
+   {
+    "command": "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh experiments/world06b1_closeout/verify.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/.lab/priorUI session114c828e294e48d3893d2cbf2ba7c514 session15c5bf71247c4f178ffffe517efcebb5 priorUI",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:57:11+08:00",
+    "exit": 0,
+    "time": "wall=0.36 RSS_KB=107236",
+    "raw": "logs/priorUI-usdcheck",
+    "sha256": "7047e502b3caa94b07c9b1105187f3470b5d92e04e9671f130f638126512c91f"
+   },
+   {
+    "command": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/envs/SOURCE_PRISTINE/bin/python -B experiments/world06b1_closeout/metrics.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/.lab/priorUI/priorUI",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:57:12+08:00",
+    "exit": 0,
+    "time": "wall=0.55 RSS_KB=52232",
+    "raw": "logs/priorUI-metricscheck",
+    "sha256": "f199b7601d6da8a9edd71c21d0640768f66a877b3e17537877633d74d32a1839"
+   },
+   {
+    "command": "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/legacy-readonly /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/legacy-final",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+    "start": "2026-12-27T23:57:14+08:00",
+    "exit": 0,
+    "time": "wall=5.77 RSS_KB=589144",
+    "raw": "logs/old-host",
+    "sha256": "01519344f5cc9abffdd0b58310acbec8fbe43afd2e6963261ce3bd99767524f3"
+   },
+   {
+    "command": "timeout -k 3 70 .venv/bin/python -B experiments/world06b1_closeout/replay.py phase07.eMbC4Rkh session9b9a31ff06894327988cd1a39430660c final-limit limit",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:57:20+08:00",
+    "exit": 0,
+    "time": "wall=8.91 RSS_KB=623580",
+    "raw": "logs/limit",
+    "sha256": "4ebbbe526aa24ebc710f8060333a0190ae9cfff239b214a05c0bce58d2977596"
+   }
+  ],
+  "artifacts": "local-artifacts-manifest.json",
+  "next": "independent candidate review"
+ },
+ "G713": {
+  "status": "PASS",
+  "priority": "P0",
+  "version": "0.7.0",
+  "tested": "53ec8cb66a7208d021d3a72bec2bc936b210d946",
+  "identity": "source-identity.json",
+  "input": "test-plan.json",
+  "expected": "sofa seat 0.5743 x .7004 x .159 m, seat crown .450, arm .650, 2/3/4 seats, gap .009 m, back 10 degrees, right-handed transform; industrial posts + pipe + cylinder, medium mesh; Storm and HdCycles CPU render of shared unpublished stage incl cage and bake",
+  "actual": "两类小样与控制笼，实际 Storm 和 Cycles CPU",
+  "runs": [
+   {
+    "command": "timeout 180 bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh experiments/geometry07/assets.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-assets",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:49:41+08:00",
+    "exit": 0,
+    "time": "wall=9.44 RSS_KB=186620",
+    "raw": "logs/final-assets",
+    "sha256": "450236caa687da73ebf885c9d5f3ff4d8b6cc6e042897ab887cc087de20dc14c"
+   },
+   {
+    "command": "bash experiments/render06r/sdk.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh experiments/render06r1/preflight.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-assets",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:50:02+08:00",
+    "exit": 0,
+    "time": "wall=0.41 RSS_KB=117824",
+    "raw": "logs/final-assets-pre",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   },
+   {
+    "command": "timeout 180 bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/experiments/geometry07/storm.sh /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-assets /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/studio-deps",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:50:02+08:00",
+    "exit": 0,
+    "time": "wall=2.44 RSS_KB=317412",
+    "raw": "logs/final-assets-storm",
+    "sha256": "91adbe5e59fbbdbe79787b6b26c9cb4d3ed3bf57c87dfaecd49558d38dd81535"
+   },
+   {
+    "command": "timeout 180 .lab/phase06r1.shVCGEgq/envs/SOURCE_PRISTINE/bin/python -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/experiments/geometry07/cycles.py /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-assets",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+    "start": "2026-12-27T23:50:04+08:00",
+    "exit": 0,
+    "time": "wall=1.45 RSS_KB=125108",
+    "raw": "logs/final-assets-cpu",
+    "sha256": "34262c3752bfad372fbe80368c2dfda7051dafe459675adae454f2faf7072d68"
+   },
+   {
+    "command": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/envs/SOURCE_PRISTINE/bin/python -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/experiments/geometry07/metrics.py render /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-assets",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+    "start": "2026-12-27T23:50:06+08:00",
+    "exit": 0,
+    "time": "wall=0.56 RSS_KB=38224",
+    "raw": "logs/render-check",
+    "sha256": "2da4907fd113fc66cbf5f960a3c757f135b5e7d1573b88163554841c844fad2f"
+   }
+  ],
+  "artifacts": "local-artifacts-manifest.json",
+  "next": "independent candidate review"
+ },
+ "G714": {
+  "status": "PASS",
+  "priority": "P0",
+  "version": "0.7.0",
+  "tested": "53ec8cb66a7208d021d3a72bec2bc936b210d946",
+  "identity": "source-identity.json",
+  "input": "test-plan.json",
+  "expected": "seven baseline suites plus independent new tests; validate JUnit; performance & budget",
+  "actual": "409 项唯一用例，0 失败/错误/跳过",
+  "runs": [
+   {
+    "command": "bash environments/core.sh python -B -m pytest -p no:cacheprovider -q tests --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/.lab/phase06b.final/original.xml",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:49:16+08:00",
+    "exit": 0,
+    "time": "wall=102.88 RSS_KB=282756",
+    "raw": "logs/final-original",
+    "sha256": "1b37c86353c64a1b7a53f4d597a77ce38dd0f6c3fd825ce34c7332f788aa10d8"
+   },
+   {
+    "command": "env PHASE_JOB=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second .venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/experiments/render06r1/test_contract.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/.lab/phase06b.final/contract.xml",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+    "start": "2026-12-27T23:50:58+08:00",
+    "exit": 0,
+    "time": "wall=1.04 RSS_KB=36112",
+    "raw": "logs/final-contract",
+    "sha256": "73e002dbfd2312381dc190886c280091c23f2cb54a1617173e334aaf95fb3bca"
+   },
+   {
+    "command": ".venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/experiments/render06r1_closeout/test_closeout.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/.lab/phase06b.final/prior.xml",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+    "start": "2026-12-27T23:50:59+08:00",
+    "exit": 0,
+    "time": "wall=2.43 RSS_KB=37288",
+    "raw": "logs/final-prior",
+    "sha256": "796ba40c3a68381c2689945633fe57248e806c22c77cf6f4fb48c91d3db70a6b"
+   },
+   {
+    "command": ".venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/experiments/world06b/test_world.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/.lab/phase06b.final/world.xml",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:51:03+08:00",
+    "exit": 0,
+    "time": "wall=90.48 RSS_KB=168036",
+    "raw": "logs/final-world",
+    "sha256": "daa32e15030f597720e9186f2cb073f03e2e0d6a432001e9aba5d91d7e497f82"
+   },
+   {
+    "command": "env EVIDENCE_ROOT=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab .venv/bin/python -B -m pytest -p no:cacheprovider -q /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/experiments/world06b/test_runtime.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/.lab/phase06b.final/state.xml",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:52:34+08:00",
+    "exit": 0,
+    "time": "wall=1.36 RSS_KB=40560",
+    "raw": "logs/final-state",
+    "sha256": "65ab6a5f1bcb18593276c9b502319602f34f25ca25e7f4c76861f468790ee314"
+   },
+   {
+    "command": ".venv/bin/python -B -m pytest -s -q -p no:cacheprovider experiments/world06b1 --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/.lab/phase06b1.final/managed.xml",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/.lab/phase06b1.final/worktree",
+    "start": "2026-12-27T23:49:52+08:00",
+    "exit": 0,
+    "time": "wall=133.30 RSS_KB=168680",
+    "raw": "logs/final-managed",
+    "sha256": "3dfc7c6b4316321be53cda7be1ab9b2e80dbd6cf90712f1e3a191f6c2fb78a52"
+   },
+   {
+    "command": "env CLOSEOUT_LAB=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh RUN_LABEL=final .venv/bin/python -B -m pytest -q -s -p no:cacheprovider experiments/world06b1_closeout/test_entry.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final.xml",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:52:05+08:00",
+    "exit": 0,
+    "time": "wall=73.14 RSS_KB=168164",
+    "raw": "logs/final-new",
+    "sha256": "0f0e2840780bfd698cfa31297570f8cb00cef15fa0ac87b4b4d56af930c566a4"
+   },
+   {
+    "command": "timeout 180 .venv/bin/python -B -m pytest -s -q -p no:cacheprovider experiments/geometry07/test_values.py --junitxml=/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-values.xml",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:49:32+08:00",
+    "exit": 0,
+    "time": "wall=6.46 RSS_KB=69768",
+    "raw": "logs/final-values",
+    "sha256": "771b8390215e9f0b2db5bc6bfe2b53fb2b659b4bfaef67db12f552d2e26891d2"
+   }
+  ],
+  "artifacts": "local-artifacts-manifest.json",
+  "next": "independent candidate review"
+ },
+ "G715": {
+  "status": "PASS",
+  "priority": "P0",
+  "version": "0.7.0",
+  "tested": "53ec8cb66a7208d021d3a72bec2bc936b210d946",
+  "identity": "source-identity.json",
+  "input": "test-plan.json",
+  "expected": "verify hashes, diff, user and upstream protection, local candidate only",
+  "actual": "实现提交和树固定，文档归档校验见 exit.json",
+  "runs": [
+   {
+    "command": "timeout 540 bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/history after",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+    "start": "2026-12-27T23:53:44+08:00",
+    "exit": 0,
+    "time": "wall=171.88 RSS_KB=23376",
+    "raw": "logs/history-after",
+    "sha256": "9e36bb3f80ea352b05b3a654f46d6ed6d09d6b66e6d94674ac3533a8afa33172"
+   },
+   {
+    "command": ".venv/bin/python -B /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/tracked.py",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab",
+    "start": "2026-12-27T23:56:54+08:00",
+    "exit": 0,
+    "time": "wall=1.90 RSS_KB=28996",
+    "raw": "logs/tracked",
+    "sha256": "18da1f943d72c408f09404b6dfa6ac6452f673febfd7d364552e2f46e8d6b3fe"
+   },
+   {
+    "command": "bash /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/example",
+    "cwd": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree",
+    "start": "2026-12-27T23:59:16+08:00",
+    "exit": 0,
+    "time": "wall=0.70 RSS_KB=54068",
+    "raw": "logs/example",
+    "sha256": "898c29cf59d222ada739101526513d1c07928aaa5160365c13159e40e4d2fe48"
+   }
+  ],
+  "artifacts": "local-artifacts-manifest.json",
+  "next": "independent candidate review"
+ }
+}

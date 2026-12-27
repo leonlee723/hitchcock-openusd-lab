@@ -12,7 +12,8 @@
     "binding": [],
     "installed": [],
     "permission": "native session only, no standalone or managed writing",
-    "decision": "defer native; pure service independent"
+    "decision": "defer native; pure service independent",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
   },
   "half_edge_cache": {
     "source": [
@@ -27,7 +28,8 @@
     "binding": [],
     "installed": [],
     "permission": "native session only, no standalone or managed writing",
-    "decision": "defer native; pure service independent"
+    "decision": "defer native; pure service independent",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
   },
   "mesh_bvh": {
     "source": [
@@ -42,7 +44,8 @@
     "binding": [],
     "installed": [],
     "permission": "native session only, no standalone or managed writing",
-    "decision": "reuse native viewport only"
+    "decision": "reuse native viewport only",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
   },
   "point_cloud_bvh": {
     "source": [
@@ -50,12 +53,18 @@
     ],
     "compileUnits": 1,
     "flags": [],
-    "exported": 0,
-    "example": [],
+    "exported": 36,
+    "example": [
+      "0000000000291190 T OpenDCC::PointCloudBVH::remove_prim(pxrInternal_v0_26_11__pxrReserved__::SdfPath const&)"
+    ],
     "binding": [],
     "installed": [],
     "permission": "native session only, no standalone or managed writing",
-    "decision": "defer native; pure service independent"
+    "decision": "defer native; pure service independent",
+    "elf": ".lab/h/host/lib/libopendcc_core.so",
+    "sha256": "b4e2f28812334acfd8bd3b63078669468ca098a847a786c046a4e83d8b464b77",
+    "symbol": "PointCloudBVH",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
   },
   "create_mesh": {
     "source": [
@@ -63,12 +72,22 @@
     ],
     "compileUnits": 1,
     "flags": [],
-    "exported": 0,
-    "example": [],
-    "binding": [],
-    "installed": [],
-    "permission": "native session only, no standalone or managed writing",
-    "decision": "defer native; pure service independent"
+    "exported": 24,
+    "example": [
+      "000000000007e620 T OpenDCC::commands::CreateMeshCommand::cmd_syntax()"
+    ],
+    "binding": [
+      "command registry create_mesh, no direct wrapper claimed"
+    ],
+    "installed": [
+      "opendcc.usd_editor.common_cmds"
+    ],
+    "permission": "native command uses active USD context. Managed toolbar disabled, no geometry provider permission.",
+    "decision": "defer native; pure service independent",
+    "elf": ".lab/h/host/packages/opendcc.usd_editor.common_cmds/lib/libopendcc.usd_editor.common_cmds.so",
+    "sha256": "f7fd381177a065f6c2b33d873b3f1b366c794f2f2c9b1d9e2cdba30059f440b2",
+    "symbol": "CreateMeshCommand",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
   },
   "bezier_tool": {
     "source": [
@@ -86,7 +105,8 @@
     "binding": [],
     "installed": [],
     "permission": "native session only, no standalone or managed writing",
-    "decision": "defer native; pure service independent"
+    "decision": "defer native; pure service independent",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
   },
   "sculpt_tool": {
     "source": [
@@ -104,7 +124,8 @@
     "binding": [],
     "installed": [],
     "permission": "native session only, no standalone or managed writing",
-    "decision": "defer native; pure service independent"
+    "decision": "defer native; pure service independent",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
   },
   "uv_editor": {
     "source": [
@@ -122,7 +143,8 @@
     "binding": [],
     "installed": [],
     "permission": "native session only, no standalone or managed writing",
-    "decision": "defer native; pure service independent"
+    "decision": "defer native; pure service independent",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
   },
   "paint_primvar_tool": {
     "source": [
@@ -140,7 +162,8 @@
     "binding": [],
     "installed": [],
     "permission": "native session only, no standalone or managed writing",
-    "decision": "defer native; pure service independent"
+    "decision": "defer native; pure service independent",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
   },
   "point_instancer_tool": {
     "source": [
@@ -157,6 +180,7 @@
     "binding": [],
     "installed": [],
     "permission": "native session only, no standalone or managed writing",
-    "decision": "defer native; pure service independent"
+    "decision": "defer native; pure service independent",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
   }
 }

@@ -1,0 +1,113 @@
+{
+  "cage": {
+    "parts": {
+      "Cage": {
+        "hash": "c825b4dc82e636f7eab2380767f30ddd7575312e885fabce3309bdff659bcf28",
+        "read": "c825b4dc82e636f7eab2380767f30ddd7575312e885fabce3309bdff659bcf28",
+        "location": [
+          -0.38,
+          0,
+          0
+        ],
+        "triangles": 12,
+        "points": 8,
+        "faces": 6,
+        "volume": 0.015625,
+        "extent": [
+          [
+            -0.25,
+            -0.125,
+            -0.0625
+          ],
+          [
+            0.25,
+            0.125,
+            0.0625
+          ]
+        ],
+        "boxRatio": 1.0,
+        "uv": null,
+        "ray": {
+          "part": "Cage",
+          "triangle": 8,
+          "face": 4,
+          "corners": [
+            0,
+            1,
+            2
+          ],
+          "distance": 1.93749988079,
+          "barycentric": [
+            0.5200000125918001,
+            0.0200000088662,
+            0.459999978542
+          ],
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "occluded": true
+        }
+      },
+      "Bake": {
+        "hash": "5bc26f7127230175a45fb23898c05eaa94707971d6ed788c1205e91e8cd91a2c",
+        "read": "75a43c9c6f32144842a2939268e3bddf137eda102b4ed3e297acd655827bf436",
+        "location": [
+          0.38,
+          0,
+          0
+        ],
+        "triangles": 192,
+        "points": 98,
+        "faces": 96,
+        "volume": 0.006032776497853827,
+        "extent": [
+          [
+            -0.2196180522441864,
+            -0.1098090261220932,
+            -0.0557318776845932
+          ],
+          [
+            0.2298177033662796,
+            0.1168619766831398,
+            0.0549045130610466
+          ]
+        ],
+        "boxRatio": 1.8682902615553678,
+        "uv": null,
+        "ray": {
+          "part": "Bake",
+          "triangle": 132,
+          "face": 66,
+          "corners": [
+            0,
+            1,
+            2
+          ],
+          "distance": 1.94639396667,
+          "barycentric": [
+            0.12255313992499994,
+            0.11405941844,
+            0.763387441635
+          ],
+          "normal": [
+            0.04547849556843588,
+            0.08377369826455844,
+            0.9954464696405882
+          ],
+          "occluded": true
+        }
+      }
+    },
+    "sha": "46ecf6b1ca0051eb1d7463e6fd0735d17cefe945f2dd4b35291b73c768cf12e5",
+    "bytes": 12480,
+    "write": 0.012103154964279383,
+    "verify": 0.11287950997939333
+  },
+  "options": "Far edgeOnly, levels 0/1/2, edges (0,1,.5) (1,2,3) in rendered pair; .5 and 10 in readback",
+  "probe": "[[ 0.  1.  0.]\n [ 0.  1. -0.]\n [-1.  0.  0.]\n [-1.  0.  0.]\n [ 0. -1.  0.]\n [ 0. -1.  0.]\n [ 1.  0.  0.]\n [ 1.  0.  0.]\n [ 0.  0. -1.]\n [ 0.  0. -1.]\n [ 0.  0.  1.]\n [ 0.  0.  1.]]\n8 6\n26 24\n98 96\n{'hits': [{'part': 'Visual', 'triangle': 10, 'face': 5, 'corners': [0, 1, 2], 'distance': 0.999999940395, 'barycentric': (0.500000029802, -0.0, 0.499999970198), 'normal': [0.0, 0.0, 1.0], 'occluded': True}, None], 'revision': 'a', 'hashes': ('7d3b828fe780e0dda8fedbd2508faebe40a86e44e66e9a55a2b50389007f9b50',), 'build': 0.001133142, 'cast': 8.787e-06, ",
+  "tests": "test_igl, test_far, test_sections, test_reject",
+  "creaseScope": "no cross-renderer crease fidelity guarantee",
+  "status": "PASS"
+}

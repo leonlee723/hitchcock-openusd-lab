@@ -1,0 +1,60 @@
+{
+ "status": "PHASE_0_7_CANDIDATE_PASS · LIMITED",
+ "READY_FOR_REVIEW": true,
+ "base": "c54efcc1996c7472e377f3a5cec883854ed2f944",
+ "implementation": "53ec8cb66a7208d021d3a72bec2bc936b210d946",
+ "tree": "ec3a87a4016e54180dea725f4e01bb234b36feb4",
+ "published": false,
+ "gates": {
+  "G701": "PASS",
+  "G702": "PASS",
+  "G703": "PASS",
+  "G704": "PASS",
+  "G705": "PASS",
+  "G706": "PASS",
+  "G707": "PASS",
+  "G708": "PASS",
+  "G709": "PASS",
+  "G710": "PASS",
+  "G711": "PASS",
+  "G712": "PASS",
+  "G713": "PASS",
+  "G714": "PASS",
+  "G715": "PASS"
+ },
+ "P1": {
+  "nearest": "DEFER",
+  "additionalCharts": "DEFER",
+  "additionalCages": "DEFER",
+  "subdivFaceVarying": "DEFER",
+  "cache": "DEFER",
+  "otherProxies": "DEFER",
+  "solverCPU": "DONE"
+ },
+ "tests": {
+  "legacy": 349,
+  "added": 60,
+  "unique": 409,
+  "errors": 0,
+  "failed": 0,
+  "skipped": 0
+ },
+ "capabilities": {
+  "derive": 22,
+  "newStageRead": 0,
+  "managedOps": 2
+ },
+ "cycles": "LIMITED CPU",
+ "openExec": "NOT_RUN",
+ "firstFailures": {
+  "native1": 1,
+  "build1": 1,
+  "py1": 1,
+  "shapes1": 1,
+  "history": 1,
+  "py5": 1,
+  "window01-ui": 143,
+  "phys1": 1,
+  "py4": 1
+ }
+}

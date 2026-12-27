@@ -1,0 +1,782 @@
+{
+  "physics": {
+    "geometry": "a408f570e643c6d20535d49337e25ede95788994ae09f66e5de891d2f62da2c2",
+    "evidence": [
+      {
+        "project": "physical",
+        "asset": null,
+        "prim": "/World/Support",
+        "revision": 0,
+        "field": "physics:mass",
+        "type": "float",
+        "unit": "kg",
+        "frame": "local",
+        "prior": [],
+        "sourceDigest": "5f4c039d584225c2bca1b9e92d20272f79037a805533281f0cfd2ceb3f15ec4c",
+        "author": "synthetic-fixture",
+        "reviewer": "fixture",
+        "synthetic": true,
+        "review": "REVIEW_REQUIRED",
+        "solverInput": false,
+        "uncertainty": null,
+        "kind": "AUTHORED",
+        "value": 2.0,
+        "source": "synthetic-test",
+        "assumption": "solid-uniform-local",
+        "inertia": {
+          "kind": "DERIVED",
+          "frame": "local",
+          "unit": "kg m^2",
+          "value": [
+            0.013020833333333334,
+            0.052083333333333336,
+            0.044270833333333336
+          ],
+          "formula": "m*(side1^2+side2^2)/12",
+          "inputs": [
+            2.0,
+            [
+              0.5,
+              0.125,
+              0.25
+            ]
+          ]
+        }
+      }
+    ],
+    "unknown": [
+      {
+        "project": "physical",
+        "asset": null,
+        "prim": "/World/Support",
+        "revision": 0,
+        "field": "physics:mass",
+        "type": "float",
+        "unit": "kg",
+        "frame": "local",
+        "prior": [],
+        "sourceDigest": "5f4c039d584225c2bca1b9e92d20272f79037a805533281f0cfd2ceb3f15ec4c",
+        "author": "synthetic-fixture",
+        "reviewer": "fixture",
+        "synthetic": true,
+        "review": "REVIEW_REQUIRED",
+        "solverInput": false,
+        "uncertainty": null,
+        "kind": "UNKNOWN",
+        "value": null
+      }
+    ],
+    "checks": {
+      "changes": [
+        {
+          "path": "/World/Support.physics:centerOfMass",
+          "before": null,
+          "after": {
+            "type": "point3f",
+            "value": "(0, 0, 0)",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support.physics:centerOfMass"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        },
+        {
+          "path": "/World/Support.physics:diagonalInertia",
+          "before": null,
+          "after": {
+            "type": "float3",
+            "value": "(0.013020833, 0.052083332, 0.044270832)",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support.physics:diagonalInertia"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        },
+        {
+          "path": "/World/Support.physics:mass",
+          "before": null,
+          "after": {
+            "type": "float",
+            "value": "2.0",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support.physics:mass"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        },
+        {
+          "path": "/World/Support.physics:principalAxes",
+          "before": null,
+          "after": {
+            "type": "quatf",
+            "value": "(1, 0, 0, 0)",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support.physics:principalAxes"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        },
+        {
+          "path": "/World/Support.semantics:labels:category",
+          "before": null,
+          "after": {
+            "type": "token[]",
+            "value": "[support]",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support.semantics:labels:category"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        },
+        {
+          "path": "/World/Support.xformOp:translate",
+          "before": null,
+          "after": {
+            "type": "double3",
+            "value": "(0, 0, 0)",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support.xformOp:translate"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        },
+        {
+          "path": "/World/Support.xformOpOrder",
+          "before": null,
+          "after": {
+            "type": "token[]",
+            "value": "[xformOp:translate]",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support.xformOpOrder"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        },
+        {
+          "path": "/World/Support/Visual.extent",
+          "before": null,
+          "after": {
+            "type": "float3[]",
+            "value": "[(-0.25, -0.0625, -0.125), (0.25, 0.0625, 0.125)]",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support/Visual.extent"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        },
+        {
+          "path": "/World/Support/Visual.faceVertexCounts",
+          "before": null,
+          "after": {
+            "type": "int[]",
+            "value": "[4, 4, 4, 4, 4, 4]",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support/Visual.faceVertexCounts"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        },
+        {
+          "path": "/World/Support/Visual.faceVertexIndices",
+          "before": null,
+          "after": {
+            "type": "int[]",
+            "value": "[3, 2, 1, 0, 4, 5, 6, 7, 0, 1, 5, 4, 1, 2, 6, 5, 2, 3, 7, 6, 3, 0, 4, 7]",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support/Visual.faceVertexIndices"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        },
+        {
+          "path": "/World/Support/Visual.points",
+          "before": null,
+          "after": {
+            "type": "point3f[]",
+            "value": "[(-0.25, -0.0625, -0.125), (0.25, -0.0625, -0.125), (0.25, 0.0625, -0.125), (-0.25, 0.0625, -0.125), (-0.25, -0.0625, 0.125), (0.25, -0.0625, 0.125), (0.25, 0.0625, 0.125), (-0.25, 0.0625, 0.125)]",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support/Visual.points"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        },
+        {
+          "path": "/World/Support/Visual.primvars:displayColor",
+          "before": null,
+          "after": {
+            "type": "color3f[]",
+            "value": "[(0.08, 0.36, 0.86)]",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support/Visual.primvars:displayColor"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        },
+        {
+          "path": "/World/Support/Visual.subdivisionScheme",
+          "before": null,
+          "after": {
+            "type": "token",
+            "value": "none",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support/Visual.subdivisionScheme"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        },
+        {
+          "path": "/World/Support/Collider.physics:collisionEnabled",
+          "before": null,
+          "after": {
+            "type": "bool",
+            "value": "True",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support/Collider.physics:collisionEnabled"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        },
+        {
+          "path": "/World/Support/Collider.purpose",
+          "before": null,
+          "after": {
+            "type": "token",
+            "value": "proxy",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support/Collider.purpose"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        },
+        {
+          "path": "/World/Support/Collider.size",
+          "before": null,
+          "after": {
+            "type": "double",
+            "value": "1.0",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support/Collider.size"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        },
+        {
+          "path": "/World/Support/Collider.visibility",
+          "before": null,
+          "after": {
+            "type": "token",
+            "value": "invisible",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support/Collider.visibility"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        },
+        {
+          "path": "/World/Support/Collider.xformOp:scale",
+          "before": null,
+          "after": {
+            "type": "float3",
+            "value": "(0.5, 0.125, 0.25)",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support/Collider.xformOp:scale"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        },
+        {
+          "path": "/World/Support/Collider.xformOpOrder",
+          "before": null,
+          "after": {
+            "type": "token[]",
+            "value": "[xformOp:scale]",
+            "sources": [
+              {
+                "layer": "patch.usda",
+                "property": "/World/Support/Collider.xformOpOrder"
+              }
+            ]
+          },
+          "override": false,
+          "op": "box",
+          "space": "local stage units"
+        }
+      ],
+      "checks": [
+        {
+          "check": "SIZE",
+          "prim": "/World/Support",
+          "status": "PASS",
+          "actual": [
+            0.5,
+            0.125,
+            0.25
+          ],
+          "expected": [
+            0.5,
+            0.125,
+            0.25
+          ],
+          "absTol": 1e-06,
+          "relTol": 2e-06,
+          "severity": "error",
+          "source": "patch.usda",
+          "revision": 0,
+          "backend": "usd-v26.11.1-ec284aa60e6c60ce"
+        },
+        {
+          "check": "CENTER",
+          "prim": "/World/Support",
+          "status": "PASS",
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "absTol": 1e-06,
+          "relTol": 2e-06,
+          "severity": "error",
+          "source": "patch.usda",
+          "revision": 0,
+          "backend": "usd-v26.11.1-ec284aa60e6c60ce"
+        },
+        {
+          "check": "COVERAGE",
+          "prim": "/World/Support",
+          "status": "PASS",
+          "actual": [
+            0.5,
+            0.125,
+            0.25
+          ],
+          "expected": [
+            0.5,
+            0.125,
+            0.25
+          ],
+          "absTol": 1e-06,
+          "relTol": 2e-06,
+          "severity": "error",
+          "source": "patch.usda",
+          "revision": 0,
+          "backend": "usd-v26.11.1-ec284aa60e6c60ce"
+        },
+        {
+          "check": "PROXY_CENTER",
+          "prim": "/World/Support",
+          "status": "PASS",
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "absTol": 1e-06,
+          "relTol": 2e-06,
+          "severity": "error",
+          "source": "patch.usda",
+          "revision": 0,
+          "backend": "usd-v26.11.1-ec284aa60e6c60ce"
+        },
+        {
+          "check": "COM",
+          "prim": "/World/Support",
+          "status": "PASS",
+          "actual": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "expected": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "absTol": 1e-06,
+          "relTol": 2e-06,
+          "severity": "error",
+          "source": "patch.usda",
+          "revision": 0,
+          "backend": "usd-v26.11.1-ec284aa60e6c60ce"
+        },
+        {
+          "check": "MASS",
+          "prim": "/World/Support",
+          "status": "PASS",
+          "actual": [
+            2.0
+          ],
+          "expected": [
+            2.0
+          ],
+          "absTol": 1e-06,
+          "relTol": 2e-06,
+          "severity": "error",
+          "source": "patch.usda",
+          "revision": 0,
+          "backend": "usd-v26.11.1-ec284aa60e6c60ce"
+        },
+        {
+          "check": "INERTIA",
+          "prim": "/World/Support",
+          "status": "PASS",
+          "actual": [
+            0.013020833022892475,
+            0.0520833320915699,
+            0.0442708320915699
+          ],
+          "expected": [
+            0.013020833333333334,
+            0.052083333333333336,
+            0.044270833333333336
+          ],
+          "absTol": 1e-10,
+          "relTol": 2e-06,
+          "severity": "error",
+          "source": "patch.usda",
+          "revision": 0,
+          "backend": "usd-v26.11.1-ec284aa60e6c60ce"
+        }
+      ],
+      "V0": "PASS",
+      "V1": "PASS",
+      "V2": "NOT_RUN",
+      "V3": "NOT_RUN"
+    }
+  },
+  "velocity": -0.04087500274181366,
+  "expected": -0.040875,
+  "source": "a408f570e643c6d20535d49337e25ede95788994ae09f66e5de891d2f62da2c2",
+  "solver": "Genesis 1.7 CPU free-fall, explicit test-only mass; final-solver/step.json",
+  "trace": "RTC joint intersect/occlusion, 100 seeded rays vs linear solve",
+  "results": {
+    "Seat": {
+      "hit": {
+        "part": "Seat",
+        "triangle": 6139,
+        "face": 3069,
+        "corners": [
+          0,
+          2,
+          3
+        ],
+        "distance": 1.91557621956,
+        "barycentric": [
+          0.30455691367439996,
+          0.614674866199,
+          0.0807682201266
+        ],
+        "normal": [
+          0.004238059402032426,
+          0.003383362460809548,
+          0.9999852957473743
+        ],
+        "occluded": true
+      },
+      "boxRatio": 1.0871623829907602
+    },
+    "Back": {
+      "hit": {
+        "part": "Back",
+        "triangle": 1549,
+        "face": 774,
+        "corners": [
+          0,
+          2,
+          3
+        ],
+        "distance": 1.80047571659,
+        "barycentric": [
+          0.020374149084000037,
+          0.259571701288,
+          0.720054149628
+        ],
+        "normal": [
+          0.0,
+          -0.9848077463117485,
+          0.17364821566712055
+        ],
+        "occluded": true
+      },
+      "boxRatio": 1.633778902079793
+    },
+    "Arm": {
+      "hit": {
+        "part": "Arm",
+        "triangle": 4215,
+        "face": 2107,
+        "corners": [
+          0,
+          2,
+          3
+        ],
+        "distance": 1.81999981403,
+        "barycentric": [
+          0.25485071539899995,
+          0.472115814686,
+          0.273033469915
+        ],
+        "normal": [
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "occluded": true
+      },
+      "boxRatio": 1.0730333212019898
+    },
+    "Foot": {
+      "hit": {
+        "part": "Foot",
+        "triangle": 91,
+        "face": 25,
+        "corners": [
+          9,
+          15,
+          23
+        ],
+        "distance": 1.75999987125,
+        "barycentric": [
+          0.4456620514391,
+          0.0397317707539,
+          0.514606177807
+        ],
+        "normal": [
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "occluded": true
+      },
+      "boxRatio": 1.749453055865958
+    },
+    "Piping": {
+      "hit": null,
+      "boxRatio": 1.333333333333332
+    },
+    "PostL": {
+      "hit": {
+        "part": "PostL",
+        "triangle": 314,
+        "face": 81,
+        "corners": [
+          61,
+          1,
+          21
+        ],
+        "distance": 1.48000001907,
+        "barycentric": [
+          0.44321733713199996,
+          0.112656742334,
+          0.444125920534
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "occluded": true
+      },
+      "boxRatio": 1.0336334702242154
+    },
+    "PostR": {
+      "hit": {
+        "part": "PostR",
+        "triangle": 314,
+        "face": 81,
+        "corners": [
+          61,
+          1,
+          21
+        ],
+        "distance": 1.42000007629,
+        "barycentric": [
+          0.44321733713199996,
+          0.112656742334,
+          0.444125920534
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "occluded": true
+      },
+      "boxRatio": 1.0336334702242156
+    },
+    "Support": {
+      "hit": {
+        "part": "Support",
+        "triangle": 8,
+        "face": 4,
+        "corners": [
+          0,
+          1,
+          2
+        ],
+        "distance": 1.93749988079,
+        "barycentric": [
+          0.5200000125918001,
+          0.0200000088662,
+          0.459999978542
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "occluded": true
+      },
+      "boxRatio": 1.0
+    },
+    "Pipe": {
+      "hit": {
+        "part": "Pipe",
+        "triangle": 59,
+        "face": 29,
+        "corners": [
+          0,
+          2,
+          3
+        ],
+        "distance": 1.7642313242,
+        "barycentric": [
+          0.6973305642609999,
+          0.12188565731,
+          0.180783778429
+        ],
+        "normal": [
+          -0.7019339580663814,
+          0.12073859295607038,
+          0.7019336939371497
+        ],
+        "occluded": true
+      },
+      "boxRatio": 3.827404981135222
+    },
+    "Vessel": {
+      "hit": {
+        "part": "Vessel",
+        "triangle": 13050,
+        "face": 6401,
+        "corners": [
+          103,
+          7,
+          39
+        ],
+        "distance": 1.31999993324,
+        "barycentric": [
+          0.43127416819380004,
+          0.0933163240552,
+          0.475409507751
+        ],
+        "normal": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "occluded": true
+      },
+      "boxRatio": 1.4622078108211312
+    }
+  }
+}

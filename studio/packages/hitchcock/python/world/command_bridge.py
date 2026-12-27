@@ -16,6 +16,8 @@ from pxr import Sdf, Usd, UsdGeom as G
 # UI adapters only. The service validates the authoritative operation schema.
 ACTIONS = {
     "create_box@1": ("Create Box", {"size", "center"}),
+    "create_profile_mesh@1": ("Rounded loft", {"size", "center", "radius"}),
+    "deform_mesh@1": ("Lift top", {"source", "delta"}),
     "translate@1": ("Move", {"center"}),
     "visibility@1": ("Visibility", {"value"}),
 }
@@ -190,6 +192,19 @@ class Bridge(C.QObject):
             field.setMaximumWidth(125)
             self.tools.addWidget(field)
             self.fields.append(field)
+        self.tools.addWidget(W.QLabel("Radius (m)"))
+        self.radius = W.QLineEdit("0.10")
+        self.radius.setFixedWidth(56)
+        self.tools.addWidget(self.radius)
+        self.loft = self.tools.addAction("Loft")
+        self.loft.setToolTip("Rounded loft · local width, depth, height in metres")
+        self.loft.triggered.connect(lambda: self.create(profile=True))
+        self.tools.addWidget(W.QLabel("Δh (m)"))
+        self.delta = W.QLineEdit("0.20")
+        self.delta.setFixedWidth(56)
+        self.tools.addWidget(self.delta)
+        self.lift = self.tools.addAction("Lift top")
+        self.lift.triggered.connect(self.deform)
         self.tools.addActions([self.select, self.tool, self.undo, self.redo])
         self.retry = self.tools.addAction("Sync")
         self.retry.triggered.connect(self.retry_sync)
@@ -297,7 +312,22 @@ class Bridge(C.QObject):
         self.log("denied", why=reason)
         self.win.statusBar().showMessage(reason, 4000)
 
-    def create(self):
+    def deform(self):
+        target = self.selected()
+        if not target or self.busy or self.status != "ready":
+            return self.deny_input("Select one managed loft")
+        source = self.stage.GetPrimAtPath(target + "/Visual").GetCustomDataByKey(
+            "hitchcock:geometry"
+        )
+        try:
+            delta = float(self.delta.text())
+            if not source or not 1e-5 <= abs(delta) <= 0.25:
+                raise ValueError
+        except ValueError:
+            return self.deny_input("Expected managed loft and signed lift up to 0.25 m")
+        self.submit(dict(kind="deform_mesh@1", target=target, source=source, delta=delta))
+
+    def create(self, checked=False, *, profile=False):
         if self.busy or self.status != "ready":
             return self.deny_input("single-flight")
         name, size, center = [field.text().strip() for field in self.fields]
@@ -317,6 +347,22 @@ class Bridge(C.QObject):
                 raise ValueError
         except ValueError:
             return self.deny_input("Expected three finite metre values")
+        if profile:
+            try:
+                radius = float(self.radius.text())
+                if not 0.005 <= radius < min(size[:2]) / 2:
+                    raise ValueError
+            except ValueError:
+                return self.deny_input("Invalid corner radius")
+            return self.submit(
+                dict(
+                    kind="create_profile_mesh@1",
+                    target=path,
+                    size=size,
+                    center=center,
+                    radius=radius,
+                )
+            )
         self.submit(dict(kind="create_box@1", target=path, size=size, center=center))
 
     def property_edit(self, combo):

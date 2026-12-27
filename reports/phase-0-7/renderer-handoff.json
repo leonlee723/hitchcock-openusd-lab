@@ -1,0 +1,279 @@
+{
+  "profile": "unpublished derived render fixtures, preflight under final-assets",
+  "support": "a408f570e643c6d20535d49337e25ede95788994ae09f66e5de891d2f62da2c2",
+  "actual": [
+    "coupon HdStormRendererPlugin (0, 26, 11) /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/.lab/h/sdk/lib/python3.12/site-packages/pxr/Usd/__init__.py",
+    "pair HdStormRendererPlugin (0, 26, 11) /home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/worktree/.lab/h/sdk/lib/python3.12/site-packages/pxr/Usd/__init__.py"
+  ],
+  "comparisons": {
+    "pairleft": {
+      "storm": [
+        41,
+        76,
+        129,
+        99
+      ],
+      "cycles": [
+        42,
+        77,
+        125,
+        98
+      ],
+      "IoU": 0.926039119804401
+    },
+    "pairright": {
+      "storm": [
+        49,
+        76,
+        135,
+        99
+      ],
+      "cycles": [
+        49,
+        76,
+        135,
+        99
+      ],
+      "IoU": 0.9858461538461538
+    },
+    "couponleft": {
+      "storm": [
+        22,
+        47,
+        112,
+        134
+      ],
+      "cycles": [
+        21,
+        47,
+        112,
+        134
+      ],
+      "IoU": 0.9790492957746478
+    },
+    "couponright": {
+      "storm": [
+        18,
+        34,
+        147,
+        137
+      ],
+      "cycles": [
+        18,
+        34,
+        147,
+        137
+      ],
+      "IoU": 0.9339711417816813
+    }
+  },
+  "cpu": {
+    "pair": {
+      "cmd": [
+        "taskset",
+        "-c",
+        "0-3",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/hostRefine",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-assets/fixtures2/pair.usda",
+        "/World/Cameras/Front",
+        "0",
+        "320",
+        "180",
+        "CPU",
+        "8"
+      ],
+      "env": {
+        "PATH": "/usr/local/cuda-12.8/bin:/usr/bin:/bin",
+        "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-assets/cpu-pair",
+        "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-assets/cpu-pair",
+        "LD_LIBRARY_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/libs/zstd/lib:/usr/local/cuda-12.8/lib64",
+        "PXR_PLUGINPATH_NAME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/install/hydra",
+        "PXR_WORK_THREAD_LIMIT": "4",
+        "OMP_NUM_THREADS": "4",
+        "XDG_CACHE_HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-assets/cpu-pair/xdg",
+        "CUDA_CACHE_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-assets/cpu-pair/cuda",
+        "CUDA_VISIBLE_DEVICES": "0",
+        "CYCLES_LOGGING": "1",
+        "CYCLES_LOGGING_LEVEL": "info",
+        "CYCLES_DEVICE": "CPU",
+        "REFINE_TEST": "1"
+      },
+      "elf": "4214ec24ce09c9f56c2380aa27728ba83b9c757a",
+      "published": false,
+      "source": "46ecf6b1ca0051eb1d7463e6fd0735d17cefe945f2dd4b35291b73c768cf12e5",
+      "host": "2ae6b2b9cca0ad2fc2413f50ad85475850d81c54488601762a3890ccac492ac9",
+      "preflight": {
+        "issues": {},
+        "lights": {
+          "/World/Lights/Key": {
+            "intensity": [
+              3.0,
+              true
+            ],
+            "exposure": [
+              0.0,
+              false
+            ],
+            "normalize": [
+              true,
+              true
+            ],
+            "angle": [
+              0.5299999713897705,
+              false
+            ]
+          }
+        },
+        "paths": {
+          "/World": "Xform",
+          "/World/Cameras": "",
+          "/World/Cameras/Front": "Camera",
+          "/World/Lights": "",
+          "/World/Lights/Key": "DistantLight",
+          "/World/Props": "",
+          "/World/Props/Cage": "Xform",
+          "/World/Props/Cage/Visual": "Mesh",
+          "/World/Props/Bake": "Xform",
+          "/World/Props/Bake/Visual": "Mesh"
+        },
+        "closure": {
+          "fixtures2/pair.usda": "46ecf6b1ca0051eb1d7463e6fd0735d17cefe945f2dd4b35291b73c768cf12e5"
+        },
+        "unit": 1.0,
+        "up": "Y",
+        "fps": 24.0,
+        "status": "EXACT_NATIVE"
+      },
+      "rc": 0,
+      "wall": 0.2644577479804866,
+      "hashes": {
+        "color": "5b8f3348d51d3c744cc0fc46e5e8167f775c9c093a38f8bc481a53bae1d822d5",
+        "depth": "6f4fbb78a41b8600ae5d256e79866064ba870028ccbbeed9ecaf9d5a65bc7157",
+        "normal": "c1dbd13496cbfd00eb57bd97c591f2bde4a3e55d6bd6c4b0ea3bfafd335abd12",
+        "primId": "d31f2aed90270100d7f9a1f3558502607d29cf96a457e72a13e159630fbcca92",
+        "instanceId": "44b160c18fbe8dbe4717da200502cf38b7937cadf6ad2a8441f30730fbecfa04"
+      },
+      "ids": [
+        -1,
+        0,
+        1
+      ],
+      "std": 0.06361574679613113
+    },
+    "coupon": {
+      "cmd": [
+        "taskset",
+        "-c",
+        "0-3",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/host",
+        "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-assets/fixtures2/coupon.usda",
+        "/World/Cameras/Front",
+        "0",
+        "320",
+        "180",
+        "CPU",
+        "8"
+      ],
+      "env": {
+        "PATH": "/usr/local/cuda-12.8/bin:/usr/bin:/bin",
+        "HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-assets/cpu-coupon",
+        "TMPDIR": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-assets/cpu-coupon",
+        "LD_LIBRARY_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/sdk/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/h/py/cpython-3.12.16-linux-x86_64-gnu/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/libs/fmt/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/libs/imath/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/libs/opencolorio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/libs/openexr/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/libs/openimageio/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/libs/openjph/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/libs/pugixml/lib:/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/libs/zstd/lib:/usr/local/cuda-12.8/lib64",
+        "PXR_PLUGINPATH_NAME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase06r1.shVCGEgq/second/install/hydra",
+        "PXR_WORK_THREAD_LIMIT": "4",
+        "OMP_NUM_THREADS": "4",
+        "XDG_CACHE_HOME": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-assets/cpu-coupon/xdg",
+        "CUDA_CACHE_PATH": "/home/lile-3080/Project/Hitchcock/hitchcock-openusd-lab/.lab/phase07.eMbC4Rkh/final-assets/cpu-coupon/cuda",
+        "CUDA_VISIBLE_DEVICES": "0",
+        "CYCLES_LOGGING": "1",
+        "CYCLES_LOGGING_LEVEL": "info",
+        "CYCLES_DEVICE": "CPU"
+      },
+      "elf": "4214ec24ce09c9f56c2380aa27728ba83b9c757a",
+      "published": false,
+      "source": "f7b7e72546664686a2fbc7f69e3aea569a31d49ffc26efb932fc708eb8700be1",
+      "host": "8d046a984043459086207b5211cb7de481ddc54e8b30a18ba8f31f374fce1e80",
+      "preflight": {
+        "issues": {},
+        "lights": {
+          "/World/Lights/Key": {
+            "intensity": [
+              3.0,
+              true
+            ],
+            "exposure": [
+              0.0,
+              false
+            ],
+            "normalize": [
+              true,
+              true
+            ],
+            "angle": [
+              0.5299999713897705,
+              false
+            ]
+          }
+        },
+        "paths": {
+          "/World": "Xform",
+          "/World/Cameras": "",
+          "/World/Cameras/Front": "Camera",
+          "/World/Lights": "",
+          "/World/Lights/Key": "DistantLight",
+          "/World/Props": "",
+          "/World/Props/Seat": "Xform",
+          "/World/Props/Seat/Visual": "Mesh",
+          "/World/Props/Back": "Xform",
+          "/World/Props/Back/Visual": "Mesh",
+          "/World/Props/Arm": "Xform",
+          "/World/Props/Arm/Visual": "Mesh",
+          "/World/Props/Foot": "Xform",
+          "/World/Props/Foot/Visual": "Mesh",
+          "/World/Props/Piping": "Xform",
+          "/World/Props/Piping/Visual": "Mesh",
+          "/World/Props/PostL": "Xform",
+          "/World/Props/PostL/Visual": "Mesh",
+          "/World/Props/PostR": "Xform",
+          "/World/Props/PostR/Visual": "Mesh",
+          "/World/Props/Support": "Xform",
+          "/World/Props/Support/Visual": "Mesh",
+          "/World/Props/Pipe": "Xform",
+          "/World/Props/Pipe/Visual": "Mesh",
+          "/World/Props/Vessel": "Xform",
+          "/World/Props/Vessel/Visual": "Mesh"
+        },
+        "closure": {
+          "fixtures2/coupon.usda": "f7b7e72546664686a2fbc7f69e3aea569a31d49ffc26efb932fc708eb8700be1"
+        },
+        "unit": 1.0,
+        "up": "Y",
+        "fps": 24.0,
+        "status": "EXACT_NATIVE"
+      },
+      "rc": 0,
+      "wall": 0.46505639801034704,
+      "hashes": {
+        "color": "8a11cee145c50a0f689fcc77b9bd2111e8a2261ffb041995ddae6abfff3cc0ca",
+        "depth": "649416be00a5f03595ccbaf99faabc40f763204e46cf5a94acbfe29b7dcdb25a",
+        "normal": "6c4fec060c4c5c01fafb0ac8e76869c8a1b077dc56f43c4528ca31aaff3cbce2",
+        "primId": "05eeb14924860d9dd8ae3f2b621f83ed3ddc68fd6a625b2a25773907e8972c84",
+        "instanceId": "c45f67041111d5bf2181a92d56335c6b980f30641e29a42cbfa472da23951702"
+      },
+      "ids": [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "std": 0.12962479889392853
+    }
+  },
+  "semanticLimits": "no depth calibration, instance semantics or color accuracy claim"
+}

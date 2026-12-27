@@ -1,0 +1,13 @@
+set -eu
+b=$(dirname "$0")
+w=$CHECKOUT
+r=$PWD
+n=$1
+out="$b/$n"
+e="$w/experiments/geometry07"
+mkdir "$out/home" "$out/tmp"
+cd "$w"
+bash "$b/run" "$n-pre" bash experiments/render06r/sdk.sh "$b" experiments/render06r1/preflight.py "$out"
+bash "$b/run" "$n-storm" timeout 180 bash "$e/storm.sh" "$out" "$r/.lab/studio-deps"
+cd "$r"
+bash "$b/run" "$n-cpu" timeout 180 .lab/phase06r1.shVCGEgq/envs/SOURCE_PRISTINE/bin/python -B "$w/experiments/geometry07_closeout/cycles.py" "$out"

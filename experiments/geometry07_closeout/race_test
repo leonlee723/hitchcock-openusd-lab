@@ -1,0 +1,11 @@
+set -eo pipefail
+L=$(dirname "$0")
+cd "$1"
+id=$2
+space=$id
+if [[ "$PWD" == "$CACHE" ]]; then space=$(basename "$CLOSEOUT"); fi
+bash "$L/run" "$id-provision" bash experiments/render06r/sdk.sh "$L" scripts/opendcc/managed_world.py provision "$space" Y
+task=$(cat "$L/logs/$id-provision")
+ulimit -c 0
+bash $L/run "$id" timeout -k 3 110 .venv/bin/python -B "$L/race_run.py" "$space" "$task" "$id"
+test -s ".lab/$space/$id/done.json"

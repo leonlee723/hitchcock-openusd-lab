@@ -1,0 +1,4 @@
+set -eo pipefail
+L=$(dirname "$0")
+cd "$1"
+bash "$L/run" "$2-new" env CLOSEOUT_LAB="$SPACE" RUN_LABEL="$2" .venv/bin/python -B -m pytest -q -s -p no:cacheprovider experiments/world06b1_closeout/test_entry.py --junitxml="$L/$2.xml"

@@ -1,0 +1,654 @@
+{
+  "identity": {
+    "protocol": "3",
+    "provider": "ordinary.cpu",
+    "device": "cpu",
+    "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+    "manifest": "c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c",
+    "runtime": "dcc-worker",
+    "executable": "1ce364d379dff1fbdf5cef0ba079148daaa997edca9e6be0f8180743e573e8fa",
+    "abi": "cpython-312-x86_64-linux-gnu",
+    "launcher": "9b1768733ee3e780f5b5234db6c6107fc4ace9cdd09a5e06f6a9d29383fc69c6",
+    "schema": "9af8c1e759727fa36421c63afbe8433f2e1fe3aecd1966c4899399c94bc30285",
+    "registry": "9db541889f71c3e88fb27c3d966d9bc89129732208dd1198b7235b0a29b2bcb9",
+    "code": "98b44cd9c3878c0dc76bc24c54bb3c9556984cc3d978c02c494f7841f3d61a23",
+    "source": "7a0edf0fad34b33ce5fa056a2f59954a33f63beb"
+  },
+  "results": {
+    "geometry.meshdata@1": {
+      "inputs": [
+        "points",
+        "faces",
+        "part",
+        "st",
+        "baked"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(points: numpy.ndarray, faces: tuple, part: str = 'Visual', st: tuple | None = None, baked: bool = False) -> None",
+      "implementation": "hitchcock.geometry.model",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "6feacbf66eeeb2ff0ec4405c31e7f22031f120134378019ba22e8d045d38d984",
+      "status": "PASS",
+      "historical": [
+        "geo.mesh.create"
+      ]
+    },
+    "geometry.curvedata@1": {
+      "inputs": [
+        "points",
+        "closed",
+        "width"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(points: numpy.ndarray, closed: bool = False, width: float = 0.001) -> None",
+      "implementation": "hitchcock.geometry.model",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "a0edb6ea65e7e77bc54734b9452ab689885ecce0b1b042cc2bcf1a1fb5e261d3",
+      "status": "PASS",
+      "historical": []
+    },
+    "geometry.frame@1": {
+      "inputs": [
+        "points",
+        "axis",
+        "mpu",
+        "inverse",
+        "normal"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(points, axis, mpu, *, inverse=False, normal=False)",
+      "implementation": "hitchcock.geometry.model",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "dd0dc1d055a11b7119458f5a86f4df072badf3653ff086402cda81aa0faa3d47",
+      "status": "PASS",
+      "historical": []
+    },
+    "geometry.normal_transform@1": {
+      "inputs": [
+        "normals",
+        "matrix"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(normals, matrix)",
+      "implementation": "hitchcock.geometry.model",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "87f4485bee4621d407f90cfede58c20687e946a278c9019c180a85cb40dd1272",
+      "status": "PASS",
+      "historical": []
+    },
+    "geometry.analyze@1": {
+      "inputs": [
+        "mesh"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(mesh: hitchcock.geometry.model.MeshData) -> hitchcock.geometry.topology.TopologyReport",
+      "implementation": "hitchcock.geometry.topology",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "faa9e5531680af46a2ee1c6f14aa12a1d0df2befbe6238e70387d2ac5b5e910e",
+      "status": "PASS",
+      "historical": []
+    },
+    "geometry.outline@1": {
+      "inputs": [
+        "width",
+        "depth",
+        "radius"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(width: float, depth: float, radius: float = 0) -> numpy.ndarray",
+      "implementation": "hitchcock.geometry.shapes",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "32edbddc8e246bd33885c5f2d57578ec4adac777118316bf65e1c61b02fd519d",
+      "status": "PASS",
+      "historical": [
+        "geo.contour.round"
+      ]
+    },
+    "geometry.bezier@1": {
+      "inputs": [
+        "controls",
+        "samples"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(controls, samples: int = 12) -> hitchcock.geometry.model.CurveData",
+      "implementation": "hitchcock.geometry.shapes",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "92449e5461974ec5f82a10aabb99dcd10b4bb56d0cb5c57fbe4834b3bb5797f7",
+      "status": "PASS",
+      "historical": [
+        "geo.curve.cubic"
+      ]
+    },
+    "geometry.loft@1": {
+      "inputs": [
+        "profile",
+        "sections",
+        "caps",
+        "part"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(profile, sections, caps: bool = True, part: str = 'Visual') -> hitchcock.geometry.model.MeshData",
+      "implementation": "hitchcock.geometry.shapes",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "5c24bc1e9958d47f860518f983dda06d6389a61a899d6df571e05fddb6308dd7",
+      "status": "PASS",
+      "historical": [
+        "geo.surface.loft"
+      ]
+    },
+    "geometry.sweep@1": {
+      "inputs": [
+        "path",
+        "radius",
+        "segments",
+        "part"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(path: hitchcock.geometry.model.CurveData, radius: float, segments: int = 16, part: str = 'Visual') -> hitchcock.geometry.model.MeshData",
+      "implementation": "hitchcock.geometry.shapes",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "7b3f7c034ff35997a1a5e0a8b77f9c17e91d2810cc63099c4d68405a9e927ac1",
+      "status": "PASS",
+      "historical": [
+        "geo.curve.sweep"
+      ]
+    },
+    "geometry.padded@1": {
+      "inputs": [
+        "width",
+        "depth",
+        "thickness",
+        "radius",
+        "edge",
+        "crown",
+        "part"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(width, depth, thickness, radius, edge, crown=0.0, part='Visual') -> hitchcock.geometry.model.MeshData",
+      "implementation": "hitchcock.geometry.shapes",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "a915bf1c07c5833198c6a7dcf97923e48bccec46a2fa5821d3802edc91abb127",
+      "status": "PASS",
+      "historical": [
+        "geo.surface.padded",
+        "geo.core.form"
+      ]
+    },
+    "geometry.revolve@1": {
+      "inputs": [
+        "profile",
+        "segments",
+        "part"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(profile, segments: int = 32, part: str = 'Visual') -> hitchcock.geometry.model.MeshData",
+      "implementation": "hitchcock.geometry.shapes",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "3a0e085dff9ecbd6d3444e1a3c35967a7aabecc84e58dc91c4978914926b40ce",
+      "status": "PASS",
+      "historical": [
+        "geo.surface.revolve"
+      ]
+    },
+    "geometry.frames@1": {
+      "inputs": [
+        "path"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(path: hitchcock.geometry.model.CurveData) -> numpy.ndarray",
+      "implementation": "hitchcock.geometry.shapes",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "0c99785e80b478cb8b170db872c95a505b3a47af50f565c813eb67838016d6ba",
+      "status": "PASS",
+      "historical": [
+        "geo.curve.transport"
+      ]
+    },
+    "geometry.chart@1": {
+      "inputs": [
+        "mesh",
+        "mode",
+        "ring",
+        "angle"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(mesh: hitchcock.geometry.model.MeshData, mode: str, ring: int = 0, angle: float = 0) -> hitchcock.geometry.model.MeshData",
+      "implementation": "hitchcock.geometry.edit",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "5f91ca9433c5a77aaf2e5454175ab53ef80bfabf68c35016dd08e39f37471479",
+      "status": "PASS",
+      "historical": []
+    },
+    "geometry.deform@1": {
+      "inputs": [
+        "mesh",
+        "mask",
+        "direction",
+        "amplitude"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(mesh: hitchcock.geometry.model.MeshData, mask, direction, amplitude: float) -> hitchcock.geometry.model.MeshData",
+      "implementation": "hitchcock.geometry.edit",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "ca9bf2fe3da5b114a7f1cea64acd2a44c7a06559e17d7c4ac0b3412e18954730",
+      "status": "PASS",
+      "historical": [
+        "geo.field.apply"
+      ]
+    },
+    "geometry.field@1": {
+      "inputs": [
+        "kind",
+        "x",
+        "y",
+        "zones",
+        "asym",
+        "width",
+        "reach"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(kind: str, x, y=None, *, zones=(), asym=0.0, width=0.1, reach=0.2) -> numpy.ndarray",
+      "implementation": "hitchcock.geometry.edit",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "a2136c186f779986c9990806839e2e781075e8fdc31b19d4ac6aa88074fcb96e",
+      "status": "PASS",
+      "historical": [
+        "geo.field.fade",
+        "geo.field.pressure",
+        "geo.field.fold"
+      ]
+    },
+    "geometry.refine@1": {
+      "inputs": [
+        "mesh",
+        "level",
+        "loops"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(mesh: hitchcock.geometry.model.MeshData, level: int, loops=()) -> dict",
+      "implementation": "hitchcock.geometry.edit",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "343edd220e93935ddeaa9335b855893eda419e850e2a5de3c68389e532780831",
+      "status": "PASS",
+      "historical": [
+        "geo.mesh.refine",
+        "geo.binding.remap"
+      ]
+    },
+    "geometry.seam@1": {
+      "inputs": [
+        "mesh",
+        "loop",
+        "pitch"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(mesh: hitchcock.geometry.model.MeshData, loop, pitch: float) -> dict",
+      "implementation": "hitchcock.geometry.edit",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "4ee37980ef7e2a53c5bdf593aeaccfea5135968bf0f12b292ed76c6cc89a42c2",
+      "status": "PASS",
+      "historical": [
+        "geo.curve.stitch",
+        "geo.seam.bind"
+      ]
+    },
+    "geometry.proxy@1": {
+      "inputs": [
+        "mesh",
+        "kind"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(mesh: hitchcock.geometry.model.MeshData, kind: str) -> hitchcock.geometry.edit.ProxyData",
+      "implementation": "hitchcock.geometry.edit",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "e717d88a6c2aaa1f814f8c426ef83f7d52cb48c4c4a1d420bbf4bc11402e6d90",
+      "status": "PASS",
+      "historical": []
+    },
+    "geometry.uv_metrics@1": {
+      "inputs": [
+        "mesh"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(mesh: hitchcock.geometry.model.MeshData) -> dict",
+      "implementation": "hitchcock.geometry.edit",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "f15de6eca36f39ce4ff273c7e0e55636889dfbfe6f3199a6f2ef23eaae2d1b0b",
+      "status": "PASS",
+      "historical": [
+        "geo.uv.metrics"
+      ]
+    },
+    "geometry.igl@1": {
+      "inputs": [
+        "mesh"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(mesh: hitchcock.geometry.model.MeshData) -> dict",
+      "implementation": "hitchcock.geometry.kernels",
+      "backend": "Eigen/libigl",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "9b383e80c48ad049172e400c5d9f49e0d394fce060db60caecc4495166de3ecf",
+      "status": "PASS",
+      "historical": []
+    },
+    "geometry.far@1": {
+      "inputs": [
+        "mesh",
+        "level",
+        "creases"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(mesh: hitchcock.geometry.model.MeshData, level: int, creases=()) -> hitchcock.geometry.model.MeshData",
+      "implementation": "hitchcock.geometry.kernels",
+      "backend": "OpenSubdiv Far",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "63a9c75ad9ed0c5c02ac42423f1ebab20a23da45e85d96446a466a10a455b33a",
+      "status": "PASS",
+      "historical": [
+        "geo.surface.subdiv"
+      ]
+    },
+    "geometry.trace@1": {
+      "inputs": [
+        "meshes",
+        "query",
+        "revision"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(meshes, query: hitchcock.geometry.kernels.SpatialQuery, revision: str) -> dict",
+      "implementation": "hitchcock.geometry.kernels",
+      "backend": "Embree RTC",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "56e470a8107f31de9d5c5b6f07f438fa5e29abcc8970c445478a1e6ee8f3a4ff",
+      "status": "PASS",
+      "historical": []
+    }
+  },
+  "managed": {
+    "create_profile_mesh@1": {
+      "fields": [
+        "size",
+        "center",
+        "radius"
+      ],
+      "permission": "review+publish",
+      "effect": "stage-write",
+      "provider": "ordinary.cpu",
+      "tool": false,
+      "status": "LIMITED"
+    },
+    "deform_mesh@1": {
+      "fields": [
+        "delta",
+        "source"
+      ],
+      "permission": "review+publish",
+      "effect": "stage-write",
+      "provider": "ordinary.cpu",
+      "tool": false,
+      "status": "LIMITED"
+    }
+  }
+}

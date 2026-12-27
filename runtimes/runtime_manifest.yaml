@@ -3,6 +3,7 @@
   "managed_registry": "configs/runtimes.toml",
   "sdk_lock": "runtimes/native-deps.lock.yaml",
   "runtimes": {
+    "geometry-native-cpu": {"kind":"native_job","requires_usd":false,"launcher":"scripts/geometry/probe.sh","prepare":"scripts/geometry/prepare.sh","lock":"runtimes/geometry-native.lock.json","executable":".lab/geometry-runtime/v1/geometry07","timeout_ms":30000},
     "studio-native": {
       "kind": "native_application", "requires_usd": true, "sdk": "sdk",
       "upstream": "upstream.lock.yaml", "launcher": "scripts/opendcc/studio.sh",

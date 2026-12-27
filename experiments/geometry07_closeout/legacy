@@ -1,0 +1,12 @@
+set -euo pipefail
+L=$(dirname "$0")
+repo=$1; g=$2
+b="$L/.lab/phase06b1.$g"
+mkdir -p "$b"/{tmp,home}
+t=$b/worktree
+git worktree add --detach "$t" "$(git -C "$repo" rev-parse HEAD)"
+bash $L/prepare "$t"
+cd "$t"
+bash "$L/run" detached-prepare timeout 300 bash scripts/geometry/prepare.sh
+export EXPERIMENT_TMP="$b/tmp"
+bash "$L/run" "$g-managed" .venv/bin/python -B -m pytest -s -q -p no:cacheprovider experiments/world06b1 --junitxml="$b/managed.xml"

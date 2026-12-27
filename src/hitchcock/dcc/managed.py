@@ -93,25 +93,28 @@ def derive(s, spec, ops, revision, closure_id):
     unit = G.GetStageMetersPerUnit(s)
     kind = op["kind"]
     dest = Usd.Stage.CreateInMemory()
-    if kind == "create_box@1":
+    if kind in ("create_box@1", "create_profile_mesh@1"):
         require(not p, "CONFLICT")
         prim = G.Xform.Define(dest, path).GetPrim()
         G.Xformable(prim).AddTranslateOp().Set(Gf.Vec3d(*op["center"]) / unit)
-        mesh = G.Mesh.Define(dest, path + "/Visual")
-        shape = box(op["size"], unit)
-        for attr in shape:
-            mesh.GetPrim().GetAttribute(attr).Set(shape[attr])
-        mesh.CreateSubdivisionSchemeAttr("none")
-        mesh.CreateDisplayColorAttr([(0.12, 0.48, 0.87)])
+        if kind == "create_profile_mesh@1":
+            from . import profile
+
+            old, new, origin = profile.apply(s, dest, op)
+        else:
+            old, new, origin = None, op, []
+            mesh = G.Mesh.Define(dest, path + "/Visual")
+            shape = box(op["size"], unit)
+            for attr in shape:
+                mesh.GetPrim().GetAttribute(attr).Set(shape[attr])
+            mesh.CreateSubdivisionSchemeAttr("none")
+            mesh.CreateDisplayColorAttr([(0.12, 0.48, 0.87)])
         vs = prim.GetVariantSets().AddVariantSet("displayState")
         for name, value in [("hidden", "invisible"), ("shown", "inherited")]:
             vs.AddVariant(name)
             vs.SetVariantSelection(name)
             with vs.GetVariantEditContext():
                 G.Imageable(prim).CreateVisibilityAttr().Set(value)
-        old = None
-        new = op
-        origin = []
     else:
         require(
             p
@@ -129,7 +132,11 @@ def derive(s, spec, ops, revision, closure_id):
             "BAD_TRANSFORM",
         )
         prim = dest.OverridePrim(path)
-        if kind == "translate@1":
+        if kind == "deform_mesh@1":
+            from . import profile
+
+            old, new, origin = profile.apply(s, dest, op)
+        elif kind == "translate@1":
             attr = p.GetAttribute("xformOp:translate")
             require(
                 attr.GetTypeName() == Sdf.ValueTypeNames.Double3 and not attr.GetNumTimeSamples(),
@@ -152,7 +159,8 @@ def derive(s, spec, ops, revision, closure_id):
             prim.GetVariantSet("displayState").SetVariantSelection(
                 "shown" if new == "inherited" else "hidden"
             )
-        origin = source(attr)
+        if kind != "deform_mesh@1":
+            origin = source(attr)
         require(old != new, "NO_CHANGE")
     return dest.GetRootLayer().ExportToString(), [
         dict(
@@ -188,7 +196,19 @@ def verify(old, new, data, spec):
             and Path(a.GetPropertyStack()[0].layer.realPath).name == patch.name,
             "BAD_TRANSFORM",
         )
-    if "size" in op:
+    if op["kind"] in ("create_profile_mesh@1", "deform_mesh@1"):
+        from . import profile
+
+        profile.verify(new, m, patch, ev[0]["new"])
+        if op["kind"] == "deform_mesh@1":
+            prev = old.GetPrimAtPath(path)
+            require(
+                prev.GetAttribute("xformOp:translate").Get()
+                == p.GetAttribute("xformOp:translate").Get()
+                and prev.GetChild("Visual").GetAttribute("points").Get() != m.GetPointsAttr().Get(),
+                "INTEGRITY",
+            )
+    elif "size" in op:
         shape = box(op["size"], unit)
         for k, v in shape.items():
             actual = m.GetPrim().GetAttribute(k).Get()

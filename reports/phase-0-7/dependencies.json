@@ -1,0 +1,52 @@
+{
+  "inputs": {
+    ".lab/h/build-host/compile_commands.json": "7b7c681e7a9b220df82dc91f8cc26ae73d8f38dadc1dedd1e6862890dd03a1a0",
+    ".lab/h/build-host/CMakeCache.txt": "ea8a53620f91bfab2c350ec0b8f09bd6e73b338e9d25628e2406fc9714213230",
+    ".lab/h/host/lib/libopendcc_core.so": "b4e2f28812334acfd8bd3b63078669468ca098a847a786c046a4e83d8b464b77",
+    ".lab/studio-deps/src/igl/LICENSE.MPL2": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85",
+    ".lab/studio-deps/root/usr/share/doc/libeigen3-dev/copyright": "d86a43829b598ef251601455af9c6a05027aec31f6380266890ea016c7ba5fb7",
+    ".lab/h/extra/share/doc/embree3/LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    ".lab/h/sdk/include/opensubdiv/far/topologyDescriptor.h": "015c5ba53bd3bb7f7f2ae436273131fcebfe6e8b86c409338bc9f699ebc74853",
+    ".lab/h/extra/lib/libembree3.so.3.13.5": "19a524050f80d177f7bb15c05bff192916d110e7ab3915bf1796ce1fb33aa8f5",
+    ".lab/h/sdk/lib/libosdCPU.so.3.6.1": "79e42a120155c9dcb3fcedf3791e022ee565f93ced56e007c4161d3e98dd131c",
+    ".lab/h/sdk/lib/libtbb.so.12": "aae29bb856307543b0ba4cc7057b268a18f2b4e256e6647b3db4da40cc7a9a7f",
+    ".lab/studio-deps/src/igl/include/igl/boundary_loop.h": "8dbb6e9f6863d0f5300d2783a3fa1396977ed7738bd3b5eea27f550b60059dc9",
+    ".lab/studio-deps/src/igl/include/igl/per_face_normals.h": "549f22ce569cc9e7cb2f8b75d499fbf0bb5f81bc4a129bc99bac1f5f479fb827",
+    ".lab/studio-deps/root/usr/include/eigen3/Eigen/Core": "b8ae5f77a30d48bcaf622a56f7047baa8b2fb790f5db7361aa1d57f424fa3c1e",
+    ".lab/h/extra/include/embree3/rtcore_config.h": "212e3e2d644c8046a40c787e1af1854029c3a2d15b6d93abe41f13ce523d72c3",
+    ".lab/h/embree.tar.gz": "b8c22d275d9128741265537c559d0ea73074adbf2f2b66b0a766ca52c52d665b",
+    ".lab/studio-deps/archives/libeigen3-dev_3.4.0-2ubuntu2_all.deb": "04ee3759712a0f003fb186edf83724947826d7a43f3ef8d858cd359ca38a25ef",
+    ".lab/studio-deps/archives/igl.tar.gz": "1d9d8c3a3a6a269cf22612bbe24d7fd1c5f84838231d299d712969ad294f945f",
+    ".lab/osd.tar.gz": "e9d99a480d80e999667643747c76eb0138d36c418fc154fd71b4bd65be103d52",
+    ".lab/compute04/xt.deb": "4599635479833cd439495be538fd46eba221575a0d14339a70c32f5f28f60355",
+    ".lab/h/embree/LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    ".lab/h/embree/third-party-programs.txt": "a5ebc6ed8730e0cb6c11fbc77028782509e01b78256abe2ade67f6652c73f807",
+    ".lab/h/embree/third-party-programs-TBB.txt": "dbc2ae66527dbcf000127e54b1c89cf85eaf685d60c806c0eb754e49c377c11f",
+    ".lab/src/osd/LICENSE.txt": "c52718780b46e8c7ea48b9ae0406061d4918761e385b6e024571a37c6d02dd95",
+    ".lab/src/osd/NOTICE.txt": "c9a283f0d3752b74d348a57e1d45e71cf69651ce6cbdce866983e459f6422c7c",
+    ".lab/compute04/materialx-1.39.5/LICENSE": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+    ".lab/src/tbb/LICENSE.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    ".lab/compute04/xt/usr/share/doc/libxt-dev/copyright": "58bd15cc2b7d7b71922775666128c63e9860a025f0c4d1d411d7dc49af0170f4",
+    ".lab/compute04/materialx-1.39.5/THIRD-PARTY.md": "67f5085e02003e38005f853fb28b35fdaae0a9f1ffbaa91842bae6467bc279cd",
+    ".lab/compute04/mxpython/materialx-1.39.5.dist-info/licenses/LICENSE": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9"
+  },
+  "versions": {
+    "Eigen": "3.4.0 MPL2 only",
+    "libigl": "2.5.0 MPL2 only, boundary_loop and per_face_normals",
+    "OpenSubdiv": "3.6.1 modified Apache-2.0 Far CPU",
+    "Embree": "3.13.5 Apache-2.0 AVX2 TBB",
+    "numpy": "1.26.4",
+    "TBB": "2021.12.0 interface 12120"
+  },
+  "compiler": "g++ (Ubuntu 12.3.0-1ubuntu1~22.04.5) 12.3.0",
+  "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+  "candidate": {
+    ".lab/geometry07/geometry07": "07fab4b0b907c6a5f0f11309ff6d51b03d2a27bf4ec25b917ad21bd283f28ad7",
+    ".lab/h/extra/lib/libembree3.so.3.13.5": "19a524050f80d177f7bb15c05bff192916d110e7ab3915bf1796ce1fb33aa8f5",
+    ".lab/h/sdk/lib/libosdCPU.so.3.6.1": "79e42a120155c9dcb3fcedf3791e022ee565f93ced56e007c4161d3e98dd131c",
+    ".lab/h/sdk/lib/libtbb.so.12": "aae29bb856307543b0ba4cc7057b268a18f2b4e256e6647b3db4da40cc7a9a7f"
+  },
+  "abi": "cpython-312-x86_64-linux-gnu",
+  "build": "logs/final-build",
+  "maps": "logs/final-native"
+}

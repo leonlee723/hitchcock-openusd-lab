@@ -1,0 +1,186 @@
+{
+  "topology_cache": {
+    "source": [
+      "third_party/opendcc/src/lib/opendcc/app/core/topology_cache.cpp"
+    ],
+    "compileUnits": 1,
+    "flags": [],
+    "exported": 47,
+    "example": [
+      "0000000000275f80 T OpenDCC::TopologyCache::get_topology(pxrInternal_v0_26_11__pxrReserved__::UsdPrim const&, pxrInternal_v0_26_11__pxrReserved__::UsdTimeCode)"
+    ],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "defer native; pure service independent",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
+  },
+  "half_edge_cache": {
+    "source": [
+      "third_party/opendcc/src/lib/opendcc/app/core/half_edge_cache.cpp"
+    ],
+    "compileUnits": 1,
+    "flags": [],
+    "exported": 16,
+    "example": [
+      "000000000027a850 T OpenDCC::HalfEdgeCache::clear_at_time(pxrInternal_v0_26_11__pxrReserved__::UsdPrim const&, pxrInternal_v0_26_11__pxrReserved__::UsdTimeCode)"
+    ],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "defer native; pure service independent",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
+  },
+  "mesh_bvh": {
+    "source": [
+      "third_party/opendcc/src/lib/opendcc/app/core/mesh_bvh.cpp"
+    ],
+    "compileUnits": 1,
+    "flags": [],
+    "exported": 21,
+    "example": [
+      "00000000002956f0 T OpenDCC::MeshBvh::MeshBvhImpl::inite_scene()"
+    ],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "reuse native viewport only",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
+  },
+  "point_cloud_bvh": {
+    "source": [
+      "third_party/opendcc/src/lib/opendcc/app/core/point_cloud_bvh.cpp"
+    ],
+    "compileUnits": 1,
+    "flags": [],
+    "exported": 36,
+    "example": [
+      "0000000000291190 T OpenDCC::PointCloudBVH::remove_prim(pxrInternal_v0_26_11__pxrReserved__::SdfPath const&)"
+    ],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "defer native; pure service independent",
+    "elf": ".lab/h/host/lib/libopendcc_core.so",
+    "sha256": "b4e2f28812334acfd8bd3b63078669468ca098a847a786c046a4e83d8b464b77",
+    "symbol": "PointCloudBVH",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
+  },
+  "create_mesh": {
+    "source": [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.common_cmds/lib/opendcc/usd_editor/common_cmds/create_mesh.cpp"
+    ],
+    "compileUnits": 1,
+    "flags": [],
+    "exported": 24,
+    "example": [
+      "000000000007e620 T OpenDCC::commands::CreateMeshCommand::cmd_syntax()"
+    ],
+    "binding": [
+      "command registry create_mesh, no direct wrapper claimed"
+    ],
+    "installed": [
+      "opendcc.usd_editor.common_cmds"
+    ],
+    "permission": "native command uses active USD context. Managed toolbar disabled, no geometry provider permission.",
+    "decision": "defer native; pure service independent",
+    "elf": ".lab/h/host/packages/opendcc.usd_editor.common_cmds/lib/libopendcc.usd_editor.common_cmds.so",
+    "sha256": "f7fd381177a065f6c2b33d873b3f1b366c794f2f2c9b1d9e2cdba30059f440b2",
+    "symbol": "CreateMeshCommand",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
+  },
+  "bezier_tool": {
+    "source": [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.bezier_tool/lib/opendcc/usd_editor/bezier_tool/add_point_to_curve_command.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.bezier_tool/lib/opendcc/usd_editor/bezier_tool/bezier_curve.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.bezier_tool/lib/opendcc/usd_editor/bezier_tool/bezier_tool_context.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.bezier_tool/lib/opendcc/usd_editor/bezier_tool/bezier_tool_settings_widget.cpp"
+    ],
+    "compileUnits": 0,
+    "flags": [
+      "DCC_PACKAGE_OPENDCC_USD_EDITOR_BEZIER_TOOL:BOOL=OFF"
+    ],
+    "exported": 0,
+    "example": [],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "defer native; pure service independent",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
+  },
+  "sculpt_tool": {
+    "source": [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.sculpt_tool/lib/opendcc/usd_editor/sculpt_tool/mesh_manipulation_data.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.sculpt_tool/lib/opendcc/usd_editor/sculpt_tool/sculpt_functions.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.sculpt_tool/lib/opendcc/usd_editor/sculpt_tool/sculpt_properties.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.sculpt_tool/lib/opendcc/usd_editor/sculpt_tool/sculpt_strategies.cpp"
+    ],
+    "compileUnits": 0,
+    "flags": [
+      "DCC_PACKAGE_OPENDCC_USD_EDITOR_SCULPT_TOOL:BOOL=OFF"
+    ],
+    "exported": 0,
+    "example": [],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "defer native; pure service independent",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
+  },
+  "uv_editor": {
+    "source": [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.uv_editor/lib/opendcc/usd_editor/uv_editor/prim_info.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.uv_editor/lib/opendcc/usd_editor/uv_editor/utils.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.uv_editor/lib/opendcc/usd_editor/uv_editor/uv_editor.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.uv_editor/lib/opendcc/usd_editor/uv_editor/uv_editor_entry_point.cpp"
+    ],
+    "compileUnits": 0,
+    "flags": [
+      "DCC_PACKAGE_OPENDCC_USD_EDITOR_UV_EDITOR:BOOL=OFF"
+    ],
+    "exported": 0,
+    "example": [],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "defer native; pure service independent",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
+  },
+  "paint_primvar_tool": {
+    "source": [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.paint_primvar_tool/lib/opendcc/usd_editor/paint_primvar_tool/mesh_manipulation_data.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.paint_primvar_tool/lib/opendcc/usd_editor/paint_primvar_tool/paint_primvar_entry_point.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.paint_primvar_tool/lib/opendcc/usd_editor/paint_primvar_tool/paint_primvar_tool_context.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.paint_primvar_tool/lib/opendcc/usd_editor/paint_primvar_tool/paint_primvar_tool_settings.cpp"
+    ],
+    "compileUnits": 0,
+    "flags": [
+      "DCC_PACKAGE_OPENDCC_USD_EDITOR_PAINT_PRIMVAR_TOOL:BOOL=OFF"
+    ],
+    "exported": 0,
+    "example": [],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "defer native; pure service independent",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
+  },
+  "point_instancer_tool": {
+    "source": [
+      "third_party/opendcc/src/packages/opendcc.usd_editor.point_instancer_tool/lib/opendcc/usd_editor/point_instancer_tool/entry_point.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.point_instancer_tool/lib/opendcc/usd_editor/point_instancer_tool/tool_context.cpp",
+      "third_party/opendcc/src/packages/opendcc.usd_editor.point_instancer_tool/lib/opendcc/usd_editor/point_instancer_tool/tool_settings.cpp"
+    ],
+    "compileUnits": 0,
+    "flags": [
+      "DCC_PACKAGE_OPENDCC_USD_EDITOR_POINT_INSTANCER_TOOL:BOOL=OFF"
+    ],
+    "exported": 0,
+    "example": [],
+    "binding": [],
+    "installed": [],
+    "permission": "native session only, no standalone or managed writing",
+    "decision": "defer native; pure service independent",
+    "bindingAudit": "wrap*.cpp symbol search and package/build inventory. Empty list does not establish absence of dynamic bindings."
+  }
+}

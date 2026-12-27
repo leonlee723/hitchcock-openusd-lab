@@ -1,0 +1,3815 @@
+{
+  "version": "0.7.0",
+  "source": {
+    "protocol": "3",
+    "provider": "ordinary.cpu",
+    "device": "cpu",
+    "sdk": "usd-v26.11.1-ec284aa60e6c60ce",
+    "manifest": "c69b08441973ef909f7f53f6a26bb3a6462662ed92cd74ed6d046ec5b54ada6c",
+    "runtime": "dcc-worker",
+    "executable": "1ce364d379dff1fbdf5cef0ba079148daaa997edca9e6be0f8180743e573e8fa",
+    "abi": "cpython-312-x86_64-linux-gnu",
+    "launcher": "9b1768733ee3e780f5b5234db6c6107fc4ace9cdd09a5e06f6a9d29383fc69c6",
+    "schema": "9af8c1e759727fa36421c63afbe8433f2e1fe3aecd1966c4899399c94bc30285",
+    "registry": "9db541889f71c3e88fb27c3d966d9bc89129732208dd1198b7235b0a29b2bcb9",
+    "code": "98b44cd9c3878c0dc76bc24c54bb3c9556984cc3d978c02c494f7841f3d61a23",
+    "source": "7a0edf0fad34b33ce5fa056a2f59954a33f63beb"
+  },
+  "legacySha": "03c3d7dd298897ac5377eb7e330d7b0471f2cd83f6ae1fc65e9fe605b356e265",
+  "units": "new local Z-up RH SI; see legacy constraints for original units and order",
+  "gaps": {
+    "1": {
+      "label": "Sofa 层级、Object.parent、location、零旋转与独立 Mesh",
+      "ids": [
+        "scene.asset.assemble",
+        "scene.version.manifest",
+        "scene.asset.assembly",
+        "io.usd.mesh"
+      ]
+    },
+    "2": {
+      "label": "三座基准、座数联动、间隙与非法输入",
+      "ids": [
+        "scene.asset.assembly"
+      ]
+    },
+    "3": {
+      "label": "三次 Bézier 扶手、回转脚、软包轮廓",
+      "ids": [
+        "geo.contour.round",
+        "geo.curve.cubic",
+        "geo.surface.loft",
+        "geo.surface.revolve",
+        "io.usd.mesh"
+      ]
+    },
+    "4": {
+      "label": "坐垫冠顶、双道包边、圆角与规则铺面",
+      "ids": [
+        "geo.surface.padded"
+      ]
+    },
+    "5": {
+      "label": "靠垫剪切及靠架截面联动",
+      "ids": [
+        "scene.layout.sofa"
+      ]
+    },
+    "6": {
+      "label": "Mesh.from_pydata、mesh.validate、BMesh 重算法线、封闭性和有向体积",
+      "ids": [
+        "qa.data.compare",
+        "geo.mesh.create",
+        "qa.mesh.inspect",
+        "io.usd.mesh"
+      ]
+    },
+    "7": {
+      "label": "BVHTree.overlap、尺寸、镜像与接触关系",
+      "ids": [
+        "qa.mesh.inspect"
+      ]
+    },
+    "8": {
+      "label": "诊断曲线、分解位置、Clay",
+      "ids": [
+        "qa.scene.explode"
+      ]
+    },
+    "9": {
+      "label": "正交与透视相机、三面光、Cycles OptiX",
+      "ids": [
+        "render.job.configure",
+        "render.job.optix",
+        "camera.studio.pose",
+        "env.studio.world",
+        "qa.image.render",
+        "io.usd.mesh"
+      ]
+    },
+    "10": {
+      "label": "未来塌陷与褶皱接口",
+      "ids": [
+        "geo.field.pressure",
+        "geo.field.apply"
+      ]
+    },
+    "11": {
+      "label": "受压中心与局部位移场",
+      "ids": [
+        "geo.field.fade",
+        "geo.field.pressure",
+        "geo.field.apply"
+      ]
+    },
+    "12": {
+      "label": "Mesh Deformation",
+      "ids": [
+        "geo.mesh.refine",
+        "geo.field.apply"
+      ]
+    },
+    "13": {
+      "label": "Lattice",
+      "ids": [
+        "geo.deform.lattice"
+      ]
+    },
+    "14": {
+      "label": "滚边与针脚扫掠",
+      "ids": [
+        "geo.curve.stitch",
+        "geo.curve.sweep",
+        "geo.curve.transport"
+      ]
+    },
+    "15": {
+      "label": "接缝跟随",
+      "ids": [
+        "geo.curve.stitch",
+        "geo.curve.sweep",
+        "geo.binding.remap"
+      ]
+    },
+    "16": {
+      "label": "Mesh Attributes",
+      "ids": [
+        "mat.uv.project",
+        "mat.graph.attributes",
+        "mat.binding.sofa",
+        "io.usd.primvars"
+      ]
+    },
+    "17": {
+      "label": "Subdivision Surface",
+      "ids": [
+        "geo.mesh.refine",
+        "geo.surface.subdiv"
+      ]
+    },
+    "18": {
+      "label": "程序化褶皱",
+      "ids": [
+        "geo.field.fold",
+        "geo.field.apply"
+      ]
+    },
+    "19": {
+      "label": "布料模拟",
+      "ids": [
+        "sim.cloth.solve"
+      ]
+    },
+    "20": {
+      "label": "Principled Base Color、Metallic",
+      "ids": [
+        "mat.params.fabric",
+        "mat.graph.weave",
+        "mat.graph.portable"
+      ]
+    },
+    "21": {
+      "label": "Roughness、IOR",
+      "ids": [
+        "mat.params.fabric",
+        "mat.graph.weave",
+        "mat.graph.portable"
+      ]
+    },
+    "22": {
+      "label": "Sheen Weight、Tint、Roughness",
+      "ids": [
+        "mat.params.fabric",
+        "mat.graph.weave",
+        "mat.graph.portable"
+      ]
+    },
+    "23": {
+      "label": "Math、Vector Rotate、Mix",
+      "ids": [
+        "mat.uv.rotate",
+        "mat.graph.weave",
+        "mat.graph.portable"
+      ]
+    },
+    "24": {
+      "label": "四维 Noise 的 W 种子、分股哈希",
+      "ids": [
+        "mat.graph.weave",
+        "mat.pattern.wood",
+        "mat.graph.portable"
+      ]
+    },
+    "25": {
+      "label": "木纹与诊断 Color Ramp",
+      "ids": [
+        "mat.pattern.wood",
+        "mat.graph.portable"
+      ]
+    },
+    "26": {
+      "label": "Plain Weave",
+      "ids": [
+        "mat.graph.weave",
+        "mat.graph.cloth",
+        "mat.binding.sofa",
+        "mat.graph.portable",
+        "io.usd.shade"
+      ]
+    },
+    "27": {
+      "label": "Bump、Normal",
+      "ids": [
+        "mat.graph.weave",
+        "mat.graph.cloth",
+        "mat.graph.portable"
+      ]
+    },
+    "28": {
+      "label": "真实位移或曲线",
+      "ids": [
+        "mat.pattern.yarn",
+        "mat.surface.displace",
+        "mat.graph.portable"
+      ]
+    },
+    "29": {
+      "label": "Camera Data 距离衰减、Object→World 轴长",
+      "ids": [
+        "mat.uv.project",
+        "mat.graph.weave",
+        "mat.binding.sofa",
+        "mat.graph.portable"
+      ]
+    },
+    "30": {
+      "label": "老化参数与空间场",
+      "ids": [
+        "mat.aging.state",
+        "mat.aging.masks",
+        "mat.aging.surface"
+      ]
+    },
+    "31": {
+      "label": "稳定坐标与形变",
+      "ids": [
+        "mat.aging.exposure",
+        "mat.aging.spill",
+        "mat.aging.masks",
+        "geo.aging.fibers"
+      ]
+    },
+    "32": {
+      "label": "方向褪色与遮罩",
+      "ids": [
+        "mat.aging.exposure",
+        "mat.aging.masks"
+      ]
+    },
+    "33": {
+      "label": "局部污渍和噪声",
+      "ids": [
+        "mat.aging.spill",
+        "mat.aging.masks",
+        "mat.aging.surface"
+      ]
+    },
+    "34": {
+      "label": "材质叠加与织物光学",
+      "ids": [
+        "mat.aging.surface"
+      ]
+    },
+    "35": {
+      "label": "纤维轨迹与实例化起球",
+      "ids": [
+        "geo.aging.fibers"
+      ]
+    },
+    "36": {
+      "label": "接缝弧长与断针",
+      "ids": [
+        "geo.damage.seam",
+        "geo.damage.stitch_break"
+      ]
+    },
+    "37": {
+      "label": "破口、露底与边缘",
+      "ids": [
+        "geo.damage.tear",
+        "geo.damage.layer_exposure",
+        "mat.damage.edge"
+      ]
+    },
+    "38": {
+      "label": "松散纱线与毛边",
+      "ids": [
+        "geo.damage.loose_fiber",
+        "geo.damage.fray",
+        "geo.damage.layer_exposure"
+      ]
+    },
+    "39": {
+      "label": "裂口光学响应",
+      "ids": [
+        "mat.damage.edge"
+      ]
+    },
+    "40": {
+      "label": "项目与序列",
+      "ids": [
+        "scene.project.load",
+        "render.sequence.run"
+      ]
+    },
+    "41": {
+      "label": "版本和依赖",
+      "ids": [
+        "scene.asset.publish",
+        "scene.asset.resolve",
+        "scene.graph.validate",
+        "scene.shot.publish",
+        "scene.shot.lock"
+      ]
+    },
+    "42": {
+      "label": "镜头合成",
+      "ids": [
+        "scene.shot.compose",
+        "scene.link.build",
+        "scene.shot.stage"
+      ]
+    },
+    "43": {
+      "label": "室内构件",
+      "ids": [
+        "env.panel.build"
+      ]
+    },
+    "44": {
+      "label": "摄影机",
+      "ids": [
+        "camera.lens.create"
+      ]
+    },
+    "45": {
+      "label": "灯组",
+      "ids": [
+        "camera.light.group"
+      ]
+    },
+    "46": {
+      "label": "渲染与诊断",
+      "ids": [
+        "render.shot.run"
+      ]
+    },
+    "47": {
+      "label": "读图反馈",
+      "ids": [
+        "qa.image.feedback"
+      ]
+    },
+    "48": {
+      "label": "共享使用历史场",
+      "ids": [
+        "mat.history.fields"
+      ]
+    },
+    "49": {
+      "label": "压缩与接缝随动",
+      "ids": [
+        "geo.history.settle",
+        "geo.history.tree"
+      ]
+    },
+    "50": {
+      "label": "表面斑驳与接触调制",
+      "ids": [
+        "mat.surface.patina"
+      ]
+    },
+    "51": {
+      "label": "诊断与静帧",
+      "ids": [
+        "render.mode.diagnostic",
+        "render.job.cpu"
+      ]
+    },
+    "52": {
+      "label": "视觉闭环",
+      "ids": [
+        "qa.image.critique"
+      ]
+    },
+    "53": {
+      "label": "内芯与载荷",
+      "ids": [
+        "geo.core.form"
+      ]
+    },
+    "54": {
+      "label": "裁片坐标",
+      "ids": [
+        "mat.panel.unwrap"
+      ]
+    },
+    "55": {
+      "label": "布套短时松弛",
+      "ids": [
+        "sim.cloth.relax"
+      ]
+    },
+    "56": {
+      "label": "滚边与针脚",
+      "ids": [
+        "geo.seam.bind"
+      ]
+    },
+    "57": {
+      "label": "纱线路径",
+      "ids": [
+        "mat.yarn.offset"
+      ]
+    },
+    "58": {
+      "label": "画质采集",
+      "ids": [
+        "render.quality.capture"
+      ]
+    },
+    "59": {
+      "label": "扫描数据契约",
+      "ids": [
+        "mat.source.verify"
+      ]
+    },
+    "60": {
+      "label": "UV尺度体检",
+      "ids": [
+        "geo.uv.metrics"
+      ]
+    },
+    "61": {
+      "label": "双通道替换",
+      "ids": [
+        "mat.surface.bind_pair"
+      ]
+    }
+  },
+  "legacy": {
+    "scene.asset.assemble": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/scene.py",
+        "inputs": {
+          "scene": "bpy.types.Scene",
+          "name": "str",
+          "components": "list",
+          "material": "bpy.types.Material"
+        },
+        "outputs": "根对象",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_adapter"
+        ],
+        "constraints": "场景、根名、非空组件列表和材质，组件键唯一",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            1
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "geo.contour.round": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+        "inputs": {
+          "w": "float",
+          "h": "float",
+          "r": "float"
+        },
+        "outputs": "80×2 轮廓",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_sections"
+        ],
+        "constraints": "宽高及半径为米，0 < 2r < 短边",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            3
+          ]
+        }
+      },
+      "canonical": "geometry.outline@1",
+      "aliases": [],
+      "compatibility": "80 samples at positive radius, r=0 rectangle extension",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "geo.curve.cubic": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+        "inputs": {
+          "curves": "np.ndarray",
+          "samples": "int"
+        },
+        "outputs": "K·samples × D",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_sections"
+        ],
+        "constraints": "K×4×D 控制点，每段正整数采样",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            3
+          ]
+        }
+      },
+      "canonical": "geometry.bezier@1",
+      "aliases": [],
+      "compatibility": "right endpoint added, one XYZ segment",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "geo.surface.loft": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+        "inputs": {
+          "rings": "list[np.ndarray]"
+        },
+        "outputs": "顶点与面索引",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_sections"
+        ],
+        "constraints": "至少两环，每环相同数量的三维点，至少三点",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            3
+          ]
+        }
+      },
+      "canonical": "geometry.loft@1",
+      "aliases": [],
+      "compatibility": "one convex profile, translated and scaled Z sections",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "geo.surface.revolve": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+        "inputs": {
+          "profile": "np.ndarray",
+          "segments": "int"
+        },
+        "outputs": "带盖网格",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_sections"
+        ],
+        "constraints": "高度严格递增，正半径，至少三段",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            3
+          ]
+        }
+      },
+      "canonical": "geometry.revolve@1",
+      "aliases": [],
+      "compatibility": "ordered positive radii, optional final pole",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "geo.surface.padded": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+        "inputs": {
+          "w": "float",
+          "h": "float",
+          "t": "float",
+          "r": "float",
+          "edge": "float",
+          "bulge": "float",
+          "front": "bool"
+        },
+        "outputs": "四边形网格",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_sections"
+        ],
+        "constraints": "边圆角小于半厚与平面半径，拱高非负",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            4
+          ]
+        }
+      },
+      "canonical": "geometry.padded@1",
+      "aliases": [],
+      "compatibility": "harmonic grid, measured stations, no sofa recipe",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "geo.mesh.refine": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+        "inputs": {
+          "v": "np.ndarray",
+          "faces": "list",
+          "paths": "list",
+          "levels": "int"
+        },
+        "outputs": "顶点、面和新路径索引",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_seam"
+        ],
+        "constraints": "N×D 顶点、四边形和相邻闭环，0–2 级",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            12,
+            17
+          ]
+        }
+      },
+      "canonical": "geometry.refine@1",
+      "aliases": [],
+      "compatibility": "quad-only closed edge chain, no general remap",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "geo.curve.stitch": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/geometry.py",
+        "inputs": {
+          "path": "np.ndarray",
+          "pitch": "float"
+        },
+        "outputs": "K×3×3 线段采样",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_seam"
+        ],
+        "constraints": "隐式闭合 N×3 折线，0 < 针距 ≤ 周长",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            14,
+            15
+          ]
+        }
+      },
+      "canonical": "geometry.seam@1",
+      "aliases": [],
+      "compatibility": "mesh edge loop, not a DCC binding",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "geo.field.fade": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/fields.py",
+        "inputs": {
+          "x": "np.ndarray"
+        },
+        "outputs": "同形数组",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_fields"
+        ],
+        "constraints": "有限浮点数组，0–1 外截断",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            11
+          ]
+        }
+      },
+      "canonical": "geometry.field@1",
+      "aliases": [],
+      "compatibility": "ease, pressure and ridge numeric subset",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "geo.field.pressure": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/fields.py",
+        "inputs": {
+          "x": "np.ndarray",
+          "b": "np.ndarray",
+          "zones": "list",
+          "asym": "float"
+        },
+        "outputs": "N 权重",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_fields"
+        ],
+        "constraints": "等长一维坐标，区域为 cx cy rx ry 权重，正半径非负权，非对称 0–1",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            10,
+            11
+          ]
+        }
+      },
+      "canonical": "geometry.field@1",
+      "aliases": [],
+      "compatibility": "ease, pressure and ridge numeric subset",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "geo.field.fold": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/fields.py",
+        "inputs": {
+          "offset": "np.ndarray",
+          "r": "np.ndarray",
+          "width": "float",
+          "reach": "float"
+        },
+        "outputs": "振幅与遮罩",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_fields"
+        ],
+        "constraints": "同形纵横偏移，宽和长度为正",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            18
+          ]
+        }
+      },
+      "canonical": "geometry.field@1",
+      "aliases": [],
+      "compatibility": "ease, pressure and ridge numeric subset",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "mat.params.fabric": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/material.py",
+        "inputs": {
+          "p": "dict"
+        },
+        "outputs": "原配方字典",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_material"
+        ],
+        "constraints": "完整配方见 material.LIMITS，填充率 0.5–1",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            20,
+            21,
+            22
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.uv.rotate": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/material.py",
+        "inputs": {
+          "uv": "np.ndarray",
+          "angle": "float"
+        },
+        "outputs": "旋转坐标",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_material"
+        ],
+        "constraints": "末维 2，角度制",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            23
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.uv.project": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/material.py",
+        "inputs": {
+          "v": "np.ndarray",
+          "ids": "np.ndarray",
+          "start": "np.ndarray",
+          "count": "np.ndarray",
+          "scale": "tuple",
+          "basis": "np.ndarray"
+        },
+        "outputs": "逐角 UV 与逐面主轴",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_material"
+        ],
+        "constraints": "顶点、面角索引、偏移、面长、正比例、3×2 轴表",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            16,
+            29
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "qa.data.compare": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/validation.py",
+        "inputs": {
+          "reference": "object",
+          "current": "object",
+          "path": "str"
+        },
+        "outputs": "差异路径列表",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_compare"
+        ],
+        "constraints": "两个 JSON 树，绝对容差 1e-6",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            6
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "geo.mesh.create": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/mesh.py",
+        "inputs": {
+          "s": "bpy.types.Scene",
+          "name": "str",
+          "v": "np.ndarray",
+          "f": "list",
+          "mat": "bpy.types.Material"
+        },
+        "outputs": "已链接对象",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_adapter"
+        ],
+        "constraints": "场景、唯一名称、有效顶点与面、材质",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            6
+          ]
+        }
+      },
+      "canonical": "geometry.meshdata@1",
+      "aliases": [],
+      "compatibility": "new limited algorithm; not equivalent",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "qa.mesh.inspect": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/mesh.py",
+        "inputs": {
+          "o": "bpy.types.Object"
+        },
+        "outputs": "计数、世界 BVH、世界点",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_adapter"
+        ],
+        "constraints": "封闭正体积 Blender 对象",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            6,
+            7
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.graph.weave": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/shader.py",
+        "inputs": {},
+        "outputs": "节点组",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_adapter"
+        ],
+        "constraints": "无参数，复用同名组",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            26,
+            27,
+            29
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.graph.cloth": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/shader.py",
+        "inputs": {
+          "name": "str",
+          "p": "dict"
+        },
+        "outputs": "材质",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_adapter"
+        ],
+        "constraints": "名称及合法 fabric 配方",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            26,
+            27
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.graph.attributes": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/shader.py",
+        "inputs": {
+          "name": "str",
+          "fields": "dict[str, str]"
+        },
+        "outputs": "节点组",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_adapter"
+        ],
+        "constraints": "组名和属性名到 Float 或 Vector 的映射",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            16
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "render.job.configure": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/cycles.py",
+        "inputs": {
+          "s": "bpy.types.Scene",
+          "p": "dict",
+          "quality": "str"
+        },
+        "outputs": "就地设置",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_adapter"
+        ],
+        "constraints": "场景、含 seed 和质量键的配置、质量键，宽高采样正整数",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            9
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "scene.version.manifest": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/provenance.py",
+        "inputs": {
+          "seed": "int",
+          "settings": "list",
+          "files": "list[Path]",
+          "schema": "str"
+        },
+        "outputs": "版本和文件 SHA256",
+        "verification": "tested",
+        "tests": [
+          "tests/test_sdk.py:test_adapter"
+        ],
+        "constraints": "种子、设置、存在的输入文件、参数版本",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            1
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "render.job.optix": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/cycles.py",
+        "inputs": {
+          "s": "bpy.types.Scene",
+          "path": "str"
+        },
+        "outputs": "设备及秒数",
+        "verification": "rendered",
+        "tests": [
+          "benchmarks/aged-sofa/phase35/images.py:run"
+        ],
+        "constraints": "已有摄影机的场景和可写路径",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            9
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "scene.asset.assembly": {
+      "legacy": {
+        "interface_version": "internal",
+        "source": "benchmarks/aged-sofa/scripts/sofa.py",
+        "inputs": "联动家具参数",
+        "outputs": "场景与根节点",
+        "verification": "integration",
+        "tests": [
+          "benchmarks/aged-sofa/phase35/regress.py:main"
+        ],
+        "constraints": "仅 Sofa",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            1,
+            2
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "scene.layout.sofa": {
+      "legacy": {
+        "interface_version": "internal",
+        "source": "benchmarks/aged-sofa/scripts/forms.py",
+        "inputs": "已校验尺寸",
+        "outputs": "局部组件流",
+        "verification": "integration",
+        "tests": [
+          "benchmarks/aged-sofa/phase35/regress.py:main"
+        ],
+        "constraints": "固定家具布局",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            5
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "geo.field.apply": {
+      "legacy": {
+        "interface_version": "internal",
+        "source": "benchmarks/aged-sofa/phase2/fields.py",
+        "inputs": "静止点、部件键、配置、设计",
+        "outputs": "坐标与四场",
+        "verification": "integration",
+        "tests": [
+          "benchmarks/aged-sofa/phase35/regress.py:main"
+        ],
+        "constraints": "依赖部件规则",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            10,
+            11,
+            12,
+            18
+          ]
+        }
+      },
+      "canonical": "geometry.deform@1",
+      "aliases": [],
+      "compatibility": "new limited algorithm; not equivalent",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "geo.curve.sweep": {
+      "legacy": {
+        "interface_version": "internal",
+        "source": "benchmarks/aged-sofa/phase2/build.py",
+        "inputs": "有效环、点集和细节级别",
+        "outputs": "曲线子对象",
+        "verification": "integration",
+        "tests": [
+          "benchmarks/aged-sofa/phase35/regress.py:main"
+        ],
+        "constraints": "圆截面由 Blender 求值",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            14,
+            15
+          ]
+        }
+      },
+      "canonical": "geometry.sweep@1",
+      "aliases": [],
+      "compatibility": "new limited algorithm; not equivalent",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "qa.scene.explode": {
+      "legacy": {
+        "interface_version": "internal",
+        "source": "benchmarks/aged-sofa/scripts/sofa.py",
+        "inputs": "已组装资产",
+        "outputs": "修改变换",
+        "verification": "historical",
+        "tests": [
+          "benchmarks/aged-sofa/scripts/verify.py:run"
+        ],
+        "constraints": "家具视图",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            8
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "camera.studio.pose": {
+      "legacy": {
+        "interface_version": "internal",
+        "source": "benchmarks/aged-sofa/scripts/sofa.py",
+        "inputs": "场景和灯光参数",
+        "outputs": "地面与摄影机",
+        "verification": "integration",
+        "tests": [
+          "benchmarks/aged-sofa/phase35/regress.py:main"
+        ],
+        "constraints": "需另行 pose",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            9
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "env.studio.world": {
+      "legacy": {
+        "interface_version": "internal",
+        "source": "benchmarks/still-life/scripts/lighting.py",
+        "inputs": "场景与光源字典",
+        "outputs": "环境光和灯",
+        "verification": "integration",
+        "tests": [
+          "benchmarks/aged-sofa/phase35/regress.py:main"
+        ],
+        "constraints": "非 HDRI",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            9
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.binding.sofa": {
+      "legacy": {
+        "interface_version": "internal",
+        "source": "benchmarks/aged-sofa/phase3/upholstery.py",
+        "inputs": "根节点和布料配方名",
+        "outputs": "绑定清单",
+        "verification": "integration",
+        "tests": [
+          "benchmarks/aged-sofa/phase35/regress.py:main"
+        ],
+        "constraints": "固定命名与环序",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            16,
+            26,
+            29
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.pattern.wood": {
+      "legacy": {
+        "interface_version": "internal",
+        "source": "benchmarks/aged-sofa/phase3/upholstery.py",
+        "inputs": "引用静物参数",
+        "outputs": "木材",
+        "verification": "integration",
+        "tests": [
+          "benchmarks/aged-sofa/phase35/regress.py:main"
+        ],
+        "constraints": "依赖节点后端",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            24,
+            25
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.pattern.yarn": {
+      "legacy": {
+        "interface_version": "internal",
+        "source": "benchmarks/aged-sofa/phase3/study.py",
+        "inputs": "台架、参数及半宽高",
+        "outputs": "带端盖的纱线",
+        "verification": "historical",
+        "tests": [
+          "benchmarks/aged-sofa/phase3/audit.py:report"
+        ],
+        "constraints": "未模拟纱线接触",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            28
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "qa.image.render": {
+      "legacy": {
+        "interface_version": "internal",
+        "source": "benchmarks/aged-sofa/phase35/images.py",
+        "inputs": "三态重建文件",
+        "outputs": "六图误差",
+        "verification": "integration",
+        "tests": [
+          "benchmarks/aged-sofa/phase35/images.py:run"
+        ],
+        "constraints": "静帧，需 Agent 另读图",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            9
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "geo.deform.lattice": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": [
+            13
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "geo.surface.subdiv": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": [
+            17
+          ]
+        }
+      },
+      "canonical": "geometry.far@1",
+      "aliases": [],
+      "compatibility": "new limited algorithm; not equivalent",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "geo.curve.transport": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": [
+            14
+          ]
+        }
+      },
+      "canonical": "geometry.frames@1",
+      "aliases": [],
+      "compatibility": "new limited algorithm; not equivalent",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "geo.binding.remap": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": [
+            15
+          ]
+        }
+      },
+      "canonical": "geometry.refine@1",
+      "aliases": [],
+      "compatibility": "quad-only closed edge chain, no general remap",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "sim.cloth.solve": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": [
+            19
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "sim.rigid.contact": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": []
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "anim.keys.evaluate": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": []
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "anim.motion.retarget": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": []
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "char.rig.skeleton": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": []
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "char.skin.weights": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": []
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "env.layout.scatter": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": []
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "fx.volume.smoke": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": []
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "fx.particle.emit": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": []
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.surface.displace": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": [
+            28
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.graph.portable": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "io.usd.primvars": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": [
+            16
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "io.usd.shade": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": [
+            26
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "io.usd.mesh": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": [
+            1,
+            3,
+            6,
+            9
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "qa.image.temporal": {
+      "legacy": {
+        "interface_version": null,
+        "source": null,
+        "inputs": null,
+        "outputs": null,
+        "verification": "unverified",
+        "tests": [],
+        "constraints": "未定义契约",
+        "openusd": {
+          "status": "planned",
+          "references": []
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.aging.state": {
+      "legacy": {
+        "interface_version": "0.2.0",
+        "source": "src/hitchcock_blender_lab/dcc/aging.py",
+        "inputs": {
+          "global_values": "dict",
+          "local": "dict | None"
+        },
+        "outputs": "新状态字典",
+        "verification": "tested",
+        "tests": [
+          "tests/test_aging.py:test_state"
+        ],
+        "constraints": "全局参数和局部覆盖，年数 0–150，七因素 0–1，uint32 种子",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            30
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.aging.exposure": {
+      "legacy": {
+        "interface_version": "0.2.0",
+        "source": "src/hitchcock_blender_lab/dcc/aging.py",
+        "inputs": {
+          "points": "np.ndarray",
+          "normals": "np.ndarray",
+          "direction": "tuple",
+          "span": "float"
+        },
+        "outputs": "N 个 0–1 权重",
+        "verification": "tested",
+        "tests": [
+          "tests/test_aging.py:test_exposure"
+        ],
+        "constraints": "同一资产空间 N×3 点和单位法线，非零窗向，正跨度 m",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            31,
+            32
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.aging.spill": {
+      "legacy": {
+        "interface_version": "0.2.0",
+        "source": "src/hitchcock_blender_lab/dcc/aging.py",
+        "inputs": {
+          "rest": "np.ndarray",
+          "events": "list",
+          "seed": "int"
+        },
+        "outputs": "N 个 0–1 权重",
+        "verification": "tested",
+        "tests": [
+          "tests/test_aging.py:test_spill"
+        ],
+        "constraints": "N×3 静止点及事件列表，中心和正半轴各三维 m，强度 0–1，非负种子",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            31,
+            33
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.aging.masks": {
+      "legacy": {
+        "interface_version": "0.2.0",
+        "source": "src/hitchcock_blender_lab/dcc/aging.py",
+        "inputs": {
+          "source": "dict",
+          "config": "dict",
+          "light": "np.ndarray",
+          "events": "list",
+          "layers": "tuple"
+        },
+        "outputs": "五个 float32 数组字典",
+        "verification": "tested",
+        "tests": [
+          "tests/test_aging.py:test_masks"
+        ],
+        "constraints": "七个同点序数组、历史、曝光、事件与启用层",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            30,
+            31,
+            32,
+            33
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.aging.surface": {
+      "legacy": {
+        "interface_version": "0.2.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/weather.py",
+        "inputs": {
+          "material": "bpy.types.Material",
+          "response": "dict",
+          "pills": "bool",
+          "trim": "float | None"
+        },
+        "outputs": "私有材质副本",
+        "verification": "tested",
+        "tests": [
+          "tests/test_aging.py:test_weather"
+        ],
+        "constraints": "Principled 或 SDK 平纹材质、颜色倍率和粗糙度等响应参数、着色起球开关、可选滚边强度",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            30,
+            33,
+            34
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "geo.aging.fibers": {
+      "legacy": {
+        "interface_version": "0.2.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/weather.py",
+        "inputs": {
+          "obj": "bpy.types.Object",
+          "weight": "np.ndarray",
+          "material": "bpy.types.Material",
+          "density": "float",
+          "size_mm": "float",
+          "seed": "int",
+          "budget": "int"
+        },
+        "outputs": "曲线簇数，创建绑定父对象的曲线",
+        "verification": "tested",
+        "tests": [
+          "tests/test_aging.py:test_weather"
+        ],
+        "constraints": "网格、逐点权重、材质、簇每平方米、毫米尺度、种子与整数预算",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            31,
+            35
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "geo.damage.seam": {
+      "legacy": {
+        "interface_version": "0.3.0",
+        "source": "src/hitchcock_blender_lab/dcc/damage.py",
+        "inputs": {
+          "points": "np.ndarray",
+          "center": "int",
+          "reach": "float",
+          "seed": "int"
+        },
+        "outputs": "0–1 顶点权重",
+        "verification": "tested",
+        "tests": [
+          "tests/test_damage.py:test_seam"
+        ],
+        "constraints": "闭合有序 N×3 点、中心索引、正影响长度和种子",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            36
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "geo.damage.tear": {
+      "legacy": {
+        "interface_version": "0.3.0",
+        "source": "src/hitchcock_blender_lab/dcc/damage.py",
+        "inputs": {
+          "points": "np.ndarray",
+          "path": "np.ndarray",
+          "width": "float",
+          "seed": "int"
+        },
+        "outputs": "局部有符号距离近似，负值表示移除",
+        "verification": "tested",
+        "tests": [
+          "tests/test_damage.py:test_tear"
+        ],
+        "constraints": "查询点、无零长段的折线、正半宽和种子",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            37
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "geo.damage.stitch_break": {
+      "legacy": {
+        "interface_version": "0.3.0",
+        "source": "src/hitchcock_blender_lab/dcc/damage.py",
+        "inputs": {
+          "points": "np.ndarray",
+          "center": "int",
+          "length": "float"
+        },
+        "outputs": "要移除的针脚索引",
+        "verification": "tested",
+        "tests": [
+          "tests/test_damage.py:test_seam"
+        ],
+        "constraints": "针脚中心 N×3、中心索引、非负缺口长度",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            36
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "geo.damage.loose_fiber": {
+      "legacy": {
+        "interface_version": "0.3.0",
+        "source": "src/hitchcock_blender_lab/dcc/damage.py",
+        "inputs": {
+          "anchor": "np.ndarray",
+          "tangent": "np.ndarray",
+          "normal": "np.ndarray",
+          "length": "float",
+          "seed": "int"
+        },
+        "outputs": "N×3 弯曲折线",
+        "verification": "tested",
+        "tests": [
+          "tests/test_damage.py:test_fray"
+        ],
+        "constraints": "根点、非平行切向和法向、正名义长度和种子",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            38
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "geo.damage.fray": {
+      "legacy": {
+        "interface_version": "0.3.0",
+        "source": "src/hitchcock_blender_lab/dcc/damage.py",
+        "inputs": {
+          "roots": "np.ndarray",
+          "tangent": "np.ndarray",
+          "normal": "np.ndarray",
+          "length": "float",
+          "count": "int",
+          "seed": "int"
+        },
+        "outputs": "K×N×3 路径",
+        "verification": "tested",
+        "tests": [
+          "tests/test_damage.py:test_fray"
+        ],
+        "constraints": "锚点集、非平行切向和法向、正长度、1–20000 根和种子",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            38
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "geo.damage.layer_exposure": {
+      "legacy": {
+        "interface_version": "0.3.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/damage.py",
+        "inputs": {
+          "obj": "bpy.types.Object",
+          "path": "np.ndarray",
+          "width": "float",
+          "depth": "float",
+          "normal": "np.ndarray",
+          "lining": "bpy.types.Material",
+          "seed": "int"
+        },
+        "outputs": "边缘坐标，原位开口并创建衬层子对象",
+        "verification": "tested",
+        "tests": [
+          "tests/test_damage.py:test_patch"
+        ],
+        "constraints": "局部网格、路径、正半宽与深度、外法向、衬层材质、种子",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            37,
+            38
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.damage.edge": {
+      "legacy": {
+        "interface_version": "0.3.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/damage.py",
+        "inputs": {
+          "material": "bpy.types.Material",
+          "strength": "float"
+        },
+        "outputs": "局部染暗的材质副本",
+        "verification": "tested",
+        "tests": [
+          "tests/test_damage.py:test_patch"
+        ],
+        "constraints": "Principled 或平纹材质，0–1 响应强度",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            37,
+            39
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "scene.project.load": {
+      "legacy": {
+        "interface_version": "0.4.0",
+        "source": "src/hitchcock_blender_lab/dcc/production.py",
+        "inputs": {
+          "root": "Path"
+        },
+        "outputs": "Project",
+        "verification": "tested",
+        "tests": [
+          "tests/test_production.py:test_publication"
+        ],
+        "constraints": "项目根与schema1.0",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            40
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "scene.asset.publish": {
+      "legacy": {
+        "interface_version": "0.4.0",
+        "source": "src/hitchcock_blender_lab/dcc/production.py",
+        "inputs": {
+          "root": "Path",
+          "metadata": "dict",
+          "artifact": "Path"
+        },
+        "outputs": "Asset及登记",
+        "verification": "tested",
+        "tests": [
+          "tests/test_production.py:test_publication"
+        ],
+        "constraints": "经验证元数据和制品",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            41
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "scene.asset.resolve": {
+      "legacy": {
+        "interface_version": "0.4.0",
+        "source": "src/hitchcock_blender_lab/dcc/production.py",
+        "inputs": {
+          "root": "Path",
+          "key": "str"
+        },
+        "outputs": "记录和验证路径",
+        "verification": "tested",
+        "tests": [
+          "tests/test_production.py:test_publication"
+        ],
+        "constraints": "ID@vNNN和项目根",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            41
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "scene.graph.validate": {
+      "legacy": {
+        "interface_version": "0.4.0",
+        "source": "src/hitchcock_blender_lab/dcc/production.py",
+        "inputs": {
+          "graph": "dict[str, list[str]]"
+        },
+        "outputs": "无环执行序",
+        "verification": "tested",
+        "tests": [
+          "tests/test_production.py:test_graph"
+        ],
+        "constraints": "节点到前置键的映射",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            41
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "scene.shot.compose": {
+      "legacy": {
+        "interface_version": "0.4.0",
+        "source": "src/hitchcock_blender_lab/dcc/production.py",
+        "inputs": {
+          "root": "Path",
+          "seq": "str",
+          "shot": "str"
+        },
+        "outputs": "实例计划与层指纹",
+        "verification": "tested",
+        "tests": [
+          "tests/test_production.py:test_composition"
+        ],
+        "constraints": "项目根及序列镜头键",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            42
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "scene.shot.publish": {
+      "legacy": {
+        "interface_version": "0.4.0",
+        "source": "src/hitchcock_blender_lab/dcc/production.py",
+        "inputs": {
+          "root": "Path",
+          "plan": "dict",
+          "artifact": "Path"
+        },
+        "outputs": "发布目录与快照",
+        "verification": "tested",
+        "tests": [
+          "tests/test_production.py:test_shot_release"
+        ],
+        "constraints": "当前计划及work制品",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            41
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "scene.shot.lock": {
+      "legacy": {
+        "interface_version": "0.4.0",
+        "source": "src/hitchcock_blender_lab/dcc/production.py",
+        "inputs": {
+          "root": "Path",
+          "seq": "str",
+          "shot": "str",
+          "version": "str"
+        },
+        "outputs": "已锁定计划",
+        "verification": "tested",
+        "tests": [
+          "tests/test_production.py:test_composition"
+        ],
+        "constraints": "项目序列镜头与指定版本",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            41
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "render.sequence.run": {
+      "legacy": {
+        "interface_version": "0.4.0",
+        "source": "src/hitchcock_blender_lab/dcc/production.py",
+        "inputs": {
+          "root": "Path",
+          "seq": "str",
+          "profile": "str",
+          "render": "object"
+        },
+        "outputs": "逐镜返回值",
+        "verification": "tested",
+        "tests": [
+          "tests/test_production.py:test_sequence"
+        ],
+        "constraints": "序列及四参数渲染回调",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            40
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "qa.image.feedback": {
+      "legacy": {
+        "interface_version": "0.4.0",
+        "source": "src/hitchcock_blender_lab/dcc/production.py",
+        "inputs": {
+          "files": "list[Path]",
+          "owner": "str",
+          "observation": "str",
+          "action": "str"
+        },
+        "outputs": "带摘要的记录",
+        "verification": "tested",
+        "tests": [
+          "tests/test_production.py:test_feedback"
+        ],
+        "constraints": "文件列表及观察动作",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            47
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "env.panel.build": {
+      "legacy": {
+        "interface_version": "0.4.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/production.py",
+        "inputs": {
+          "s": "bpy.types.Scene",
+          "name": "str",
+          "center": "tuple",
+          "size": "tuple",
+          "mat": "bpy.types.Material",
+          "radius": "float"
+        },
+        "outputs": "Mesh对象",
+        "verification": "tested",
+        "tests": [
+          "tests/test_production.py:test_film_adapter"
+        ],
+        "constraints": "正尺寸和小于最短半边的半径",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            43
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "camera.lens.create": {
+      "legacy": {
+        "interface_version": "0.4.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/production.py",
+        "inputs": {
+          "s": "bpy.types.Scene",
+          "config": "dict"
+        },
+        "outputs": "摄影机对象",
+        "verification": "tested",
+        "tests": [
+          "tests/test_production.py:test_film_adapter"
+        ],
+        "constraints": "Camera配置及场景",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            44
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "camera.light.group": {
+      "legacy": {
+        "interface_version": "0.4.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/production.py",
+        "inputs": {
+          "s": "bpy.types.Scene",
+          "config": "dict"
+        },
+        "outputs": "灯光对象列表",
+        "verification": "tested",
+        "tests": [
+          "tests/test_production.py:test_film_adapter"
+        ],
+        "constraints": "Lighting配置及场景",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            45
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "scene.link.build": {
+      "legacy": {
+        "interface_version": "0.4.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/production.py",
+        "inputs": {
+          "root": "Path",
+          "plan": "dict",
+          "profile": "str"
+        },
+        "outputs": "Blender场景",
+        "verification": "tested",
+        "tests": [
+          "tests/test_production.py:test_film_adapter"
+        ],
+        "constraints": "组合计划与质量档",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            42
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "scene.shot.stage": {
+      "legacy": {
+        "interface_version": "0.4.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/production.py",
+        "inputs": {
+          "root": "Path",
+          "plan": "dict",
+          "profile": "str"
+        },
+        "outputs": "暂存制品路径",
+        "verification": "tested",
+        "tests": [
+          "tests/test_production.py:test_film_adapter"
+        ],
+        "constraints": "未发布计划和质量档",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            42
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "render.shot.run": {
+      "legacy": {
+        "interface_version": "0.4.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/production.py",
+        "inputs": {
+          "root": "Path",
+          "plan": "dict",
+          "profile": "str",
+          "frames": "range"
+        },
+        "outputs": "计时显存与PNG或EXR",
+        "verification": "tested",
+        "tests": [
+          "tests/test_production.py:test_film_adapter"
+        ],
+        "constraints": "已解析计划与源帧范围",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            46
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.history.fields": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/history.py",
+        "inputs": {
+          "ctx": "Context",
+          "key": "str",
+          "points": "np.ndarray",
+          "axes": "tuple",
+          "light": "np.ndarray"
+        },
+        "outputs": "八个同序浮点场",
+        "verification": "tested",
+        "tests": [
+          "tests/test_quality.py:test_fields"
+        ],
+        "constraints": "模型及局部米制Nx3点和归一化入射",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            48
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "geo.history.settle": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/history.py",
+        "inputs": {
+          "ctx": "Context",
+          "key": "str",
+          "points": "np.ndarray",
+          "kind": "Literal['horizontal', 'vertical', 'rail']"
+        },
+        "outputs": "形变坐标",
+        "verification": "tested",
+        "tests": [
+          "tests/test_quality.py:test_settle"
+        ],
+        "constraints": "组件键和局部米制点",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            49
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "geo.history.tree": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/quality.py",
+        "inputs": {
+          "obj": "bpy.types.Object",
+          "context": "dict",
+          "key": "str",
+          "kind": "str"
+        },
+        "outputs": "原位几何与权重",
+        "verification": "tested",
+        "tests": [
+          "tests/test_quality.py:test_tree"
+        ],
+        "constraints": "同空间子曲线与网格",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            49
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.surface.patina": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/quality.py",
+        "inputs": {
+          "source": "bpy.types.Material",
+          "scale": "float",
+          "contrast": "float",
+          "relief": "float",
+          "tint": "tuple",
+          "attribute": "str"
+        },
+        "outputs": "独立材质",
+        "verification": "tested",
+        "tests": [
+          "tests/test_quality.py:test_surface"
+        ],
+        "constraints": "Principled源和米制细节参数",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            50
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "render.mode.diagnostic": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/quality.py",
+        "inputs": {
+          "s": "bpy.types.Scene",
+          "mode": "str"
+        },
+        "outputs": "原位视图层覆盖",
+        "verification": "tested",
+        "tests": [
+          "tests/test_quality.py:test_surface"
+        ],
+        "constraints": "临时场景及模式",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            51
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "render.job.cpu": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/quality.py",
+        "inputs": {
+          "s": "bpy.types.Scene",
+          "path": "str"
+        },
+        "outputs": "时间和设备",
+        "verification": "tested",
+        "tests": [
+          "tests/test_quality.py:test_surface"
+        ],
+        "constraints": "Cycles的CPU场景与路径",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            51
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "qa.image.critique": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/critic.py",
+        "inputs": {
+          "images": "list[Path]",
+          "brief": "dict",
+          "observer": "VisualCritic"
+        },
+        "outputs": "Critique与证据摘要",
+        "verification": "tested",
+        "tests": [
+          "tests/test_quality.py:test_critic"
+        ],
+        "constraints": "对照图及观察回调",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            52
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "geo.core.form": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/upholstery.py",
+        "inputs": {
+          "params": "dict",
+          "ctx": "history.Context",
+          "key": "str",
+          "used": "bool"
+        },
+        "outputs": "原始点和形变点、四边面、两环",
+        "verification": "tested",
+        "tests": [
+          "tests/test_cushion.py:test_core"
+        ],
+        "constraints": "参数及历史键、使用开关",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            53
+          ]
+        }
+      },
+      "canonical": "geometry.padded@1",
+      "aliases": [],
+      "compatibility": "harmonic grid, measured stations, no sofa recipe",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "mat.panel.unwrap": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/upholstery.py",
+        "inputs": {
+          "rest": "np.ndarray",
+          "ids": "np.ndarray",
+          "start": "np.ndarray",
+          "paths": "list"
+        },
+        "outputs": "面角UV与方向码",
+        "verification": "tested",
+        "tests": [
+          "tests/test_cushion.py:test_uv"
+        ],
+        "constraints": "米制原始点与面角索引、两环",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            54
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "sim.cloth.relax": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/upholstery.py",
+        "inputs": {
+          "shell": "bpy.types.Object",
+          "core": "bpy.types.Object",
+          "pins": "list",
+          "config": "dict"
+        },
+        "outputs": "帧数组及位移统计",
+        "verification": "tested",
+        "tests": [
+          "tests/test_cushion.py:test_cloth"
+        ],
+        "constraints": "空白工作场景同空间壳芯、固定点、帧数与松量",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            55
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "geo.seam.bind": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/upholstery.py",
+        "inputs": {
+          "obj": "bpy.types.Object",
+          "loop": "list",
+          "cord": "bpy.types.Material",
+          "thread": "bpy.types.Material",
+          "pitch": "float",
+          "skip": "list"
+        },
+        "outputs": "新子曲线与贴面统计",
+        "verification": "tested",
+        "tests": [
+          "tests/test_cushion.py:test_binding"
+        ],
+        "constraints": "原点居中单垫、闭环索引、材质、米制针距和缺针号",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            56
+          ]
+        }
+      },
+      "canonical": "geometry.seam@1",
+      "aliases": [],
+      "compatibility": "mesh edge loop, not a DCC binding",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "mat.yarn.offset": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/upholstery.py",
+        "inputs": {
+          "material": "bpy.types.Material",
+          "amplitude": "float",
+          "wavelength": "float"
+        },
+        "outputs": "原位材质",
+        "verification": "tested",
+        "tests": [
+          "tests/test_cushion.py:test_yarn"
+        ],
+        "constraints": "新织物节点材质与米制振幅和波长",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            57
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "render.quality.capture": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/benchmark.py",
+        "inputs": {
+          "scene": "bpy.types.Scene",
+          "path": "Path",
+          "spp": "int",
+          "mode": "str",
+          "roi": "tuple | None"
+        },
+        "outputs": "PNG与计时配置",
+        "verification": "tested",
+        "tests": [
+          "tests/test_cushion.py:test_capture"
+        ],
+        "constraints": "临时Cycles场景、路径、正整数采样、降噪及归一化裁区",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            58
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "mat.source.verify": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/ingestion.py",
+        "inputs": {
+          "root": "Path",
+          "pair": "SurfacePair"
+        },
+        "outputs": "受限目录内法线与粗糙度路径",
+        "verification": "tested",
+        "tests": [
+          "tests/test_ingestion.py:test_pair"
+        ],
+        "constraints": "目录与SurfacePair哈希和许可记录",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            59
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    },
+    "geo.uv.metrics": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/ingestion.py",
+        "inputs": {
+          "xyz": "np.ndarray",
+          "uv": "np.ndarray"
+        },
+        "outputs": "面积和米每UV及方向伸缩分位",
+        "verification": "tested",
+        "tests": [
+          "tests/test_ingestion.py:test_metrics",
+          "tests/test_ingestion.py:test_area_quantiles"
+        ],
+        "constraints": "三角角点米制Nx3x3与UV的Nx3x2",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            60
+          ]
+        }
+      },
+      "canonical": "geometry.uv_metrics@1",
+      "aliases": [],
+      "compatibility": "new limited algorithm; not equivalent",
+      "status": "LIMITED",
+      "tool": false,
+      "provider": "ordinary.cpu"
+    },
+    "mat.surface.bind_pair": {
+      "legacy": {
+        "interface_version": "0.1.0",
+        "source": "src/hitchcock_blender_lab/dcc/blender/ingestion.py",
+        "inputs": {
+          "obj": "bpy.types.Object",
+          "source": "bpy.types.Material",
+          "root": "Path",
+          "pair": "SurfacePair",
+          "uv_name": "str"
+        },
+        "outputs": "打包了两张数据图的独立材质",
+        "verification": "rendered",
+        "tests": [
+          "tests/test_ingestion.py:test_bind"
+        ],
+        "constraints": "网格和独立Principled组、目录及SurfacePair、米制UV名称",
+        "openusd": {
+          "status": "unverified",
+          "references": [
+            61
+          ]
+        }
+      },
+      "canonical": null,
+      "aliases": [],
+      "compatibility": "historical record only",
+      "status": "DEFER",
+      "tool": false,
+      "provider": null
+    }
+  },
+  "operations": {
+    "create_profile_mesh@1": {
+      "fields": [
+        "size",
+        "center",
+        "radius"
+      ],
+      "permission": "review+publish",
+      "effect": "stage-write",
+      "provider": "ordinary.cpu",
+      "tool": false,
+      "status": "LIMITED"
+    },
+    "deform_mesh@1": {
+      "fields": [
+        "delta",
+        "source"
+      ],
+      "permission": "review+publish",
+      "effect": "stage-write",
+      "provider": "ordinary.cpu",
+      "tool": false,
+      "status": "LIMITED"
+    }
+  },
+  "current": {
+    "geometry.meshdata@1": {
+      "inputs": [
+        "points",
+        "faces",
+        "part",
+        "st",
+        "baked"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(points: numpy.ndarray, faces: tuple, part: str = 'Visual', st: tuple | None = None, baked: bool = False) -> None",
+      "implementation": "hitchcock.geometry.model",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "6feacbf66eeeb2ff0ec4405c31e7f22031f120134378019ba22e8d045d38d984",
+      "status": "PASS",
+      "historical": [
+        "geo.mesh.create"
+      ]
+    },
+    "geometry.curvedata@1": {
+      "inputs": [
+        "points",
+        "closed",
+        "width"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(points: numpy.ndarray, closed: bool = False, width: float = 0.001) -> None",
+      "implementation": "hitchcock.geometry.model",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "a0edb6ea65e7e77bc54734b9452ab689885ecce0b1b042cc2bcf1a1fb5e261d3",
+      "status": "PASS",
+      "historical": []
+    },
+    "geometry.frame@1": {
+      "inputs": [
+        "points",
+        "axis",
+        "mpu",
+        "inverse",
+        "normal"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(points, axis, mpu, *, inverse=False, normal=False)",
+      "implementation": "hitchcock.geometry.model",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "dd0dc1d055a11b7119458f5a86f4df072badf3653ff086402cda81aa0faa3d47",
+      "status": "PASS",
+      "historical": []
+    },
+    "geometry.normal_transform@1": {
+      "inputs": [
+        "normals",
+        "matrix"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(normals, matrix)",
+      "implementation": "hitchcock.geometry.model",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "87f4485bee4621d407f90cfede58c20687e946a278c9019c180a85cb40dd1272",
+      "status": "PASS",
+      "historical": []
+    },
+    "geometry.analyze@1": {
+      "inputs": [
+        "mesh"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(mesh: hitchcock.geometry.model.MeshData) -> hitchcock.geometry.topology.TopologyReport",
+      "implementation": "hitchcock.geometry.topology",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "faa9e5531680af46a2ee1c6f14aa12a1d0df2befbe6238e70387d2ac5b5e910e",
+      "status": "PASS",
+      "historical": []
+    },
+    "geometry.outline@1": {
+      "inputs": [
+        "width",
+        "depth",
+        "radius"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(width: float, depth: float, radius: float = 0) -> numpy.ndarray",
+      "implementation": "hitchcock.geometry.shapes",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "32edbddc8e246bd33885c5f2d57578ec4adac777118316bf65e1c61b02fd519d",
+      "status": "PASS",
+      "historical": [
+        "geo.contour.round"
+      ]
+    },
+    "geometry.bezier@1": {
+      "inputs": [
+        "controls",
+        "samples"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(controls, samples: int = 12) -> hitchcock.geometry.model.CurveData",
+      "implementation": "hitchcock.geometry.shapes",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "92449e5461974ec5f82a10aabb99dcd10b4bb56d0cb5c57fbe4834b3bb5797f7",
+      "status": "PASS",
+      "historical": [
+        "geo.curve.cubic"
+      ]
+    },
+    "geometry.loft@1": {
+      "inputs": [
+        "profile",
+        "sections",
+        "caps",
+        "part"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(profile, sections, caps: bool = True, part: str = 'Visual') -> hitchcock.geometry.model.MeshData",
+      "implementation": "hitchcock.geometry.shapes",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "5c24bc1e9958d47f860518f983dda06d6389a61a899d6df571e05fddb6308dd7",
+      "status": "PASS",
+      "historical": [
+        "geo.surface.loft"
+      ]
+    },
+    "geometry.sweep@1": {
+      "inputs": [
+        "path",
+        "radius",
+        "segments",
+        "part"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(path: hitchcock.geometry.model.CurveData, radius: float, segments: int = 16, part: str = 'Visual') -> hitchcock.geometry.model.MeshData",
+      "implementation": "hitchcock.geometry.shapes",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "7b3f7c034ff35997a1a5e0a8b77f9c17e91d2810cc63099c4d68405a9e927ac1",
+      "status": "PASS",
+      "historical": [
+        "geo.curve.sweep"
+      ]
+    },
+    "geometry.padded@1": {
+      "inputs": [
+        "width",
+        "depth",
+        "thickness",
+        "radius",
+        "edge",
+        "crown",
+        "part"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(width, depth, thickness, radius, edge, crown=0.0, part='Visual') -> hitchcock.geometry.model.MeshData",
+      "implementation": "hitchcock.geometry.shapes",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "a915bf1c07c5833198c6a7dcf97923e48bccec46a2fa5821d3802edc91abb127",
+      "status": "PASS",
+      "historical": [
+        "geo.surface.padded",
+        "geo.core.form"
+      ]
+    },
+    "geometry.revolve@1": {
+      "inputs": [
+        "profile",
+        "segments",
+        "part"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(profile, segments: int = 32, part: str = 'Visual') -> hitchcock.geometry.model.MeshData",
+      "implementation": "hitchcock.geometry.shapes",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "3a0e085dff9ecbd6d3444e1a3c35967a7aabecc84e58dc91c4978914926b40ce",
+      "status": "PASS",
+      "historical": [
+        "geo.surface.revolve"
+      ]
+    },
+    "geometry.frames@1": {
+      "inputs": [
+        "path"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(path: hitchcock.geometry.model.CurveData) -> numpy.ndarray",
+      "implementation": "hitchcock.geometry.shapes",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "0c99785e80b478cb8b170db872c95a505b3a47af50f565c813eb67838016d6ba",
+      "status": "PASS",
+      "historical": [
+        "geo.curve.transport"
+      ]
+    },
+    "geometry.chart@1": {
+      "inputs": [
+        "mesh",
+        "mode",
+        "ring",
+        "angle"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(mesh: hitchcock.geometry.model.MeshData, mode: str, ring: int = 0, angle: float = 0) -> hitchcock.geometry.model.MeshData",
+      "implementation": "hitchcock.geometry.edit",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "5f91ca9433c5a77aaf2e5454175ab53ef80bfabf68c35016dd08e39f37471479",
+      "status": "PASS",
+      "historical": []
+    },
+    "geometry.deform@1": {
+      "inputs": [
+        "mesh",
+        "mask",
+        "direction",
+        "amplitude"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(mesh: hitchcock.geometry.model.MeshData, mask, direction, amplitude: float) -> hitchcock.geometry.model.MeshData",
+      "implementation": "hitchcock.geometry.edit",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "ca9bf2fe3da5b114a7f1cea64acd2a44c7a06559e17d7c4ac0b3412e18954730",
+      "status": "PASS",
+      "historical": [
+        "geo.field.apply"
+      ]
+    },
+    "geometry.field@1": {
+      "inputs": [
+        "kind",
+        "x",
+        "y",
+        "zones",
+        "asym",
+        "width",
+        "reach"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(kind: str, x, y=None, *, zones=(), asym=0.0, width=0.1, reach=0.2) -> numpy.ndarray",
+      "implementation": "hitchcock.geometry.edit",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "a2136c186f779986c9990806839e2e781075e8fdc31b19d4ac6aa88074fcb96e",
+      "status": "PASS",
+      "historical": [
+        "geo.field.fade",
+        "geo.field.pressure",
+        "geo.field.fold"
+      ]
+    },
+    "geometry.refine@1": {
+      "inputs": [
+        "mesh",
+        "level",
+        "loops"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(mesh: hitchcock.geometry.model.MeshData, level: int, loops=()) -> dict",
+      "implementation": "hitchcock.geometry.edit",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "343edd220e93935ddeaa9335b855893eda419e850e2a5de3c68389e532780831",
+      "status": "PASS",
+      "historical": [
+        "geo.mesh.refine",
+        "geo.binding.remap"
+      ]
+    },
+    "geometry.seam@1": {
+      "inputs": [
+        "mesh",
+        "loop",
+        "pitch"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(mesh: hitchcock.geometry.model.MeshData, loop, pitch: float) -> dict",
+      "implementation": "hitchcock.geometry.edit",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "4ee37980ef7e2a53c5bdf593aeaccfea5135968bf0f12b292ed76c6cc89a42c2",
+      "status": "PASS",
+      "historical": [
+        "geo.curve.stitch",
+        "geo.seam.bind"
+      ]
+    },
+    "geometry.proxy@1": {
+      "inputs": [
+        "mesh",
+        "kind"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(mesh: hitchcock.geometry.model.MeshData, kind: str) -> hitchcock.geometry.edit.ProxyData",
+      "implementation": "hitchcock.geometry.edit",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "e717d88a6c2aaa1f814f8c426ef83f7d52cb48c4c4a1d420bbf4bc11402e6d90",
+      "status": "PASS",
+      "historical": []
+    },
+    "geometry.uv_metrics@1": {
+      "inputs": [
+        "mesh"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(mesh: hitchcock.geometry.model.MeshData) -> dict",
+      "implementation": "hitchcock.geometry.edit",
+      "backend": "NumPy",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "f15de6eca36f39ce4ff273c7e0e55636889dfbfe6f3199a6f2ef23eaae2d1b0b",
+      "status": "PASS",
+      "historical": [
+        "geo.uv.metrics"
+      ]
+    },
+    "geometry.igl@1": {
+      "inputs": [
+        "mesh"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(mesh: hitchcock.geometry.model.MeshData) -> dict",
+      "implementation": "hitchcock.geometry.kernels",
+      "backend": "Eigen/libigl",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "9b383e80c48ad049172e400c5d9f49e0d394fce060db60caecc4495166de3ecf",
+      "status": "PASS",
+      "historical": []
+    },
+    "geometry.far@1": {
+      "inputs": [
+        "mesh",
+        "level",
+        "creases"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(mesh: hitchcock.geometry.model.MeshData, level: int, creases=()) -> hitchcock.geometry.model.MeshData",
+      "implementation": "hitchcock.geometry.kernels",
+      "backend": "OpenSubdiv Far",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "63a9c75ad9ed0c5c02ac42423f1ebab20a23da45e85d96446a466a10a455b33a",
+      "status": "PASS",
+      "historical": [
+        "geo.surface.subdiv"
+      ]
+    },
+    "geometry.trace@1": {
+      "inputs": [
+        "meshes",
+        "query",
+        "revision"
+      ],
+      "outputs": [
+        "value",
+        "digest",
+        "revision"
+      ],
+      "effect": "derive",
+      "permission": "derive",
+      "version": "0.7.0",
+      "provider": "ordinary.cpu",
+      "lifecycle": "LIMITED",
+      "tool": false,
+      "signature": "(meshes, query: hitchcock.geometry.kernels.SpatialQuery, revision: str) -> dict",
+      "implementation": "hitchcock.geometry.kernels",
+      "backend": "Embree RTC",
+      "tests": "experiments/geometry07/test_values.py::test_discovery_and_reproducibility",
+      "repetitions": 3,
+      "output": "56e470a8107f31de9d5c5b6f07f438fa5e29abcc8970c445478a1e6ee8f3a4ff",
+      "status": "PASS",
+      "historical": []
+    }
+  },
+  "limits": {
+    "vertices": 65536,
+    "triangles": 100000,
+    "rays": 10000,
+    "level": 2,
+    "seconds": 30,
+    "bytes": 67108864
+  }
+}

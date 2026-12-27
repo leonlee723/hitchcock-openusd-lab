@@ -1,0 +1,49 @@
+{
+  "golden": "efeddb2be52cd7f9af1cffbdc68a4a024e08ec6097ca90142dcc2b5e7b98cddd",
+  "oldSources": [
+    "5d6fad5edcc95ba6b895dcb9f60bbf84898eb3ae51f9ad2e876bd69944538a1a  src/hitchcock_blender_lab/dcc/geometry.py",
+    "b0b687c8ebd337f98e1f6217d7a9d3c5385bbc315475e13c560971e738a7178e  src/hitchcock_blender_lab/dcc/fields.py",
+    "4b2f61009676cd89035211b3f3fe28c962914b90a5c7c98ca42c351b38e49d70  src/hitchcock_blender_lab/dcc/material.py",
+    "389ccdecad0bb11abdc3b8d086f112ccf70fa0e0a6227d6a7d55b74d12fac749  src/hitchcock_blender_lab/dcc/validation.py",
+    "35aef9da6202ca18d71ad383f6a0b8ca5fb5f94bbe1c4e7c3ff847af55854c3d  benchmarks/aged-sofa/reports/PHASE_1_REPORT.md",
+    "dac9025f8701ee7a52643dee49374c5fe31aa6855d1791ef97ab7d9ba5048871  tests/test_sdk.py"
+  ],
+  "errors": [
+    "outline 0.0",
+    "cubic 0.0",
+    "160 82 0.11824289030451611",
+    "13 13 1.0",
+    "48 34 0.052262518595055076",
+    "padded 8.326672684688674e-17",
+    "cells 0",
+    "22",
+    "points 0.0",
+    "faces 0",
+    "path 0",
+    "stitches 0.0",
+    "ease 2.220446049250313e-16",
+    "pressure 2.7755575615628914e-17",
+    "ridge 1.1102230246251565e-16",
+    "{'area': 2.9707148384086013, 'stretch': 15.136548490546092, 'seams': 162}"
+  ],
+  "pitch": 0.009006352473809239,
+  "stitches": 266,
+  "profile": "80+80 points; 322 st values; 480 faceVarying indices",
+  "uv": {
+    "PostL": {
+      "area": 2.934921863130226,
+      "stretch": 1.4825459216224606,
+      "seams": 162
+    },
+    "PostR": {
+      "area": 2.934921863130226,
+      "stretch": 1.3333333333333701,
+      "seams": 162
+    },
+    "Vessel": {
+      "area": 2.5701655784773765,
+      "stretch": 1.3579581469298403,
+      "seams": 307
+    }
+  }
+}
